@@ -1,0 +1,38 @@
+# Morning Brief settings. Secrets live in .env, not here.
+timezone: America/New_York
+run_time: "06:30"
+publish_by: "07:00"
+word_budget: 900
+top_n: 10
+
+regions: [us, canada, eu, china, japan, india, korea_taiwan]
+topics: [markets, geopolitics, ai_tech]
+watchlist: [NVDA, GOOGL, META, AMZN, AMPX]
+
+# tier: 1 = primary, 2 = wire, 3 = paper, 4 = digest  (lower ranks higher)
+sources:
+  nyt:
+    name: The New York Times
+    kind: api
+    tier: 3
+    sections: [world, business, technology, politics]
+
+  rss:
+    - {id: bbc, name: BBC News, url: "https://feeds.bbci.co.uk/news/world/rss.xml", tier: 3, region: world}
+    - {id: npr, name: NPR, url: "https://feeds.npr.org/1004/rss.xml", tier: 3, region: us}
+    - {id: cbc, name: CBC News, url: "https://www.cbc.ca/webfeed/rss/rss-world", tier: 3, region: canada}
+    - {id: guardian, name: The Guardian, url: "https://www.theguardian.com/world/rss", tier: 3, region: eu}
+    - {id: scmp, name: South China Morning Post, url: "https://www.scmp.com/rss/91/feed", tier: 3, region: china}
+    # Checked working 2026-11-12; enable when ready.
+    - {id: et, name: The Economic Times, url: "https://economictimes.indiatimes.com/rssfeedstopstories.cms", tier: 3, region: india, enabled: false}
+    - {id: euronews, name: Euronews, url: "https://www.euronews.com/rss?level=theme&name=news", tier: 3, region: eu, enabled: false}
+
+  # Daily index closes. FRED is free and official; swap provider once the
+  # market-data open question is settled (Alpha Vantage, paid feed, ...).
+  markets:
+    provider: fred
+    indexes:
+      - {symbol: SPX, name: "S&P 500", fred_series: SP500}
+      - {symbol: DJI, name: Dow Jones, fred_series: DJIA}
+      - {symbol: IXIC, name: Nasdaq Composite, fred_series: NASDAQCOM}
+      - {symbol: N225, name: Nikkei 225, fred_series: NIKKEI225}

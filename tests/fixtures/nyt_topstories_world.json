@@ -1,0 +1,33 @@
+{
+  "status": "OK",
+  "section": "World",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "world",
+      "subsection": "europe",
+      "title": "Central Bank Holds Rates Steady as Inflation Cools",
+      "abstract": "Officials signaled patience after a third straight hold.",
+      "url": "https://www.nytimes.com/2026/11/12/world/europe/central-bank-rates.html?smid=url-share",
+      "item_type": "Article",
+      "published_date": "2026-11-12T05:01:12-05:00",
+      "updated_date": "2026-11-12T07:20:00-05:00"
+    },
+    {
+      "section": "world",
+      "title": "Live Updates: Example Interactive",
+      "abstract": "Not an article.",
+      "url": "https://www.nytimes.com/interactive/2026/11/12/world/example.html",
+      "item_type": "Interactive",
+      "published_date": "2026-11-12T06:00:00-05:00"
+    },
+    {
+      "section": "world",
+      "title": "",
+      "abstract": "Promo slot with no headline.",
+      "url": "https://www.nytimes.com/2026/11/12/world/promo.html",
+      "item_type": "Article",
+      "published_date": "2026-11-12T06:00:00-05:00"
+    }
+  ]
+}

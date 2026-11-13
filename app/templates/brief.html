@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Brief · {{ e.date_long }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+{{ css }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <h1>Morning Brief</h1>
+    <div class="meta">
+      {{ e.date_long }}<br>
+      No. {{ e.number }} · compiled {{ e.compiled }} ET · {{ e.read_minutes }} min read
+    </div>
+  </header>
+
+  {% if e.warnings %}
+  <div class="banner" role="status">
+    <strong>Partial edition.</strong> Missing or degraded:
+    <ul>{% for w in e.warnings %}<li>{{ w }}</li>{% endfor %}</ul>
+  </div>
+  {% endif %}
+
+  {% if e.markets %}
+  <section aria-label="Markets">
+    <p class="kicker">Markets · last close</p>
+    <div class="strip">
+      {% for m in e.markets %}
+      <div>
+        <span class="l">{{ m.name }}</span>
+        <span class="n">{{ "{:,.2f}".format(m.close) }}</span>
+        <span class="c {{ 'up' if (m.change_pct or 0) >= 0 else 'down' }}">
+          {% if m.change_pct is not none %}{{ "%+.2f"|format(m.change_pct) }}%{% else %}—{% endif %}
+          · {{ m.date }}
+        </span>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section aria-label="Top stories">
+    <p class="kicker">Top {{ e.stories|length }} stories · {{ e.window }}</p>
+    <ol class="top">
+      {% for s in e.stories %}
+      <li>
+        <div>
+          <h3><a href="{{ s.url }}">{{ s.title }}</a></h3>
+          {% if s.summary %}<p>{{ s.summary }}</p>{% endif %}
+          <div class="src">
+            {{ s.outlets|length }} outlet{{ '' if s.outlets|length == 1 else 's' }}:
+            {% for o in s.links %}<a href="{{ o.url }}">{{ o.name }}</a>{{ ", " if not loop.last }}{% endfor %}
+            · {{ s.published }}
+          </div>
+        </div>
+      </li>
+      {% else %}
+      <li><div><p>No stories gathered in this window.</p></div></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  <footer>Sources: {{ e.sources_line }}. Headlines and short abstracts only; follow links for full reporting. Not yet verified: confidence labels arrive with the claims step.</footer>
+</div>
+</body>
+</html>

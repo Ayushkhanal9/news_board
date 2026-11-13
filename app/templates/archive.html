@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Brief Archive</title>
+<style>
+{{ css }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast"><h1>Archive</h1><div class="meta"><a href="/">Latest edition</a></div></header>
+  <nav class="archive">
+    {% for ed in editions %}
+    <a href="/edition/{{ ed.date }}">{{ ed.date }} · No. {{ ed.number }} · {{ ed.status }}</a>
+    {% else %}
+    <p>No editions yet. Run <code>make brief</code>.</p>
+    {% endfor %}
+  </nav>
+</div>
+</body>
+</html>

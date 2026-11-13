@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture shaped like The Guardian world feed (escaped HTML descriptions, utm params). Content is invented. -->
+<rss version="2.0">
+  <channel>
+    <title>Example Paper World</title>
+    <link>https://www.example.org/world</link>
+    <item>
+      <title>Central bank keeps rates on hold as inflation eases</title>
+      <link>https://www.example.org/business/2026/nov/12/central-bank-rates-hold?utm_source=rss&amp;CMP=feed&amp;page=2</link>
+      <description>&lt;p&gt;The decision &amp;amp; its timing surprised few.&lt;/p&gt;&lt;p&gt;Second paragraph with &lt;a href="https://x.example"&gt;a link&lt;/a&gt;.&lt;/p&gt;</description>
+      <pubDate>Thu, 12 Nov 2026 10:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ceasefire talks resume in Geneva</title>
+      <link>https://www.example.org/world/2026/nov/12/ceasefire-talks-geneva</link>
+      <description>&lt;p&gt;Delegations met for six hours.&lt;/p&gt;</description>
+      <pubDate>Wed, 11 Nov 2026 22:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

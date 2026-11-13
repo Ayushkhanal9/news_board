@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush's Morning Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Layout: visual-first front page. Five cards, a "how it connects" diagram, charts, trackers, then short region cards with detail tucked away. */
+:root{
+  --paper:#f3f5f8; --sheet:#ffffff; --ink:#151a24; --muted:#5a6475; --rule:#d6dbe3;
+  --accent:#1d4ed8; --accent-soft:#e3eaff; --up:#0f7a46; --down:#b4232a; --warn:#9a6700;
+  --display:"Newsreader", Georgia, "Times New Roman", serif;
+  --body:"Public Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0e1218; --sheet:#151b24; --ink:#e7ebf2; --muted:#9aa5b6; --rule:#2a3342;
+    --accent:#7aa2ff; --accent-soft:#1c2740; --up:#4cc38a; --down:#ff7b7b; --warn:#e3b341; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0e1218; --sheet:#151b24; --ink:#e7ebf2; --muted:#9aa5b6; --rule:#2a3342;
+  --accent:#7aa2ff; --accent-soft:#1c2740; --up:#4cc38a; --down:#ff7b7b; --warn:#e3b341; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px;display:flex;flex-direction:column;gap:26px}
+header.mast{border-bottom:3px double var(--ink);padding-bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.mast h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,6vw,52px);line-height:1;margin:0}
+.meta{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-align:right}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h2{font-family:var(--display);font-size:25px;margin:2px 0 0;text-wrap:balance}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.cap{font-size:13.5px;color:var(--muted);margin:0;max-width:75ch}
+svg{display:block;width:100%;height:auto}
+.svgbox{overflow-x:auto}
+.svgbox svg{min-width:560px}
+/* SVG theming */
+.s-ink{fill:var(--ink)} .s-muted{fill:var(--muted)} .s-acc{fill:var(--accent)} .s-up{fill:var(--up)} .s-down{fill:var(--down)} .s-warn{fill:var(--warn)}
+.s-grid{stroke:var(--rule);stroke-width:1}
+.s-box{fill:var(--sheet);stroke:var(--rule);stroke-width:1.2}
+.s-boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2}
+.s-arrow{stroke:var(--muted);stroke-width:1.6;fill:none}
+.s-line{stroke:var(--accent);stroke-width:2.5;fill:none}
+.s-dash{stroke:var(--down);stroke-width:2.5;fill:none;stroke-dasharray:5 4}
+svg text{font-family:var(--body)}
+.t-sm{font-size:12px} .t-md{font-size:13.5px;font-weight:600} .t-mono{font-family:var(--mono);font-size:11.5px}
+
+/* Five: a front-page index strip, columns split by hairlines */
+.five{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.card{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--rule)}
+.card:first-child{border-left:0;padding-left:0}
+.card .num{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:7px}
+.card .num::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
+.card.c-up .num::before{background:var(--up)} .card.c-down .num::before{background:var(--down)} .card.c-warn .num::before{background:var(--warn)}
+.card .big{font-family:var(--display);font-size:26px;font-weight:700;line-height:1.05}
+.card p{margin:0;font-size:14.5px;color:var(--ink)}
+@media (max-width:900px){
+  .five{grid-template-columns:1fr 1fr}
+  .card,.card:first-child{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .card:nth-child(-n+2){border-top:0}
+  .card:nth-child(even){border-left:1px solid var(--rule);padding-left:16px}
+}
+@media (max-width:480px){
+  .five{grid-template-columns:1fr}
+  .card:nth-child(even){border-left:0;padding-left:0}
+  .card:nth-child(2){border-top:1px solid var(--rule)}
+}
+
+.halo{paint-order:stroke;stroke:var(--sheet);stroke-width:4px;stroke-linejoin:round}
+.muted{color:var(--muted)}
+/* Agenda */
+.agenda{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.ag-row{display:grid;grid-template-columns:120px minmax(0,1.3fr) minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:start}
+.ag-date{display:flex;flex-direction:column}
+.ag-dow{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ag-d{font-family:var(--display);font-size:22px;font-weight:700;line-height:1.1}
+.ag-c{font-size:12.5px;color:var(--accent)}
+.ag-body{display:flex;flex-direction:column;gap:3px}
+.ag-body b{font-family:var(--display);font-size:18px}
+.ag-body p{margin:0;font-size:14.5px}
+.sig{display:flex;flex-direction:column;gap:6px;font-size:14px}
+@media (max-width:700px){.ag-row{grid-template-columns:90px 1fr}.sig{grid-column:2}}
+/* Tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{border:1px solid var(--rule);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.tile .l{font-size:12.5px;color:var(--muted)}
+.tile .n{font-family:var(--mono);font-size:18px;font-variant-numeric:tabular-nums}
+.tile .c{font-size:12.5px}
+.up{color:var(--up)} .down{color:var(--down)} .warnc{color:var(--warn)}
+
+/* Trackers */
+.track{display:flex;flex-direction:column;gap:6px}
+.track .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.track b{font-family:var(--display);font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.step{font-size:12px;text-align:center;padding:6px 4px;border-radius:4px;background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
+.step.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.step.done{background:var(--accent-soft);color:var(--ink);border-color:var(--accent)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+
+/* Rates table */
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+td,th{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.d{font-family:var(--mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+.arrow{font-family:var(--mono);font-weight:700}
+
+/* Region cards */
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.rc{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rc h3{font-family:var(--display);font-size:18px;line-height:1.25;margin:0;text-wrap:balance}
+.rc p{margin:0;font-size:14.5px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.pill{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:999px;border:1px solid currentColor;margin-left:6px;vertical-align:1px}
+.pill.ok{color:var(--up)} .pill.rep{color:var(--warn)} .pill.dev{color:var(--down)}
+.why{font-size:14px;background:var(--paper);border-radius:4px;padding:6px 9px}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13.5px}
+details p{margin:6px 0 0}
+.src{font-size:12.5px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted)}
+ul.check{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:85ch;font-size:14px}
+footer{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <div>
+    <p class="kicker">Daily brief · US · Canada · EU · Asia</p>
+    <h1>The Morning Brief</h1>
+  </div>
+  <div class="meta">Thursday, November 12, 2026<br>Compiled 10:30 a.m. ET · Edition #1 · ~4 min read</div>
+</header>
+
+<!-- 1. TODAY IN FIVE -->
+<section aria-labelledby="five-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">If you read nothing else</p><h2 id="five-h">Today in five</h2></div>
+  <div class="five">
+    <div class="card c-down"><span class="num">01 · Tech</span><span class="big">Huang out</span><p>Nvidia's CEO resigned. CFO Colette Kress takes over for now. Stock ≈−10% before the open.</p></div>
+    <div class="card c-warn"><span class="num">02 · US economy</span><span class="big">+0.4%</span><p>October prices rose faster than expected. A Fed rate hike on Dec 9 now looks ≈91% likely.</p></div>
+    <div class="card"><span class="num">03 · Middle East</span><span class="big">Brent ≈$91</span><p>US pushes new Iran talks. The Strait of Hormuz is still disrupted, so oil jumps on every headline.</p></div>
+    <div class="card c-up"><span class="num">04 · Ukraine</span><span class="big">POW swap</span><p>Abu Dhabi talks agreed a large prisoner exchange. No deal on territory.</p></div>
+    <div class="card"><span class="num">05 · Next week</span><span class="big">Nov 17–20</span><p>Nvidia earnings, Trump–Xi in Shenzhen, and Anthropic's reported IPO.</p></div>
+  </div>
+</section>
+
+<!-- 2. HOW IT CONNECTS -->
+<section class="panel" aria-labelledby="link-h">
+  <div><p class="kicker">The big picture</p><h2 id="link-h">Three stories, and where they land for you</h2></div>
+  <p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect.</p>
+  <div class="svgbox">
+<svg viewBox="0 0 980 329" role="img" aria-label="Flow diagram. Hot US inflation raises Fed hike odds and lifts the dollar, which mean pricier loans, pressure on tech stocks and a weak yen. Iran talks move oil, which hits gas prices and Asian currencies. Nvidia's CEO exit drives a chip sell-off that lands on tech stocks.">
+<text x="212" y="22" text-anchor="end" class="s-muted t-mono">WHAT HAPPENED</text>
+<text x="500" y="22" class="s-muted t-mono">WHAT IT MOVES</text>
+<text x="760" y="22" class="s-muted t-mono">WHERE IT LANDS FOR YOU</text>
+<path d="M512,48.0 C636.0,48.0 636.0,48.0 760,48.0 L760,82.0 C636.0,82.0 636.0,82.0 512,82.0 Z" style="fill:var(--warn);fill-opacity:.22"/>
+<path d="M212,61.0 C356.0,61.0 356.0,48.0 500,48.0 L500,99.0 C356.0,99.0 356.0,112.0 212,112.0 Z" style="fill:var(--warn);fill-opacity:.22"/>
+<path d="M512,125.0 C636.0,125.0 636.0,108.0 760,108.0 L760,142.0 C636.0,142.0 636.0,159.0 512,159.0 Z" style="fill:var(--warn);fill-opacity:.22"/>
+<path d="M512,185.0 C636.0,185.0 636.0,142.0 760,142.0 L760,159.0 C636.0,159.0 636.0,202.0 512,202.0 Z" style="fill:var(--accent);fill-opacity:.22"/>
+<path d="M212,112.0 C356.0,112.0 356.0,125.0 500,125.0 L500,159.0 C356.0,159.0 356.0,146.0 212,146.0 Z" style="fill:var(--warn);fill-opacity:.22"/>
+<path d="M212,172.0 C356.0,172.0 356.0,185.0 500,185.0 L500,236.0 C356.0,236.0 356.0,223.0 212,223.0 Z" style="fill:var(--accent);fill-opacity:.22"/>
+<path d="M512,202.0 C636.0,202.0 636.0,185.0 760,185.0 L760,219.0 C636.0,219.0 636.0,236.0 512,236.0 Z" style="fill:var(--accent);fill-opacity:.22"/>
+<path d="M512,82.0 C636.0,82.0 636.0,245.0 760,245.0 L760,262.0 C636.0,262.0 636.0,99.0 512,99.0 Z" style="fill:var(--warn);fill-opacity:.22"/>
+<path d="M512,262.0 C636.0,262.0 636.0,262.0 760,262.0 L760,313.0 C636.0,313.0 636.0,313.0 512,313.0 Z" style="fill:var(--down);fill-opacity:.22"/>
+<path d="M212,249.0 C356.0,249.0 356.0,262.0 500,262.0 L500,313.0 C356.0,313.0 356.0,300.0 212,300.0 Z" style="fill:var(--down);fill-opacity:.22"/>
+<rect x="200" y="61.0" width="12" height="85.0" style="fill:var(--warn)"/>
+<text x="190" y="100.5" text-anchor="end" class="s-ink t-md halo">Hot US inflation</text>
+<text x="190" y="117.5" text-anchor="end" class="s-muted t-sm halo">Oct prices +0.4%</text>
+<rect x="200" y="172.0" width="12" height="51.0" style="fill:var(--accent)"/>
+<text x="190" y="194.5" text-anchor="end" class="s-ink t-md halo">Iran war talks</text>
+<text x="190" y="211.5" text-anchor="end" class="s-muted t-sm halo">Hormuz still disrupted</text>
+<rect x="200" y="249.0" width="12" height="51.0" style="fill:var(--down)"/>
+<text x="190" y="271.5" text-anchor="end" class="s-ink t-md halo">Nvidia CEO exit</text>
+<text x="190" y="288.5" text-anchor="end" class="s-muted t-sm halo">Huang resigns</text>
+<rect x="500" y="48.0" width="12" height="51.0" style="fill:var(--warn)"/>
+<text x="522" y="70.5" text-anchor="start" class="s-ink t-md halo">Fed hike odds ≈91%</text>
+<text x="522" y="87.5" text-anchor="start" class="s-muted t-sm halo">decision Dec 9</text>
+<rect x="500" y="125.0" width="12" height="34.0" style="fill:var(--warn)"/>
+<text x="522" y="147.0" text-anchor="start" class="s-ink t-md halo">Dollar at 18-month high</text>
+<rect x="500" y="185.0" width="12" height="51.0" style="fill:var(--accent)"/>
+<text x="522" y="207.5" text-anchor="start" class="s-ink t-md halo">Oil whipsaws</text>
+<text x="522" y="224.5" text-anchor="start" class="s-muted t-sm halo">Brent ≈$91</text>
+<rect x="500" y="262.0" width="12" height="51.0" style="fill:var(--down)"/>
+<text x="522" y="284.5" text-anchor="start" class="s-ink t-md halo">Chip-stock sell-off</text>
+<text x="522" y="301.5" text-anchor="start" class="s-muted t-sm halo">NVDA ≈−10% premarket</text>
+<rect x="760" y="48.0" width="12" height="34.0" style="fill:var(--ink)"/>
+<text x="782" y="62.0" text-anchor="start" class="s-ink t-md halo">Pricier loans</text>
+<text x="782" y="79.0" text-anchor="start" class="s-muted t-sm halo">mortgages, cards, auto</text>
+<rect x="760" y="108.0" width="12" height="51.0" style="fill:var(--ink)"/>
+<text x="782" y="130.5" text-anchor="start" class="s-ink t-md halo">Asian currencies</text>
+<text x="782" y="147.5" text-anchor="start" class="s-muted t-sm halo">yen near 160; rupee firmer</text>
+<rect x="760" y="185.0" width="12" height="34.0" style="fill:var(--ink)"/>
+<text x="782" y="199.0" text-anchor="start" class="s-ink t-md halo">Gas and grocery prices</text>
+<text x="782" y="216.0" text-anchor="start" class="s-muted t-sm halo">fuel feeds inflation</text>
+<rect x="760" y="245.0" width="12" height="68.0" style="fill:var(--ink)"/>
+<text x="782" y="276.0" text-anchor="start" class="s-ink t-md halo">Your tech stocks</text>
+<text x="782" y="293.0" text-anchor="start" class="s-muted t-sm halo">AI names most exposed</text>
+</svg>
+  </div>
+</section>
+
+<!-- 3. MARKETS -->
+<section class="panel" aria-labelledby="mk-h">
+  <div><p class="kicker">Markets</p><h2 id="mk-h">Yesterday was green. Today started red.</h2></div>
+  <p class="cap">Wednesday's close (Nikkei: Thursday). CoreWeave's strong results lifted AI stocks before the Nvidia news broke after the bell.</p>
+  <div class="svgbox">
+  <svg viewBox="0 0 680 236" role="img" aria-label="Bar chart of daily percent change: Nasdaq +1.60, S&amp;P 500 +1.31, Sensex +0.95, Russell 2000 +0.88, Dow +0.49, Nikkei about −0.7.">
+    <!-- grid: zero at x=290, 160px per 1% -->
+    <line x1="130" y1="10" x2="130" y2="206" class="s-grid"/>
+    <line x1="290" y1="10" x2="290" y2="206" style="stroke:var(--muted);stroke-width:1.2"/>
+    <line x1="450" y1="10" x2="450" y2="206" class="s-grid"/>
+    <line x1="610" y1="10" x2="610" y2="206" class="s-grid"/>
+    <text x="130" y="226" text-anchor="middle" class="s-muted t-mono">−1%</text>
+    <text x="290" y="226" text-anchor="middle" class="s-muted t-mono">0</text>
+    <text x="450" y="226" text-anchor="middle" class="s-muted t-mono">+1%</text>
+    <text x="610" y="226" text-anchor="middle" class="s-muted t-mono">+2%</text>
+    <!-- rows -->
+    <text x="120" y="31" text-anchor="end" class="s-ink t-sm">Nasdaq</text>
+    <rect x="290" y="16" width="256" height="20" rx="3" class="s-up"/><text x="552" y="31" class="s-ink t-mono">+1.60%</text>
+    <text x="120" y="63" text-anchor="end" class="s-ink t-sm">S&amp;P 500</text>
+    <rect x="290" y="48" width="209.6" height="20" rx="3" class="s-up"/><text x="506" y="63" class="s-ink t-mono">+1.31%</text>
+    <text x="120" y="95" text-anchor="end" class="s-ink t-sm">Sensex (India)</text>
+    <rect x="290" y="80" width="152" height="20" rx="3" class="s-up"/><text x="448" y="95" class="s-ink t-mono">+0.95%</text>
+    <text x="120" y="127" text-anchor="end" class="s-ink t-sm">Russell 2000</text>
+    <rect x="290" y="112" width="140.8" height="20" rx="3" class="s-up"/><text x="437" y="127" class="s-ink t-mono">+0.88%</text>
+    <text x="120" y="159" text-anchor="end" class="s-ink t-sm">Dow</text>
+    <rect x="290" y="144" width="78.4" height="20" rx="3" class="s-up"/><text x="375" y="159" class="s-ink t-mono">+0.49%</text>
+    <text x="120" y="191" text-anchor="end" class="s-ink t-sm">Nikkei (Thu)</text>
+    <rect x="178" y="176" width="112" height="20" rx="3" class="s-down"/><text x="298" y="191" class="s-ink t-mono">≈−0.7%</text>
+  </svg>
+  </div>
+  <div class="tiles">
+    <div class="tile"><span class="l">S&amp;P 500</span><span class="n">7,619.38</span><span class="c muted">2.6% below record</span></div>
+    <div class="tile"><span class="l">Nasdaq Comp.</span><span class="n">25,466.19</span><span class="c">Wed close</span></div>
+    <div class="tile"><span class="l">Brent oil</span><span class="n">≈$91</span><span class="c warnc">moves on Iran news</span></div>
+    <div class="tile"><span class="l">Yen per dollar</span><span class="n">≈159.8</span><span class="c down">weakest near 160</span></div>
+  </div>
+</section>
+
+<!-- 4. STORY OF THE DAY -->
+<section class="panel" aria-labelledby="nv-h">
+  <div><p class="kicker">Story of the day · Confirmed by Nvidia's SEC filing</p><h2 id="nv-h">Nvidia's 8-day fall, in one chart</h2></div>
+  <div class="svgbox">
+  <svg viewBox="0 0 720 306" role="img" aria-label="Nvidia share price: $200.13 on Nov 4, $181.60 on Nov 5, $186.64 on Nov 6, $173.73 on Nov 11 close, $159.37 after hours Nov 11, about $150 premarket Nov 12 after the resignation.">
+    <!-- y: 150→191.4, 170→134.3, 190→77.1, 210→20 -->
+    <line x1="50" y1="20" x2="700" y2="20" class="s-grid"/><text x="42" y="24" text-anchor="end" class="s-muted t-mono">$210</text>
+    <line x1="50" y1="77.1" x2="700" y2="77.1" class="s-grid"/><text x="42" y="81" text-anchor="end" class="s-muted t-mono">$190</text>
+    <line x1="50" y1="134.3" x2="700" y2="134.3" class="s-grid"/><text x="42" y="138" text-anchor="end" class="s-muted t-mono">$170</text>
+    <line x1="50" y1="191.4" x2="700" y2="191.4" class="s-grid"/><text x="42" y="195" text-anchor="end" class="s-muted t-mono">$150</text>
+    <!-- date labels -->
+    <text x="60" y="222" text-anchor="middle" class="s-muted t-mono">Nov 4</text>
+    <text x="138.75" y="222" text-anchor="middle" class="s-muted t-mono">Nov 5</text>
+    <text x="217.5" y="222" text-anchor="middle" class="s-muted t-mono">Nov 6</text>
+    <text x="375" y="222" text-anchor="middle" class="s-muted t-mono">Nov 8</text>
+    <text x="611.25" y="222" text-anchor="middle" class="s-muted t-mono">Nov 11</text>
+    <text x="690" y="222" text-anchor="middle" class="s-muted t-mono">Nov 12</text>
+    <!-- closes -->
+    <polyline points="60,48.2 138.75,101.1 217.5,86.7 611.25,123.6" class="s-line"/>
+    <polyline points="611.25,123.6 640,164.7 690,191.4" class="s-dash"/>
+    <circle cx="60" cy="48.2" r="5" class="s-acc"/><text x="66" y="40" class="s-ink t-mono">$200.13</text>
+    <circle cx="138.75" cy="101.1" r="5" class="s-acc"/><text x="145" y="118" class="s-ink t-mono">$181.60</text>
+    <circle cx="217.5" cy="86.7" r="5" class="s-acc"/><text x="224" y="80" class="s-ink t-mono">$186.64</text>
+    <circle cx="611.25" cy="123.6" r="5" class="s-acc"/><text x="600" y="108" text-anchor="end" class="s-ink t-mono">$173.73</text>
+    <circle cx="640" cy="164.7" r="5" class="s-down"/><text x="560" y="168" class="s-ink t-mono">$159.37</text>
+    <circle cx="690" cy="191.4" r="6" class="s-down"/><text x="690" y="208" text-anchor="end" class="s-down t-mono">≈$150</text>
+    <!-- events -->
+    <line x1="375" y1="20" x2="375" y2="206" style="stroke:var(--warn);stroke-width:1.2;stroke-dasharray:3 3"/>
+    <text x="381" y="36" class="s-warn t-sm">Board opens probe</text>
+    <text x="381" y="52" class="s-warn t-sm">Huang admits affair</text>
+    <!-- legend -->
+    <line x1="60" y1="252" x2="90" y2="252" class="s-line"/><text x="96" y="256" class="s-muted t-sm">Daily close</text>
+    <line x1="200" y1="252" x2="230" y2="252" class="s-dash"/><text x="236" y="256" class="s-muted t-sm">After hours / premarket</text>
+    <text x="60" y="280" class="s-muted t-sm">Nov 5: chip sell-off on post-election data-center worries.</text><text x="60" y="296" class="s-muted t-sm">Nov 11 after hours: reports of a second relationship and an ouster plan.</text>
+  </svg>
+  </div>
+  <p class="cap">The trigger was an Oct 29 New York Times report that Huang had a close relationship with a woman suspected of working for Chinese intelligence. Interim CEO: Colette Kress (CFO). New board chair: Harvey Jones. Gaps between dates are days without a figure in this brief.</p>
+  <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm">Nvidia 8-K</a> · <a href="https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-resigns-reports-extramarital-relationships-rcna608402">NBC</a> · <a href="https://edition.cnn.com/2026/11/11/investing/nvidia-stock-jensen-huang">CNN</a> · <a href="https://247wallst.com/investing/2026/11/11/nvidia-just-fell-8-3-after-hours-on-a-report-of-a-second-jensen-huang-affair-heres-what-2000-shares-have-lost-this-week/">24/7 Wall St</a> · <a href="https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-6-2026/">Gotrade</a> · <a href="https://www.pcworld.com/article/3283741/nvidia-ceo-jensen-huang-resigns-in-the-wake-of-multiple-controversies.html">PCWorld</a> (premarket)</p>
+</section>
+
+<!-- 5. TRACKERS -->
+<div class="two">
+  <section class="panel" aria-labelledby="peace-h">
+    <div><p class="kicker">Where the wars stand</p><h2 id="peace-h">Peace-talk tracker</h2></div>
+    <div class="track">
+      <div class="row"><b>Iran</b><span class="pill dev">Developing</span></div>
+      <div class="steps"><span class="step on">Talking</span><span class="step">Partial steps</span><span class="step">Ceasefire</span><span class="step">Deal</span></div>
+      <p class="cap">VP Vance is weighing in-person talks. Iran offers to reopen Hormuz if fighting stops everywhere, but won't give up enriched uranium.</p>
+    </div>
+    <div class="track">
+      <div class="row"><b>Russia–Ukraine</b><span class="pill ok">Confirmed</span></div>
+      <div class="steps"><span class="step done">Talking</span><span class="step on">Partial steps</span><span class="step">Ceasefire</span><span class="step">Deal</span></div>
+      <p class="cap">Large prisoner swap agreed in principle. Russia still demands all of Donbas. US envoys go to Moscow next.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.investing.com/news/commodities-news/oil-prices-dip-on-report-of-more-usiran-diplomacy-plans-5020081">Investing.com (WSJ)</a> · <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Sinks-to-94-as-Irans-8-Billion-Hormuz-Deal-Heads-to-Trump.html">OilPrice</a> · <a href="https://www.pbs.org/newshour/world/russia-and-ukraine-agree-to-a-large-prisoner-exchange-as-talks-end-with-no-major-breakthrough">AP</a> · <a href="https://www.yahoo.com/news/articles/us-russia-ukraine-start-second-101205618.html">Reuters</a></p>
+  </section>
+
+  <section class="panel" aria-labelledby="cb-h">
+    <div><p class="kicker">Your borrowing costs</p><h2 id="cb-h">Central bank tracker</h2></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Bank</th><th>Rate</th><th>Last move</th><th>Next</th></tr></thead>
+      <tbody>
+        <tr><td>US Fed</td><td class="d">3.75–4.00%</td><td><span class="arrow down">▲</span> Hike, Sep 16</td><td class="d">Dec 9<br><span class="warnc">hike ≈91%</span></td></tr>
+        <tr><td>Bank of Canada</td><td class="d">2.50%</td><td><span class="arrow down">▲</span> Hike, Oct 28</td><td class="d">Dec 9</td></tr>
+        <tr><td>Bank of Japan</td><td class="d">—</td><td><span class="arrow down">▲</span> Hike, Sep</td><td class="d">yen watch</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cap">▲ in red means rates went up, which makes loans and mortgages more expensive. All three banks are fighting war-driven price increases.</p>
+    <p class="src">Sources: <a href="https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html">CNBC</a> · <a href="https://bankofcanada.ca/2026/10/opening-statement-2026-10-28">Bank of Canada</a> · <a href="https://news.cgtn.com/news/2026-09-28/The-Takaichi-Fallout-A-high-pressure-economy-is-no-fix-for-Japan-1QO3GcnpiDu/p.html">CGTN</a> · <a href="https://tradingeconomics.com/japan/currency">Trading Economics</a></p>
+  </section>
+</div>
+
+<!-- 6. AROUND THE WORLD -->
+<section aria-labelledby="world-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">One card per region · tap "More" for detail</p><h2 id="world-h">Around the world</h2></div>
+  <div class="legend"><span><span class="pill ok">Confirmed</span> 2+ outlets or official source</span><span><span class="pill rep">Reported</span> one outlet so far</span><span><span class="pill dev">Developing</span> may change today</span></div>
+  <div class="regions">
+
+    <article class="rc">
+      <span class="tag">United States<span class="pill ok">Confirmed</span></span>
+      <h3>Democrats past the line in both chambers</h3>
+      <p>As of 10:26 a.m. ET today, AP's count shows Democrats with 255 House seats won to Republicans' 168, and 55 Senate seats in total to 44. These numbers may have changed since then.</p>
+      <p class="why"><b>Why it matters:</b> Expect fights over affordability, AI rules and the Iran war when the new Congress sits in January.</p>
+      <details><summary>More</summary>
+        <p>In the House, 12 seats are counted as won for no party in the AP results I have; in the Senate, 1 seat is counted as won or held over for no party. The Senate total of 55 includes 2 others who caucus with Democrats. The labels "Majority reached" (House) and "Control reached" (Senate) beside the Democrats are not calls by AP.</p>
+        <p class="src">Source: The Associated Press, as of Nov 12, 10:26 a.m. ET</p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">Canada<span class="pill ok">Confirmed</span></span>
+      <h3>Budget bets on less reliance on the US</h3>
+      <p>C$62.3B deficit for 2026–27. Growth forecast: just 1% next year because of the US trade war.</p>
+      <p class="why"><b>Why it matters:</b> Canada is turning to Europe (new EU alliance, Oct 30) while US talks stall.</p>
+      <details><summary>More</summary>
+        <p>The Nov 5 budget projects C$603B in spending, more defence money and C$73B in program cuts. Growth forecast for 2027: 1.7%. The Bank of Canada raised rates to 2.5% on Oct 28.</p>
+        <p class="src"><a href="https://www.wsoctv.com/news/business/carney-unveils/FXBKTJSYPE4FNCYMUDWJ7WJKDQ/">AP</a> · <a href="https://globalnews.ca/video/12130366/canada-advancing-middle-power-strategy-with-new-trade-pacts-anand/">Global News</a> · <a href="https://www.pm.gc.ca/en">PMO</a></p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">Europe<span class="pill rep">Reported</span></span>
+      <h3>Spain's biggest strike in 14 years</h3>
+      <p>About 4 million workers walked out over housing costs and wages, ahead of a Nov 29 snap election.</p>
+      <p class="why"><b>Why it matters:</b> Housing costs are swinging votes in Europe, the US and Canada.</p>
+      <details><summary>More</summary>
+        <p>Turnout comes from a news digest citing CNN and BBC. Separately, euro-area GDP grew 0.4% in Q3, beating forecasts, and COP31 climate talks run in Türkiye through Nov 20.</p>
+        <p class="src"><a href="https://www.idealista.com/en/news/legal-advice-in-spain/2026/10/09/917678-spain-general-strike-over-housing-crisis-set-for-11-november">Idealista</a> · <a href="https://buttondown.com/elephante/archive/elephante-brief-november-11-2026/">Elephante digest</a> · <a href="https://investinglive.com/news/eurozone-q3-gdp-beats-expectations-but-the-growth-surprise-comes-with-a-catch/">InvestingLive</a></p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">China · US–China<span class="pill ok">Confirmed</span></span>
+      <h3>Trump and Xi meet in Shenzhen next week</h3>
+      <p>APEC summit, Nov 18–19. Their trade truce expires Jan 10, 2027. A three-way meeting with Putin is being discussed.</p>
+      <p class="why"><b>Why it matters:</b> Tariffs, chip export rules and rare-earth supply depend on extending the truce.</p>
+      <details><summary>More</summary>
+        <p>China's consumer prices rose 0.7% from a year earlier in October. Alibaba filed to list its chip unit, T-Head, in Hong Kong (reported).</p>
+        <p class="src"><a href="https://kuwaittimes.com/article/53158/business/us-and-china-raise-trade-concerns-in-talks-ahead-of-apec-summit/">AFP</a> · <a href="https://www.koreatimes.co.kr/world/20261107/china-confirms-discussions-underway-on-historic-xi-trump-putin-meeting">Korea Times</a> · <a href="https://www.globaltimes.cn/page/202611/1373927.shtml">NBS via Global Times</a></p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">Japan<span class="pill ok">Confirmed</span></span>
+      <h3>Yen at the 160 danger line</h3>
+      <p>Tokyo's top currency official warned markets to remember this summer's record intervention.</p>
+      <p class="why"><b>Why it matters:</b> If Tokyo intervenes, global currency and bond markets can jump within a day.</p>
+      <details><summary>More</summary>
+        <p>The Nikkei hit 61,248 on Wednesday and fell about 0.7% Thursday on the Nvidia news. SoftBank reported a ¥1.1 trillion quarterly loss.</p>
+        <p class="src"><a href="https://www.gurufocus.com/news/9193881/yen-weakens-as-officials-signal-potential-intervention">GuruFocus</a> · <a href="https://newsonjapan.com/article/151328.php">News On Japan</a> · <a href="https://maaal.com/en/news/details/japans-nikkei-rises-for/">Reuters via Maaal</a></p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">India<span class="pill ok">Confirmed</span></span>
+      <h3>Stocks and rupee rally on cheaper oil</h3>
+      <p>Sensex +0.95% to 81,879. Rupee ≈93.7 per dollar, its strongest since April.</p>
+      <p class="why"><b>Why it matters:</b> India imports most of its oil, so it gains the most if Hormuz reopens.</p>
+      <details><summary>More</summary>
+        <p>Foreign investors put nearly $6B into Indian stocks this month. The rupee hit a record low of 96.96 in May.</p>
+        <p class="src"><a href="https://hdfcsky.com/news/market-close-report-today-november-11-2026-nifty-sensex-soar-as-auto-banking-shine">HDFC Sky</a> · <a href="https://www.5paisa.com/blog/post-market-update-sensex-gains-800-points-nifty-above-25250-november-11-2026">5paisa</a> · <a href="https://www.goodreturns.in/news/rs-30565127800000-wealth-created-in-8-sessions-sensex-nifty-rally-11-multi-month-winning-streak-1546337.html">Goodreturns</a></p>
+      </details>
+    </article>
+
+    <article class="rc">
+      <span class="tag">Tech &amp; AI<span class="pill rep">Reported</span></span>
+      <h3>Anthropic IPO reportedly aims for Nov 19–20</h3>
+      <p>Per the WSJ. Filings still show no price range, so valuation figures going around are unconfirmed.</p>
+      <p class="why"><b>Disclosure:</b> Claude, which writes this brief, is made by Anthropic.</p>
+      <details><summary>More</summary>
+        <p>CoreWeave jumped more than 24% Wednesday on strong results, pulling chip stocks up before the Nvidia news.</p>
+        <p class="src"><a href="https://fourweekmba.com/ai-anthropic-ipo-shares-aim-to-start-trading-19-or-20-november/">WSJ via FourWeekMBA</a> · <a href="https://tech-insider.org/?p=54908">Tech Insider</a> · <a href="https://krmg.com/2026/11/11/how-major-us-stock-indexes-fared-wednesday-11-11-2026/">AP</a></p>
+      </details>
+    </article>
+
+  </div>
+</section>
+
+<!-- 7. WEEK AHEAD -->
+<section class="panel" aria-labelledby="cal-h">
+  <div><p class="kicker">What to look forward to</p><h2 id="cal-h">Coming up, and what would change the story</h2></div>
+  <p class="cap">Each row: when it happens, why you should care, and the signal to look for. Green is the reading markets would welcome; red is the one that would hurt.</p>
+  <div class="agenda">
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Tue</span><span class="ag-d">Nov 17</span><span class="ag-c">in 5 days</span></div>
+      <div class="ag-body"><span class="tag">Your stocks</span><b>Nvidia earnings</b><p>First report without Huang. Sets the tone for every AI stock.</p></div>
+      <div class="sig"><span class="up">▲ Data-center sales and outlook hold up</span><span class="down">▼ Customers pause orders or outlook is cut</span></div>
+    </div>
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Wed–Thu</span><span class="ag-d">Nov 18–19</span><span class="ag-c">in 6 days</span></div>
+      <div class="ag-body"><span class="tag">Trade</span><b>Trump–Xi at APEC, Shenzhen</b><p>Their tariff and rare-earth truce runs out Jan 10.</p></div>
+      <div class="sig"><span class="up">▲ Truce extended, chip rules eased</span><span class="down">▼ No extension, new tariff threats</span></div>
+    </div>
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Thu–Fri</span><span class="ag-d">Nov 19–20</span><span class="ag-c">in 7 days</span></div>
+      <div class="ag-body"><span class="tag">AI market</span><b>Anthropic IPO (reported)</b><p>The biggest test yet of investor appetite for AI after a rough month. Claude is made by Anthropic.</p></div>
+      <div class="sig"><span class="up">▲ Prices in range, trades steadily</span><span class="down">▼ Delayed or priced low</span></div>
+    </div>
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Sun</span><span class="ag-d">Nov 29</span><span class="ag-c">in 17 days</span></div>
+      <div class="ag-body"><span class="tag">Europe</span><b>Spain election</b><p>First big vote driven by housing costs.</p></div>
+      <div class="sig"><span class="muted">Watch whether housing-focused parties gain ground</span></div>
+    </div>
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Wed</span><span class="ag-d">Dec 9</span><span class="ag-c">in 27 days</span></div>
+      <div class="ag-body"><span class="tag">Rates</span><b>Fed and Bank of Canada decide</b><p>A hike makes mortgages, car loans and cards cost more.</p></div>
+      <div class="sig"><span class="up">▲ Fed holds or hikes 0.25 points</span><span class="down">▼ 0.5-point hike, which some traders bet on</span></div>
+    </div>
+    <div class="ag-row">
+      <div class="ag-date"><span class="ag-dow">Thu</span><span class="ag-d">Dec 10</span><span class="ag-c">in 28 days</span></div>
+      <div class="ag-body"><span class="tag">Rates</span><b>US inflation for November</b><p>Shows whether price rises are finally cooling.</p></div>
+      <div class="sig"><span class="up">▲ Core prices rise less than 0.3%</span><span class="down">▼ A fourth straight 0.3%+ month</span></div>
+    </div>
+  </div>
+  <p class="cap">Later: G20 summit in Miami (December). US–China trade truce expires Jan 10, 2027.</p>
+</section>
+
+<!-- 8. VALIDATION -->
+<section class="panel" aria-labelledby="ver-h">
+  <details>
+    <summary id="ver-h">How today's facts were checked (4 notes)</summary>
+    <ul class="check">
+      <li>Huang's resignation was checked against Nvidia's SEC filing, which also puts earnings on Tuesday, Nov 17. One outlet had said Monday.</li>
+      <li>One newsletter printed the S&amp;P close as 7,626.55 (+1.40%). AP and three market recaps agree on 7,619.38 (+1.31%); the brief uses AP.</li>
+      <li>Oil, the yen and Nvidia's premarket price are morning snapshots, not closes (marked ≈).</li>
+      <li>Spain's strike turnout comes from a digest citing CNN and BBC; the original reports were not checked.</li>
+    </ul>
+  </details>
+</section>
+
+<footer>Sources: wire services (AP, Reuters), NYT and WSJ reporting, public broadcasters (NPR, PBS, BBC, CBC), regional outlets (Kyiv Independent, Meduza, Korea Times, Global Times) and official sources (SEC, central banks, statistics agencies).</footer>
+
+</div>
+</body>
+</html>

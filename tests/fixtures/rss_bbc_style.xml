@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture shaped like the BBC World feed (CDATA, at_ tracking params). Content is invented. -->
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title><![CDATA[Example World]]></title>
+    <link>https://www.example.com/news/world</link>
+    <item>
+      <title><![CDATA[Central bank holds rates steady as inflation cools]]></title>
+      <description><![CDATA[Policymakers kept the benchmark rate at 4.25% for a third meeting.]]></description>
+      <link>https://www.example.com/news/articles/abc123?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">https://www.example.com/news/articles/abc123#0</guid>
+      <pubDate>Thu, 12 Nov 2026 09:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Chipmaker shares slide after export curbs widen]]></title>
+      <description><![CDATA[New licensing rules cover advanced memory as well as processors.]]></description>
+      <link>https://www.example.com/news/articles/def456?at_medium=RSS</link>
+      <pubDate>Thu, 12 Nov 2026 03:40:00 GMT</pubDate>
+    </item>
+    <item>
+      <title><![CDATA[Undated item is skipped]]></title>
+      <link>https://www.example.com/news/articles/nodate</link>
+    </item>
+  </channel>
+</rss>
