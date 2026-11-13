@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concepts learned · The Morning Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+{{ css|safe }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div><p class="kicker">Your mental models · {{ concepts|length }} so far</p><h1>Concepts learned</h1></div>
+    <div class="meta"><a href="/">Latest edition</a> · <a href="/archive">Archive</a></div>
+  </header>
+  {% for c in concepts %}
+  <section class="panel">
+    <div><p class="kicker">{{ c.date_text }} · <a href="/edition/{{ c.date }}">that day's brief</a></p><h2>{{ c.title }}</h2></div>
+    <ol class="chain">{% for st in c.steps %}<li><b>{{ st.label }}</b><span>{{ st.detail }}</span></li>{% endfor %}</ol>
+    <p>{{ c.explain }}</p>
+    <p class="why"><b>Rule of thumb:</b> {{ c.remember }}</p>
+  </section>
+  {% else %}
+  <p>No concepts yet. Each daily edition teaches one.</p>
+  {% endfor %}
+</div>
+</body>
+</html>

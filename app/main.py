@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from contextlib import asynccontextmanager
-from datetime import date
+from datetime import date, datetime
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import HTMLResponse
@@ -10,7 +10,11 @@ from sqlmodel import Session, select
 
 from app.db import engine, init_db
 from app.models import Edition
-from app.pipeline.render import render_archive
+from pydantic import BaseModel
+
+from app.pipeline import predictions, sections
+from app.pipeline.render import render_archive, render_concepts
+from app.settings import tz
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
@@ -65,3 +69,28 @@ def api_edition(day: date) -> dict:
         if not ed:
             raise HTTPException(404, f"No edition for {day}")
         return ed.json_
+
+
+class Call(BaseModel):
+    call: str  # "yes" | "no"
+
+
+@app.get("/api/predictions")
+def api_predictions() -> dict:
+    with Session(engine()) as s:
+        return predictions.snapshot(s, datetime.now(tz()).date())
+
+
+@app.post("/api/predictions/{prediction_id}")
+def api_answer(prediction_id: int, body: Call) -> dict:
+    with Session(engine()) as s:
+        today = datetime.now(tz()).date()
+        if predictions.answer(s, prediction_id, body.call, today) is None:
+            raise HTTPException(400, "That question is closed, or the call was not yes or no")
+        return predictions.snapshot(s, today)
+
+
+@app.get("/concepts", response_class=HTMLResponse)
+def concepts() -> str:
+    with Session(engine()) as s:
+        return render_concepts(sections.concepts_list(s))

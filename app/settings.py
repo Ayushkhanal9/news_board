@@ -19,6 +19,13 @@ def config() -> dict:
         return yaml.safe_load(f)
 
 
+@lru_cache
+def calendar() -> dict:
+    """Scheduled events from official calendars (config/calendar.yaml)."""
+    with open(ROOT / "config" / "calendar.yaml") as f:
+        return yaml.safe_load(f) or {}
+
+
 def tz() -> ZoneInfo:
     return ZoneInfo(config().get("timezone", "America/New_York"))
 

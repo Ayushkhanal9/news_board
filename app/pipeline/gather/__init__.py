@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import re
+import time
 from dataclasses import dataclass
 from datetime import date, datetime
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -16,6 +17,20 @@ TIMEOUT = httpx.Timeout(15.0)
 
 def http_client() -> httpx.Client:
     return httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT, follow_redirects=True)
+
+
+def get(client: httpx.Client, url: str, *, attempts: int = 2, **kwargs) -> httpx.Response:
+    """GET with one retry on dropped connections (FRED's edge drops some)."""
+    for i in range(attempts):
+        try:
+            resp = client.get(url, **kwargs)
+            resp.raise_for_status()
+            return resp
+        except httpx.TransportError:
+            if i == attempts - 1:
+                raise
+            time.sleep(1.5)
+    raise AssertionError("unreachable")
 
 
 @dataclass

@@ -1,0 +1,17 @@
+{
+  "terms": {"url": "https://www.bankofcanada.ca/terms/"},
+  "seriesDetail": {
+    "V39079": {
+      "label": "Target for the overnight rate (business daily)",
+      "description": "Synthetic fixture shaped like the Bank of Canada Valet API. Values are invented.",
+      "dimension": {"key": "d", "name": "Date"}
+    }
+  },
+  "observations": [
+    {"d": "2026-10-27", "V39079": {"v": "2.25"}},
+    {"d": "2026-10-28", "V39079": {"v": "2.25"}},
+    {"d": "2026-10-29", "V39079": {"v": "2.50"}},
+    {"d": "2026-11-10", "V39079": {"v": ""}},
+    {"d": "2026-11-11", "V39079": {"v": "2.50"}}
+  ]
+}

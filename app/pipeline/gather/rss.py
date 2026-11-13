@@ -2,18 +2,17 @@
 from __future__ import annotations
 
 import calendar
+import re
 from datetime import datetime, timezone
 
 import feedparser
 import httpx
 
-from app.pipeline.gather import RawArticle, clean_text, clean_url
+from app.pipeline.gather import RawArticle, clean_text, clean_url, get
 
 
 def fetch_feed(client: httpx.Client, source_id: str, url: str) -> list[RawArticle]:
-    resp = client.get(url)
-    resp.raise_for_status()
-    return parse_feed(resp.content, source_id)
+    return parse_feed(get(client, url).content, source_id)
 
 
 def parse_feed(content: bytes | str, source_id: str) -> list[RawArticle]:
@@ -31,6 +30,16 @@ def parse_feed(content: bytes | str, source_id: str) -> list[RawArticle]:
             url=clean_url(link),
             title=title,
             published_at=datetime.fromtimestamp(calendar.timegm(stamp), tz=timezone.utc),
-            text_or_abstract=clean_text(e.get("summary")),
+            text_or_abstract=clean_text(first_paragraph(e.get("summary") or "")),
         ))
     return out
+
+
+_FIRST_P = re.compile(r"<p\b[^>]*>(.*?)</p>", re.IGNORECASE | re.DOTALL)
+
+
+def first_paragraph(summary_html: str) -> str:
+    """Some feeds (The Guardian) put the standfirst plus the article's opening
+    paragraphs in the description; keep only the standfirst."""
+    m = _FIRST_P.search(summary_html)
+    return m.group(1) if m else summary_html

@@ -1,10 +1,11 @@
+import json
 from datetime import date, datetime, timezone
 
 import httpx
 import pytest
 
 from app.pipeline.gather import clean_text, clean_url
-from app.pipeline.gather.markets import fetch_fred_closes, parse_fred_latest
+from app.pipeline.gather.markets import fetch_series, parse_boc_valet, parse_fred_csv, to_points
 from app.pipeline.gather.nyt_api import fetch_top_stories, parse_top_stories
 from app.pipeline.gather.rss import fetch_feed, parse_feed
 from tests.conftest import fixture
@@ -33,11 +34,11 @@ def test_rss_bbc_style():
     assert a.text_or_abstract.startswith("Policymakers kept")
 
 
-def test_rss_guardian_style():
+def test_rss_guardian_style_keeps_only_the_standfirst():
     arts = parse_feed(fixture("rss_guardian_style.xml"), "guardian")
     assert len(arts) == 2
     assert arts[0].url.endswith("central-bank-rates-hold?page=2")
-    assert arts[0].text_or_abstract == "The decision & its timing surprised few. Second paragraph with a link ."
+    assert arts[0].text_or_abstract == "The decision & its timing surprised few."
 
 
 def test_rss_garbage_raises():
@@ -51,7 +52,7 @@ def test_fetch_feed_http_error(client):
 
 
 def test_nyt_parse_filters_and_normalises():
-    arts = parse_top_stories(__import__("json").loads(fixture("nyt_topstories_world.json")))
+    arts = parse_top_stories(json.loads(fixture("nyt_topstories_world.json")))
     assert len(arts) == 1  # interactive and headline-less promo dropped
     a = arts[0]
     assert a.source_id == "nyt" and a.section == "world"
@@ -60,21 +61,38 @@ def test_nyt_parse_filters_and_normalises():
 
 
 def test_nyt_fetch_dedupes_across_sections(client):
-    arts = fetch_top_stories(client, "test-nyt", ["world", "business"])
-    assert len(arts) == 1
+    assert len(fetch_top_stories(client, "test-nyt", ["world", "business"])) == 1
 
 
-def test_fred_latest_skips_missing_values():
-    p = parse_fred_latest(__import__("json").loads(fixture("fred_sp500.json")), "SPX")
-    assert p.date == date(2026, 11, 10)
-    assert p.close == 6100.0
-    assert p.change_pct == 1.67
+def test_fred_csv_skips_missing_days():
+    rows = parse_fred_csv(fixture("fred_SP500.csv").decode())
+    assert date(2026, 11, 10) not in {d for d, _ in rows}  # "." in the source
+    assert rows[-1] == (date(2026, 11, 11), 7595.2)
+    assert rows == sorted(rows)
 
 
-def test_fred_empty():
-    assert parse_fred_latest({"observations": [{"date": "2026-11-11", "value": "."}]}, "SPX") is None
+def test_fred_csv_rejects_html():
+    with pytest.raises(ValueError):
+        parse_fred_csv("<!doctype html><html>blocked</html>")
 
 
-def test_fred_fetch(client):
-    pts = fetch_fred_closes(client, "test-fred", [{"symbol": "SPX", "fred_series": "SP500"}])
-    assert [(p.symbol, p.source_id) for p in pts] == [("SPX", "fred")]
+def test_points_carry_change_vs_previous_observation():
+    pts = to_points("SPX", parse_fred_csv(fixture("fred_SP500.csv").decode()), "fred")
+    assert pts[0].change_pct is None
+    assert pts[-1].change_pct == 1.0  # Nov 11 vs Nov 9, skipping the missing Nov 10
+
+
+def test_boc_valet_skips_blank_values():
+    rows = parse_boc_valet(json.loads(fixture("boc_V39079.json")), "V39079")
+    assert rows[0] == (date(2026, 10, 27), 2.25)
+    assert rows[-1] == (date(2026, 11, 11), 2.5)
+    assert len(rows) == 4
+
+
+def test_fetch_series_routes_by_provider(client):
+    rows, src = fetch_series(client, {"symbol": "SPX", "fred": "SP500"}, date(2026, 10, 1))
+    assert src == "fred" and rows[-1][1] == 7595.2
+    rows, src = fetch_series(client, {"symbol": "BOC_ON", "boc": "V39079"}, date(2026, 10, 1))
+    assert src == "boc" and rows[-1][1] == 2.5
+    with pytest.raises(ValueError):
+        fetch_series(client, {"symbol": "X"}, date(2026, 10, 1))

@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 import httpx
 
-from app.pipeline.gather import RawArticle, clean_text, clean_url
+from app.pipeline.gather import RawArticle, clean_text, clean_url, get
 
 BASE = "https://api.nytimes.com/svc/topstories/v2/{section}.json"
 
@@ -14,8 +14,7 @@ def fetch_top_stories(client: httpx.Client, api_key: str, sections: list[str]) -
     seen: set[str] = set()
     out: list[RawArticle] = []
     for section in sections:
-        resp = client.get(BASE.format(section=section), params={"api-key": api_key})
-        resp.raise_for_status()
+        resp = get(client, BASE.format(section=section), params={"api-key": api_key})
         out.extend(parse_top_stories(resp.json(), seen))
     return out
 

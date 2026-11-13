@@ -1,0 +1,8 @@
+{
+  "Meta Data": {"1. Information": "Synthetic fixture shaped like Alpha Vantage TIME_SERIES_DAILY. Values are invented.", "2. Symbol": "NVDA"},
+  "Time Series (Daily)": {
+    "2026-11-11": {"1. open": "101.00", "2. high": "103.00", "3. low": "99.00", "4. close": "102.00", "5. volume": "1000"},
+    "2026-11-10": {"1. open": "100.00", "2. high": "101.00", "3. low": "98.00", "4. close": "100.00", "5. volume": "1000"},
+    "2026-10-13": {"1. open": "120.00", "2. high": "121.00", "3. low": "119.00", "4. close": "120.00", "5. volume": "1000"}
+  }
+}

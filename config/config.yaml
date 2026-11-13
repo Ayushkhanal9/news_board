@@ -4,10 +4,18 @@ run_time: "06:30"
 publish_by: "07:00"
 word_budget: 900
 top_n: 10
+masthead_kicker: "Daily brief · US · Canada · EU · Asia"
 
 regions: [us, canada, eu, china, japan, india, korea_taiwan]
 topics: [markets, geopolitics, ai_tech]
 watchlist: [NVDA, GOOGL, META, AMZN, AMPX]
+# How each watchlist stock is found in the news (capitalised = case-sensitive).
+watchlist_names:
+  NVDA: {name: Nvidia, keywords: [Nvidia, NVDA]}
+  GOOGL: {name: Alphabet, keywords: [Google, Alphabet, DeepMind, Gemini, Waymo, YouTube]}
+  META: {name: Meta, keywords: [Meta, Facebook, Instagram, WhatsApp, Zuckerberg]}
+  AMZN: {name: Amazon, keywords: [Amazon, AWS, Bezos]}
+  AMPX: {name: Amprius, keywords: [Amprius, AMPX]}
 
 # tier: 1 = primary, 2 = wire, 3 = paper, 4 = digest  (lower ranks higher)
 sources:
@@ -18,21 +26,186 @@ sources:
     sections: [world, business, technology, politics]
 
   rss:
-    - {id: bbc, name: BBC News, url: "https://feeds.bbci.co.uk/news/world/rss.xml", tier: 3, region: world}
-    - {id: npr, name: NPR, url: "https://feeds.npr.org/1004/rss.xml", tier: 3, region: us}
-    - {id: cbc, name: CBC News, url: "https://www.cbc.ca/webfeed/rss/rss-world", tier: 3, region: canada}
-    - {id: guardian, name: The Guardian, url: "https://www.theguardian.com/world/rss", tier: 3, region: eu}
-    - {id: scmp, name: South China Morning Post, url: "https://www.scmp.com/rss/91/feed", tier: 3, region: china}
+    - {id: bbc, name: BBC News, url: "https://feeds.bbci.co.uk/news/world/rss.xml", tier: 3}
+    - {id: npr, name: NPR, url: "https://feeds.npr.org/1004/rss.xml", tier: 3}
+    - {id: cbc, name: CBC News, url: "https://www.cbc.ca/webfeed/rss/rss-world", tier: 3}
+    - {id: guardian, name: The Guardian, url: "https://www.theguardian.com/world/rss", tier: 3}
+    - {id: scmp, name: South China Morning Post, url: "https://www.scmp.com/rss/91/feed", tier: 3}
+    - {id: et, name: The Economic Times, url: "https://economictimes.indiatimes.com/rssfeedstopstories.cms", tier: 3}
     # Checked working 2026-11-12; enable when ready.
-    - {id: et, name: The Economic Times, url: "https://economictimes.indiatimes.com/rssfeedstopstories.cms", tier: 3, region: india, enabled: false}
-    - {id: euronews, name: Euronews, url: "https://www.euronews.com/rss?level=theme&name=news", tier: 3, region: eu, enabled: false}
+    - {id: euronews, name: Euronews, url: "https://www.euronews.com/rss?level=theme&name=news", tier: 3, enabled: false}
 
-  # Daily index closes. FRED is free and official; swap provider once the
-  # market-data open question is settled (Alpha Vantage, paid feed, ...).
+  # AI and tech feeds: they fill the "AI and your field" section only, so tech
+  # blogs don't crowd the front page. Checked working 2026-11-13.
+  ai_rss:
+    - {id: tc_ai, name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", tier: 3}
+    - {id: verge_ai, name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", tier: 3}
+    - {id: guardian_ai, name: The Guardian, url: "https://www.theguardian.com/technology/artificialintelligenceai/rss", tier: 3, owner: guardian}
+    - {id: mittr, name: MIT Technology Review, url: "https://www.technologyreview.com/feed/", tier: 3}
+
+  # Long reads, fetched for the Sunday edition's recommendation.
+  longreads:
+    - {id: foreignaffairs, name: Foreign Affairs, url: "https://www.foreignaffairs.com/rss.xml", tier: 4}
+    - {id: stratechery, name: Stratechery, url: "https://stratechery.com/feed/", tier: 4}
+    - {id: semianalysis, name: SemiAnalysis, url: "https://semianalysis.com/feed/", tier: 4}
+
+  # Daily series. No keys needed: FRED's public CSV download and the Bank of
+  # Canada Valet API. Swap the provider once the market-data question is settled.
+  #   bar: true      -> "Markets" bar chart of daily % change
+  #   tile: high52   -> level tile with distance from the 52-week high
+  #   tile: change   -> level tile with change vs the previous observation
+  #   flow: <short>  -> a dated fact the big-picture diagram can show (short name)
   markets:
-    provider: fred
-    indexes:
-      - {symbol: SPX, name: "S&P 500", fred_series: SP500}
-      - {symbol: DJI, name: Dow Jones, fred_series: DJIA}
-      - {symbol: IXIC, name: Nasdaq Composite, fred_series: NASDAQCOM}
-      - {symbol: N225, name: Nikkei 225, fred_series: NIKKEI225}
+    trend: SPX   # kept for the API; the page shows the five small charts below
+    # "Markets" section: one small 1-month chart each. kind: pct shows % change, bp shows basis points.
+    sparks:
+      - {symbol: SPX, label: "S&P 500", kind: pct}
+      - {symbol: IXIC, label: Nasdaq, kind: pct}
+      - {symbol: BRENT, label: Brent oil, kind: pct, prefix: "$"}
+      - {symbol: USDJPY, label: Yen per dollar, kind: pct, up_note: weaker yen, down_note: stronger yen}
+      - {symbol: UST10Y, label: 10-yr Treasury yield, kind: bp, suffix: "%"}
+    # Watchlist prices come from Alpha Vantage (free key: MARKET_DATA_API_KEY in .env, 25 calls a day).
+    stocks_provider: alphavantage
+    series:
+      - {symbol: IXIC, name: Nasdaq, fred: NASDAQCOM, bar: true, flow: Nasdaq}
+      - {symbol: SPX, name: "S&P 500", fred: SP500, bar: true, tile: high52, format: level, flow: "S&P 500"}
+      - {symbol: DJI, name: Dow, fred: DJIA, bar: true, flow: Dow}
+      - {symbol: N225, name: Nikkei, fred: NIKKEI225, bar: true, flow: Nikkei}
+      - {symbol: BRENT, name: Brent oil, fred: DCOILBRENTEU, tile: change, format: usd, flow: Brent}
+      - {symbol: USDJPY, name: Yen per dollar, fred: DEXJPUS, tile: change, format: fx, up_note: weaker yen, down_note: stronger yen, flow: "Yen per $"}
+      - {symbol: UST10Y, name: 10-yr Treasury, fred: DGS10, tile: change, format: pct, flow: 10-yr yield}
+      - {symbol: UST2Y, name: 2-yr Treasury, fred: DGS2, format: pct, flow: 2-yr yield}
+      - {symbol: MORT30, name: 30-yr US mortgage rate, fred: MORTGAGE30US, format: pct, flow: 30-yr mortgage}
+      - {symbol: USD_BROAD, name: Broad US dollar index, fred: DTWEXBGS, format: level, flow: Dollar index}
+      - {symbol: USDCAD, name: Canadian dollars per US dollar, fred: DEXCAUS, format: fx, flow: "C$ per US$"}
+      - {symbol: USDINR, name: Rupees per US dollar, fred: DEXINUS, format: fx, flow: "Rupees per $"}
+      - {symbol: FED_LO, name: Fed target range (low), fred: DFEDTARL, history_days: 1100}
+      - {symbol: FED_HI, name: Fed target range (high), fred: DFEDTARU, history_days: 1100}
+      - {symbol: ECB_DFR, name: ECB deposit rate, fred: ECBDFR, history_days: 1100}
+      - {symbol: BOC_ON, name: BoC overnight rate target, boc: V39079, history_days: 1100}
+    central_banks:
+      - {id: fed, name: US Fed, low: FED_LO, high: FED_HI, url: "https://fred.stlouisfed.org/series/DFEDTARU", via: FRED, flow: Fed}
+      - {id: boc, name: Bank of Canada, rate: BOC_ON, url: "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/", via: Bank of Canada, flow: BoC}
+      - {id: ecb, name: ECB (deposit rate), rate: ECB_DFR, url: "https://fred.stlouisfed.org/series/ECBDFR", via: FRED, flow: ECB}
+      - {id: boj, name: Bank of Japan}   # no keyless source yet, so the rate shows "—"
+
+# The model that draws the big-picture diagram. Without it the edition still
+# publishes, with the section marked "not drawn" and the reason.
+llm:
+  backend: deepseek     # deepseek (default) | cli: `claude -p` on a Claude subscription | api: Anthropic API key
+  env_file: ~/Documents/Repos/.env   # where DEEPSEEK_API_KEY lives (shared across projects)
+  # DeepSeek API ids: deepseek-v4-pro = DeepSeek-V4-Pro-0813 (higher intelligence),
+  # deepseek-flash = DeepSeek-V4.1-Flash-1017 (lighter tasks). The longer names are rejected by the API.
+  deepseek_model: deepseek-v4-pro
+  deepseek_flash_model: deepseek-flash   # sorting and labelling tasks
+  max_tokens: 16000     # both DeepSeek models reason before answering; keep this generous
+  timeout_seconds: 300
+  # Claude options, used only when backend is cli or api
+  cli_path: claude
+  claude_model: claude-opus-5-5
+  effort: high          # api only
+
+# Fixed "where it lands for you" column. Claude picks from these ids and never
+# writes this text, so the right-hand column stays neutral.
+flow:
+  destinations:
+    loans: {label: Borrowing costs, sub: "mortgages, cards, auto loans"}
+    savings: {label: Savings and bonds, sub: "deposit rates, bond yields"}
+    funds: {label: Your index funds, sub: "S&P 500, Nasdaq, retirement"}
+    tech: {label: Your tech stocks, sub: "{watchlist}"}
+    prices: {label: Gas and grocery prices, sub: "fuel and food costs"}
+    goods: {label: Prices of imported goods, sub: "tariffs, supply chains"}
+    currencies: {label: Currencies and travel, sub: "CAD, INR, JPY vs USD"}
+    jobs: {label: Jobs and wages, sub: "hiring and pay"}
+
+# Keyword tagging until the LLM step exists. A keyword with a capital letter
+# matches case-sensitively ("US", "AI", "Fed"); lowercase ones ignore case.
+# Each reader region and the ai_tech topic gets an "Around the world" card.
+tags:
+  regions:
+    us:
+      label: United States
+      short: US
+      keywords: [US, U.S., United States, America, Americans, Trump, Washington, Congress, Senate, White House, Pentagon, Federal Reserve, Fed, Wall Street, Democrats, Republicans, Vance, California, Texas, New York]
+    canada:
+      label: Canada
+      short: Canada
+      keywords: [Canada, Canadian, Canadians, Ottawa, Toronto, Montreal, Vancouver, Alberta, Ontario, Quebec, British Columbia, Carney, Poilievre, Bank of Canada]
+    eu:
+      label: Europe
+      short: Europe
+      keywords: [Europe, European, EU, Brussels, eurozone, euro, ECB, Germany, German, France, French, Spain, Spanish, Italy, Italian, Poland, Polish, Netherlands, Dutch, Belgium, Greece, Portugal, Sweden, Ireland, UK, Britain, British, London, Starmer, Macron, Merz]
+    china:
+      label: China
+      short: China
+      keywords: [China, Chinese, Beijing, Shanghai, Shenzhen, Hong Kong, Xi, Xi Jinping, yuan, renminbi, Alibaba, Huawei, Tencent, BYD]
+    japan:
+      label: Japan
+      short: Japan
+      keywords: [Japan, Japanese, Tokyo, Osaka, yen, Nikkei, Bank of Japan, BoJ, Takaichi, SoftBank, Toyota, Sony]
+    india:
+      label: India
+      short: India
+      keywords: [India, Indian, Delhi, New Delhi, Mumbai, Bengaluru, Modi, rupee, Sensex, Nifty, RBI, Reliance, Adani, Tata]
+    korea_taiwan:
+      label: Korea & Taiwan
+      short: Korea/Taiwan
+      keywords: [Korea, Korean, Seoul, Taiwan, Taiwanese, Taipei, TSMC, Samsung, SK Hynix, Hyundai]
+  topics:
+    ai_tech:
+      label: Tech & AI
+      short: Tech
+      keywords: [AI, A.I., artificial intelligence, chip, chips, chipmaker, semiconductor, semiconductors, Nvidia, TSMC, OpenAI, Anthropic, Google, Alphabet, Meta, Amazon, Microsoft, Apple, data center, data centres, tech, technology, software, cyberattack, robotics]
+    markets:
+      label: Markets & economy
+      short: Economy
+      keywords: [economy, economic, inflation, interest rate, interest rates, rate cut, rate hike, central bank, stocks, shares, stock market, markets, tariff, tariffs, trade, trade war, GDP, jobs, unemployment, recession, budget, deficit, oil, gas prices, currency, bond, bonds, earnings, profit, IPO, prices, exports, imports, investors]
+    geopolitics:
+      label: Geopolitics
+      short: World
+      # no bare "war": it fires on history pieces; wars are caught by the places below
+      keywords: [ceasefire, peace talks, talks, sanctions, military, missile, missiles, troops, invasion, nuclear, election, elections, summit, NATO, treaty, president, prime minister, minister, parliament, government, coup, strike, strikes, protest, protests]
+  # Sports and celebrity pieces sink and never fill a region card.
+  skip: [Olympics, Olympic, hockey, NHL, NFL, NBA, MLB, Premier League, Champions League, World Cup, cricket, tennis, Wimbledon, golf, Formula One, rugby, football, soccer, boxing, UFC, Grammy, Grammys, Oscars, Emmy, Emmys, box office, celebrity]
+  places:   # labels for stories outside the reader's regions
+    middle_east:
+      label: Middle East
+      short: Middle East
+      keywords: [Israel, Israeli, Gaza, Hamas, Hezbollah, Lebanon, Iran, Iranian, Tehran, Hormuz, Saudi, Yemen, Houthi, Houthis, Syria, Iraq, West Bank]
+    russia_ukraine:
+      label: Russia–Ukraine
+      short: Ukraine
+      keywords: [Russia, Russian, Ukraine, Ukrainian, Kyiv, Moscow, Kremlin, Putin, Zelensky, Donbas]
+
+# Hotspots on the world map. Each one with enough coverage also gets a
+# "who wants what" grid, written only from the articles gathered.
+hotspots:
+  hormuz: {label: Strait of Hormuz, conflict: Iran and the Gulf, lat: 26.5, lon: 56.3, moves: oil,
+           keywords: [Iran, Iranian, Tehran, Hormuz, Bahrain, Gulf states]}
+  red_sea: {label: Red Sea, conflict: Red Sea shipping, lat: 14.0, lon: 42.5, moves: shipping,
+            keywords: [Red Sea, Houthi, Houthis, Yemen, Bab el-Mandeb, Suez]}
+  donbas: {label: Donbas, conflict: Russia and Ukraine, lat: 48.2, lon: 37.8, moves: "gas and grain",
+           keywords: [Ukraine, Ukrainian, Kyiv, Kremlin, Putin, Zelensky, Donbas]}
+  taiwan: {label: Taiwan Strait, conflict: Taiwan Strait, lat: 24.3, lon: 119.6, moves: chips,
+           keywords: [Taiwan, Taiwanese, Taipei, Taiwan Strait, TSMC]}
+  korea: {label: Korean Peninsula, conflict: Korean Peninsula, lat: 38.3, lon: 127.2, moves: "chips and won", side: left,
+          keywords: [North Korea, North Korean, Pyongyang, Kim Jong Un, DMZ]}
+  gaza: {label: Gaza, conflict: Israel and Gaza, lat: 31.4, lon: 34.4, moves: regional risk, side: left,
+         keywords: [Gaza, Hamas, Israel, Israeli, West Bank, Hezbollah]}
+
+# AI section buckets, in display order. Keywords are the fallback when the model is off.
+ai_section:
+  buckets:
+    models: {label: Model releases, keywords: [model, launches, release, releases, GPT, Gemini, Claude, Llama, DeepSeek, open-source, benchmark, agent, agents]}
+    chips: {label: Chips and export controls, keywords: [chip, chips, GPU, GPUs, Nvidia, TSMC, AMD, semiconductor, export controls, export curbs, data center, data centre, fab]}
+    regulation: {label: AI regulation, keywords: [regulation, regulators, law, bill, lawsuit, court, copyright, EU AI Act, safety, ban, policy, Congress, antitrust]}
+    jobs: {label: Jobs and hiring, keywords: [jobs, hiring, layoffs, lay off, workers, workforce, engineers, salaries, talent, recruit]}
+
+# Friday questions for the prediction log. Each is settled later from data.
+predictions:
+  weekday: 4            # 0 = Monday ... 4 = Friday
+  per_week: 3
+  levels:               # "Will X close higher in a week?"
+    - {symbol: SPX, name: "the S&P 500"}
+    - {symbol: BRENT, name: Brent oil}
+    - {symbol: IXIC, name: the Nasdaq}

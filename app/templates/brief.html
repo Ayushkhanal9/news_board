@@ -3,71 +3,299 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morning Brief · {{ e.date_long }}</title>
+<title>The Morning Brief · {{ e.date_long }}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-{{ css }}
+{{ css|safe }}
 </style>
 </head>
 <body>
+{% set weekly = e.mode == "weekly" %}
 <div class="wrap">
-  <header class="mast">
-    <h1>Morning Brief</h1>
-    <div class="meta">
-      {{ e.date_long }}<br>
-      No. {{ e.number }} · compiled {{ e.compiled }} ET · {{ e.read_minutes }} min read
-    </div>
-  </header>
 
-  {% if e.warnings %}
-  <div class="banner" role="status">
-    <strong>Partial edition.</strong> Missing or degraded:
-    <ul>{% for w in e.warnings %}<li>{{ w }}</li>{% endfor %}</ul>
+<header class="mast">
+  <div>
+    <p class="kicker">{{ "Sunday edition · the week in review" if weekly else e.kicker }}</p>
+    <h1>The Morning Brief</h1>
+  </div>
+  <div class="meta">{{ e.date_long }}<br>Compiled {{ e.compiled }} ET · Edition #{{ e.number }} · ~{{ e.read_minutes }} min read</div>
+</header>
+
+{% if e.warnings %}
+<div class="banner" role="status">
+  <strong>Partial edition.</strong> Missing or degraded:
+  <ul>{% for w in e.warnings %}<li>{{ w }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+{% if weekly and e.weekly %}{% set wk = e.weekly %}
+<!-- W1. THE WEEK IN FIVE -->
+<section aria-labelledby="week-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">If you read nothing else this week</p><h2 id="week-h">The week in {{ {3: "three", 4: "four", 5: "five"}[wk.week|length] }}</h2></div>
+  <ol class="week">
+    {% for w in wk.week %}<li><div><b>{{ w.headline }}</b><span>{{ w.line }} <a class="src" href="{{ w.story.url }}">Source</a></span></div></li>{% endfor %}
+  </ol>
+</section>
+
+<!-- W2. DEEP DIVE -->
+<section class="panel deep" aria-labelledby="deep-h">{% set dd = wk.deep_dive %}
+  <div><p class="kicker">The deep dive</p><h2 id="deep-h">{{ dd.title }}</h2></div>
+  {% for p in dd.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  <p class="why"><b>Keep this:</b> {{ dd.takeaway }}</p>
+  {% if dd.story %}<p class="src">Built from: {% for l in dd.story.links %}<a href="{{ l.url }}">{{ l.name }}</a>{{ " · " if not loop.last }}{% endfor %}</p>{% endif %}
+</section>
+
+{% if wk.long_read %}
+<!-- W3. LONG READ -->
+<section class="panel" aria-labelledby="read-h">
+  <div><p class="kicker">One long read for your Sunday · {{ wk.long_read.source }}</p><h2 id="read-h"><a href="{{ wk.long_read.url }}" style="color:inherit">{{ wk.long_read.title }}</a></h2></div>
+  <p>{{ wk.long_read.why }}</p>
+  <p class="src">{{ wk.long_read.source }} · {{ wk.long_read.published }}</p>
+</section>
+{% endif %}
+{% endif %}
+
+{% if weekly and e.week_concepts %}
+<section class="panel" aria-labelledby="wc-h">
+  <div><p class="kicker">What you learned this week</p><h2 id="wc-h">{{ e.week_concepts|length }} concept{{ "s" if e.week_concepts|length != 1 }} to keep</h2></div>
+  <ul class="check">{% for c in e.week_concepts %}<li><b>{{ c.title }}</b> ({{ c.date_text }}): {{ c.remember }}</li>{% endfor %}</ul>
+  <p class="src"><a href="/concepts">All {{ e.concept_count }} concepts so far</a></p>
+</section>
+{% endif %}
+
+<!-- 1. TODAY IN FIVE -->
+{% if e.five and not (weekly and e.weekly) %}
+<section aria-labelledby="five-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">If you read nothing else</p><h2 id="five-h">Today in {{ e.five|length if e.five|length < 5 else "five" }}</h2></div>
+  <div class="five">
+    {% for st in e.five %}{% set tone = tones.get(st.url) %}
+    <div class="card{{ ' c-' ~ tone_class[tone] if tone in tone_class }}">
+      <span class="num">{{ "%02d"|format(loop.index) }} · {{ st.label }}</span>
+      <span class="big{{ ' long' if st.title|length > 28 }}"><a href="{{ st.url }}">{{ st.title }}</a></span>
+      {% if st.short %}<p>{{ st.short }}</p>{% endif %}
+      <span class="src">{% for l in st.links %}{{ l.name }}{{ " · " if not loop.last }}{% endfor %}</span>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<!-- 2. THE BIG PICTURE -->
+{% if not weekly %}
+<section class="panel" aria-labelledby="link-h">{% set f = e.flow %}
+  <div><p class="kicker">The big picture</p><h2 id="link-h">{% if f and flow_svg %}{{ {2: "Two", 3: "Three", 4: "Four"}[f.events|length] }} stories, and where they land for you{% else %}Where today's news lands for you{% endif %}</h2></div>
+  {% if f and flow_svg %}
+  <p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect.</p>
+  <div class="svgbox wide">{{ flow_svg|safe }}</div>
+  <details><summary>Read it as a list</summary><ul class="check">{% for r in f.rows %}<li>{{ r }}</li>{% endfor %}</ul></details>
+  <p class="src">Stories: {% for ev in f.events %}<a href="{{ ev.url }}">{{ ev.label }}</a> ({{ ev.outlets|join(", ") }}){{ " · " if not loop.last }}{% endfor %}. Chosen and labeled by {{ f.model }}; every figure comes from the dated data on this page.</p>
+  {% else %}
+  <p class="cap">Not drawn today. {{ e.flow_note }}</p>
+  {% endif %}
+</section>
+{% endif %}
+
+<!-- 3. YOUR WATCHLIST -->
+{% if e.watchlist %}{% set wl = e.watchlist %}
+<section aria-labelledby="wl-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">Your money</p><h2 id="wl-h">Your watchlist, and what touched it today</h2></div>
+  <div class="watch">
+    {% for r in wl.rows %}
+    <div class="wl">
+      <span class="t">{{ r.ticker }}<span>{{ r.name }}</span></span>
+      <span class="n">{{ r.price or "—" }}</span>
+      {% if r.price %}<span class="c"><span class="{{ r.dir }}">{{ "▲" if r.dir == "up" else "▼" if r.dir == "down" else "" }} {{ r.change }}</span> <span class="muted">· {{ r.date_text }}{% if r.month %} · {{ r.month }} in a month{% endif %}</span></span>{% endif %}
+      {% if watch_svgs[loop.index0] %}{{ watch_svgs[loop.index0]|safe }}{% endif %}
+      <span class="s">{% if r.stories %}{% for st in r.stories %}<a href="{{ st.url }}">{{ st.title }}</a>{{ " · " if not loop.last }}{% endfor %}{% if r.more %} <span class="muted">+{{ r.more }} more</span>{% endif %}{% else %}<span class="muted">Not in today's news</span>{% endif %}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% if wl.note %}<p class="cap">{{ wl.note }}</p>{% else %}<p class="src">Prices: daily closes from Alpha Vantage. Stories are matched by company name.</p>{% endif %}
+</section>
+{% endif %}
+
+<!-- 4. BULL AND BEAR -->
+{% if e.lead %}{% set ld = e.lead %}
+<section class="panel" aria-labelledby="bb-h">
+  <div><p class="kicker">Two readings of the biggest story{% if ld.story %} · <a href="{{ ld.story.url }}">{{ ld.story.outlets|join(", ") }}</a>{% endif %}</p><h2 id="bb-h">{{ ld.question }}</h2></div>
+  <div class="cases">
+    <div class="case"><span class="side up">The bull case</span><h3>{{ ld.bull.headline }}</h3><ul>{% for p in ld.bull.points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+    <div class="case"><span class="side down">The bear case</span><h3>{{ ld.bear.headline }}</h3><ul>{% for p in ld.bear.points %}<li>{{ p }}</li>{% endfor %}</ul></div>
+  </div>
+  <p class="why"><b>What settles it:</b> {{ ld.watch }}</p>
+  <p class="src">Both sides are possibilities drawn from today's coverage, not forecasts and not advice. Holding both is the skill.</p>
+</section>
+{% endif %}
+
+<!-- 5. ONE CONCEPT -->
+{% if e.concept %}{% set c = e.concept %}
+<section class="panel" aria-labelledby="oc-h">
+  <div><p class="kicker">One concept · No. {{ c.number }} in <a href="/concepts">your collection</a></p><h2 id="oc-h">{{ c.title }}</h2></div>
+  <ol class="chain">{% for st in c.steps %}<li><b>{{ st.label }}</b><span>{{ st.detail }}</span></li>{% endfor %}</ol>
+  <p>{{ c.explain }}</p>
+  <p><b>In today's news:</b> {{ c.today }}{% if c.story %} <a class="src" href="{{ c.story.url }}">{{ c.story.outlets|join(", ") }}</a>{% endif %}</p>
+  <p class="why"><b>Rule of thumb:</b> {{ c.remember }}</p>
+</section>
+{% endif %}
+
+<!-- 6. MARKETS: A MONTH IN FIVE LINES -->
+{% if e.sparks %}{% set sp = e.sparks %}
+<section class="panel" aria-labelledby="mk-h">
+  <div><p class="kicker">Markets · one month, not one day</p><h2 id="mk-h">{{ sp.headline }}</h2></div>
+  <div class="sparks">
+    {% for p in sp.panels %}
+    <div class="sp">
+      <span class="l">{{ p.label }}</span>
+      <span class="n">{{ p.value }}</span>
+      <span class="c"><span class="{{ p.dir }}">{{ "▲" if p.dir == "up" else "▼" if p.dir == "down" else "" }} {{ p.change }}</span> <span class="muted">since {{ p.since_text }}{% if p.note %} ({{ p.note }}){% endif %}</span></span>
+      {{ spark_svgs[loop.index0]|safe }}
+      <span class="src">as of {{ p.date_text }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  <p class="cap">{{ sp.caption }}</p>
+  <p class="src">Source: <a href="https://fred.stlouisfed.org">FRED, St. Louis Fed</a>. Some series post a day or more late; each shows its date.</p>
+</section>
+{% endif %}
+
+<!-- 7. THE RATE PATH -->
+{% if e.ratepath and ratepath_svg %}{% set rp = e.ratepath %}
+<section class="panel" aria-labelledby="cb-h">
+  <div><p class="kicker">Your borrowing costs · where we are in the cycle</p><h2 id="cb-h">{{ rp.headline }}</h2></div>
+  <div class="svgbox">{{ ratepath_svg|safe }}</div>
+  <p class="cap">{{ rp.caption }}</p>
+  {% if rp.decisions %}<p class="src">{{ rp.decisions }} Sources: FRED, Bank of Canada, each bank's calendar.</p>{% endif %}
+</section>
+{% endif %}
+
+<!-- 8. GEOPOLITICS -->
+{% if map_svg %}
+<section class="panel" aria-labelledby="geo-h">
+  <div><p class="kicker">Geopolitics · where risk lives</p><h2 id="geo-h">{% set live = e.hotspots|selectattr("impact")|list %}{% if live %}{{ live|length }} hotspot{{ "s" if live|length != 1 }} in today's news{% else %}Hotspots are quiet today{% endif %}</h2></div>
+  <div class="svgbox">{{ map_svg|safe }}</div>
+  <p class="cap">Bigger dots move markets more: red is moving prices this week, amber is a live risk, blue has little market effect now. Hollow dots are quiet in today's coverage.</p>
+  {% for g in e.conflicts %}
+  <div class="conflict">
+    <div class="grid-title"><b>{{ g.conflict }}: who wants what</b><span class="src">moves {{ g.moves }}{% if not g.fresh %} · last updated {{ g.updated_text }}{% endif %}</span></div>
+    <p class="cap">{{ g.status }}</p>
+    <div class="tbl"><table class="www">
+      <thead><tr><th>Actor</th><th>Wants</th><th>Leverage</th><th>Red line</th></tr></thead>
+      <tbody>{% for a in g.actors %}
+        <tr><td>{{ a.name }}</td>
+          {% for cell in (a.wants, a.leverage, a.red_line) %}<td{% if cell.startswith("Not in recent") %} class="na"{% endif %}>{{ cell }}</td>{% endfor %}
+        </tr>{% endfor %}
+      </tbody>
+    </table></div>
+    <p class="src">From: {% for l in g.actors|map(attribute="links")|sum(start=[])|unique(attribute="url")|list %}<a href="{{ l.url }}">{{ l.name }}</a>{{ " · " if not loop.last }}{% endfor %}. Positions as reported, not verified claims.</p>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<!-- 9. AI AND YOUR FIELD -->
+{% if e.ai %}
+<section class="panel" aria-labelledby="ai-h">
+  <div><p class="kicker">Your career</p><h2 id="ai-h">AI and your field</h2></div>
+  {% if e.ai.buckets %}
+  <div class="aicols">
+    {% for b in e.ai.buckets %}
+    <div class="aicol"><span class="tag">{{ b.label }}</span>
+      <ul>{% for it in b["items"] %}<li><a href="{{ it.url }}">{{ it.title }}</a><span class="src">{{ it.outlets|join(" · ") }}</span></li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
   </div>
   {% endif %}
+  {% if e.ai.hiring %}<p class="pulse"><b>AI hiring pulse:</b> <span class="{{ e.ai.hiring.dir if e.ai.hiring.dir != 'flat' }}">{{ "▲" if e.ai.hiring.dir == "up" else "▼" if e.ai.hiring.dir == "down" else "" }}</span> {{ e.ai.hiring.text }} <a class="src" href="{{ e.ai.hiring.source.url }}">{{ e.ai.hiring.source.name }}</a></p>{% endif %}
+</section>
+{% endif %}
 
-  {% if e.markets %}
-  <section aria-label="Markets">
-    <p class="kicker">Markets · last close</p>
-    <div class="strip">
-      {% for m in e.markets %}
-      <div>
-        <span class="l">{{ m.name }}</span>
-        <span class="n">{{ "{:,.2f}".format(m.close) }}</span>
-        <span class="c {{ 'up' if (m.change_pct or 0) >= 0 else 'down' }}">
-          {% if m.change_pct is not none %}{{ "%+.2f"|format(m.change_pct) }}%{% else %}—{% endif %}
-          · {{ m.date }}
-        </span>
-      </div>
-      {% endfor %}
+<!-- 10. AROUND THE WORLD (market-moving only) -->
+{% if e.regions %}
+<section aria-labelledby="world-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">Only what could move markets · tap "More" for detail</p><h2 id="world-h">Around the world</h2></div>
+  <div class="regions">
+    {% for c in e.regions %}{% set st = c.story %}{% set n = st.outlets|length %}
+    <article class="rc">
+      <span class="tag">{{ c.label }}<span class="pill {{ 'multi' if n > 1 else 'one' }}">{{ n }} outlet{{ "s" if n > 1 }}</span></span>
+      <h3><a href="{{ st.url }}">{{ st.title }}</a></h3>
+      {% if st.summary %}<p>{{ st.summary }}</p>{% endif %}
+      {% if c.why %}<p class="why"><b>Why it matters:</b> {{ c.why }}</p>{% endif %}
+      <details><summary>More</summary>
+        <p class="src">Coverage: {% for l in st.links %}<a href="{{ l.url }}">{{ l.name }}</a>{{ " · " if not loop.last }}{% endfor %} · {{ st.published }}</p>
+        {% if c.more %}
+        <ul class="more">
+          {% for m in c.more %}<li><a href="{{ m.url }}">{{ m.title }}</a><span class="src">{% for l in m.links %}{{ l.name }}{{ " · " if not loop.last }}{% endfor %}</span></li>{% endfor %}
+        </ul>
+        {% endif %}
+      </details>
+    </article>
+    {% endfor %}
+  </div>
+  {% if e.regions_held %}<p class="src">{{ e.regions_held }} regional stor{{ "ies" if e.regions_held != 1 else "y" }} left out as not market-moving.</p>{% endif %}
+</section>
+{% endif %}
+
+<!-- 11. COMING UP -->
+{% if e.agenda.rows %}
+<section class="panel" aria-labelledby="cal-h">
+  <div><p class="kicker">What to look forward to</p><h2 id="cal-h">Coming up in the next four weeks</h2></div>
+  <div class="agenda">
+    {% for r in e.agenda.rows %}
+    <div class="ag-row{{ '' if (r.good or r.bad) else ' nosig' }}">
+      <div class="ag-date"><span class="ag-dow">{{ r.dow }}</span><span class="ag-d">{{ r.day }}</span><span class="ag-c">{{ r.in }}</span></div>
+      <div class="ag-body"><span class="tag">{{ r.tag }}</span><b>{{ r.title }}</b><p>{{ r.why }}</p>{% if r.source %}<span class="src"><a href="{{ r.source.url }}">{{ r.source.name }}</a></span>{% endif %}</div>
+      {% if r.good or r.bad %}<div class="sig">{% if r.good %}<span class="up">▲ {{ r.good }}</span>{% endif %}{% if r.bad %}<span class="down">▼ {{ r.bad }}</span>{% endif %}</div>{% endif %}
     </div>
-  </section>
-  {% endif %}
+    {% endfor %}
+  </div>
+  {% if e.agenda.later %}<p class="cap">Later: {{ e.agenda.later|join(", ") }}.</p>{% endif %}
+</section>
+{% endif %}
 
-  <section aria-label="Top stories">
-    <p class="kicker">Top {{ e.stories|length }} stories · {{ e.window }}</p>
-    <ol class="top">
-      {% for s in e.stories %}
-      <li>
-        <div>
-          <h3><a href="{{ s.url }}">{{ s.title }}</a></h3>
-          {% if s.summary %}<p>{{ s.summary }}</p>{% endif %}
-          <div class="src">
-            {{ s.outlets|length }} outlet{{ '' if s.outlets|length == 1 else 's' }}:
-            {% for o in s.links %}<a href="{{ o.url }}">{{ o.name }}</a>{{ ", " if not loop.last }}{% endfor %}
-            · {{ s.published }}
-          </div>
-        </div>
-      </li>
-      {% else %}
-      <li><div><p>No stories gathered in this window.</p></div></li>
-      {% endfor %}
-    </ol>
-  </section>
+<!-- 12. YOUR CALLS -->
+{% set k = e.calls %}
+{% if k and (k.open or k.resolved) %}
+<section class="panel" aria-labelledby="calls-h">
+  <div><p class="kicker">The prediction log · new questions every Friday</p><h2 id="calls-h">{{ "Make your calls for the week" if k.is_question_day else "Your calls" }}</h2></div>
+  <p class="cap">Answer yes or no. Each question is settled later from the data on this page, and your record builds here. Tracking your own calls is the fastest way to build judgement.</p>
+  <div id="calls" data-snapshot>
+    <p class="score">{% if k.score.answered %}{{ k.score.correct }} of {{ k.score.answered }} right so far{% else %}No settled calls yet{% endif %}{% if k.score.missed %} <span class="src">· {{ k.score.missed }} left unanswered</span>{% endif %}</p>
+    <div class="calls">
+      {% for q in k.open %}<div class="call"><div class="q">{{ q.question }}<small>Settles {{ q.settles }}</small></div><span class="res muted">{{ ("You said " ~ q.call) if q.call else "Open in the app to answer" }}</span></div>{% endfor %}
+      {% for q in k.resolved %}<div class="call"><div class="q">{{ q.question }}<small>{{ q.detail }}</small></div><span class="res {{ 'up' if q.correct else 'down' if q.correct is false else 'muted' }}">{{ q.outcome|capitalize }} · {{ "you were right" if q.correct else "you were wrong" if q.correct is false else "no call" }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var box=document.getElementById("calls"); if(!box||location.protocol==="file:")return;
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function draw(k){
+    var h='<p class="score">'+(k.score.answered?k.score.correct+" of "+k.score.answered+" right so far":"No settled calls yet")+(k.score.missed?' <span class="src">· '+k.score.missed+" left unanswered</span>":"")+'</p><div class="calls">';
+    k.open.forEach(function(q){
+      h+='<div class="call"><div class="q">'+esc(q.question)+"<small>Settles "+esc(q.settles)+(q.call?" · you said "+q.call:"")+'</small></div><div class="btns">';
+      ["yes","no"].forEach(function(v){h+='<button type="button" data-id="'+q.id+'" data-call="'+v+'" aria-pressed="'+(q.call===v)+'"'+(q.locked?" disabled":"")+">"+(v==="yes"?"Yes":"No")+"</button>"});
+      h+="</div></div>"});
+    k.resolved.forEach(function(q){
+      var cls=q.correct===true?"up":q.correct===false?"down":"muted", verdict=q.correct===true?"you were right":q.correct===false?"you were wrong":"no call";
+      h+='<div class="call"><div class="q">'+esc(q.question)+"<small>"+esc(q.detail)+'</small></div><span class="res '+cls+'">'+esc(q.outcome==="yes"?"Yes":"No")+" · "+verdict+"</span></div>"});
+    box.innerHTML=h+"</div>";
+  }
+  box.addEventListener("click",function(ev){
+    var b=ev.target.closest("button[data-id]"); if(!b)return;
+    fetch("/api/predictions/"+b.dataset.id,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({call:b.dataset.call})})
+      .then(function(r){return r.ok?r.json():Promise.reject()}).then(draw).catch(function(){b.textContent="Closed"});
+  });
+  fetch("/api/predictions").then(function(r){return r.json()}).then(draw).catch(function(){});
+})();
+</script>
+{% endif %}
 
-  <footer>Sources: {{ e.sources_line }}. Headlines and short abstracts only; follow links for full reporting. Not yet verified: confidence labels arrive with the claims step.</footer>
+<p class="oneline">{{ e.built_line }}</p>
+<footer>Sources: {{ e.sources_line }}. Headlines and short abstracts only; follow the links for full reporting. <a href="/concepts">{{ e.concept_count }} concept{{ "s" if e.concept_count != 1 }} learned</a> · <a href="/archive">Archive</a>.{% if e.disclosure %} {{ e.disclosure }}{% endif %}</footer>
+
 </div>
 </body>
 </html>

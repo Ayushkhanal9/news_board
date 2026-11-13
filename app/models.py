@@ -113,3 +113,33 @@ class Edition(SQLModel, table=True):
     json_: dict = Field(default_factory=dict, sa_column=Column("json", JSON))
     built_at: datetime = Field(default_factory=utcnow)
     warnings: list[str] = Field(default_factory=list, sa_column=Column(JSON))
+
+
+class Concept(SQLModel, table=True):
+    """One concept taught per edition; the growing list of mental models."""
+    id: Optional[int] = Field(default=None, primary_key=True)
+    date: dt.date = Field(index=True, unique=True)
+    title: str
+    body: dict = Field(default_factory=dict, sa_column=Column(JSON))
+
+
+class Dossier(SQLModel, table=True):
+    """Standing "who wants what" grid per conflict, updated as coverage arrives."""
+    key: str = Field(primary_key=True)
+    updated: dt.date
+    body: dict = Field(default_factory=dict, sa_column=Column(JSON))
+
+
+class Prediction(SQLModel, table=True):
+    """A yes/no call the reader makes; settled later from stored data."""
+    id: Optional[int] = Field(default=None, primary_key=True)
+    created: dt.date = Field(index=True)
+    question: str
+    kind: str                      # "rate" | "level"
+    params: dict = Field(default_factory=dict, sa_column=Column(JSON))
+    resolve_date: dt.date
+    my_call: Optional[str] = None  # "yes" | "no"
+    answered_at: Optional[datetime] = None
+    outcome: Optional[str] = None  # "yes" | "no"
+    resolved_on: Optional[dt.date] = None
+    detail: Optional[str] = None   # how it was settled, with the figures
