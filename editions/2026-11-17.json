@@ -2,11 +2,11 @@
   "date": "2026-11-17",
   "date_long": "Tuesday, November 17, 2026",
   "number": 6,
-  "compiled": "12:31 p.m.",
+  "compiled": "12:35 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 12:31 p.m. to Tue 12:31 p.m. ET",
-  "read_minutes": 4,
-  "words": 1029,
+  "window": "Mon 12:35 p.m. to Tue 12:35 p.m. ET",
+  "read_minutes": 5,
+  "words": 1071,
   "five": [
     {
       "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
@@ -15,6 +15,7 @@
       "short": "Ukrainian drones and missiles destroyed the central road section of the bridge linking Russia and Crimea on Tuesday, inflicting a military and symbolic blow on\u2026",
       "outlets": [
         "bbc",
+        "cbc",
         "guardian",
         "npr",
         "nyt",
@@ -24,6 +25,10 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197"
         },
         {
           "name": "The Guardian",
@@ -43,11 +48,11 @@
         }
       ],
       "published": "Nov 17",
-      "score": 22.929,
+      "score": 25.993,
       "regions": [
+        "china",
         "us",
-        "eu",
-        "china"
+        "eu"
       ],
       "topics": [
         "geopolitics",
@@ -94,7 +99,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 18.894,
+      "score": 18.888,
       "regions": [
         "us",
         "china"
@@ -116,8 +121,8 @@
     {
       "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
       "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
-      "summary": "Huang makes first statement since resigning, while board of directors is not considering reinstating him, reports say",
-      "short": "Huang makes first statement since resigning, while board of directors is not considering reinstating him, reports say",
+      "summary": "Huang resigned last week over affairs with an alleged Chinese spy and multiple employees who reported to him",
+      "short": "Huang resigned last week over affairs with an alleged Chinese spy and multiple employees who reported to him",
       "outlets": [
         "bbc",
         "cbc",
@@ -143,8 +148,10 @@
         }
       ],
       "published": "Nov 17",
-      "score": 16.984,
-      "regions": [],
+      "score": 17.978,
+      "regions": [
+        "china"
+      ],
       "topics": [
         "ai_tech"
       ],
@@ -152,9 +159,52 @@
       "in_title": [
         "ai_tech"
       ],
-      "where": null,
+      "where": "china",
       "skip": false,
       "label": "Tech"
+    },
+    {
+      "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
+      "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686",
+      "summary": "Iran fired drones at a U.S. military radar system in Bahrain on Tuesday, even as talks between Iran and mediators Oman and Qatar to end the nearly nine-month war were taking place.",
+      "short": "Iran fired drones at a U.S. military radar system in Bahrain on Tuesday, even as talks between Iran and mediators Oman and Qatar to end\u2026",
+      "outlets": [
+        "cbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-iran-war-dirty-bomb-warning-the-long-arm-of-iran-looms-over-washington/articleshow/135928765.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374775/iran-fires-drones-us-military-radar-system-bahrain-amid-gulf-tensions"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 15.224,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
     },
     {
       "title": "US loses measles elimination status after 26 years amid record case numbers",
@@ -181,7 +231,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.47,
+      "score": 12.465,
       "regions": [
         "us"
       ],
@@ -193,45 +243,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "UK sanctions firms over Israeli West Bank settlements",
-      "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o",
-      "summary": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
-      "short": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/17/ed-miliband-israel-west-bank-settlements-sanctions"
-        }
-      ],
-      "published": "Nov 17",
-      "score": 12.372,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "eu",
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
     }
   ],
   "regions": [
@@ -258,7 +269,7 @@
           }
         ],
         "published": "Nov 16",
-        "score": 10.751,
+        "score": 10.746,
         "regions": [
           "us"
         ],
@@ -292,7 +303,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.457,
+          "score": 8.452,
           "regions": [
             "us"
           ],
@@ -328,7 +339,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.374,
+          "score": 8.368,
           "regions": [
             "us"
           ],
@@ -361,7 +372,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.34,
+          "score": 8.335,
           "regions": [
             "us",
             "china"
@@ -382,7 +393,149 @@
           "label": "US"
         }
       ],
-      "why": "Military escalation in the Middle East can lift oil prices and market risk aversion, affecting portfolios and global supply chains."
+      "why": "A US carrier deployment in the Middle East raises escalation risk, which can move oil prices and broader market risk sentiment."
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Trump eyes China after brief Manila stop, seeking chemistry with Xi amid fresh AI strains",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains",
+        "summary": "Barely hours after arriving in Manila on Tuesday, US President Donald Trump was already looking ahead to his meeting with Chinese President Xi Jinping in Shenzhen. \u201cWe have some very important things to discuss,\u201d he said.",
+        "short": "Barely hours after arriving in Manila on Tuesday, US President Donald Trump was already looking ahead to his meeting with Chinese President Xi Jinping in\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains"
+          }
+        ],
+        "published": "Nov 17",
+        "score": 8.339,
+        "regions": [
+          "china",
+          "us"
+        ],
+        "topics": [
+          "ai_tech",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "A handshake but no smile, is this the best that Takaichi can hope for in China?",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374734/handshake-no-smile-best-takaichi-can-hope-china",
+          "summary": "In Beijing\u2019s diplomatic protocols, choreography can carry the same weight as a communique. When Chinese President Xi Jinping takes his place at the end of the red carpet to welcome visitors to the Apec summit on Thursday, many eyes will be on his brief encounter\u2026",
+          "short": "In Beijing\u2019s diplomatic protocols, choreography can carry the same weight as a communique. When Chinese President Xi Jinping takes his place at the end of\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3374734/handshake-no-smile-best-takaichi-can-hope-china"
+            }
+          ],
+          "published": "Nov 17",
+          "score": 8.201,
+          "regions": [
+            "china",
+            "japan",
+            "korea_taiwan"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "japan"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Can Xi-Trump talks at Apec turn China\u2019s pledge to buy 200 Boeing jets into firm orders?",
+          "url": "https://www.scmp.com/economy/china-economy/article/3374781/can-xi-trump-talks-apec-turn-chinas-pledge-buy-200-boeing-jets-firm-orders",
+          "summary": "China\u2019s expanding air links, a proposed Asia-Pacific free-trade agreement and an expected meeting between the US and Chinese presidents are creating a more favourable backdrop for regional business, a top Boeing executive said. But he offered no update on China\u2019s pledge to buy the company\u2019s\u2026",
+          "short": "China\u2019s expanding air links, a proposed Asia-Pacific free-trade agreement and an expected meeting between the US and Chinese presidents are creating a more favourable backdrop\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/china-economy/article/3374781/can-xi-trump-talks-apec-turn-chinas-pledge-buy-200-boeing-jets-firm-orders"
+            }
+          ],
+          "published": "Nov 17",
+          "score": 8.117,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "geopolitics",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "geopolitics"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Hi-tech Shenzhen takes centre stage as Xi sends \u2018Chinamaxxing\u2019 message at Apec summit",
+          "url": "https://www.theguardian.com/world/2026/nov/17/hi-tech-shenzhen-chinamaxxing-xi-apec-summit",
+          "summary": "Host city offers showcase of China\u2019s rise into a confident and innovative power central to global economy",
+          "short": "Host city offers showcase of China\u2019s rise into a confident and innovative power central to global economy",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/17/hi-tech-shenzhen-chinamaxxing-xi-apec-summit"
+            }
+          ],
+          "published": "Nov 17",
+          "score": 7.976,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech",
+            "geopolitics"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "A US-China summit amid AI tensions could shift trade and chip supply-chain expectations, moving technology stocks."
     }
   ],
   "stories": [
@@ -393,6 +546,7 @@
       "short": "Ukrainian drones and missiles destroyed the central road section of the bridge linking Russia and Crimea on Tuesday, inflicting a military and symbolic blow on\u2026",
       "outlets": [
         "bbc",
+        "cbc",
         "guardian",
         "npr",
         "nyt",
@@ -402,6 +556,10 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197"
         },
         {
           "name": "The Guardian",
@@ -421,11 +579,11 @@
         }
       ],
       "published": "Nov 17",
-      "score": 22.929,
+      "score": 25.993,
       "regions": [
+        "china",
         "us",
-        "eu",
-        "china"
+        "eu"
       ],
       "topics": [
         "geopolitics",
@@ -472,7 +630,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 18.894,
+      "score": 18.888,
       "regions": [
         "us",
         "china"
@@ -494,8 +652,8 @@
     {
       "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
       "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
-      "summary": "Huang makes first statement since resigning, while board of directors is not considering reinstating him, reports say",
-      "short": "Huang makes first statement since resigning, while board of directors is not considering reinstating him, reports say",
+      "summary": "Huang resigned last week over affairs with an alleged Chinese spy and multiple employees who reported to him",
+      "short": "Huang resigned last week over affairs with an alleged Chinese spy and multiple employees who reported to him",
       "outlets": [
         "bbc",
         "cbc",
@@ -521,8 +679,10 @@
         }
       ],
       "published": "Nov 17",
-      "score": 16.984,
-      "regions": [],
+      "score": 17.978,
+      "regions": [
+        "china"
+      ],
       "topics": [
         "ai_tech"
       ],
@@ -530,7 +690,7 @@
       "in_title": [
         "ai_tech"
       ],
-      "where": null,
+      "where": "china",
       "skip": false,
       "label": "Tech"
     },
@@ -559,7 +719,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 15.229,
+      "score": 15.224,
       "regions": [
         "us"
       ],
@@ -602,7 +762,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.47,
+      "score": 12.465,
       "regions": [
         "us"
       ],
@@ -635,7 +795,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.372,
+      "score": 12.367,
       "regions": [
         "eu"
       ],
@@ -674,7 +834,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.512,
+      "score": 11.507,
       "regions": [
         "us",
         "china"
@@ -712,7 +872,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.415,
+      "score": 11.409,
       "regions": [
         "korea_taiwan"
       ],
@@ -748,7 +908,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.275,
+      "score": 11.27,
       "regions": [
         "us",
         "japan",
@@ -787,7 +947,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 10.977,
+      "score": 10.972,
       "regions": [
         "china"
       ],
@@ -1206,24 +1366,9 @@
     "events": [
       {
         "key": "e1",
-        "label": "Ukraine bridge strike",
-        "detail": "Crimean bridge road destroyed",
-        "tone": "bad",
-        "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
-        "outlets": [
-          "BBC News",
-          "The Guardian",
-          "NPR",
-          "The New York Times",
-          "South China Morning Post"
-        ]
-      },
-      {
-        "key": "e2",
-        "label": "Nvidia CEO return offer",
-        "detail": "Board not considering return",
-        "tone": "bad",
+        "label": "Jensen Huang return",
+        "detail": "Nvidia CEO possible return",
+        "tone": "risk",
         "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
         "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
         "outlets": [
@@ -1234,12 +1379,25 @@
         ]
       },
       {
+        "key": "e2",
+        "label": "Iran strikes Bahrain",
+        "detail": "Drones hit US base",
+        "tone": "bad",
+        "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
+        "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686",
+        "outlets": [
+          "CBC News",
+          "The Economic Times",
+          "South China Morning Post"
+        ]
+      },
+      {
         "key": "e3",
-        "label": "Xi-Trump-Putin talks",
-        "detail": "Trilateral meeting Thursday",
+        "label": "Trump-Xi AI meeting",
+        "detail": "AI strains in Shenzhen",
         "tone": "risk",
-        "title": "Xi-Trump-Putin meeting\u2019s symbolism to far outweigh concrete results",
-        "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3374731/xi-trump-putin-meetings-symbolism-far-outweigh-concrete-results",
+        "title": "Trump eyes China after brief Manila stop, seeking chemistry with Xi amid fresh AI strains",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains",
         "outlets": [
           "South China Morning Post"
         ]
@@ -1247,80 +1405,75 @@
     ],
     "channels": [
       {
-        "id": "oil-prices",
+        "id": "nvidia",
+        "label": "Nvidia stock",
+        "fact": "NVDA",
+        "sub": "NVDA \u22124.12% \u00b7 Nov 16"
+      },
+      {
+        "id": "oil",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $92.14 \u00b7 Nov 11"
       },
       {
-        "id": "chip-stocks",
+        "id": "chips",
         "label": "Chip stocks",
-        "fact": "NVDA",
-        "sub": "NVDA \u22124.12% \u00b7 Nov 16"
-      },
-      {
-        "id": "trade-policy",
-        "label": "US-China trade",
-        "fact": null,
-        "sub": null
+        "fact": "IXIC",
+        "sub": "Nasdaq \u22122.49% \u00b7 Nov 16"
       }
     ],
     "destinations": [
-      {
-        "id": "prices",
-        "label": "Gas and grocery prices",
-        "sub": "fuel and food costs"
-      },
       {
         "id": "tech",
         "label": "Your tech stocks",
         "sub": "NVDA, GOOGL, META, AMZN, AMPX"
       },
       {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains"
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "oil-prices",
-        "lands": "prices",
-        "weight": 2
-      },
-      {
-        "event": "e2",
-        "channel": "chip-stocks",
+        "channel": "nvidia",
         "lands": "tech",
         "weight": 3
       },
       {
+        "event": "e2",
+        "channel": "oil",
+        "lands": "prices",
+        "weight": 3
+      },
+      {
         "event": "e3",
-        "channel": "trade-policy",
-        "lands": "goods",
+        "channel": "chips",
+        "lands": "tech",
         "weight": 2
       }
     ],
     "rows": [
-      "Ukraine bridge strike \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
-      "Nvidia CEO return offer \u2192 Chip stocks \u2192 Your tech stocks (major)",
-      "Xi-Trump-Putin talks \u2192 US-China trade \u2192 Prices of imported goods (notable)"
+      "Jensen Huang return \u2192 Nvidia stock \u2192 Your tech stocks (major)",
+      "Iran strikes Bahrain \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Trump-Xi AI meeting \u2192 Chip stocks \u2192 Your tech stocks (notable)"
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 2688,
-      "output_tokens": 3960
+      "input_tokens": 2716,
+      "output_tokens": 3253
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "296 articles from 7 outlets, published Mon 12:31 p.m. to Tue 12:31 p.m. ET.",
+    "300 articles from 7 outlets, published Mon 12:35 p.m. to Tue 12:35 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,688 tokens in, 3,960 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,716 tokens in, 3,253 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics",
@@ -2084,7 +2237,7 @@
             "url": "https://www.npr.org/2026/11/17/g-s1-153950/up-first-newsletter-faa-ground-stop-trump-asia-trip-nvidia-lindsay-clancy"
           }
         ],
-        "more": 14
+        "more": 13
       },
       {
         "ticker": "GOOGL",
@@ -2144,56 +2297,54 @@
     "note": null
   },
   "concept": {
-    "title": "Why youth unemployment can become permanent",
+    "title": "How a Middle East strike moves oil prices",
     "steps": [
       {
-        "label": "Young people lose early experience",
-        "detail": "Workers who start jobless miss routines and skills an early job builds."
+        "label": "Fear of wider conflict",
+        "detail": "Markets worry that a strike on a U.S. base could disrupt oil supplies."
       },
       {
-        "label": "Skills and networks don't form",
-        "detail": "Without early work, young workers have fewer contacts and references employers check."
+        "label": "Buyers pay for insurance",
+        "detail": "Traders bid up crude now to secure barrels before any disruption."
       },
       {
-        "label": "Employers see higher hiring risk",
-        "detail": "Firms may prefer candidates with proven track records, leaving the jobless behind."
-      },
-      {
-        "label": "Joblessness becomes self-reinforcing",
-        "detail": "Longer unemployment spells make it harder to escape, raising the natural unemployment rate."
+        "label": "Spot price rises",
+        "detail": "Brent oil gains as the risk premium gets added to the price."
       }
     ],
-    "explain": "A weak market can push young people out of work at a key moment. Because early jobs build skills, references and confidence, missing that early step harms their long-term employment prospects. Economists call this hysteresis: a temporary problem can raise the permanent, or natural, rate of unemployment.",
-    "today": "The UK report urging a welfare reset and youth hiring incentives reflects this fear: current joblessness may become permanent without intervention.",
-    "remember": "Early joblessness can become permanent if skills and networks don't form.",
+    "explain": "A risk premium is the extra price buyers pay when they fear supply could be cut. In oil, any conflict near major producers or shipping routes makes traders pay more today for barrels they may need later. That bid pushes current prices up even if no barrels are lost yet.",
+    "today": "Iran's drone strike on a U.S. base in Bahrain, during an ongoing war, fits that pattern and oil prices rose.",
+    "remember": "Conflict near oil supply raises prices even before barrels disappear.",
     "story": {
-      "title": "UK urged to implement radical reforms to tackle youth jobs \u2018crisis\u2019",
-      "url": "https://www.scmp.com/news/world/europe/article/3374796/uk-urged-implement-radical-reforms-tackle-youth-jobs-crisis",
+      "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
+      "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686",
       "outlets": [
+        "CBC News",
+        "The Economic Times",
         "South China Morning Post"
       ]
     },
     "number": 4
   },
   "lead": {
-    "question": "Can Nvidia's stock regain its footing without Jensen Huang?",
+    "question": "Can Nvidia stabilise after Huang's exit and scandal?",
     "bull": {
-      "headline": "Huang return or smooth succession lifts shares",
+      "headline": "Huang returns and leadership disruption ends",
       "points": [
-        "If Huang returns or a clear successor is named, investor uncertainty about leadership fades.",
-        "If demand for AI accelerators stays strong, Nvidia\u2019s sales and margins hold up.",
-        "If the board communicates a stable strategy, the stock may recover its recent drop."
+        "If Huang's offer to return is accepted, a known technical leader fills the CEO seat.",
+        "If the board acts quickly, the scandal may stop dominating Nvidia's public story.",
+        "If customers see continuity, they may keep their AI chip orders with Nvidia."
       ]
     },
     "bear": {
-      "headline": "Leadership vacuum erodes Nvidia\u2019s AI edge",
+      "headline": "Scandal deepens and Nvidia loses trust",
       "points": [
-        "If customers hedge toward rivals during transition, Nvidia could lose design wins.",
-        "If key researchers follow Huang out, the company\u2019s innovation pipeline weakens.",
-        "If the board refuses reinstatement with no successor, morale and retention may fall."
+        "If Huang stays out, Nvidia could face a long search for a leader with comparable technical credibility.",
+        "If the alleged spy ties raise security concerns, cloud and government buyers may delay purchases.",
+        "If multiple employee reports expand, investor confidence could weaken further."
       ]
     },
-    "watch": "Watch whether Nvidia\u2019s board names a permanent CEO or signals openness to reinstating Huang.",
+    "watch": "Watch whether Nvidia's board announces a permanent CEO or a formal search in the coming days.",
     "story": {
       "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
       "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
@@ -2205,13 +2356,26 @@
       ]
     }
   },
-  "regions_held": 6,
+  "regions_held": 5,
   "ai": {
     "buckets": [
       {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
+          {
+            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
+            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
+            "outlets": [
+              "CBC News",
+              "The Economic Times",
+              "The Guardian",
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch",
+              "The Verge"
+            ]
+          },
           {
             "title": "Trump\u2019s New A.I. Chip Rules Rattle Southeast Asia",
             "url": "https://www.nytimes.com/2026/11/17/business/southeast-asia-china-ai-chips.html",
@@ -2225,13 +2389,6 @@
             "url": "https://www.scmp.com/tech/tech-war/article/3374770/china-question-nvidia-crisis-and-new-us-chip-curbs-split-washington-and-silicon-valley",
             "outlets": [
               "South China Morning Post"
-            ]
-          },
-          {
-            "title": "Nvidia\u2019s High-Stakes Moment",
-            "url": "https://www.nytimes.com/2026/11/17/business/dealbook/nvidia-ai-earnings-huang.html",
-            "outlets": [
-              "The New York Times"
             ]
           }
         ]
@@ -2266,25 +2423,6 @@
             ]
           }
         ]
-      },
-      {
-        "key": "jobs",
-        "label": "Jobs and hiring",
-        "items": [
-          {
-            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
-            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
-            "outlets": [
-              "CBC News",
-              "The Economic Times",
-              "The Guardian",
-              "The Guardian",
-              "The New York Times",
-              "TechCrunch",
-              "The Verge"
-            ]
-          }
-        ]
       }
     ],
     "hiring": {
@@ -2304,7 +2442,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Nov 17",
-      "status": "Ukraine severely damaged Kerch bridge with drones and missiles; Russia attacked Kyiv bridges and vows rebuild; Trump plans Xi-Putin talks on Ukraine.",
+      "status": "Ukraine severely damaged Kerch bridge; Russia attacked Kyiv bridges and vows rebuild; Trump plans Ukraine talks at Xi-Putin summit.",
       "market_impact": 2,
       "actors": [
         {
@@ -2318,8 +2456,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cq7825234lgmo"
             },
             {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cmlywvww3pzlo"
+            },
+            {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/17/ukraine-strikes-critical-damage-russia-kerch-bridge-crimea"
+              "url": "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates"
             }
           ]
         },
@@ -2330,12 +2472,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/11/17/g-s1-153946/russia-ukraine-war"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo"
             }
           ]
         },
@@ -2352,10 +2498,6 @@
             {
               "name": "NPR",
               "url": "https://www.npr.org/2026/11/17/nx-s1-6042448/trump-to-meet-chinese-leader-xi-jinping-and-russias-vladimir-putin-for-joint-summit"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3374731/xi-trump-putin-meetings-symbolism-far-outweigh-concrete-results"
             }
           ]
         },
@@ -2368,10 +2510,6 @@
             {
               "name": "NPR",
               "url": "https://www.npr.org/2026/11/17/nx-s1-6042448/trump-to-meet-chinese-leader-xi-jinping-and-russias-vladimir-putin-for-joint-summit"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3374731/xi-trump-putin-meetings-symbolism-far-outweigh-concrete-results"
             }
           ]
         }
@@ -2385,22 +2523,26 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Nov 17",
-      "status": "Iran fired drones at US base in Bahrain and denies dirty bomb plot; US sends third carrier; Bahrain convicts Shiite clerics; peace talks stall.",
-      "market_impact": 3,
+      "status": "Iran drones hit US Bahrain base, denies dirty bomb plot; tanker missing in Hormuz; US carrier arrives; peace talks stall.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Iran",
-          "wants": "To resume drone attacks on US military base in Bahrain and deny dirty bomb plot.",
+          "wants": "To launch drone attacks on US military base in Bahrain and deny dirty bomb plot.",
           "leverage": "Drone attacks on US military base in Bahrain.",
           "red_line": "Not in recent coverage",
           "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq808vzd3nnpo"
+            },
             {
               "name": "CBC News",
               "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/15/iran-launches-drone-attacks-against-us-military-base-in-bahrain"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3374775/iran-fires-drones-us-military-radar-system-bahrain-amid-gulf-tensions"
             }
           ]
         },
@@ -2413,6 +2555,10 @@
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cq808vzd3nnpo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/17/trump-reported-iranian-plot-dirty-bomb-washington"
             },
             {
               "name": "South China Morning Post",
@@ -2442,7 +2588,7 @@
       "moves": "chips and won",
       "fresh": true,
       "updated_text": "Nov 17",
-      "status": "Trump and Putin open to meeting Kim in China; China-South Korea vow deeper ties; FBI attributes $400m crypto hack.",
+      "status": "Trump and Putin open to meeting Kim in China; China-South Korea vow deeper ties; FBI exposes $400m crypto hack; Pyongyang job scams in Laos.",
       "market_impact": 1,
       "actors": [
         {
@@ -2520,7 +2666,7 @@
       "side": null,
       "outlets": 5,
       "articles": 8,
-      "impact": 3
+      "impact": 2
     },
     {
       "key": "red_sea",
@@ -2542,8 +2688,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 6,
-      "articles": 18,
+      "outlets": 7,
+      "articles": 19,
       "impact": 2
     },
     {
@@ -2629,5 +2775,5 @@
     "is_question_day": false
   },
   "concept_count": 4,
-  "built_line": "Built from 371 articles published Mon 12:31 p.m. to Tue 12:31 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (32,197 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 376 articles published Mon 12:35 p.m. to Tue 12:35 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (32,555 tokens) from those sources only; code rejects any number they don't contain."
 }
