@@ -62,3 +62,4 @@ def _no_real_deepseek(monkeypatch):
     """Tests never read the shared DeepSeek key; DeepSeek tests pass a mock client."""
     monkeypatch.setattr("app.pipeline.flow.deepseek_key", lambda llm: None)
     monkeypatch.setattr("app.pipeline.flow.time.sleep", lambda s: None)  # retries don't wait in tests
+    monkeypatch.setattr("app.pipeline.run.time.sleep", lambda s: None)

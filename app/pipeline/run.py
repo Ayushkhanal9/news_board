@@ -9,6 +9,7 @@ import argparse
 import json
 import logging
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
@@ -135,7 +136,9 @@ def gather(client: httpx.Client, cfg: dict, warnings: list[str],
             log.exception("%s failed", feed["id"])
 
     if key := env("MARKET_DATA_API_KEY"):
-        for ticker in cfg.get("watchlist", []):
+        for i, ticker in enumerate(cfg.get("watchlist", [])):
+            if i:
+                time.sleep(1.5)  # Alpha Vantage's free tier refuses more than about one request a second
             try:
                 points += to_points(ticker, fetch_stock(client, ticker, key), "alphavantage")
             except Exception:  # noqa: BLE001
