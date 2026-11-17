@@ -1,8 +1,9 @@
 .env
 secrets/
-data/
+# The edition and its database are built by GitHub Actions and committed.
+data/*
+!data/brief.db
 logs/
-editions/
 .venv/
 __pycache__/
 *.pyc

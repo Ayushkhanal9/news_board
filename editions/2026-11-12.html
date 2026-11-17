@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Brief · Thursday, November 12, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* Ported from reference/2026-11-12 Morning Brief.html (the visual spec).
+   Layout: visual-first front page. Five cards, charts, trackers, then short
+   region cards with detail tucked away. Additions for generated editions are
+   at the bottom. */
+:root{
+  --paper:#f3f5f8; --sheet:#ffffff; --ink:#151a24; --muted:#5a6475; --rule:#d6dbe3;
+  --accent:#1d4ed8; --accent-soft:#e3eaff; --up:#0f7a46; --down:#b4232a; --warn:#9a6700;
+  --display:"Newsreader", Georgia, "Times New Roman", serif;
+  --body:"Public Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0e1218; --sheet:#151b24; --ink:#e7ebf2; --muted:#9aa5b6; --rule:#2a3342;
+    --accent:#7aa2ff; --accent-soft:#1c2740; --up:#4cc38a; --down:#ff7b7b; --warn:#e3b341; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0e1218; --sheet:#151b24; --ink:#e7ebf2; --muted:#9aa5b6; --rule:#2a3342;
+  --accent:#7aa2ff; --accent-soft:#1c2740; --up:#4cc38a; --down:#ff7b7b; --warn:#e3b341; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 18px 64px;display:flex;flex-direction:column;gap:26px}
+header.mast{border-bottom:3px double var(--ink);padding-bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px}
+.mast h1{font-family:var(--display);font-weight:700;font-size:clamp(34px,6vw,52px);line-height:1;margin:0}
+.meta{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-align:right}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+h2{font-family:var(--display);font-size:25px;margin:2px 0 0;text-wrap:balance}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.cap{font-size:13.5px;color:var(--muted);margin:0;max-width:75ch}
+svg{display:block;width:100%;height:auto}
+.svgbox{overflow-x:auto}
+.svgbox svg{min-width:560px}
+/* SVG theming */
+.s-ink{fill:var(--ink)} .s-muted{fill:var(--muted)} .s-acc{fill:var(--accent)} .s-up{fill:var(--up)} .s-down{fill:var(--down)} .s-warn{fill:var(--warn)}
+.s-grid{stroke:var(--rule);stroke-width:1}
+.s-box{fill:var(--sheet);stroke:var(--rule);stroke-width:1.2}
+.s-boxa{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1.2}
+.s-arrow{stroke:var(--muted);stroke-width:1.6;fill:none}
+.s-line{stroke:var(--accent);stroke-width:2.5;fill:none}
+.s-dash{stroke:var(--down);stroke-width:2.5;fill:none;stroke-dasharray:5 4}
+svg text{font-family:var(--body)}
+.t-sm{font-size:12px} .t-md{font-size:13.5px;font-weight:600} .t-mono{font-family:var(--mono);font-size:11.5px}
+
+/* Five: a front-page index strip, columns split by hairlines */
+.five{display:grid;grid-template-columns:repeat(5,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.card{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;border-left:1px solid var(--rule)}
+.card:first-child{border-left:0;padding-left:0}
+.card .num{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:7px}
+.card .num::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
+.card.c-up .num::before{background:var(--up)} .card.c-down .num::before{background:var(--down)} .card.c-warn .num::before{background:var(--warn)}
+.card .big{font-family:var(--display);font-size:26px;font-weight:700;line-height:1.05}
+.card p{margin:0;font-size:14.5px;color:var(--ink)}
+@media (max-width:900px){
+  .five{grid-template-columns:1fr 1fr}
+  .card,.card:first-child{border-left:0;padding-left:0;border-top:1px solid var(--rule)}
+  .card:nth-child(-n+2){border-top:0}
+  .card:nth-child(even){border-left:1px solid var(--rule);padding-left:16px}
+}
+@media (max-width:480px){
+  .five{grid-template-columns:1fr}
+  .card:nth-child(even){border-left:0;padding-left:0}
+  .card:nth-child(2){border-top:1px solid var(--rule)}
+}
+
+.halo{paint-order:stroke;stroke:var(--sheet);stroke-width:4px;stroke-linejoin:round}
+.muted{color:var(--muted)}
+/* Agenda */
+.agenda{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.ag-row{display:grid;grid-template-columns:120px minmax(0,1.3fr) minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--rule);align-items:start}
+.ag-date{display:flex;flex-direction:column}
+.ag-dow{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.ag-d{font-family:var(--display);font-size:22px;font-weight:700;line-height:1.1}
+.ag-c{font-size:12.5px;color:var(--accent)}
+.ag-body{display:flex;flex-direction:column;gap:3px}
+.ag-body b{font-family:var(--display);font-size:18px}
+.ag-body p{margin:0;font-size:14.5px}
+.sig{display:flex;flex-direction:column;gap:6px;font-size:14px}
+@media (max-width:700px){.ag-row{grid-template-columns:90px 1fr}.sig{grid-column:2}}
+/* Tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{border:1px solid var(--rule);border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.tile .l{font-size:12.5px;color:var(--muted)}
+.tile .n{font-family:var(--mono);font-size:18px;font-variant-numeric:tabular-nums}
+.tile .c{font-size:12.5px}
+.up{color:var(--up)} .down{color:var(--down)} .warnc{color:var(--warn)}
+
+/* Trackers */
+.track{display:flex;flex-direction:column;gap:6px}
+.track .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.track b{font-family:var(--display);font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.step{font-size:12px;text-align:center;padding:6px 4px;border-radius:4px;background:var(--paper);color:var(--muted);border:1px solid var(--rule)}
+.step.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+.step.done{background:var(--accent-soft);color:var(--ink);border-color:var(--accent)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+
+/* Rates table */
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+td,th{padding:9px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.d{font-family:var(--mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+.arrow{font-family:var(--mono);font-weight:700}
+
+/* Region cards */
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.rc{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.rc h3{font-family:var(--display);font-size:18px;line-height:1.25;margin:0;text-wrap:balance}
+.rc p{margin:0;font-size:14.5px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.pill{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border-radius:999px;border:1px solid currentColor;margin-left:6px;vertical-align:1px}
+.pill.ok{color:var(--up)} .pill.rep{color:var(--warn)} .pill.dev{color:var(--down)}
+.why{font-size:14px;background:var(--paper);border-radius:4px;padding:6px 9px}
+details{font-size:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:13.5px}
+details p{margin:6px 0 0}
+.src{font-size:12.5px;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted)}
+ul.check{margin:8px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:85ch;font-size:14px}
+footer{font-size:12.5px;color:var(--muted)}
+
+/* ---- additions for generated editions ---- */
+.card .big a,.rc h3 a{color:inherit;text-decoration:none}
+.card .big a:hover,.rc h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.card .big.long{font-size:19px;line-height:1.2;text-wrap:balance}
+.card .src{margin-top:auto;padding-top:4px;font-family:var(--mono);font-size:11px}
+.pill.multi{color:var(--accent)} .pill.one{color:var(--muted)}
+.banner{border-top:1px solid var(--warn);border-bottom:1px solid var(--warn);color:var(--warn);font-size:13.5px;padding:8px 0}
+.banner ul{margin:4px 0 0;padding-left:18px}
+ul.more{margin:8px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+ul.more .src{display:block}
+.ag-row.nosig .ag-body{grid-column:2 / span 2}
+.ag-body .src{margin-top:2px}
+.archive a{display:block;padding:8px 0;border-top:1px solid var(--rule);font-family:var(--mono)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="mast">
+  <div>
+    <p class="kicker">Daily brief · US · Canada · EU · Asia</p>
+    <h1>The Morning Brief</h1>
+  </div>
+  <div class="meta">Thursday, November 12, 2026<br>Compiled 9:53 p.m. ET · Edition #1 · ~3 min read</div>
+</header>
+
+
+<div class="banner" role="status">
+  <strong>Partial edition.</strong> Missing or degraded:
+  <ul><li>NYT Top Stories off: add NYT_API_KEY to .env</li></ul>
+</div>
+
+
+<!-- 1. TODAY IN FIVE -->
+
+<section aria-labelledby="five-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">If you read nothing else</p><h2 id="five-h">Today in five</h2></div>
+  <div class="five">
+    
+    <div class="card">
+      <span class="num">01 · Tech</span>
+      <span class="big long"><a href="https://economictimes.indiatimes.com/tech/technology/nvidia-ceo-jensen-huang-resigns-colette-kress-appointed-interim-ceo/articleshow/135772332.cms">Nvidia CEO Huang resigns with immediate effect</a></span>
+      <p>US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.</p>
+      <span class="src">BBC News · The Economic Times · The Guardian · South China Morning Post</span>
+    </div>
+    
+    <div class="card">
+      <span class="num">02 · Middle East</span>
+      <span class="big long"><a href="https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729">Israeli strike on a Gaza hospital kills 6 people, including surgeon, health authorities say</a></span>
+      <p>An Israeli airstrike on southern Gaza&#39;s main hospital overnight killed at least six Palestinians, including a surgeon and a teenage boy, medics said, the latest…</p>
+      <span class="src">BBC News · CBC News · The Guardian · NPR · South China Morning Post</span>
+    </div>
+    
+    <div class="card">
+      <span class="num">03 · Ukraine</span>
+      <span class="big long"><a href="https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo">Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks</a></span>
+      <p>The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU.</p>
+      <span class="src">BBC News · The Guardian · South China Morning Post</span>
+    </div>
+    
+    <div class="card">
+      <span class="num">04 · World</span>
+      <span class="big long"><a href="https://www.cbc.ca/news/world/indonesia-vice-president-resigns-9.7418723">Indonesia&#39;s vice-president resigns after academic credentials questioned</a></span>
+      <p>The Constitutional Court and the Supreme Court ruled last month that the documents Gibran Rakabuming Raka submitted regarding his overseas education didn&#39;t meet election requirements.</p>
+      <span class="src">BBC News · CBC News · NPR</span>
+    </div>
+    
+    <div class="card">
+      <span class="num">05 · Tech</span>
+      <span class="big long"><a href="https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports">Microsoft begins restoring services as global outage affects Outlook and Teams</a></span>
+      <p>Recovery process under way, company says, after nearly 130,000 users worldwide reported access issues</p>
+      <span class="src">The Economic Times · The Guardian</span>
+    </div>
+    
+  </div>
+</section>
+
+
+<!-- 2. MARKETS -->
+
+<section class="panel" aria-labelledby="mk-h">
+  <div><p class="kicker">Markets</p><h2 id="mk-h">Wednesday was green. Thursday was red.</h2></div>
+  <p class="cap">Latest daily closes: Nasdaq and S&amp;P 500 on Wed Nov 11; Dow and Nikkei on Thu Nov 12. Best: Nasdaq +1.60%. Worst: Nikkei −0.70%.</p>
+  <div class="svgbox"><svg viewBox="0 0 680 168" role="img" aria-label="Bar chart of daily percent change: Nasdaq (Wed) +1.60%, S&amp;P 500 (Wed) +1.31%, Dow (Thu) −0.36%, Nikkei (Thu) −0.70%">
+<line x1="130.0" y1="10" x2="130.0" y2="138" class="s-grid"/>
+<text x="130.0" y="158" text-anchor="middle" class="s-muted t-mono">−1%</text>
+<line x1="286.7" y1="10" x2="286.7" y2="138" style="stroke:var(--muted);stroke-width:1.2"/>
+<text x="286.7" y="158" text-anchor="middle" class="s-muted t-mono">0</text>
+<line x1="443.3" y1="10" x2="443.3" y2="138" class="s-grid"/>
+<text x="443.3" y="158" text-anchor="middle" class="s-muted t-mono">+1%</text>
+<line x1="600.0" y1="10" x2="600.0" y2="138" class="s-grid"/>
+<text x="600.0" y="158" text-anchor="middle" class="s-muted t-mono">+2%</text>
+<text x="120" y="30.5" text-anchor="end" class="s-ink t-sm">Nasdaq (Wed)</text>
+<rect x="286.7" y="16.0" width="250.7" height="20" rx="3" class="s-up"><title>Nasdaq (Wed): +1.60% on Wed Nov 11, close 25,466.19</title></rect>
+<text x="543.3" y="30.5" class="s-ink t-mono">+1.60%</text>
+<text x="120" y="62.5" text-anchor="end" class="s-ink t-sm">S&amp;P 500 (Wed)</text>
+<rect x="286.7" y="48.0" width="205.2" height="20" rx="3" class="s-up"><title>S&amp;P 500 (Wed): +1.31% on Wed Nov 11, close 7,619.38</title></rect>
+<text x="497.9" y="62.5" class="s-ink t-mono">+1.31%</text>
+<text x="120" y="94.5" text-anchor="end" class="s-ink t-sm">Dow (Thu)</text>
+<rect x="230.3" y="80.0" width="56.4" height="20" rx="3" class="s-down"><title>Dow (Thu): −0.36% on Thu Nov 12, close 52,297.09</title></rect>
+<text x="294.7" y="94.5" class="s-ink t-mono">−0.36%</text>
+<text x="120" y="126.5" text-anchor="end" class="s-ink t-sm">Nikkei (Thu)</text>
+<rect x="177.0" y="112.0" width="109.7" height="20" rx="3" class="s-down"><title>Nikkei (Thu): −0.70% on Thu Nov 12, close 60,819.36</title></rect>
+<text x="294.7" y="126.5" class="s-ink t-mono">−0.70%</text>
+</svg></div>
+  
+  <div class="tiles">
+    
+    <div class="tile"><span class="l">S&amp;P 500</span><span class="n">7,619.38</span><span class="c muted">2.6% below 52-week high · Nov 11</span></div>
+    
+    <div class="tile"><span class="l">Brent oil</span><span class="n">$92.14</span><span class="c muted">+2.2% · Nov 11</span></div>
+    
+    <div class="tile"><span class="l">Yen per dollar</span><span class="n">158.23</span><span class="c muted">+0.3% (weaker yen) · Nov 6</span></div>
+    
+    <div class="tile"><span class="l">10-yr Treasury</span><span class="n">4.98%</span><span class="c muted">+10 bp · Nov 10</span></div>
+    
+  </div>
+  
+  <p class="src">Source: <a href="https://fred.stlouisfed.org">FRED, St. Louis Fed</a>. Daily closes; each value shows its date.</p>
+</section>
+
+
+<!-- 3. THE TREND -->
+
+<section class="panel" aria-labelledby="tr-h">
+  <div><p class="kicker">The trend · one month</p><h2 id="tr-h">S&amp;P 500 down 2.4% in a month</h2></div>
+  <div class="svgbox"><svg viewBox="0 0 720 236" role="img" aria-label="S&amp;P 500 daily closes from Oct 12 to Nov 11: 7,807.24 to 7,619.38, high 7,807.24, low 7,353.73.">
+<line x1="60" y1="200.0" x2="700" y2="200.0" class="s-grid"/>
+<text x="54" y="204.0" text-anchor="end" class="s-muted t-mono">7,200</text>
+<line x1="60" y1="156.0" x2="700" y2="156.0" class="s-grid"/>
+<text x="54" y="160.0" text-anchor="end" class="s-muted t-mono">7,400</text>
+<line x1="60" y1="112.0" x2="700" y2="112.0" class="s-grid"/>
+<text x="54" y="116.0" text-anchor="end" class="s-muted t-mono">7,600</text>
+<line x1="60" y1="68.0" x2="700" y2="68.0" class="s-grid"/>
+<text x="54" y="72.0" text-anchor="end" class="s-muted t-mono">7,800</text>
+<line x1="60" y1="24.0" x2="700" y2="24.0" class="s-grid"/>
+<text x="54" y="28.0" text-anchor="end" class="s-muted t-mono">8,000</text>
+<text x="70.0" y="222" text-anchor="middle" class="s-muted t-mono">Oct 12</text>
+<text x="235.3" y="222" text-anchor="middle" class="s-muted t-mono">Oct 20</text>
+<text x="380.0" y="222" text-anchor="middle" class="s-muted t-mono">Oct 27</text>
+<text x="524.7" y="222" text-anchor="middle" class="s-muted t-mono">Nov 3</text>
+<text x="690.0" y="222" text-anchor="middle" class="s-muted t-mono">Nov 11</text>
+<polyline points="70.0,66.4 90.7,66.8 111.3,85.8 132.0,80.3 152.7,98.9 214.7,92.0 235.3,87.2 256.0,77.4 276.7,98.0 297.3,106.8 359.3,95.1 380.0,85.0 400.7,80.3 421.3,85.5 442.0,116.4 504.0,124.9 524.7,118.8 545.3,92.5 566.0,166.2 586.7,161.1 648.7,123.0 669.3,129.4 690.0,107.7" class="s-line"/>
+<circle cx="690.0" cy="107.7" r="5" class="s-acc"/>
+<text x="694.0" y="96.7" text-anchor="end" class="s-ink t-mono halo">7,619.38</text>
+<circle cx="70.0" cy="66.4" r="5" class="s-acc"/>
+<text x="66.0" y="55.4" text-anchor="start" class="s-ink t-mono halo">7,807.24</text>
+<circle cx="566.0" cy="166.2" r="5" class="s-acc"/>
+<text x="566.0" y="186.2" text-anchor="middle" class="s-ink t-mono halo">7,353.73</text>
+<circle cx="70.0" cy="66.4" r="9" fill="transparent"><title>Mon Oct 12: 7,807.24</title></circle>
+<circle cx="90.7" cy="66.8" r="9" fill="transparent"><title>Tue Oct 13: 7,805.45</title></circle>
+<circle cx="111.3" cy="85.8" r="9" fill="transparent"><title>Wed Oct 14: 7,718.94</title></circle>
+<circle cx="132.0" cy="80.3" r="9" fill="transparent"><title>Thu Oct 15: 7,744.06</title></circle>
+<circle cx="152.7" cy="98.9" r="9" fill="transparent"><title>Fri Oct 16: 7,659.44</title></circle>
+<circle cx="214.7" cy="92.0" r="9" fill="transparent"><title>Mon Oct 19: 7,690.73</title></circle>
+<circle cx="235.3" cy="87.2" r="9" fill="transparent"><title>Tue Oct 20: 7,712.57</title></circle>
+<circle cx="256.0" cy="77.4" r="9" fill="transparent"><title>Wed Oct 21: 7,757.17</title></circle>
+<circle cx="276.7" cy="98.0" r="9" fill="transparent"><title>Thu Oct 22: 7,663.43</title></circle>
+<circle cx="297.3" cy="106.8" r="9" fill="transparent"><title>Fri Oct 23: 7,623.68</title></circle>
+<circle cx="359.3" cy="95.1" r="9" fill="transparent"><title>Mon Oct 26: 7,676.77</title></circle>
+<circle cx="380.0" cy="85.0" r="9" fill="transparent"><title>Tue Oct 27: 7,722.60</title></circle>
+<circle cx="400.7" cy="80.3" r="9" fill="transparent"><title>Wed Oct 28: 7,743.98</title></circle>
+<circle cx="421.3" cy="85.5" r="9" fill="transparent"><title>Thu Oct 29: 7,720.39</title></circle>
+<circle cx="442.0" cy="116.4" r="9" fill="transparent"><title>Fri Oct 30: 7,580.07</title></circle>
+<circle cx="504.0" cy="124.9" r="9" fill="transparent"><title>Mon Nov 2: 7,541.40</title></circle>
+<circle cx="524.7" cy="118.8" r="9" fill="transparent"><title>Tue Nov 3: 7,568.92</title></circle>
+<circle cx="545.3" cy="92.5" r="9" fill="transparent"><title>Wed Nov 4: 7,688.62</title></circle>
+<circle cx="566.0" cy="166.2" r="9" fill="transparent"><title>Thu Nov 5: 7,353.73</title></circle>
+<circle cx="586.7" cy="161.1" r="9" fill="transparent"><title>Fri Nov 6: 7,376.86</title></circle>
+<circle cx="648.7" cy="123.0" r="9" fill="transparent"><title>Mon Nov 9: 7,549.94</title></circle>
+<circle cx="669.3" cy="129.4" r="9" fill="transparent"><title>Tue Nov 10: 7,520.93</title></circle>
+<circle cx="690.0" cy="107.7" r="9" fill="transparent"><title>Wed Nov 11: 7,619.38</title></circle>
+</svg></div>
+  <p class="cap">Daily closes, Oct 12 to Nov 11. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.</p>
+  <p class="src">Source: <a href="https://fred.stlouisfed.org/series/SP500">FRED</a></p>
+</section>
+
+
+<!-- 4. CENTRAL BANK TRACKER -->
+
+<section class="panel" aria-labelledby="cb-h">
+  <div><p class="kicker">Your borrowing costs</p><h2 id="cb-h">Central bank tracker</h2></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Bank</th><th>Rate</th><th>Last move</th><th>Next decision</th></tr></thead>
+    <tbody>
+      
+      <tr>
+        <td>US Fed</td>
+        <td class="d">3.75–4.00%</td>
+        <td><span class="arrow down">▲</span> Hike 0.25 pt, Sep 17</td>
+        <td class="d">Dec 9<br><span class="muted">in 27 days</span></td>
+      </tr>
+      
+      <tr>
+        <td>Bank of Canada</td>
+        <td class="d">2.50%</td>
+        <td><span class="arrow down">▲</span> Hike 0.25 pt, Oct 29</td>
+        <td class="d">Dec 9<br><span class="muted">in 27 days</span></td>
+      </tr>
+      
+      <tr>
+        <td>ECB (deposit rate)</td>
+        <td class="d">2.50%</td>
+        <td><span class="arrow down">▲</span> Hike 0.25 pt, Sep 16</td>
+        <td class="d">Dec 17<br><span class="muted">in 35 days</span></td>
+      </tr>
+      
+      <tr>
+        <td>Bank of Japan</td>
+        <td class="d">—</td>
+        <td><span class="muted">—</span></td>
+        <td class="d">Dec 18<br><span class="muted">in 36 days</span></td>
+      </tr>
+      
+    </tbody>
+  </table></div>
+  <p class="cap">▲ in red means the rate went up, which makes loans and mortgages more expensive; ▼ in green means it came down. Dates are when the new rate took effect. "—" means no verified figure yet.</p>
+  
+  <p class="src">Sources: <a href="https://fred.stlouisfed.org/series/DFEDTARU">FRED</a> · <a href="https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/">Bank of Canada</a> · meeting dates from each bank's calendar</p>
+</section>
+
+
+<!-- 5. AROUND THE WORLD -->
+
+<section aria-labelledby="world-h" style="display:flex;flex-direction:column;gap:10px">
+  <div><p class="kicker">One card per region · tap "More" for detail</p><h2 id="world-h">Around the world</h2></div>
+  <div class="legend"><span><span class="pill multi">3 outlets</span> carried by several outlets</span><span><span class="pill one">1 outlet</span> one outlet so far</span><span>Confirmed / Reported / Developing labels arrive with fact-checking</span></div>
+  <div class="regions">
+    
+    <article class="rc">
+      <span class="tag">United States<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.theguardian.com/australia-news/2026/nov/13/bob-carr-aukus-deal-living-a-lie-australia-us">Aukus deal is ‘living a lie’: Australia will never get nuclear submarines from US and both sides know it, Bob Carr says</a></h3>
+      <p>Exclusive: Former Labor foreign affairs minister says $368bn deal has been reduced to a diplomatic joke</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.theguardian.com/australia-news/2026/nov/13/bob-carr-aukus-deal-living-a-lie-australia-us">The Guardian</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://www.scmp.com/news/asia/east-asia/article/3374275/trump-demands-japan-triple-american-troop-hosting-costs-us19-billion">Trump demands Japan triple American troop hosting costs to US$19 billion</a><span class="src">South China Morning Post</span></li><li><a href="https://www.scmp.com/week-asia/economics/article/3374221/indonesias-new-aircraft-carrier-worth-its-us98700-day-fuel-cost">Is Indonesia’s new aircraft carrier worth its US$98,700 a day fuel cost?</a><span class="src">South China Morning Post</span></li><li><a href="https://www.scmp.com/news/world/europe/article/3374272/darth-vaders-lightsaber-used-i-am-your-father-duel-sells-nearly-us5-million">Darth Vader lightsaber from iconic duel sells for nearly US$5 million</a><span class="src">South China Morning Post</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">Europe<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715">Carney wraps meetings on security, trade with European leaders in Ireland</a></h3>
+      <p>Prime Minister Mark Carney heard from Ukrainian President Volodymyr Zelenskyy on Thursday about the state of negotiations with Russia as the two discussed continental security with European leaders.</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715">CBC News</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://www.theguardian.com/politics/2026/nov/12/win-win-deal-with-eu-could-be-done-andy-burmham-says">‘Win-win’ deal with EU could be done, Andy Burnham says</a><span class="src">The Guardian</span></li><li><a href="https://www.theguardian.com/tv-and-radio/2026/nov/12/uk-ministers-look-at-quick-ways-to-limit-ndas-after-walliams-allegations">UK ministers look at quick ways to limit NDAs after Walliams allegations</a><span class="src">The Guardian</span></li><li><a href="https://www.scmp.com/news/china/diplomacy/article/3374252/china-slams-chile-belgium-bid-host-high-seas-treaty-body-pushes-rival-xiamen-proposal">China slams Chile-Belgium bid to host High Seas Treaty body, pushes rival Xiamen proposal</a><span class="src">South China Morning Post</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">China<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales">Chinese e-commerce sellers brace for Thai import duties. Will a 30% tariff threaten sales?</a></h3>
+      <p>A new tariff of up to 30 per cent on e-commerce goods entering Thailand may squeeze Chinese vendors, but intense price competition and their ability to keep costs low are likely to limit its impact, analysts said. Thailand’s cabinet on Monday authorised the finance ministry…</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales">South China Morning Post</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://www.scmp.com/economy/china-economy/article/3374215/why-japanese-firms-are-shrugging-bilateral-tensions-adjusting-china-sales-strategies">Why Japanese firms are shrugging off bilateral tensions, adjusting China sales strategies</a><span class="src">South China Morning Post</span></li><li><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance">Why Hong Kong is losing ground in AI data centre race as Malaysia, Singapore advance</a><span class="src">South China Morning Post</span></li><li><a href="https://www.theguardian.com/environment/2026/nov/12/china-rules-out-hosting-cop33-climate-summit-in-2028">China rules out hosting Cop33 climate summit in 2028</a><span class="src">The Guardian</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">Japan<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.scmp.com/news/china/military/article/3374244/japan-looks-strengthen-defences-and-security-strategy-analysts-warn-escalation">As Japan looks to strengthen defences and security strategy, analysts warn of escalation</a></h3>
+      <p>Japan aims to become harder to defeat militarily and less vulnerable to economic pressure from China under plans to overhaul its three key security documents by the end of the year. Analysts said the proposed revisions could make it more difficult for China to achieve…</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.scmp.com/news/china/military/article/3374244/japan-looks-strengthen-defences-and-security-strategy-analysts-warn-escalation">South China Morning Post</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://www.scmp.com/week-asia/politics/article/3374216/duterte-carpio-impeachment-trial-zeroes-us3220-tokyo-meal">Duterte-Carpio impeachment trial zeroes in on US$3,220 Tokyo meal</a><span class="src">South China Morning Post</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">India<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://economictimes.indiatimes.com/news/economy/indicators/indias-october-retail-inflation-quickens-to-6-09-to-breach-rbis-tolerance-ceiling-food-fuel-cost/articleshow/135763003.cms">India&#39;s inflation breaches RBI&#39;s red line in October</a></h3>
+      
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://economictimes.indiatimes.com/news/economy/indicators/indias-october-retail-inflation-quickens-to-6-09-to-breach-rbis-tolerance-ceiling-food-fuel-cost/articleshow/135763003.cms">The Economic Times</a> · Nov 12</p>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">Korea &amp; Taiwan<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.scmp.com/news/china/politics/article/3374232/taiwan-close-papua-new-guinea-office-and-halt-spot-market-lng-purchases">Taiwan to close Papua New Guinea office and halt spot-market LNG purchases</a></h3>
+      <p>Taiwan will close its representative office in Papua New Guinea later this month after the Pacific island country repeatedly demanded its closure, citing its “one-China policy”. The withdrawal will cut off Taiwanese technical assistance and end decades of cooperation with PNG, including halting spot-market purchases…</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.scmp.com/news/china/politics/article/3374232/taiwan-close-papua-new-guinea-office-and-halt-spot-market-lng-purchases">South China Morning Post</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://www.scmp.com/week-asia/politics/article/3374220/how-south-korea-can-curb-pyongyangs-job-scams-laos-weapons-programmes">How South Korea can curb Pyongyang’s job scams in Laos, weapons programmes</a><span class="src">South China Morning Post</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+    <article class="rc">
+      <span class="tag">Tech &amp; AI<span class="pill one">1 outlet</span></span>
+      <h3><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance">Why Hong Kong is losing ground in AI data centre race as Malaysia, Singapore advance</a></h3>
+      <p>From large factory premises in Tseung Kwan O to compact, multilayered industrial buildings in Kwai Chung, data centres are spreading into every corner of Hong Kong. The outlook once appeared promising.</p>
+      <details><summary>More</summary>
+        <p class="src">Coverage: <a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance">South China Morning Post</a> · Nov 12</p>
+        
+        <ul class="more">
+          <li><a href="https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-to-probe-trump-administrations-nvidia-chip-exports-to-china/articleshow/135777460.cms">US lawmakers turn heat on Nvidia&#39;s China chips</a><span class="src">The Economic Times</span></li><li><a href="https://www.scmp.com/news/china/diplomacy/article/3374246/cold-war-lessons-ai-age-how-us-china-hotline-could-help-stop-nuclear-attack">Cold War lessons for the AI age: how a US-China hotline could help stop a nuclear attack</a><span class="src">South China Morning Post</span></li><li><a href="https://www.scmp.com/opinion/world-opinion/article/3374149/us-data-centre-backlash-could-be-blessing-disguise-ai-buildout">US data centre backlash could be blessing in disguise for AI buildout</a><span class="src">South China Morning Post</span></li>
+        </ul>
+        
+      </details>
+    </article>
+    
+  </div>
+</section>
+
+
+<!-- 6. COMING UP -->
+
+<section class="panel" aria-labelledby="cal-h">
+  <div><p class="kicker">What to look forward to</p><h2 id="cal-h">Coming up in the next four weeks</h2></div>
+  <p class="cap">Each row: when it happens and why you should care. Dates come from official calendars.</p>
+  <div class="agenda">
+    
+    <div class="ag-row nosig">
+      <div class="ag-date"><span class="ag-dow">Wed</span><span class="ag-d">Dec 9</span><span class="ag-c">in 27 days</span></div>
+      <div class="ag-body"><span class="tag">Rates</span><b>Fed rate decision</b><p>Two-day meeting, Dec 8–9. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.</p><span class="src"><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">Federal Reserve</a></span></div>
+      
+    </div>
+    
+    <div class="ag-row nosig">
+      <div class="ag-date"><span class="ag-dow">Wed</span><span class="ag-d">Dec 9</span><span class="ag-c">in 27 days</span></div>
+      <div class="ag-body"><span class="tag">Rates</span><b>Bank of Canada rate decision</b><p>Announcement 9:45 a.m. ET. Sets Canada&#39;s policy rate. Variable-rate mortgages and the loonie follow it.</p><span class="src"><a href="https://www.bankofcanada.ca/press/upcoming-events/">Bank of Canada</a></span></div>
+      
+    </div>
+    
+    <div class="ag-row nosig">
+      <div class="ag-date"><span class="ag-dow">Thu</span><span class="ag-d">Dec 10</span><span class="ag-c">in 28 days</span></div>
+      <div class="ag-body"><span class="tag">Data</span><b>US inflation for November</b><p>CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.</p><span class="src"><a href="https://www.bls.gov/schedule/news_release/cpi.htm">US Bureau of Labor Statistics</a></span></div>
+      
+    </div>
+    
+  </div>
+  <p class="cap">Later: ECB rate decision (Dec 17), Bank of Japan rate decision (Dec 18), US inflation for December (Jan 13, 2027).</p>
+</section>
+
+
+<!-- 7. HOW THIS EDITION WAS BUILT -->
+<section class="panel" aria-labelledby="ver-h">
+  <details>
+    <summary id="ver-h">How this edition was built (5 notes)</summary>
+    <ul class="check"><li>163 articles from 6 outlets, published Wed 9:53 p.m. to Thu 9:53 p.m. ET.</li><li>Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.</li><li>Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.</li><li>Policy rates come from FRED and the Bank of Canada; a move&#39;s date is when the new rate took effect. Meeting and release dates come from each bank&#39;s and the BLS&#39;s official calendars.</li><li>Not in this edition yet: the big-picture flow diagram, story of the day, peace-talk tracker, confidence labels and &#34;why it matters&#34; lines. They arrive with the Claude writing and fact-checking steps.</li></ul>
+  </details>
+</section>
+
+<footer>Sources: BBC News, CBC News, The Economic Times, The Guardian, NPR, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics. Headlines and short abstracts only; follow the links for full reporting.</footer>
+
+</div>
+</body>
+</html>

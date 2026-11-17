@@ -15,6 +15,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal
@@ -292,6 +293,27 @@ def deepseek_key(llm: dict) -> str | None:
     return (dotenv_values(path).get("DEEPSEEK_API_KEY") or "").strip() or None if path.is_file() else None
 
 
+RETRY_STATUS = {429, 500, 502, 503, 504}
+
+
+def post_deepseek(client: httpx.Client, body: dict, key: str, llm: dict) -> httpx.Response:
+    """POST to DeepSeek, retrying a dropped connection or a busy/failing server
+    after each delay in llm.retry_delays (seconds). Raises the last
+    httpx.TransportError if every attempt failed to connect."""
+    delays = list(llm.get("retry_delays", [15, 60]))
+    while True:
+        try:
+            resp = client.post(DEEPSEEK_URL, json=body, headers={"Authorization": f"Bearer {key}"})
+            if resp.status_code not in RETRY_STATUS or not delays:
+                return resp
+            log.warning("DeepSeek answered %d; retrying in %ss", resp.status_code, delays[0])
+        except httpx.TransportError as exc:
+            if not delays:
+                raise
+            log.warning("DeepSeek connection failed (%s); retrying in %ss", type(exc).__name__, delays[0])
+        time.sleep(delays.pop(0))
+
+
 def ask_deepseek(prompt: str, llm: dict, key: str, http: httpx.Client | None = None) -> Answer:
     body = {
         "model": llm.get("deepseek_model", "deepseek-v4-pro"),
@@ -302,7 +324,7 @@ def ask_deepseek(prompt: str, llm: dict, key: str, http: httpx.Client | None = N
     own = http is None
     http = http or httpx.Client(timeout=llm.get("timeout_seconds", 300))
     try:
-        resp = http.post(DEEPSEEK_URL, json=body, headers={"Authorization": f"Bearer {key}"})
+        resp = post_deepseek(http, body, key, llm)
     except httpx.TransportError:
         raise LLMUnavailable("Big picture failed: could not reach the DeepSeek API") from None
     finally:

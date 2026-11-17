@@ -60,11 +60,12 @@ today" with the reason, and the rest of the edition publishes.
 
 ```
 make setup      # uv sync, create .env and the SQLite db
-make brief      # run one edition now -> editions/YYYY-MM-DD.html
+make cloud      # build today's edition on GitHub now (needs the gh CLI)
 make serve      # http://localhost:8000  (/, /edition/{date}, /archive, /concepts, /api/*)
 make test       # offline fixture tests
-make schedule   # install the launchd job for 6:30 a.m.
-make logs       # tail logs/brief.log
+make schedule   # install the Mac job that pulls new editions every 30 minutes
+make logs       # the latest GitHub runs and the Mac's pulls
+make brief      # build on this Mac instead (testing only, see below)
 ```
 
 Needs [uv](https://docs.astral.sh/uv/) (it fetches Python 3.12 itself). If `uv`
@@ -78,11 +79,21 @@ naming what's missing. Market and rate data need no key.
 `config/calendar.yaml` holds dated events (rate decisions, CPI releases). Add
 next year's dates when the banks and agencies publish them.
 
-## Scheduling notes
+## Where it runs
 
-- launchd uses the Mac's local time zone; 06:30 is ET only while the Mac is on Eastern time.
-- A job missed while the Mac sleeps runs when it wakes. To build before you're up:
-  `sudo pmset repeat wakeorpoweron MTWRFSU 06:25:00`, and keep the Mac on power.
+The brief is built by GitHub Actions (`.github/workflows/brief.yml`), so the Mac
+can be asleep or off. The workflow fires at 10:30 and 11:30 UTC, which puts one
+run near 6:30 a.m. ET in both daylight and standard time; with `--scheduled` the
+other run does nothing, or retries if the first edition came out partial.
+Each run commits `editions/` and `data/brief.db` back to the repo, so the
+concepts, dossiers and prediction log carry over from day to day.
+
+Keys are repository secrets (Settings → Secrets and variables → Actions):
+`DEEPSEEK_API_KEY`, `NYT_API_KEY`, and optionally `MARKET_DATA_API_KEY`.
+
+The Mac only pulls (`make schedule`); `make serve` then shows the newest edition.
+Avoid `make brief` on the Mac except to test: it changes the local database,
+and the next pull will refuse to overwrite it (`git checkout data/brief.db` fixes that).
 
 ## Layout
 

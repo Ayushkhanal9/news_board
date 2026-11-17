@@ -1,0 +1,1651 @@
+{
+  "date": "2026-11-12",
+  "date_long": "Thursday, November 12, 2026",
+  "number": 1,
+  "compiled": "9:53 p.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Wed 9:53 p.m. to Thu 9:53 p.m. ET",
+  "read_minutes": 3,
+  "words": 581,
+  "five": [
+    {
+      "title": "Nvidia CEO Huang resigns with immediate effect",
+      "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-ceo-jensen-huang-resigns-colette-kress-appointed-interim-ceo/articleshow/135772332.cms",
+      "summary": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.",
+      "short": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.",
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-ceo-jensen-huang-resigns-colette-kress-appointed-interim-ceo/articleshow/135772332.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/12/jensen-huang-nvidia-ceo-replacement"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374268/nvidias-hunt-jensen-huangs-successor-insiders-rivals-and-trump-pick"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 19.447,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Israeli strike on a Gaza hospital kills 6 people, including surgeon, health authorities say",
+      "url": "https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729",
+      "summary": "An Israeli airstrike on southern Gaza's main hospital overnight killed at least six Palestinians, including a surgeon and a teenage boy, medics said, the latest Israeli attack to undermine a year-old ceasefire in the war-shattered territory.",
+      "short": "An Israeli airstrike on southern Gaza's main hospital overnight killed at least six Palestinians, including a surgeon and a teenage boy, medics said, the latest\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/12/nx-s1-6038339/israeli-strike-gaza-hospital"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374264/israeli-strike-gaza-hospital-kills-11-deadliest-attack-election"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 19.304,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo",
+      "summary": "The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU.",
+      "short": "The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU.",
+      "outlets": [
+        "bbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/12/us-envoys-in-moscow-meeting-putin-abu-dhabi-trilateral-ukraine-ceasefire-talks-latest-news-updates"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374265/putin-indicates-he-will-not-compromise-ukraine-meeting-us-envoys"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 14.928,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Indonesia's vice-president resigns after academic credentials questioned",
+      "url": "https://www.cbc.ca/news/world/indonesia-vice-president-resigns-9.7418723",
+      "summary": "The Constitutional Court and the Supreme Court ruled last month that the documents Gibran Rakabuming Raka submitted regarding his overseas education didn't meet election requirements.",
+      "short": "The Constitutional Court and the Supreme Court ruled last month that the documents Gibran Rakabuming Raka submitted regarding his overseas education didn't meet election requirements.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvgxgz87qqro"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/indonesia-vice-president-resigns-9.7418723"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/12/g-s1-153190/indonesias-vp-resigns-as-his-eligibility-and-academic-credentials-are-questioned"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 12.458,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Microsoft begins restoring services as global outage affects Outlook and Teams",
+      "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports",
+      "summary": "Recovery process under way, company says, after nearly 130,000 users worldwide reported access issues",
+      "short": "Recovery process under way, company says, after nearly 130,000 users worldwide reported access issues",
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-outlook-down-today-downdetector-reports-surge-as-north-and-south-american-users-face-email-access-problems/articleshow/135781142.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 10.371,
+      "regions": [],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "Tech"
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "Aukus deal is \u2018living a lie\u2019: Australia will never get nuclear submarines from US and both sides know it, Bob Carr says",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/13/bob-carr-aukus-deal-living-a-lie-australia-us",
+        "summary": "Exclusive: Former Labor foreign affairs minister says $368bn deal has been reduced to a diplomatic joke",
+        "short": "Exclusive: Former Labor foreign affairs minister says $368bn deal has been reduced to a diplomatic joke",
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/nov/13/bob-carr-aukus-deal-living-a-lie-australia-us"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 8.426,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "geopolitics"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "US"
+      },
+      "more": [
+        {
+          "title": "Trump demands Japan triple American troop hosting costs to US$19 billion",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3374275/trump-demands-japan-triple-american-troop-hosting-costs-us19-billion",
+          "summary": "The US administration of President Donald Trump has demanded Japan triple its spending on hosting American troops to more than 3 trillion yen (US$19 billion) over five years starting in the 2027 financial year, sources familiar with the matter said on Thursday. Japan is considering\u2026",
+          "short": "The US administration of President Donald Trump has demanded Japan triple its spending on hosting American troops to more than 3 trillion yen (US$19 billion)\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3374275/trump-demands-japan-triple-american-troop-hosting-costs-us19-billion"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.334,
+          "regions": [
+            "us",
+            "japan"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "japan"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Is Indonesia\u2019s new aircraft carrier worth its US$98,700 a day fuel cost?",
+          "url": "https://www.scmp.com/week-asia/economics/article/3374221/indonesias-new-aircraft-carrier-worth-its-us98700-day-fuel-cost",
+          "summary": "Indonesia\u2019s fresh drills this month on its first and only aircraft carrier have refocused attention on the issue of whether the costly, ageing vessel is being put to good strategic use. The KRI Sriwijaya-100, commissioned two months ago, should be deployed for power projection and\u2026",
+          "short": "Indonesia\u2019s fresh drills this month on its first and only aircraft carrier have refocused attention on the issue of whether the costly, ageing vessel is\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3374221/indonesias-new-aircraft-carrier-worth-its-us98700-day-fuel-cost"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.26,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Darth Vader lightsaber from iconic duel sells for nearly US$5 million",
+          "url": "https://www.scmp.com/news/world/europe/article/3374272/darth-vaders-lightsaber-used-i-am-your-father-duel-sells-nearly-us5-million",
+          "summary": "A lightsaber used by Darth Vader in the Star Wars films The Empire Strikes Back and Return of the Jedi sold on Thursday for nearly US$5 million in an auction. The lightsaber, which was used in the climactic duel in Cloud City where Vader tells\u2026",
+          "short": "A lightsaber used by Darth Vader in the Star Wars films The Empire Strikes Back and Return of the Jedi sold on Thursday for nearly\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3374272/darth-vaders-lightsaber-used-i-am-your-father-duel-sells-nearly-us5-million"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.221,
+          "regions": [
+            "us",
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "Carney wraps meetings on security, trade with European leaders in Ireland",
+        "url": "https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715",
+        "summary": "Prime Minister Mark Carney heard from Ukrainian President Volodymyr Zelenskyy on Thursday about the state of negotiations with Russia as the two discussed continental security with European leaders.",
+        "short": "Prime Minister Mark Carney heard from Ukrainian President Volodymyr Zelenskyy on Thursday about the state of negotiations with Russia as the two discussed continental security\u2026",
+        "outlets": [
+          "cbc"
+        ],
+        "links": [
+          {
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 8.54,
+        "regions": [
+          "eu",
+          "canada"
+        ],
+        "topics": [
+          "markets",
+          "geopolitics"
+        ],
+        "places": [
+          "russia_ukraine"
+        ],
+        "in_title": [
+          "canada",
+          "eu",
+          "markets"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Europe"
+      },
+      "more": [
+        {
+          "title": "\u2018Win-win\u2019 deal with EU could be done, Andy Burnham says",
+          "url": "https://www.theguardian.com/politics/2026/nov/12/win-win-deal-with-eu-could-be-done-andy-burmham-says",
+          "summary": "Prime minister says reset could be a deal \u2018like the Brexit people thought they were voting for in 2016\u2019",
+          "short": "Prime minister says reset could be a deal \u2018like the Brexit people thought they were voting for in 2016\u2019",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/nov/12/win-win-deal-with-eu-could-be-done-andy-burmham-says"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.095,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "UK ministers look at quick ways to limit NDAs after Walliams allegations",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/nov/12/uk-ministers-look-at-quick-ways-to-limit-ndas-after-walliams-allegations",
+          "summary": "Government considers further curbs on non-disclosure agreements after Guardian investigation of TV personality",
+          "short": "Government considers further curbs on non-disclosure agreements after Guardian investigation of TV personality",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/nov/12/uk-ministers-look-at-quick-ways-to-limit-ndas-after-walliams-allegations"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.813,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "China slams Chile-Belgium bid to host High Seas Treaty body, pushes rival Xiamen proposal",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374252/china-slams-chile-belgium-bid-host-high-seas-treaty-body-pushes-rival-xiamen-proposal",
+          "summary": "China on Thursday criticised Chile and Belgium\u2019s combined bid to host the secretariat of the High Seas Treaty, accusing the countries of \u201cpoliticising the bidding process and dividing members into opposing camps\u201d. The three countries had previously submitted competing proposals to host the secretariat \u2026",
+          "short": "China on Thursday criticised Chile and Belgium\u2019s combined bid to host the secretariat of the High Seas Treaty, accusing the countries of \u201cpoliticising the bidding\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3374252/china-slams-chile-belgium-bid-host-high-seas-treaty-body-pushes-rival-xiamen-proposal"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.409,
+          "regions": [
+            "eu",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "china",
+            "geopolitics"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ]
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Chinese e-commerce sellers brace for Thai import duties. Will a 30% tariff threaten sales?",
+        "url": "https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales",
+        "summary": "A new tariff of up to 30 per cent on e-commerce goods entering Thailand may squeeze Chinese vendors, but intense price competition and their ability to keep costs low are likely to limit its impact, analysts said. Thailand\u2019s cabinet on Monday authorised the finance ministry\u2026",
+        "short": "A new tariff of up to 30 per cent on e-commerce goods entering Thailand may squeeze Chinese vendors, but intense price competition and their ability\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 8.453,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "markets"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "China"
+      },
+      "more": [
+        {
+          "title": "Why Japanese firms are shrugging off bilateral tensions, adjusting China sales strategies",
+          "url": "https://www.scmp.com/economy/china-economy/article/3374215/why-japanese-firms-are-shrugging-bilateral-tensions-adjusting-china-sales-strategies",
+          "summary": "Macroeconomic issues are occupying the thoughts of leading Japanese multinationals as they adjust strategies in China, but few say they worry that diplomatic tensions will cost them opportunities in one of their largest overseas markets. Big names, from Panasonic to Hitachi, used a major trade\u2026",
+          "short": "Macroeconomic issues are occupying the thoughts of leading Japanese multinationals as they adjust strategies in China, but few say they worry that diplomatic tensions will\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/china-economy/article/3374215/why-japanese-firms-are-shrugging-bilateral-tensions-adjusting-china-sales-strategies"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.343,
+          "regions": [
+            "china",
+            "japan"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "japan"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Why Hong Kong is losing ground in AI data centre race as Malaysia, Singapore advance",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance",
+          "summary": "From large factory premises in Tseung Kwan O to compact, multilayered industrial buildings in Kwai Chung, data centres are spreading into every corner of Hong Kong. The outlook once appeared promising.",
+          "short": "From large factory premises in Tseung Kwan O to compact, multilayered industrial buildings in Kwai Chung, data centres are spreading into every corner of Hong\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.301,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "China rules out hosting Cop33 climate summit in 2028",
+          "url": "https://www.theguardian.com/environment/2026/nov/12/china-rules-out-hosting-cop33-climate-summit-in-2028",
+          "summary": "Decision disappoints experts hoping for world\u2019s biggest emitter to take global lead on climate crisis",
+          "short": "Decision disappoints experts hoping for world\u2019s biggest emitter to take global lead on climate crisis",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/nov/12/china-rules-out-hosting-cop33-climate-summit-in-2028"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 8.093,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "geopolitics"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ]
+    },
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "As Japan looks to strengthen defences and security strategy, analysts warn of escalation",
+        "url": "https://www.scmp.com/news/china/military/article/3374244/japan-looks-strengthen-defences-and-security-strategy-analysts-warn-escalation",
+        "summary": "Japan aims to become harder to defeat militarily and less vulnerable to economic pressure from China under plans to overhaul its three key security documents by the end of the year. Analysts said the proposed revisions could make it more difficult for China to achieve\u2026",
+        "short": "Japan aims to become harder to defeat militarily and less vulnerable to economic pressure from China under plans to overhaul its three key security documents\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3374244/japan-looks-strengthen-defences-and-security-strategy-analysts-warn-escalation"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 8.093,
+        "regions": [
+          "japan",
+          "china"
+        ],
+        "topics": [
+          "markets",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "japan"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Japan"
+      },
+      "more": [
+        {
+          "title": "Duterte-Carpio impeachment trial zeroes in on US$3,220 Tokyo meal",
+          "url": "https://www.scmp.com/week-asia/politics/article/3374216/duterte-carpio-impeachment-trial-zeroes-us3220-tokyo-meal",
+          "summary": "A six-figure dinner bill in Japan involving Philippine Vice-President Sara Duterte-Carpio\u2019s family has drawn scrutiny over her perceived lavish lifestyle, as ordinary Filipinos grapple with elevated inflation and a slowing economy. The 205,007-peso (US$3,220) tab was racked up at an upscale Tokyo restaurant in 2023\u2026",
+          "short": "A six-figure dinner bill in Japan involving Philippine Vice-President Sara Duterte-Carpio\u2019s family has drawn scrutiny over her perceived lavish lifestyle, as ordinary Filipinos grapple with\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3374216/duterte-carpio-impeachment-trial-zeroes-us3220-tokyo-meal"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.067,
+          "regions": [
+            "japan",
+            "us"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "japan"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "India's inflation breaches RBI's red line in October",
+        "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-october-retail-inflation-quickens-to-6-09-to-breach-rbis-tolerance-ceiling-food-fuel-cost/articleshow/135763003.cms",
+        "summary": "",
+        "short": "",
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-october-retail-inflation-quickens-to-6-09-to-breach-rbis-tolerance-ceiling-food-fuel-cost/articleshow/135763003.cms"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 7.14,
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": []
+    },
+    {
+      "key": "korea_taiwan",
+      "label": "Korea & Taiwan",
+      "story": {
+        "title": "Taiwan to close Papua New Guinea office and halt spot-market LNG purchases",
+        "url": "https://www.scmp.com/news/china/politics/article/3374232/taiwan-close-papua-new-guinea-office-and-halt-spot-market-lng-purchases",
+        "summary": "Taiwan will close its representative office in Papua New Guinea later this month after the Pacific island country repeatedly demanded its closure, citing its \u201cone-China policy\u201d. The withdrawal will cut off Taiwanese technical assistance and end decades of cooperation with PNG, including halting spot-market purchases\u2026",
+        "short": "Taiwan will close its representative office in Papua New Guinea later this month after the Pacific island country repeatedly demanded its closure, citing its \u201cone-China\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/politics/article/3374232/taiwan-close-papua-new-guinea-office-and-halt-spot-market-lng-purchases"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 7.26,
+        "regions": [
+          "korea_taiwan",
+          "china"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "korea_taiwan"
+        ],
+        "where": "korea_taiwan",
+        "skip": false,
+        "label": "Korea/Taiwan"
+      },
+      "more": [
+        {
+          "title": "How South Korea can curb Pyongyang\u2019s job scams in Laos, weapons programmes",
+          "url": "https://www.scmp.com/week-asia/politics/article/3374220/how-south-korea-can-curb-pyongyangs-job-scams-laos-weapons-programmes",
+          "summary": "South Korea should use its growing economic clout over Laos to crack down on Pyongyang\u2019s IT workers allegedly using the Southeast Asian nation as a base to secure remote jobs under false identities and funnel earnings to their regime\u2019s weapons programmes, according to analysts. Authorities\u2026",
+          "short": "South Korea should use its growing economic clout over Laos to crack down on Pyongyang\u2019s IT workers allegedly using the Southeast Asian nation as a\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3374220/how-south-korea-can-curb-pyongyangs-job-scams-laos-weapons-programmes"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.1,
+          "regions": [
+            "korea_taiwan",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "korea_taiwan"
+          ],
+          "where": "korea_taiwan",
+          "skip": false,
+          "label": "Korea/Taiwan"
+        }
+      ]
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "Why Hong Kong is losing ground in AI data centre race as Malaysia, Singapore advance",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance",
+        "summary": "From large factory premises in Tseung Kwan O to compact, multilayered industrial buildings in Kwai Chung, data centres are spreading into every corner of Hong Kong. The outlook once appeared promising.",
+        "short": "From large factory premises in Tseung Kwan O to compact, multilayered industrial buildings in Kwai Chung, data centres are spreading into every corner of Hong\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374262/why-hong-kong-losing-ground-ai-data-centre-race-malaysia-singapore-advance"
+          }
+        ],
+        "published": "Nov 12",
+        "score": 8.301,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "ai_tech",
+          "markets",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "US lawmakers turn heat on Nvidia's China chips",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-to-probe-trump-administrations-nvidia-chip-exports-to-china/articleshow/135777460.cms",
+          "summary": "",
+          "short": "",
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-to-probe-trump-administrations-nvidia-chip-exports-to-china/articleshow/135777460.cms"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.664,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Cold War lessons for the AI age: how a US-China hotline could help stop a nuclear attack",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374246/cold-war-lessons-ai-age-how-us-china-hotline-could-help-stop-nuclear-attack",
+          "summary": "The United States and China should set up a dedicated hotline to help reduce the risk of AI-induced nuclear attacks, analysts have said. The call came amid a fresh push by Washington to prioritise high-level talks on arms controls.",
+          "short": "The United States and China should set up a dedicated hotline to help reduce the risk of AI-induced nuclear attacks, analysts have said. The call\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3374246/cold-war-lessons-ai-age-how-us-china-hotline-could-help-stop-nuclear-attack"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.51,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics",
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech",
+            "geopolitics"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "US data centre backlash could be blessing in disguise for AI buildout",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3374149/us-data-centre-backlash-could-be-blessing-disguise-ai-buildout",
+          "summary": "Financial markets are prone to knee-jerk reactions. Last week\u2019s dramatic sell-off in US technology stocks in response to the sweeping victory of the Democratic Party in America\u2019s midterm elections was clearly overdone, yet even the most bullish tech analysts acknowledge the results mark an inflection\u2026",
+          "short": "Financial markets are prone to knee-jerk reactions. Last week\u2019s dramatic sell-off in US technology stocks in response to the sweeping victory of the Democratic Party\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/world-opinion/article/3374149/us-data-centre-backlash-could-be-blessing-disguise-ai-buildout"
+            }
+          ],
+          "published": "Nov 12",
+          "score": 7.301,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "Nvidia CEO Huang resigns with immediate effect",
+      "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-ceo-jensen-huang-resigns-colette-kress-appointed-interim-ceo/articleshow/135772332.cms",
+      "summary": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.",
+      "short": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy.",
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/tech/technology/nvidia-ceo-jensen-huang-resigns-colette-kress-appointed-interim-ceo/articleshow/135772332.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/12/jensen-huang-nvidia-ceo-replacement"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374268/nvidias-hunt-jensen-huangs-successor-insiders-rivals-and-trump-pick"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 19.447,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Israeli strike on a Gaza hospital kills 6 people, including surgeon, health authorities say",
+      "url": "https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729",
+      "summary": "An Israeli airstrike on southern Gaza's main hospital overnight killed at least six Palestinians, including a surgeon and a teenage boy, medics said, the latest Israeli attack to undermine a year-old ceasefire in the war-shattered territory.",
+      "short": "An Israeli airstrike on southern Gaza's main hospital overnight killed at least six Palestinians, including a surgeon and a teenage boy, medics said, the latest\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/12/nx-s1-6038339/israeli-strike-gaza-hospital"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374264/israeli-strike-gaza-hospital-kills-11-deadliest-attack-election"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 19.304,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo",
+      "summary": "The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU.",
+      "short": "The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU.",
+      "outlets": [
+        "bbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/12/us-envoys-in-moscow-meeting-putin-abu-dhabi-trilateral-ukraine-ceasefire-talks-latest-news-updates"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374265/putin-indicates-he-will-not-compromise-ukraine-meeting-us-envoys"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 14.928,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Megaspeed ex-CEO Alice Huang barred from Singapore amid Nvidia saga",
+      "url": "https://www.scmp.com/week-asia/economics/article/3374256/megaspeed-ex-ceo-alice-huang-barred-singapore-amid-nvidia-scandal",
+      "summary": "Former Megaspeed executive Alice Huang, accused by the US of being a Chinese spy and linked to an extramarital affair with tech giant Nvidia\u2019s co-founder Jensen Huang, has been barred from re-entering Singapore over inaccurate information provided to police. Alice Huang, a Hong Kong resident\u2026",
+      "short": "Former Megaspeed executive Alice Huang, accused by the US of being a Chinese spy and linked to an extramarital affair with tech giant Nvidia\u2019s co-founder\u2026",
+      "outlets": [
+        "et",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/tech/technology/lets-will-move-forward-together-colette-kress-first-message-as-ceo-to-nvidia-employees/articleshow/135777046.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/12/thursday-briefing-what-we-do-and-dont-know-about-alice-huang-and-the-nvidia-affair"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/economics/article/3374256/megaspeed-ex-ceo-alice-huang-barred-singapore-amid-nvidia-scandal"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 14.142,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Indonesia's vice-president resigns after academic credentials questioned",
+      "url": "https://www.cbc.ca/news/world/indonesia-vice-president-resigns-9.7418723",
+      "summary": "The Constitutional Court and the Supreme Court ruled last month that the documents Gibran Rakabuming Raka submitted regarding his overseas education didn't meet election requirements.",
+      "short": "The Constitutional Court and the Supreme Court ruled last month that the documents Gibran Rakabuming Raka submitted regarding his overseas education didn't meet election requirements.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvgxgz87qqro"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/indonesia-vice-president-resigns-9.7418723"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/12/g-s1-153190/indonesias-vp-resigns-as-his-eligibility-and-academic-credentials-are-questioned"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 12.458,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Microsoft begins restoring services as global outage affects Outlook and Teams",
+      "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports",
+      "summary": "Recovery process under way, company says, after nearly 130,000 users worldwide reported access issues",
+      "short": "Recovery process under way, company says, after nearly 130,000 users worldwide reported access issues",
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-outlook-down-today-downdetector-reports-surge-as-north-and-south-american-users-face-email-access-problems/articleshow/135781142.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 10.371,
+      "regions": [],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Putin takes hard line in US talks as Ukraine says Starlink disrupted again",
+      "url": "https://www.theguardian.com/world/2026/nov/12/vladimir-putin-russia-target-foreign-troops-ukraine-elon-musk-starlink",
+      "summary": "Russian president says he would target any foreign troops sent to Ukraine and refuses to soften territorial demands",
+      "short": "Russian president says he would target any foreign troops sent to Ukraine and refuses to soften territorial demands",
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/12/vladimir-putin-russia-target-foreign-troops-ukraine-elon-musk-starlink"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 8.63,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "U.S. envoys meet with Putin in the Kremlin after Ukraine talks in Abu Dhabi",
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038809/us-envoys-meet-putin-russia-ukraine-war-talks",
+      "summary": "Jared Kushner and Steve Witkoff went to the Kremlin to brief Russian President Vladimir Putin and are scheduled to fly later to Ireland for talks with Ukrainian President Volodymyr Zelenskyy.",
+      "short": "Jared Kushner and Steve Witkoff went to the Kremlin to brief Russian President Vladimir Putin and are scheduled to fly later to Ireland for talks\u2026",
+      "outlets": [
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/12/nx-s1-6038809/us-envoys-meet-putin-russia-ukraine-war-talks"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 8.546,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Carney wraps meetings on security, trade with European leaders in Ireland",
+      "url": "https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715",
+      "summary": "Prime Minister Mark Carney heard from Ukrainian President Volodymyr Zelenskyy on Thursday about the state of negotiations with Russia as the two discussed continental security with European leaders.",
+      "short": "Prime Minister Mark Carney heard from Ukrainian President Volodymyr Zelenskyy on Thursday about the state of negotiations with Russia as the two discussed continental security\u2026",
+      "outlets": [
+        "cbc"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/carney-europe-ireland-meetings-9.7419715"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 8.54,
+      "regions": [
+        "eu",
+        "canada"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "canada",
+        "eu",
+        "markets"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Chinese e-commerce sellers brace for Thai import duties. Will a 30% tariff threaten sales?",
+      "url": "https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales",
+      "summary": "A new tariff of up to 30 per cent on e-commerce goods entering Thailand may squeeze Chinese vendors, but intense price competition and their ability to keep costs low are likely to limit its impact, analysts said. Thailand\u2019s cabinet on Monday authorised the finance ministry\u2026",
+      "short": "A new tariff of up to 30 per cent on e-commerce goods entering Thailand may squeeze Chinese vendors, but intense price competition and their ability\u2026",
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/global-economy/article/3374280/chinese-e-commerce-sellers-brace-thai-import-duties-will-30-tariff-threaten-sales"
+        }
+      ],
+      "published": "Nov 12",
+      "score": 8.453,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "markets"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Wed)",
+        "change_pct": 1.6,
+        "date": "2026-11-11",
+        "date_text": "Wed Nov 11",
+        "close": 25466.19,
+        "close_text": "25,466.19",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": 1.31,
+        "date": "2026-11-11",
+        "date_text": "Wed Nov 11",
+        "close": 7619.38,
+        "close_text": "7,619.38",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Thu)",
+        "change_pct": -0.36,
+        "date": "2026-11-12",
+        "date_text": "Thu Nov 12",
+        "close": 52297.09,
+        "close_text": "52,297.09",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Thu)",
+        "change_pct": -0.7,
+        "date": "2026-11-12",
+        "date_text": "Thu Nov 12",
+        "close": 60819.36,
+        "close_text": "60,819.36",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,619.38",
+        "note": "2.6% below 52-week high",
+        "date_text": "Nov 11"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$92.14",
+        "note": "+2.2%",
+        "date_text": "Nov 11"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "158.23",
+        "note": "+0.3% (weaker yen)",
+        "date_text": "Nov 6"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.98%",
+        "note": "+10 bp",
+        "date_text": "Nov 10"
+      }
+    ],
+    "headline": "Wednesday was green. Thursday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 on Wed Nov 11; Dow and Nikkei on Thu Nov 12. Best: Nasdaq +1.60%. Worst: Nikkei \u22120.70%.",
+    "as_of": "2026-11-12"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-12",
+        "close": 7807.24
+      },
+      {
+        "date": "2026-10-13",
+        "close": 7805.45
+      },
+      {
+        "date": "2026-10-14",
+        "close": 7718.94
+      },
+      {
+        "date": "2026-10-15",
+        "close": 7744.06
+      },
+      {
+        "date": "2026-10-16",
+        "close": 7659.44
+      },
+      {
+        "date": "2026-10-19",
+        "close": 7690.73
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7712.57
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7757.17
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      }
+    ],
+    "change_pct": -2.41,
+    "headline": "S&P 500 down 2.4% in a month",
+    "caption": "Daily closes, Oct 12 to Nov 11. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 12",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 27 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 11",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 27 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 12",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 35 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 36 days"
+      },
+      "source": null
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 27 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 27 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 28 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "ECB rate decision (Dec 17)",
+      "Bank of Japan rate decision (Dec 18)",
+      "US inflation for December (Jan 13, 2027)"
+    ]
+  },
+  "notes": [
+    "163 articles from 6 outlets, published Wed 9:53 p.m. to Thu 9:53 p.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "Not in this edition yet: the big-picture flow diagram, story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [
+    "NYT Top Stories off: add NYT_API_KEY to .env"
+  ]
+}

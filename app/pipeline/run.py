@@ -372,6 +372,20 @@ def run(edition_date: date | None = None, client: httpx.Client | None = None,
     return ed
 
 
+def skip_reason(now_local: datetime, eng=None) -> str | None:
+    """The scheduler fires at two UTC times so one of them lands near 6:30 ET
+    in both standard and daylight time; this lets the extra one do nothing,
+    or retry a partial edition."""
+    if now_local.hour < 6:
+        return f"it is {now_local:%H:%M} ET, before 6 a.m."
+    init_db(eng)
+    with Session(eng or engine()) as s:
+        ed = s.exec(select(Edition).where(Edition.date == now_local.date())).first()
+    if ed is not None and ed.status == "published":
+        return f"the {now_local.date()} edition is already complete"
+    return None
+
+
 def main() -> int:
     logging.basicConfig(level=logging.INFO, stream=sys.stdout,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -379,7 +393,12 @@ def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--date", type=date.fromisoformat, help="edition date (default: today ET)")
     p.add_argument("--mode", choices=["daily", "weekly"], help="force the layout (default: weekly on Sundays)")
+    p.add_argument("--scheduled", action="store_true",
+                   help="for the scheduler: skip before 6 a.m. ET or when today's edition is already complete")
     args = p.parse_args()
+    if args.scheduled and (reason := skip_reason(datetime.now(tz()))):
+        print(f"Skipped: {reason}")
+        return 0
     ed = run(args.date, mode=args.mode)
     print(f"Edition {ed.date} ({ed.status}) -> editions/{ed.date}.html · http://localhost:8000")
     return 0

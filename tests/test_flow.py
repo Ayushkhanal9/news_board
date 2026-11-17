@@ -293,8 +293,32 @@ def test_deepseek_cut_off_answer_is_retried(deepseek):
 @pytest.mark.parametrize("status, expected", [(401, "key was rejected"), (402, "balance is empty"),
                                               (429, "rate limit"), (503, "API error 503")])
 def test_deepseek_errors_explain_themselves(deepseek, status, expected):
-    flow, note = write_flow(DATA, CFG, http=deepseek_http((status, {"error": {"message": "x"}})))
+    http = deepseek_http(*[(status, {"error": {"message": "x"}})] * 3)
+    flow, note = write_flow(DATA, CFG, http=http)
     assert flow is None and expected in note
+    assert len(http.seen) == (3 if status in (429, 503) else 1)   # busy or failing servers get two retries
+
+
+def test_a_dropped_deepseek_connection_is_retried(deepseek):
+    calls = []
+
+    def handler(request):
+        calls.append(request)
+        if len(calls) < 3:
+            raise httpx.ReadError("connection dropped while the Mac slept")
+        status, body = ds_ok(json.dumps(plan().model_dump()))
+        return httpx.Response(status, json=body)
+    with httpx.Client(transport=httpx.MockTransport(handler)) as http:
+        flow, note = write_flow(DATA, CFG, http=http)
+    assert note is None and flow is not None and len(calls) == 3
+
+
+def test_deepseek_gives_up_after_the_retries(deepseek):
+    def handler(request):
+        raise httpx.ConnectError("offline")
+    with httpx.Client(transport=httpx.MockTransport(handler)) as http:
+        flow, note = write_flow(DATA, CFG, http=http)
+    assert flow is None and "could not reach the DeepSeek API" in note
 
 
 def test_a_copied_fact_line_is_trimmed_to_its_id():

@@ -1,0 +1,2831 @@
+{
+  "date": "2026-11-15",
+  "date_long": "Sunday, November 15, 2026",
+  "number": 4,
+  "compiled": "6:50 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Sat 6:50 a.m. to Sun 6:50 a.m. ET",
+  "read_minutes": 4,
+  "words": 840,
+  "five": [
+    {
+      "title": "US flights hit by nationwide ground stop fallout",
+      "url": "https://economictimes.indiatimes.com/nri/latest-updates/thousands-of-flights-canceled-as-airlines-work-to-dig-out-from-nationwide-ground-stop/articleshow/135833642.cms",
+      "summary": "Thousands of flights still canceled as officials blamed ageing air control system for nationwide grounding",
+      "short": "Thousands of flights still canceled as officials blamed ageing air control system for nationwide grounding",
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/thousands-of-flights-canceled-as-airlines-work-to-dig-out-from-nationwide-ground-stop/articleshow/135833642.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/14/faa-ground-stop-flights-resume-airport-chaos"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/business/faa-ground-stop-exceptions-airlines.html"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 14.709,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "SpaceX Makes History With Successful Rocket Catch in Texas",
+      "url": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html",
+      "summary": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX\u2019s vision of building fully reusable rockets.",
+      "short": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX\u2019s vision of building fully reusable\u2026",
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3374463/spacex-successfully-carries-out-first-ever-spaceship-catch"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 11.564,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "5 Big Questions as C.E.O.s Meet in China",
+      "url": "https://www.nytimes.com/2026/11/14/business/dealbook/questions-china-us-apec-summit.html",
+      "summary": "President Trump and U.S. tech executives are expected to gather for a major summit in Shenzhen next week. On the agenda: a stalled trade war, expanding export controls, and suspected spy games.",
+      "short": "President Trump and U.S. tech executives are expected to gather for a major summit in Shenzhen next week. On the agenda: a stalled trade war\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/business/dealbook/questions-china-us-apec-summit.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374495/south-china-sea-code-conduct-can-beijing-and-asean-meet-2026-deadline"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 11.473,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "China\u2019s upgraded VT-4B export tank gets fourth-gen Type 100 tech ahead of Zhuhai show",
+      "url": "https://www.scmp.com/news/china/military/article/3374478/chinas-upgraded-vt-4b-export-tank-gets-fourth-gen-type-100-tech-ahead-zhuhai-show",
+      "summary": "China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country\u2019s premier defence exhibition in Zhuhai. The appearance of the new tank, believed to be designated as VT-4B, indicates significant upgrades\u2026",
+      "short": "China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country\u2019s\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/15/business/technology-dependence-microsoft-airlines.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3374478/chinas-upgraded-vt-4b-export-tank-gets-fourth-gen-type-100-tech-ahead-zhuhai-show"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 11.349,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "160 questions, only one wrong: top scorer in South Korea tax exam admits AI cheating",
+      "url": "https://www.theguardian.com/technology/2026/nov/15/ai-cheating-south-korea-college-entrance-exam",
+      "summary": "Fears for national college entrance exam next week as test taker admits sending photos of questions to AI tool",
+      "short": "Fears for national college entrance exam next week as test taker admits sending photos of questions to AI tool",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/15/ai-cheating-south-korea-college-entrance-exam"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3374467/top-tax-accountant-exam-scorer-south-korea-admits-using-ai-cheat"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 11.258,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "korea_taiwan",
+        "ai_tech"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Tech"
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "Dubai, Abu Dhabi property markets could gain if Trump\u2019s midterm losses help end Iran war",
+        "url": "https://www.scmp.com/business/article/3374377/dubai-abu-dhabi-property-markets-could-gain-if-trumps-midterm-losses-help-end-iran-war",
+        "summary": "The United Arab Emirates, a favoured destination for foreign property investment, could see support for housing demand and prices if heavy midterm losses for US President Donald Trump\u2019s Republican Party help bring an end to the Iran war, analysts said, adding that housing markets across\u2026",
+        "short": "The United Arab Emirates, a favoured destination for foreign property investment, could see support for housing demand and prices if heavy midterm losses for US\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/business/article/3374377/dubai-abu-dhabi-property-markets-could-gain-if-trumps-midterm-losses-help-end-iran-war"
+          }
+        ],
+        "published": "Nov 15",
+        "score": 8.597,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "markets",
+          "geopolitics"
+        ],
+        "places": [
+          "middle_east"
+        ],
+        "in_title": [
+          "us",
+          "markets",
+          "middle_east"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "US"
+      },
+      "more": [
+        {
+          "title": "How Iran used US troops\u2019 digital footprints to hit Mideast bases for billions in damage",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374473/how-iran-used-us-troops-digital-footprints-hit-mideast-bases-billions-damage",
+          "summary": "When Iran\u2019s military planners prepared to hit American bases in the Middle East, they relied on intelligence from an unlikely source: US service members themselves. According to security experts and even the US military, Iran harvested data from social media accounts, fitness apps and even\u2026",
+          "short": "When Iran\u2019s military planners prepared to hit American bases in the Middle East, they relied on intelligence from an unlikely source: US service members themselves.\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3374473/how-iran-used-us-troops-digital-footprints-hit-mideast-bases-billions-damage"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 8.509,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "middle_east",
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "geopolitics",
+            "middle_east"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Embattled Federal Employees Look to a Democratic Congress for a Lifeline",
+          "url": "https://www.nytimes.com/2026/11/15/us/politics/federal-employees-democratic-congress-lifeline.html",
+          "summary": "Former and current workers have found a sympathetic ear among Democrats set to take over the House and Senate. But any reversal of President Trump\u2019s cuts are unlikely to happen immediately.",
+          "short": "Former and current workers have found a sympathetic ear among Democrats set to take over the House and Senate. But any reversal of President Trump\u2019s\u2026",
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/15/us/politics/federal-employees-democratic-congress-lifeline.html"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 8.348,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "As Crisis Circled the Skies, Trump Kept Out of Sight and Off Topic",
+          "url": "https://www.nytimes.com/2026/11/14/us/politics/trump-flights-air-traffic-social-media.html",
+          "summary": "The F.A.A. called a rare halt on flights nationwide, but the president stayed away from cameras and issued social media posts on the entertainment industry and California\u2019s Democratic governor.",
+          "short": "The F.A.A. called a rare halt on flights nationwide, but the president stayed away from cameras and issued social media posts on the entertainment industry\u2026",
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/14/us/politics/trump-flights-air-traffic-social-media.html"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 7.361,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "Italy fines Meta \u20ac805m over accessing users' photos",
+        "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o",
+        "summary": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+        "short": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+        "outlets": [
+          "bbc",
+          "et"
+        ],
+        "links": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o"
+          },
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/tech/technology/italy-fines-meta-887-million-over-android-users-data-access/articleshow/135833798.cms"
+          }
+        ],
+        "published": "Nov 14",
+        "score": 9.888,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "eu",
+          "ai_tech"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Anthony Albanese welcomes Trump-Xi-Putin summit \u2013 even as European leaders express reservations",
+          "url": "https://www.theguardian.com/australia-news/2026/nov/15/anthony-albanese-welcomes-trump-xi-putin-summit-even-as-european-leaders-express-reservations",
+          "summary": "\u2018We think dialogue is a good thing,\u2019 Australian PM says after German chancellor urges the US to work with Europe for peace in Ukraine",
+          "short": "\u2018We think dialogue is a good thing,\u2019 Australian PM says after German chancellor urges the US to work with Europe for peace in Ukraine",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/nov/15/anthony-albanese-welcomes-trump-xi-putin-summit-even-as-european-leaders-express-reservations"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 8.544,
+          "regions": [
+            "eu",
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "eu",
+            "china",
+            "geopolitics",
+            "russia_ukraine"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "In Europe, an Emboldened Iran Contributes to a Sense of Anxiety",
+          "url": "https://www.nytimes.com/2026/11/15/world/europe/in-europe-an-emboldened-iran-contributes-to-a-sense-of-anxiety.html",
+          "summary": "Prosecutors and government officials believe Iran or its proxies are behind a series of security breaches and threats in Britain and Europe, unsettling the region.",
+          "short": "Prosecutors and government officials believe Iran or its proxies are behind a series of security breaches and threats in Britain and Europe, unsettling the region.",
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/15/world/europe/in-europe-an-emboldened-iran-contributes-to-a-sense-of-anxiety.html"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 8.431,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "eu",
+            "middle_east"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "Kushner brokers Russia-Europe talks on peace",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-envoy-kushner-facilitating-direct-engagement-between-russia-europe-on-ukraine-peace-talks/articleshow/135846496.cms",
+          "summary": "",
+          "short": "",
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-envoy-kushner-facilitating-direct-engagement-between-russia-europe-on-ukraine-peace-talks/articleshow/135846496.cms"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 8.315,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "eu",
+            "geopolitics",
+            "russia_ukraine"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ]
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Hong Kong must expand trade networks as AI development could slow, commerce chief says",
+        "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374472/hong-kong-must-expand-trade-not-wait-luck-ai-exports-could-slow-commerce-chief",
+        "summary": "Hong Kong must proactively expand trade networks and not \u201cwait for luck to come our way\u201d, as artificial intelligence development that drove recent growth in exports may gradually slow down, the city\u2019s commerce minister has said. Secretary for Commerce and Economic Development Algernon Yau Ying-wah\u2026",
+        "short": "Hong Kong must proactively expand trade networks and not \u201cwait for luck to come our way\u201d, as artificial intelligence development that drove recent growth in\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374472/hong-kong-must-expand-trade-not-wait-luck-ai-exports-could-slow-commerce-chief"
+          }
+        ],
+        "published": "Nov 15",
+        "score": 7.958,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "markets",
+          "ai_tech",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech",
+          "markets"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Fresh coat, lighter load: Hong Kong airport puts runway-painting robots to work",
+          "url": "https://www.scmp.com/news/hong-kong/transport/article/3374454/fresh-coat-lighter-load-hong-kong-airport-puts-runway-painting-robots-work",
+          "summary": "Hong Kong International Airport has become the world\u2019s first to deploy robots to repaint runway markings, cutting the time needed to refresh centre lines by about 67 per cent compared with manual painting, its managing authority has said. According to the Airport Authority, the AI-powered\u2026",
+          "short": "Hong Kong International Airport has become the world\u2019s first to deploy robots to repaint runway markings, cutting the time needed to refresh centre lines by\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/transport/article/3374454/fresh-coat-lighter-load-hong-kong-airport-puts-runway-painting-robots-work"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 7.847,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "AI \u2018blue aliens\u2019 rising as health experts on China social media spark pseudoscience backlash",
+          "url": "https://www.scmp.com/news/people-culture/trending-china/article/3374466/ai-blue-aliens-rising-health-experts-china-social-media-spark-pseudoscience-backlash",
+          "summary": "In China, some influential online voices offering health advice are neither doctors nor academics, but AI-generated blue aliens. Depicted as emissaries from an advanced civilisation, the bald, blue-skinned digital figures have humanlike bodies and glowing markings across their heads.",
+          "short": "In China, some influential online voices offering health advice are neither doctors nor academics, but AI-generated blue aliens. Depicted as emissaries from an advanced civilisation\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/people-culture/trending-china/article/3374466/ai-blue-aliens-rising-health-experts-china-social-media-spark-pseudoscience-backlash"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 7.68,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Hong Kong sending who\u2019s who delegation of business leaders to Apec CEO Summit",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374452/hong-kong-sending-whos-who-delegation-business-leaders-apec-ceo-summit",
+          "summary": "Hong Kong will send one of its largest-ever delegations to the Apec CEO Summit in Shenzhen on Tuesday and Wednesday, with at least 54 business leaders set to attend, the South China Morning Post has learned. According to a delegation list obtained by the SCMP\u2026",
+          "short": "Hong Kong will send one of its largest-ever delegations to the Apec CEO Summit in Shenzhen on Tuesday and Wednesday, with at least 54 business\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374452/hong-kong-sending-whos-who-delegation-business-leaders-apec-ceo-summit"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 7.68,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "geopolitics"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ]
+    },
+    {
+      "key": "korea_taiwan",
+      "label": "Korea & Taiwan",
+      "story": {
+        "title": "South Korea calms fears over 260,000 Nvidia chip order after Jensen Huang\u2019s exit",
+        "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit",
+        "summary": "The South Korean government said Nvidia\u2019s existing partnership commitments to Seoul remain intact despite disgraced CEO Jensen Huang\u2019s departure from the artificial intelligence giant. However, uncertainties linger as remarks by Elon Musk and others suggest that much of the cooperation may have relied on Huang\u2019s\u2026",
+        "short": "The South Korean government said Nvidia\u2019s existing partnership commitments to Seoul remain intact despite disgraced CEO Jensen Huang\u2019s departure from the artificial intelligence giant. However\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit"
+          }
+        ],
+        "published": "Nov 15",
+        "score": 8.115,
+        "regions": [
+          "korea_taiwan"
+        ],
+        "topics": [
+          "ai_tech",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "korea_taiwan",
+          "ai_tech"
+        ],
+        "where": "korea_taiwan",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Could Beijing\u2019s HQ-17 air-defence system defend PLA amphibious forces from Taiwan strikes?",
+          "url": "https://www.scmp.com/news/china/military/article/3374448/could-beijings-hq-17-air-defence-system-defend-pla-amphibious-forces-taiwan-strikes",
+          "summary": "Before mainland Chinese troops could attempt a landing on Taiwan, they would first have to assemble vehicles, weapons and supplies along the coast \u2013 potentially exposing them to Taiwanese drone, rocket and missile attacks. A nighttime drill reported by state broadcaster CCTV on June 11\u2026",
+          "short": "Before mainland Chinese troops could attempt a landing on Taiwan, they would first have to assemble vehicles, weapons and supplies along the coast \u2013 potentially\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3374448/could-beijings-hq-17-air-defence-system-defend-pla-amphibious-forces-taiwan-strikes"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 7.847,
+          "regions": [
+            "korea_taiwan",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "korea_taiwan",
+            "geopolitics"
+          ],
+          "where": "korea_taiwan",
+          "skip": false,
+          "label": "Korea/Taiwan"
+        }
+      ]
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "AI \u2018blue aliens\u2019 rising as health experts on China social media spark pseudoscience backlash",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3374466/ai-blue-aliens-rising-health-experts-china-social-media-spark-pseudoscience-backlash",
+        "summary": "In China, some influential online voices offering health advice are neither doctors nor academics, but AI-generated blue aliens. Depicted as emissaries from an advanced civilisation, the bald, blue-skinned digital figures have humanlike bodies and glowing markings across their heads.",
+        "short": "In China, some influential online voices offering health advice are neither doctors nor academics, but AI-generated blue aliens. Depicted as emissaries from an advanced civilisation\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/people-culture/trending-china/article/3374466/ai-blue-aliens-rising-health-experts-china-social-media-spark-pseudoscience-backlash"
+          }
+        ],
+        "published": "Nov 14",
+        "score": 7.68,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Italy fines Meta \u20ac805m over accessing users' photos",
+          "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o",
+          "summary": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+          "short": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+          "outlets": [
+            "bbc",
+            "et"
+          ],
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/tech/technology/italy-fines-meta-887-million-over-android-users-data-access/articleshow/135833798.cms"
+            }
+          ],
+          "published": "Nov 14",
+          "score": 9.888,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "ai_tech"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "South Korea calms fears over 260,000 Nvidia chip order after Jensen Huang\u2019s exit",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit",
+          "summary": "The South Korean government said Nvidia\u2019s existing partnership commitments to Seoul remain intact despite disgraced CEO Jensen Huang\u2019s departure from the artificial intelligence giant. However, uncertainties linger as remarks by Elon Musk and others suggest that much of the cooperation may have relied on Huang\u2019s\u2026",
+          "short": "The South Korean government said Nvidia\u2019s existing partnership commitments to Seoul remain intact despite disgraced CEO Jensen Huang\u2019s departure from the artificial intelligence giant. However\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 8.115,
+          "regions": [
+            "korea_taiwan"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "korea_taiwan",
+            "ai_tech"
+          ],
+          "where": "korea_taiwan",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Hong Kong must expand trade networks as AI development could slow, commerce chief says",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374472/hong-kong-must-expand-trade-not-wait-luck-ai-exports-could-slow-commerce-chief",
+          "summary": "Hong Kong must proactively expand trade networks and not \u201cwait for luck to come our way\u201d, as artificial intelligence development that drove recent growth in exports may gradually slow down, the city\u2019s commerce minister has said. Secretary for Commerce and Economic Development Algernon Yau Ying-wah\u2026",
+          "short": "Hong Kong must proactively expand trade networks and not \u201cwait for luck to come our way\u201d, as artificial intelligence development that drove recent growth in\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374472/hong-kong-must-expand-trade-not-wait-luck-ai-exports-could-slow-commerce-chief"
+            }
+          ],
+          "published": "Nov 15",
+          "score": 7.958,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "markets",
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech",
+            "markets"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "US flights hit by nationwide ground stop fallout",
+      "url": "https://economictimes.indiatimes.com/nri/latest-updates/thousands-of-flights-canceled-as-airlines-work-to-dig-out-from-nationwide-ground-stop/articleshow/135833642.cms",
+      "summary": "Thousands of flights still canceled as officials blamed ageing air control system for nationwide grounding",
+      "short": "Thousands of flights still canceled as officials blamed ageing air control system for nationwide grounding",
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/thousands-of-flights-canceled-as-airlines-work-to-dig-out-from-nationwide-ground-stop/articleshow/135833642.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/14/faa-ground-stop-flights-resume-airport-chaos"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/business/faa-ground-stop-exceptions-airlines.html"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 14.709,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "SpaceX Makes History With Successful Rocket Catch in Texas",
+      "url": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html",
+      "summary": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX\u2019s vision of building fully reusable rockets.",
+      "short": "The Starship spacecraft returned from orbit to the same spot where it lifted off, marking a key milestone in SpaceX\u2019s vision of building fully reusable\u2026",
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/science/spacex-starship-first-catch.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3374463/spacex-successfully-carries-out-first-ever-spaceship-catch"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 11.564,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "5 Big Questions as C.E.O.s Meet in China",
+      "url": "https://www.nytimes.com/2026/11/14/business/dealbook/questions-china-us-apec-summit.html",
+      "summary": "President Trump and U.S. tech executives are expected to gather for a major summit in Shenzhen next week. On the agenda: a stalled trade war, expanding export controls, and suspected spy games.",
+      "short": "President Trump and U.S. tech executives are expected to gather for a major summit in Shenzhen next week. On the agenda: a stalled trade war\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/business/dealbook/questions-china-us-apec-summit.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374495/south-china-sea-code-conduct-can-beijing-and-asean-meet-2026-deadline"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 11.473,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "China\u2019s upgraded VT-4B export tank gets fourth-gen Type 100 tech ahead of Zhuhai show",
+      "url": "https://www.scmp.com/news/china/military/article/3374478/chinas-upgraded-vt-4b-export-tank-gets-fourth-gen-type-100-tech-ahead-zhuhai-show",
+      "summary": "China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country\u2019s premier defence exhibition in Zhuhai. The appearance of the new tank, believed to be designated as VT-4B, indicates significant upgrades\u2026",
+      "short": "China has upgraded its VT-4 series main battle tank with cutting-edge technologies aimed at the international market, newly surfaced photos show ahead of the country\u2019s\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/15/business/technology-dependence-microsoft-airlines.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3374478/chinas-upgraded-vt-4b-export-tank-gets-fourth-gen-type-100-tech-ahead-zhuhai-show"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 11.349,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "160 questions, only one wrong: top scorer in South Korea tax exam admits AI cheating",
+      "url": "https://www.theguardian.com/technology/2026/nov/15/ai-cheating-south-korea-college-entrance-exam",
+      "summary": "Fears for national college entrance exam next week as test taker admits sending photos of questions to AI tool",
+      "short": "Fears for national college entrance exam next week as test taker admits sending photos of questions to AI tool",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/15/ai-cheating-south-korea-college-entrance-exam"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3374467/top-tax-accountant-exam-scorer-south-korea-admits-using-ai-cheat"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 11.258,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "korea_taiwan",
+        "ai_tech"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Philippines\u2019 Carmelle wins first Eurovision contest in Asia",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/philippines-carmelle-wins-first-eurovision-contest-in-asia",
+      "summary": "Filipino entry, pop and rap song Sobra-Sobra, takes 19-year-old to victory at grand final in Bangkok",
+      "short": "Filipino entry, pop and rap song Sobra-Sobra, takes 19-year-old to victory at grand final in Bangkok",
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrlgnx9dx6eo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/nov/14/philippines-carmelle-wins-first-eurovision-contest-in-asia"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/14/world/asia/eurovision-asia-china-japan.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3374455/philippines-carmelle-storms-victory-eurovision-asia-debut-bangkok"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 10.598,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo",
+      "summary": "The US has not confirmed the Ukrainian president's comments - a US official told the BBC \"many ideas continue to be discussed\".",
+      "short": "The US has not confirmed the Ukrainian president's comments - a US official told the BBC \"many ideas continue to be discussed\".",
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3374450/zelensky-says-us-floated-idea-ukraine-ceding-donbas-nato-membership"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 10.285,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Italy fines Meta \u20ac805m over accessing users' photos",
+      "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o",
+      "summary": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+      "short": "The social media giant is accused of not informing 20 million users it had access to their photos.",
+      "outlets": [
+        "bbc",
+        "et"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/tech/technology/italy-fines-meta-887-million-over-android-users-data-access/articleshow/135833798.cms"
+        }
+      ],
+      "published": "Nov 14",
+      "score": 9.888,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "ai_tech"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Iran targets Bahrain airbase as strikes resume in Gulf - Middle East crisis live",
+      "url": "https://www.theguardian.com/world/live/2026/nov/15/middle-east-crisis-live-iran-bahrain-strikes-gulf-donald-trump-us-israel-yemen-houthis",
+      "summary": "Bahrain lies directly across Persian Gulf from Iran and is home to US Navy Fifth Fleet",
+      "short": "Bahrain lies directly across Persian Gulf from Iran and is home to US Navy Fifth Fleet",
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/15/middle-east-crisis-live-iran-bahrain-strikes-gulf-donald-trump-us-israel-yemen-houthis"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 8.972,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Dubai, Abu Dhabi property markets could gain if Trump\u2019s midterm losses help end Iran war",
+      "url": "https://www.scmp.com/business/article/3374377/dubai-abu-dhabi-property-markets-could-gain-if-trumps-midterm-losses-help-end-iran-war",
+      "summary": "The United Arab Emirates, a favoured destination for foreign property investment, could see support for housing demand and prices if heavy midterm losses for US President Donald Trump\u2019s Republican Party help bring an end to the Iran war, analysts said, adding that housing markets across\u2026",
+      "short": "The United Arab Emirates, a favoured destination for foreign property investment, could see support for housing demand and prices if heavy midterm losses for US\u2026",
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/business/article/3374377/dubai-abu-dhabi-property-markets-could-gain-if-trumps-midterm-losses-help-end-iran-war"
+        }
+      ],
+      "published": "Nov 15",
+      "score": 8.597,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "markets",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei",
+        "change_pct": 0.53,
+        "date": "2026-11-13",
+        "date_text": "Fri Nov 13",
+        "close": 61142.35,
+        "close_text": "61,142.35",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow",
+        "change_pct": 0.1,
+        "date": "2026-11-13",
+        "date_text": "Fri Nov 13",
+        "close": 52347.55,
+        "close_text": "52,347.55",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500",
+        "change_pct": -0.4,
+        "date": "2026-11-13",
+        "date_text": "Fri Nov 13",
+        "close": 7561.67,
+        "close_text": "7,561.67",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq",
+        "change_pct": -0.91,
+        "date": "2026-11-13",
+        "date_text": "Fri Nov 13",
+        "close": 25136.27,
+        "close_text": "25,136.27",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,561.67",
+        "note": "3.3% below 52-week high",
+        "date_text": "Nov 13"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$92.14",
+        "note": "+2.2%",
+        "date_text": "Nov 11"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "158.23",
+        "note": "+0.3% (weaker yen)",
+        "date_text": "Nov 6"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.10%",
+        "note": "+12 bp",
+        "date_text": "Nov 12"
+      }
+    ],
+    "headline": "Friday was mixed.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Fri Nov 13. Best: Nikkei +0.53%. Worst: Nasdaq \u22120.91%.",
+    "as_of": "2026-11-13"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-13",
+        "close": 7805.45
+      },
+      {
+        "date": "2026-10-14",
+        "close": 7718.94
+      },
+      {
+        "date": "2026-10-15",
+        "close": 7744.06
+      },
+      {
+        "date": "2026-10-16",
+        "close": 7659.44
+      },
+      {
+        "date": "2026-10-19",
+        "close": 7690.73
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7712.57
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7757.17
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      }
+    ],
+    "change_pct": -3.12,
+    "headline": "S&P 500 down 3.1% in a month",
+    "caption": "Daily closes, Oct 13 to Nov 13. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 14",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 24 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 12",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 24 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 13",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 32 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 33 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22120.91%",
+      "sub": "Nasdaq \u22120.91% \u00b7 Nov 13",
+      "text": "Nasdaq: 25,136.27, \u22120.91% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.40%",
+      "sub": "S&P 500 \u22120.40% \u00b7 Nov 13",
+      "text": "S&P 500: 7,561.67, \u22120.40% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +0.10%",
+      "sub": "Dow +0.10% \u00b7 Nov 13",
+      "text": "Dow: 52,347.55, +0.10% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +0.53%",
+      "sub": "Nikkei +0.53% \u00b7 Nov 13",
+      "text": "Nikkei: 61,142.35, +0.53% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $92.14",
+      "sub": "Brent $92.14 \u00b7 Nov 11",
+      "text": "Brent oil: $92.14, +2.2% vs the previous reading (Wed Nov 11)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 158.23",
+      "sub": "Yen per $ 158.23 \u00b7 Nov 6",
+      "text": "Yen per dollar: 158.23, +0.3% vs the previous reading (Fri Nov 6)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.10%",
+      "sub": "10-yr yield 5.10% \u00b7 Nov 12",
+      "text": "10-yr Treasury: 5.10%, +12 bp vs the previous reading (Thu Nov 12)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.86%",
+      "sub": "2-yr yield 4.86% \u00b7 Nov 12",
+      "text": "2-yr Treasury: 4.86%, +13 bp vs the previous reading (Thu Nov 12)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.11%",
+      "sub": "30-yr mortgage 7.11% \u00b7 Nov 12",
+      "text": "30-yr US mortgage rate: 7.11%, \u22127 bp vs the previous reading (Thu Nov 12)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 121.88",
+      "sub": "Dollar index 121.88 \u00b7 Nov 6",
+      "text": "Broad US dollar index: 121.88, +0.3% vs the previous reading (Fri Nov 6)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.41",
+      "sub": "C$ per US$ 1.41 \u00b7 Nov 6",
+      "text": "Canadian dollars per US dollar: 1.41, +0.9% vs the previous reading (Fri Nov 6)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 93.91",
+      "sub": "Rupees per $ 93.91 \u00b7 Nov 6",
+      "text": "Rupees per US dollar: 93.91, \u22120.6% vs the previous reading (Fri Nov 6)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 14); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 12); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 13); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 24 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 24 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 25 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "ECB rate decision (Dec 17)",
+      "Bank of Japan rate decision (Dec 18)",
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)"
+    ]
+  },
+  "flow": null,
+  "flow_note": "The big picture runs Monday to Saturday.",
+  "disclosure": null,
+  "notes": [
+    "193 articles from 7 outlets, published Sat 6:50 a.m. to Sun 6:50 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [
+    "Not written today: Story sorting (could not reach the DeepSeek API); Who wants what (could not reach the DeepSeek API); Week in review (could not reach the DeepSeek API)"
+  ],
+  "mode": "weekly",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,561.67",
+        "change": "\u22123.1%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 13",
+        "since_text": "Oct 13",
+        "size": 3.1232023778257467,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 7805.45
+          },
+          {
+            "date": "2026-10-14",
+            "close": 7718.94
+          },
+          {
+            "date": "2026-10-15",
+            "close": 7744.06
+          },
+          {
+            "date": "2026-10-16",
+            "close": 7659.44
+          },
+          {
+            "date": "2026-10-19",
+            "close": 7690.73
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7712.57
+          },
+          {
+            "date": "2026-10-21",
+            "close": 7757.17
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7663.43
+          },
+          {
+            "date": "2026-10-23",
+            "close": 7623.68
+          },
+          {
+            "date": "2026-10-26",
+            "close": 7676.77
+          },
+          {
+            "date": "2026-10-27",
+            "close": 7722.6
+          },
+          {
+            "date": "2026-10-28",
+            "close": 7743.98
+          },
+          {
+            "date": "2026-10-29",
+            "close": 7720.39
+          },
+          {
+            "date": "2026-10-30",
+            "close": 7580.07
+          },
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "25,136.27",
+        "change": "\u22127.6%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 13",
+        "since_text": "Oct 13",
+        "size": 7.602121423094371,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 27204.38
+          },
+          {
+            "date": "2026-10-14",
+            "close": 26692.87
+          },
+          {
+            "date": "2026-10-15",
+            "close": 26713.03
+          },
+          {
+            "date": "2026-10-16",
+            "close": 26140.03
+          },
+          {
+            "date": "2026-10-19",
+            "close": 26430.89
+          },
+          {
+            "date": "2026-10-20",
+            "close": 26424.82
+          },
+          {
+            "date": "2026-10-21",
+            "close": 26702.86
+          },
+          {
+            "date": "2026-10-22",
+            "close": 26008.86
+          },
+          {
+            "date": "2026-10-23",
+            "close": 25955.34
+          },
+          {
+            "date": "2026-10-26",
+            "close": 26169.38
+          },
+          {
+            "date": "2026-10-27",
+            "close": 26477.81
+          },
+          {
+            "date": "2026-10-28",
+            "close": 26549.85
+          },
+          {
+            "date": "2026-10-29",
+            "close": 26184.72
+          },
+          {
+            "date": "2026-10-30",
+            "close": 25437.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 25164.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$92.14",
+        "change": "\u221229.1%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 11",
+        "since_text": "Oct 12",
+        "size": 29.095806079261248,
+        "points": [
+          {
+            "date": "2026-10-12",
+            "close": 129.95
+          },
+          {
+            "date": "2026-10-13",
+            "close": 125.78
+          },
+          {
+            "date": "2026-10-14",
+            "close": 126.55
+          },
+          {
+            "date": "2026-10-15",
+            "close": 126.35
+          },
+          {
+            "date": "2026-10-16",
+            "close": 119.33
+          },
+          {
+            "date": "2026-10-19",
+            "close": 118.82
+          },
+          {
+            "date": "2026-10-20",
+            "close": 115.22
+          },
+          {
+            "date": "2026-10-21",
+            "close": 117.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 125.39
+          },
+          {
+            "date": "2026-10-23",
+            "close": 128.3
+          },
+          {
+            "date": "2026-10-26",
+            "close": 128.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 123.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 119.2
+          },
+          {
+            "date": "2026-10-29",
+            "close": 115.28
+          },
+          {
+            "date": "2026-10-30",
+            "close": 120.15
+          },
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "158.23",
+        "change": "+0.1%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 6",
+        "since_text": "Oct 6",
+        "size": 0.06956741715152114,
+        "points": [
+          {
+            "date": "2026-10-06",
+            "close": 158.12
+          },
+          {
+            "date": "2026-10-07",
+            "close": 158.11
+          },
+          {
+            "date": "2026-10-08",
+            "close": 158.33
+          },
+          {
+            "date": "2026-10-09",
+            "close": 158.34
+          },
+          {
+            "date": "2026-10-13",
+            "close": 158.36
+          },
+          {
+            "date": "2026-10-14",
+            "close": 158.84
+          },
+          {
+            "date": "2026-10-15",
+            "close": 158.18
+          },
+          {
+            "date": "2026-10-16",
+            "close": 158.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 158.49
+          },
+          {
+            "date": "2026-10-20",
+            "close": 158.2
+          },
+          {
+            "date": "2026-10-21",
+            "close": 158.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 157.11
+          },
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.10%",
+        "change": "\u221211 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 12",
+        "since_text": "Oct 13",
+        "size": 1.1,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 5.21
+          },
+          {
+            "date": "2026-10-14",
+            "close": 5.19
+          },
+          {
+            "date": "2026-10-15",
+            "close": 5.1
+          },
+          {
+            "date": "2026-10-16",
+            "close": 5.09
+          },
+          {
+            "date": "2026-10-19",
+            "close": 5.15
+          },
+          {
+            "date": "2026-10-20",
+            "close": 5.12
+          },
+          {
+            "date": "2026-10-21",
+            "close": 5.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4.96
+          },
+          {
+            "date": "2026-10-23",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4.99
+          },
+          {
+            "date": "2026-10-28",
+            "close": 5.05
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4.98
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 29.1%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-11-15",
+    "today": "2026-11-15",
+    "end": "2027-01-29",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-11-15",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-15",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-15",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.86,
+      "label": "2-yr yield 4.86%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.86% on Nov 12) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead. It stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": null,
+        "change": null,
+        "dir": "flat",
+        "date_text": null,
+        "points": [],
+        "month": null,
+        "stories": [
+          {
+            "title": "South Korea calms fears over 260,000 Nvidia chip order after Jensen Huang\u2019s exit",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit"
+          },
+          {
+            "title": "South Korea calms fears over 260,000 Nvidia chip order after Jensen Huang\u2019s exit",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit"
+          }
+        ],
+        "more": 2
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": null,
+        "change": null,
+        "dir": "flat",
+        "date_text": null,
+        "points": [],
+        "month": null,
+        "stories": [
+          {
+            "title": "'Feels like Sci-Fi': Google's Pichai hails Starship",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/still-feels-like-science-fiction-google-ceo-sundar-pichai-hails-spacexs-starship-as-it-completes-first-ever-mid-air-catch-on-return-from-orbit/articleshow/135845816.cms"
+          },
+          {
+            "title": "'Feels like Sci-Fi': Google's Pichai hails Starship",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/still-feels-like-science-fiction-google-ceo-sundar-pichai-hails-spacexs-starship-as-it-completes-first-ever-mid-air-catch-on-return-from-orbit/articleshow/135845816.cms"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": null,
+        "change": null,
+        "dir": "flat",
+        "date_text": null,
+        "points": [],
+        "month": null,
+        "stories": [
+          {
+            "title": "Italy fines Meta \u20ac805m over accessing users' photos",
+            "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o"
+          },
+          {
+            "title": "Italy fines Meta \u20ac805m over accessing users' photos",
+            "url": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": null,
+        "change": null,
+        "dir": "flat",
+        "date_text": null,
+        "points": [],
+        "month": null,
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": null,
+        "change": null,
+        "dir": "flat",
+        "date_text": null,
+        "points": [],
+        "month": null,
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 0,
+    "note": "Prices are off: add a free Alpha Vantage key as MARKET_DATA_API_KEY in .env."
+  },
+  "regions_held": 2,
+  "ai": {
+    "buckets": [
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "South Korea calms fears over 260,000 Nvidia chip order after Jensen Huang\u2019s exit",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3374477/south-korea-calms-fears-over-260000-nvidia-chip-order-after-jensen-huangs-exit",
+            "outlets": [
+              "South China Morning Post",
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
+            "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
+            "outlets": [
+              "The New York Times",
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "Where was Nvidia\u2019s security team?",
+            "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "153 of 367 posts in Hacker News's November \"Who is hiring?\" thread mention AI (42%), up from 39% in October.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": false,
+      "updated_text": "Nov 14",
+      "status": "US floated Donbas-for-NATO; Trump-Putin-Xi meeting planned; Russia revived NATO retrenchment demands and struck Kyiv hospital; Starshield restricted.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "To make NATO retrench and keep territorial demands unchanged in Ukraine deal.",
+          "leverage": "Hard-line stance in closed-door talks and missile strikes on Ukrainian cities.",
+          "red_line": "Will not soften territorial demands; will target any foreign troops sent to Ukraine.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/13/us/politics/russia-demand-nato-ukraine.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq39glwprknjo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/13/russia-strikes-hospital-central-kyiv-spacex-starshield-system-fails"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "To ensure any European security plan does not benefit Putin.",
+          "leverage": "Drone operations guided by Starshield despite speed restrictions and public appeals to allies.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/european-security-zelenskyy-putin-9.7422273"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/14/world/europe/ukraine-starshield-zelensky.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3374425/musk-ordered-preserve-records-ukraines-starlink-access-democratic-us-senators"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To discuss nuclear weapons reduction and float Ukraine ceding Donbas for NATO membership.",
+          "leverage": "Direct talks with Putin and Xi; envoys meeting Zelensky; influence over satellite access.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckz74jzpy18do"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3374450/zelensky-says-us-floated-idea-ukraine-ceding-donbas-nato-membership"
+            }
+          ]
+        },
+        {
+          "name": "European Union",
+          "wants": "To avoid Russia's traps and keep focus on Russian aggression in Ukraine talks.",
+          "leverage": "Diplomatic warnings from EU foreign policy chief Kallas.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/13/russia-ukraine-talks-kaja-kallas-eu-foreign-policy-dublin-summit"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/nov/13/eu-leaders-negotiations-ukraine-russia-dublin-ai-summit-kushner-witkoff-latest-news-updates"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-14"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": false,
+      "updated_text": "Nov 14",
+      "status": "US shifts to waiting game and economic pressure; Iran claims strike on US radar; IAEA still unable to inspect Isfahan plant.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "To retaliate against US strikes and keep Isfahan enrichment plant from IAEA inspection.",
+          "leverage": "Missile or drone attacks on US installations; control over IAEA access; alleged threats against US officials.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/united-nations-nuclear-watchdog-iaea-iran-9.7420465"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm75261e3pdko"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/13/iran-us-radar-bahrain-sirik-hormuz"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To maintain status quo and apply long-term economic pressure; no deal needed.",
+          "leverage": "Airstrikes on Iranian-linked targets and threat to destroy Iran.",
+          "red_line": "Will not accept killing of US officials; Iran will not exist if they do.",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/13/us/politics/trump-iran-strategy.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/13/iran-us-radar-bahrain-sirik-hormuz"
+            }
+          ]
+        },
+        {
+          "name": "UN nuclear watchdog",
+          "wants": "To inspect Iran's declared uranium-enrichment plant at Isfahan.",
+          "leverage": "Publishing reports of increasing concern over Iran's enrichment plant.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/united-nations-nuclear-watchdog-iaea-iran-9.7420465"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm75261e3pdko"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-14"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": false,
+      "updated_text": "Nov 14",
+      "status": "Israeli strike on Nasser hospital kills six; camps destroyed; aid groups demand shelters as Gaza faces winter floods.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Not in recent coverage",
+          "leverage": "Airstrikes on hospitals and displacement camps in Gaza.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3374264/israeli-strike-gaza-hospital-kills-11-deadliest-attack-election"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon"
+            }
+          ]
+        },
+        {
+          "name": "Gaza health authorities",
+          "wants": "Not in recent coverage",
+          "leverage": "Reporting casualty counts and names of victims to media.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/12/israeli-airstrike-nasser-hospital-gaza-kills-surgeon"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/israeli-strike-on-gaza-hospital-kills-six-people-9.7418729"
+            }
+          ]
+        },
+        {
+          "name": "Aid groups",
+          "wants": "Israel to allow shelters in Gaza amid humanitarian emergency.",
+          "leverage": "Public calls on Israel to allow shelters.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/12/nx-s1-6035686/aid-groups-call-on-israel-to-allow-shelters-in-gaza-amid-a-humanitarian-emergency"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-14"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 4,
+      "articles": 6,
+      "impact": 2
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 6,
+      "articles": 8,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 2,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 4,
+      "articles": 4,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "week_concepts": [
+    {
+      "date": "2026-11-14",
+      "date_text": "Sat Nov 14",
+      "title": "How export controls can strengthen foreign rivals",
+      "steps": [
+        {
+          "label": "Restrict sales",
+          "detail": "A government limits certain advanced technology exports to a targeted country."
+        },
+        {
+          "label": "Lower access",
+          "detail": "Firms in the targeted country lose ready access to those components."
+        },
+        {
+          "label": "Incentivize substitutes",
+          "detail": "Buyers fund local alternatives to replace the restricted technology."
+        },
+        {
+          "label": "Long-term competition",
+          "detail": "Local alternatives can mature and compete with the original suppliers."
+        }
+      ],
+      "explain": "Export controls work by limiting what rivals can buy. That cuts the seller's market and gives the target country a strong reason to build its own versions. If those versions improve, the original supplier may permanently lose demand, not just for the restricted product but for adjacent technologies.",
+      "today": "The Shenzhen summit's agenda includes expanding export controls, so the question is whether restrictions will weaken or strengthen China's tech base.",
+      "remember": "Restrictions can reduce today's sales while building tomorrow's competitor.",
+      "story": {
+        "title": "5 Big Questions as C.E.O.s Meet in China",
+        "url": "https://www.nytimes.com/2026/11/14/business/dealbook/questions-china-us-apec-summit.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "date_text": "Fri Nov 13",
+      "title": "Why one bad day rarely breaks enterprise switching costs",
+      "steps": [
+        {
+          "label": "Outage hits services",
+          "detail": "Microsoft services like Teams, Outlook, and Copilot stop working for many businesses."
+        },
+        {
+          "label": "Users lose output",
+          "detail": "Work slows because employees cannot access email, chat, or AI tools."
+        },
+        {
+          "label": "Switching is costly",
+          "detail": "Companies can rarely leave a vendor instantly because data, training, and contracts create friction."
+        },
+        {
+          "label": "Incumbent keeps pricing power",
+          "detail": "Even after an outage, enterprise customers often stay if the disruption is not chronic."
+        }
+      ],
+      "explain": "A bad outage creates frustration, but enterprise software buyers don't switch on a single bad day. Migration means retraining, moving data, renegotiating contracts, and risking new failures. That switching cost gives incumbents room to recover if outages are rare and fixed quickly.",
+      "today": "Microsoft's outage affects Teams, Outlook, and Copilot, testing whether one bad day is enough to break enterprise switching costs.",
+      "remember": "Outages test trust; switching costs decide whether customers actually leave.",
+      "story": {
+        "title": "Microsoft outage disrupts global businesses",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/microsoft-outage-disrupts-global-businesses-government-services-as-recovery-efforts-falter/articleshow/135796128.cms",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Economic Times",
+          "The Guardian",
+          "South China Morning Post"
+        ]
+      }
+    }
+  ],
+  "calls": {
+    "open": [
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [],
+    "score": {
+      "correct": 0,
+      "answered": 0,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 2,
+  "built_line": "Built from 221 articles published Sat 6:50 a.m. to Sun 6:50 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+}

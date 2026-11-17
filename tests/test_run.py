@@ -138,6 +138,21 @@ def test_full_edition(tmp_path, client, monkeypatch):
         assert len(s.exec(select(Edition)).all()) == 1
 
 
+def test_scheduler_skips_early_runs_and_complete_editions(tmp_path, client):
+    from app.pipeline.run import skip_reason
+    eng = _engine(tmp_path)
+    assert "before 6 a.m." in skip_reason(datetime(2026, 11, 12, 5, 30, tzinfo=tz()), eng)
+    assert skip_reason(NOW, eng) is None                        # nothing built yet
+    with Session(eng) as s:
+        s.add(Edition(date=DAY, number=1, status="partial"))
+        s.commit()
+    assert skip_reason(NOW, eng) is None                        # a partial edition is retried
+    with Session(eng) as s:
+        s.get(Edition, DAY).status = "published"
+        s.commit()
+    assert "already complete" in skip_reason(NOW, eng)
+
+
 def test_stored_edition_re_renders_identically(tmp_path, client):
     ed = _run(tmp_path, client, _engine(tmp_path))
     assert render_edition(ed.json_) == ed.html

@@ -103,10 +103,11 @@ def ask(name: str, system: str, prompt: str, schema: type[pydantic.BaseModel], l
             user = prompt if not errors else (prompt + "\n\nYour previous answer failed these checks. Fix them and answer again:\n"
                                               + "\n".join(f"- {e}" for e in errors[:12]))
             try:
-                resp = client.post(flow.DEEPSEEK_URL, headers={"Authorization": f"Bearer {key}"}, json={
+                resp = flow.post_deepseek(client, {
                     "model": model, "max_tokens": llm.get("max_tokens", 16000),
                     "response_format": {"type": "json_object"},
-                    "messages": [{"role": "system", "content": system + rule}, {"role": "user", "content": user}]})
+                    "messages": [{"role": "system", "content": system + rule}, {"role": "user", "content": user}]},
+                    key, llm)
             except httpx.TransportError:
                 meta["note"] = "could not reach the DeepSeek API"
                 return None, meta

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!-- Template: `make schedule` fills __REPO__ and __UV__ and installs it to
-     ~/Library/LaunchAgents. launchd uses the Mac's local time zone, so 06:30
-     means 6:30 a.m. ET only while the Mac is set to Eastern time. A job missed
-     while asleep runs on wake; see README for the pmset wake schedule. -->
+<!-- Template: `make schedule` fills __REPO__ and installs it to
+     ~/Library/LaunchAgents. The brief is built by GitHub Actions
+     (.github/workflows/brief.yml); this job only pulls the finished edition
+     every 30 minutes, which takes a second and survives sleep. -->
 <plist version="1.0">
 <dict>
   <key>Label</key>
@@ -11,38 +11,23 @@
 
   <key>ProgramArguments</key>
   <array>
-    <string>__UV__</string>
-    <string>run</string>
-    <string>--project</string>
+    <string>/usr/bin/git</string>
+    <string>-C</string>
     <string>__REPO__</string>
-    <string>python</string>
-    <string>-m</string>
-    <string>app.pipeline.run</string>
+    <string>pull</string>
+    <string>--ff-only</string>
+    <string>--quiet</string>
   </array>
 
-  <key>WorkingDirectory</key>
-  <string>__REPO__</string>
-
-  <key>StartCalendarInterval</key>
-  <dict>
-    <key>Hour</key>
-    <integer>6</integer>
-    <key>Minute</key>
-    <integer>30</integer>
-  </dict>
-
-  <key>EnvironmentVariables</key>
-  <dict>
-    <key>PATH</key>
-    <string>/usr/local/bin:/usr/bin:/bin</string>
-  </dict>
-
-  <key>StandardOutPath</key>
-  <string>__REPO__/logs/brief.log</string>
-  <key>StandardErrorPath</key>
-  <string>__REPO__/logs/brief.log</string>
+  <key>StartInterval</key>
+  <integer>1800</integer>
 
   <key>RunAtLoad</key>
-  <false/>
+  <true/>
+
+  <key>StandardOutPath</key>
+  <string>__REPO__/logs/pull.log</string>
+  <key>StandardErrorPath</key>
+  <string>__REPO__/logs/pull.log</string>
 </dict>
 </plist>
