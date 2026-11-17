@@ -10,6 +10,10 @@ on:
     # run a no-op in winter and the later run a retry if the first was partial.
     - cron: "30 10 * * *"
     - cron: "30 11 * * *"
+  push:
+    # A change to this workflow builds today's edition, to test it.
+    branches: [main]
+    paths: [".github/workflows/brief.yml"]
   workflow_dispatch:
     inputs:
       mode:

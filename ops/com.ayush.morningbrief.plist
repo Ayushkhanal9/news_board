@@ -10,14 +10,26 @@
   <string>com.ayush.morningbrief</string>
 
   <key>ProgramArguments</key>
+  <!-- Run through uv, which macOS already lets into ~/Documents; launched
+       directly, /usr/bin/git is refused ("Operation not permitted"). -->
   <array>
-    <string>/usr/bin/git</string>
-    <string>-C</string>
+    <string>__UV__</string>
+    <string>run</string>
+    <string>--project</string>
     <string>__REPO__</string>
-    <string>pull</string>
-    <string>--ff-only</string>
-    <string>--quiet</string>
+    <string>python</string>
+    <string>-c</string>
+    <string>import subprocess, sys; sys.exit(subprocess.call(["git", "-C", "__REPO__", "pull", "--ff-only", "--quiet"]))</string>
   </array>
+
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
 
   <key>StartInterval</key>
   <integer>1800</integer>
