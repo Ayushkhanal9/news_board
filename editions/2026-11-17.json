@@ -2,11 +2,11 @@
   "date": "2026-11-17",
   "date_long": "Tuesday, November 17, 2026",
   "number": 6,
-  "compiled": "12:35 p.m.",
+  "compiled": "12:42 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 12:35 p.m. to Tue 12:35 p.m. ET",
-  "read_minutes": 5,
-  "words": 1071,
+  "window": "Mon 12:42 p.m. to Tue 12:42 p.m. ET",
+  "read_minutes": 4,
+  "words": 1019,
   "five": [
     {
       "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
@@ -48,7 +48,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 25.993,
+      "score": 25.983,
       "regions": [
         "china",
         "us",
@@ -99,7 +99,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 18.888,
+      "score": 18.878,
       "regions": [
         "us",
         "china"
@@ -148,7 +148,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 17.978,
+      "score": 17.968,
       "regions": [
         "china"
       ],
@@ -188,7 +188,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 15.224,
+      "score": 15.214,
       "regions": [
         "us"
       ],
@@ -231,7 +231,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.465,
+      "score": 12.454,
       "regions": [
         "us"
       ],
@@ -269,7 +269,7 @@
           }
         ],
         "published": "Nov 16",
-        "score": 10.746,
+        "score": 10.736,
         "regions": [
           "us"
         ],
@@ -303,7 +303,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.452,
+          "score": 8.441,
           "regions": [
             "us"
           ],
@@ -339,7 +339,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.368,
+          "score": 8.358,
           "regions": [
             "us"
           ],
@@ -372,7 +372,7 @@
             }
           ],
           "published": "Nov 17",
-          "score": 8.335,
+          "score": 8.325,
           "regions": [
             "us",
             "china"
@@ -393,149 +393,7 @@
           "label": "US"
         }
       ],
-      "why": "A US carrier deployment in the Middle East raises escalation risk, which can move oil prices and broader market risk sentiment."
-    },
-    {
-      "key": "china",
-      "label": "China",
-      "story": {
-        "title": "Trump eyes China after brief Manila stop, seeking chemistry with Xi amid fresh AI strains",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains",
-        "summary": "Barely hours after arriving in Manila on Tuesday, US President Donald Trump was already looking ahead to his meeting with Chinese President Xi Jinping in Shenzhen. \u201cWe have some very important things to discuss,\u201d he said.",
-        "short": "Barely hours after arriving in Manila on Tuesday, US President Donald Trump was already looking ahead to his meeting with Chinese President Xi Jinping in\u2026",
-        "outlets": [
-          "scmp"
-        ],
-        "links": [
-          {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains"
-          }
-        ],
-        "published": "Nov 17",
-        "score": 8.339,
-        "regions": [
-          "china",
-          "us"
-        ],
-        "topics": [
-          "ai_tech",
-          "geopolitics"
-        ],
-        "places": [],
-        "in_title": [
-          "us",
-          "china",
-          "ai_tech"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "Tech"
-      },
-      "more": [
-        {
-          "title": "A handshake but no smile, is this the best that Takaichi can hope for in China?",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3374734/handshake-no-smile-best-takaichi-can-hope-china",
-          "summary": "In Beijing\u2019s diplomatic protocols, choreography can carry the same weight as a communique. When Chinese President Xi Jinping takes his place at the end of the red carpet to welcome visitors to the Apec summit on Thursday, many eyes will be on his brief encounter\u2026",
-          "short": "In Beijing\u2019s diplomatic protocols, choreography can carry the same weight as a communique. When Chinese President Xi Jinping takes his place at the end of\u2026",
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3374734/handshake-no-smile-best-takaichi-can-hope-china"
-            }
-          ],
-          "published": "Nov 17",
-          "score": 8.201,
-          "regions": [
-            "china",
-            "japan",
-            "korea_taiwan"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "japan"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "Can Xi-Trump talks at Apec turn China\u2019s pledge to buy 200 Boeing jets into firm orders?",
-          "url": "https://www.scmp.com/economy/china-economy/article/3374781/can-xi-trump-talks-apec-turn-chinas-pledge-buy-200-boeing-jets-firm-orders",
-          "summary": "China\u2019s expanding air links, a proposed Asia-Pacific free-trade agreement and an expected meeting between the US and Chinese presidents are creating a more favourable backdrop for regional business, a top Boeing executive said. But he offered no update on China\u2019s pledge to buy the company\u2019s\u2026",
-          "short": "China\u2019s expanding air links, a proposed Asia-Pacific free-trade agreement and an expected meeting between the US and Chinese presidents are creating a more favourable backdrop\u2026",
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/economy/china-economy/article/3374781/can-xi-trump-talks-apec-turn-chinas-pledge-buy-200-boeing-jets-firm-orders"
-            }
-          ],
-          "published": "Nov 17",
-          "score": 8.117,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "geopolitics",
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "china",
-            "geopolitics"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "Hi-tech Shenzhen takes centre stage as Xi sends \u2018Chinamaxxing\u2019 message at Apec summit",
-          "url": "https://www.theguardian.com/world/2026/nov/17/hi-tech-shenzhen-chinamaxxing-xi-apec-summit",
-          "summary": "Host city offers showcase of China\u2019s rise into a confident and innovative power central to global economy",
-          "short": "Host city offers showcase of China\u2019s rise into a confident and innovative power central to global economy",
-          "outlets": [
-            "guardian"
-          ],
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/17/hi-tech-shenzhen-chinamaxxing-xi-apec-summit"
-            }
-          ],
-          "published": "Nov 17",
-          "score": 7.976,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "ai_tech",
-            "geopolitics",
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "ai_tech",
-            "geopolitics"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        }
-      ],
-      "why": "A US-China summit amid AI tensions could shift trade and chip supply-chain expectations, moving technology stocks."
+      "why": "More US military force in the Middle East raises risk of wider Iran conflict, which can move markets and energy prices."
     }
   ],
   "stories": [
@@ -579,7 +437,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 25.993,
+      "score": 25.983,
       "regions": [
         "china",
         "us",
@@ -630,7 +488,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 18.888,
+      "score": 18.878,
       "regions": [
         "us",
         "china"
@@ -679,7 +537,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 17.978,
+      "score": 17.968,
       "regions": [
         "china"
       ],
@@ -719,7 +577,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 15.224,
+      "score": 15.214,
       "regions": [
         "us"
       ],
@@ -762,7 +620,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.465,
+      "score": 12.454,
       "regions": [
         "us"
       ],
@@ -795,7 +653,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 12.367,
+      "score": 12.357,
       "regions": [
         "eu"
       ],
@@ -834,7 +692,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.507,
+      "score": 11.497,
       "regions": [
         "us",
         "china"
@@ -842,6 +700,44 @@
       "topics": [
         "ai_tech",
         "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Jensen Huang agrees to face Congress over Nvidia scandal",
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3374798/jensen-huang-agrees-face-congress-over-nvidia-scandal",
+      "summary": "Former Nvidia CEO Jensen Huang has agreed to testify before the US Congress amid scrutiny over national security risks following revelations that he had an extramarital affair with a businesswoman suspected of working for Chinese intelligence. On December 1, Huang will voluntarily appear for transcribed\u2026",
+      "short": "Former Nvidia CEO Jensen Huang has agreed to testify before the US Congress amid scrutiny over national security risks following revelations that he had an\u2026",
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nvidia-shares-crash-24-in-november-so-far-amid-huangs-scandal-why-ubs-is-slamming-draconian-assumptions-sees-54-upside/articleshow/135920398.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3374798/jensen-huang-agrees-face-congress-over-nvidia-scandal"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 11.428,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
       ],
       "places": [],
       "in_title": [
@@ -872,7 +768,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.409,
+      "score": 11.399,
       "regions": [
         "korea_taiwan"
       ],
@@ -908,7 +804,7 @@
         }
       ],
       "published": "Nov 17",
-      "score": 11.27,
+      "score": 11.26,
       "regions": [
         "us",
         "japan",
@@ -926,41 +822,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Bangladesh garment workers clash with police in fresh wage protest",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3374768/bangladesh-garment-workers-clash-police-fresh-wage-protest",
-      "summary": "Bangladeshi police fired tear gas and stun grenades on Tuesday in clashes with thousands of garment workers who were protesting after a key wage board meeting was postponed. Protesters hurled bricks, torched vehicles and blocked the main highway between capital Dhaka and key financial district\u2026",
-      "short": "Bangladeshi police fired tear gas and stun grenades on Tuesday in clashes with thousands of garment workers who were protesting after a key wage board\u2026",
-      "outlets": [
-        "et",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/fresh-unrest-in-bangladesh-as-garment-workers-protest-block-highway-for-higher-wages/articleshow/135916141.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3374768/bangladesh-garment-workers-clash-police-fresh-wage-protest"
-        }
-      ],
-      "published": "Nov 17",
-      "score": 10.972,
-      "regions": [
-        "china"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "geopolitics"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "China"
     }
   ],
   "markets": {
@@ -1308,6 +1169,30 @@
       "short": "NVDA \u22124.12%",
       "sub": "NVDA \u22124.12% \u00b7 Nov 16",
       "text": "Nvidia (NVDA) stock: $156.14, \u22124.12% on the day (Nov 16)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22124.07%",
+      "sub": "GOOGL \u22124.07% \u00b7 Nov 16",
+      "text": "Alphabet (GOOGL) stock: $283.72, \u22124.07% on the day (Nov 16)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22122.38%",
+      "sub": "META \u22122.38% \u00b7 Nov 16",
+      "text": "Meta (META) stock: $626.41, \u22122.38% on the day (Nov 16)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22123.34%",
+      "sub": "AMZN \u22123.34% \u00b7 Nov 16",
+      "text": "Amazon (AMZN) stock: $257.75, \u22123.34% on the day (Nov 16)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u221210.21%",
+      "sub": "AMPX \u221210.21% \u00b7 Nov 16",
+      "text": "Amprius (AMPX) stock: $7.12, \u221210.21% on the day (Nov 16)"
     }
   ],
   "agenda": {
@@ -1366,9 +1251,25 @@
     "events": [
       {
         "key": "e1",
-        "label": "Jensen Huang return",
-        "detail": "Nvidia CEO possible return",
-        "tone": "risk",
+        "label": "Crimean bridge strike",
+        "detail": "Ukraine damages bridge",
+        "tone": "bad",
+        "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Guardian",
+          "NPR",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Nvidia CEO exit",
+        "detail": "Huang open to return",
+        "tone": "bad",
         "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
         "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
         "outlets": [
@@ -1379,10 +1280,10 @@
         ]
       },
       {
-        "key": "e2",
-        "label": "Iran strikes Bahrain",
-        "detail": "Drones hit US base",
-        "tone": "bad",
+        "key": "e3",
+        "label": "Iran attacks Bahrain base",
+        "detail": "Drones hit US radar",
+        "tone": "risk",
         "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
         "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686",
         "outlets": [
@@ -1390,37 +1291,26 @@
           "The Economic Times",
           "South China Morning Post"
         ]
-      },
-      {
-        "key": "e3",
-        "label": "Trump-Xi AI meeting",
-        "detail": "AI strains in Shenzhen",
-        "tone": "risk",
-        "title": "Trump eyes China after brief Manila stop, seeking chemistry with Xi amid fresh AI strains",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3374795/trump-eyes-china-after-brief-manila-stop-seeking-chemistry-xi-amid-fresh-ai-strains",
-        "outlets": [
-          "South China Morning Post"
-        ]
       }
     ],
     "channels": [
       {
-        "id": "nvidia",
-        "label": "Nvidia stock",
+        "id": "tech-stocks",
+        "label": "Tech stocks",
         "fact": "NVDA",
         "sub": "NVDA \u22124.12% \u00b7 Nov 16"
       },
       {
-        "id": "oil",
+        "id": "oil-prices",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $92.14 \u00b7 Nov 11"
       },
       {
-        "id": "chips",
-        "label": "Chip stocks",
-        "fact": "IXIC",
-        "sub": "Nasdaq \u22122.49% \u00b7 Nov 16"
+        "id": "equity-markets",
+        "label": "Equity markets",
+        "fact": "SPX",
+        "sub": "S&P 500 \u22121.92% \u00b7 Nov 16"
       }
     ],
     "destinations": [
@@ -1433,53 +1323,63 @@
         "id": "prices",
         "label": "Gas and grocery prices",
         "sub": "fuel and food costs"
+      },
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "nvidia",
-        "lands": "tech",
-        "weight": 3
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2
       },
       {
-        "event": "e2",
-        "channel": "oil",
+        "event": "e3",
+        "channel": "oil-prices",
         "lands": "prices",
         "weight": 3
       },
       {
         "event": "e3",
-        "channel": "chips",
-        "lands": "tech",
+        "channel": "equity-markets",
+        "lands": "funds",
         "weight": 2
+      },
+      {
+        "event": "e2",
+        "channel": "tech-stocks",
+        "lands": "tech",
+        "weight": 3
       }
     ],
     "rows": [
-      "Jensen Huang return \u2192 Nvidia stock \u2192 Your tech stocks (major)",
-      "Iran strikes Bahrain \u2192 Oil prices \u2192 Gas and grocery prices (major)",
-      "Trump-Xi AI meeting \u2192 Chip stocks \u2192 Your tech stocks (notable)"
+      "Crimean bridge strike \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Nvidia CEO exit \u2192 Tech stocks \u2192 Your tech stocks (major)",
+      "Iran attacks Bahrain base \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Iran attacks Bahrain base \u2192 Equity markets \u2192 Your index funds (notable)"
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 2716,
-      "output_tokens": 3253
+      "input_tokens": 2834,
+      "output_tokens": 4807
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "300 articles from 7 outlets, published Mon 12:35 p.m. to Tue 12:35 p.m. ET.",
+    "302 articles from 7 outlets, published Mon 12:42 p.m. to Tue 12:42 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,716 tokens in, 3,253 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,834 tokens in, 4,807 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics",
-  "warnings": [
-    "Not fetched: GOOGL price, META price, AMZN price, AMPX price"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -2233,45 +2133,312 @@
             "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement"
           },
           {
-            "title": "Trump is in Asia ahead of Xi, Putin summit. And, tech leaders want Huang back at Nvidia",
-            "url": "https://www.npr.org/2026/11/17/g-s1-153950/up-first-newsletter-faa-ground-stop-trump-asia-trip-nvidia-lindsay-clancy"
+            "title": "Jensen Huang agrees to face Congress over Nvidia scandal",
+            "url": "https://www.scmp.com/news/us/economy-trade-business/article/3374798/jensen-huang-agrees-face-congress-over-nvidia-scandal"
           }
         ],
-        "more": 13
+        "more": 12
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "price": null,
-        "change": null,
-        "dir": "flat",
-        "date_text": null,
-        "points": [],
-        "month": null,
+        "price": "$283.72",
+        "change": "\u22124.07%",
+        "dir": "down",
+        "date_text": "Nov 16",
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 340.59
+          },
+          {
+            "date": "2026-10-19",
+            "close": 344.18
+          },
+          {
+            "date": "2026-10-20",
+            "close": 340.275
+          },
+          {
+            "date": "2026-10-21",
+            "close": 334.76
+          },
+          {
+            "date": "2026-10-22",
+            "close": 324.22
+          },
+          {
+            "date": "2026-10-23",
+            "close": 320.21
+          },
+          {
+            "date": "2026-10-26",
+            "close": 316.8
+          },
+          {
+            "date": "2026-10-27",
+            "close": 320.58
+          },
+          {
+            "date": "2026-10-28",
+            "close": 324.89
+          },
+          {
+            "date": "2026-10-29",
+            "close": 283.82
+          },
+          {
+            "date": "2026-10-30",
+            "close": 279.84
+          },
+          {
+            "date": "2026-11-02",
+            "close": 278.99
+          },
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          }
+        ],
+        "month": "\u221216.7%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "META",
         "name": "Meta",
-        "price": null,
-        "change": null,
-        "dir": "flat",
-        "date_text": null,
-        "points": [],
-        "month": null,
+        "price": "$626.41",
+        "change": "\u22122.38%",
+        "dir": "down",
+        "date_text": "Nov 16",
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 709.325
+          },
+          {
+            "date": "2026-10-19",
+            "close": 705.44
+          },
+          {
+            "date": "2026-10-20",
+            "close": 694.25
+          },
+          {
+            "date": "2026-10-21",
+            "close": 697.52
+          },
+          {
+            "date": "2026-10-22",
+            "close": 648.85
+          },
+          {
+            "date": "2026-10-23",
+            "close": 642.62
+          },
+          {
+            "date": "2026-10-26",
+            "close": 630.56
+          },
+          {
+            "date": "2026-10-27",
+            "close": 620.19
+          },
+          {
+            "date": "2026-10-28",
+            "close": 612.49
+          },
+          {
+            "date": "2026-10-29",
+            "close": 624.52
+          },
+          {
+            "date": "2026-10-30",
+            "close": 614.99
+          },
+          {
+            "date": "2026-11-02",
+            "close": 606.73
+          },
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          }
+        ],
+        "month": "\u221211.7%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
-        "price": null,
-        "change": null,
-        "dir": "flat",
-        "date_text": null,
-        "points": [],
-        "month": null,
+        "price": "$257.75",
+        "change": "\u22123.34%",
+        "dir": "down",
+        "date_text": "Nov 16",
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 250.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 262.45
+          },
+          {
+            "date": "2026-10-20",
+            "close": 262.63
+          },
+          {
+            "date": "2026-10-21",
+            "close": 262.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 250.38
+          },
+          {
+            "date": "2026-10-23",
+            "close": 248.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 249.09
+          },
+          {
+            "date": "2026-10-27",
+            "close": 253.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 254.6
+          },
+          {
+            "date": "2026-10-29",
+            "close": 243.79
+          },
+          {
+            "date": "2026-10-30",
+            "close": 240.35
+          },
+          {
+            "date": "2026-11-02",
+            "close": 245.63
+          },
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          }
+        ],
+        "month": "+3.1%",
         "stories": [
           {
             "title": "Amazon to inject $7 bn in India's renewables sector",
@@ -2283,99 +2450,175 @@
       {
         "ticker": "AMPX",
         "name": "Amprius",
-        "price": null,
-        "change": null,
-        "dir": "flat",
-        "date_text": null,
-        "points": [],
-        "month": null,
+        "price": "$7.12",
+        "change": "\u221210.21%",
+        "dir": "down",
+        "date_text": "Nov 16",
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 7.71
+          },
+          {
+            "date": "2026-10-19",
+            "close": 7.59
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7.58
+          },
+          {
+            "date": "2026-10-21",
+            "close": 8.31
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7.91
+          },
+          {
+            "date": "2026-10-23",
+            "close": 8.18
+          },
+          {
+            "date": "2026-10-26",
+            "close": 8.35
+          },
+          {
+            "date": "2026-10-27",
+            "close": 8.88
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.16
+          },
+          {
+            "date": "2026-10-29",
+            "close": 9.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 8.38
+          },
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          }
+        ],
+        "month": "\u22127.7%",
         "stories": [],
         "more": 0
       }
     ],
-    "priced": 1,
+    "priced": 5,
     "note": null
   },
   "concept": {
-    "title": "How a Middle East strike moves oil prices",
+    "title": "Higher business taxes can stop new stores",
     "steps": [
       {
-        "label": "Fear of wider conflict",
-        "detail": "Markets worry that a strike on a U.S. base could disrupt oil supplies."
+        "label": "Business taxes rise",
+        "detail": "Ikea blames October's budget for higher UK business taxes."
       },
       {
-        "label": "Buyers pay for insurance",
-        "detail": "Traders bid up crude now to secure barrels before any disruption."
+        "label": "After-tax return falls",
+        "detail": "A higher tax rate cuts the profit from each new store."
       },
       {
-        "label": "Spot price rises",
-        "detail": "Brent oil gains as the risk premium gets added to the price."
+        "label": "Expansion plans cut",
+        "detail": "Ikea cancels its planned new UK stores."
       }
     ],
-    "explain": "A risk premium is the extra price buyers pay when they fear supply could be cut. In oil, any conflict near major producers or shipping routes makes traders pay more today for barrels they may need later. That bid pushes current prices up even if no barrels are lost yet.",
-    "today": "Iran's drone strike on a U.S. base in Bahrain, during an ongoing war, fits that pattern and oil prices rose.",
-    "remember": "Conflict near oil supply raises prices even before barrels disappear.",
+    "explain": "A company builds a new store only if expected after-tax profit clears its investment hurdle. A higher business tax lowers that expected profit, so some store projects no longer look worthwhile and get cancelled.",
+    "today": "Story 12 shows Ikea cancelling UK store plans and blaming high business taxes.",
+    "remember": "Tax new investment returns, get less new investment.",
     "story": {
-      "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
-      "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686",
+      "title": "Ikea ditches plans for new UK stores, blaming high business taxes",
+      "url": "https://www.theguardian.com/business/2026/nov/17/ikea-new-uk-stores-business-taxes-john-healey-budget",
       "outlets": [
-        "CBC News",
-        "The Economic Times",
-        "South China Morning Post"
+        "The Guardian"
       ]
     },
     "number": 4
   },
   "lead": {
-    "question": "Can Nvidia stabilise after Huang's exit and scandal?",
+    "question": "Will the bridge strike deepen the stock market rout?",
     "bull": {
-      "headline": "Huang returns and leadership disruption ends",
+      "headline": "Strike stays contained, stocks recover",
       "points": [
-        "If Huang's offer to return is accepted, a known technical leader fills the CEO seat.",
-        "If the board acts quickly, the scandal may stop dominating Nvidia's public story.",
-        "If customers see continuity, they may keep their AI chip orders with Nvidia."
+        "If the strike remains a localized attack, global trade may see little disruption.",
+        "If the upcoming Trump-Putin-Xi meeting lowers tension, risk sentiment could improve.",
+        "If markets treat the bridge damage as a one-off event, recent index losses may reverse."
       ]
     },
     "bear": {
-      "headline": "Scandal deepens and Nvidia loses trust",
+      "headline": "Escalation widens, markets fall further",
       "points": [
-        "If Huang stays out, Nvidia could face a long search for a leader with comparable technical credibility.",
-        "If the alleged spy ties raise security concerns, cloud and government buyers may delay purchases.",
-        "If multiple employee reports expand, investor confidence could weaken further."
+        "If Russia retaliates after the bridge strike, the war could escalate quickly.",
+        "If energy supply fears persist, Brent oil may keep climbing.",
+        "If investors flee to safety, tech and index funds could extend losses."
       ]
     },
-    "watch": "Watch whether Nvidia's board announces a permanent CEO or a formal search in the coming days.",
+    "watch": "Watch whether Russia announces retaliation or Brent oil keeps rising after the summit.",
     "story": {
-      "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
-      "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
+      "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike",
       "outlets": [
         "BBC News",
         "CBC News",
         "The Guardian",
-        "The New York Times"
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
       ]
     }
   },
-  "regions_held": 5,
+  "regions_held": 6,
   "ai": {
     "buckets": [
       {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
-          {
-            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
-            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
-            "outlets": [
-              "CBC News",
-              "The Economic Times",
-              "The Guardian",
-              "The Guardian",
-              "The New York Times",
-              "TechCrunch",
-              "The Verge"
-            ]
-          },
           {
             "title": "Trump\u2019s New A.I. Chip Rules Rattle Southeast Asia",
             "url": "https://www.nytimes.com/2026/11/17/business/southeast-asia-china-ai-chips.html",
@@ -2389,6 +2632,13 @@
             "url": "https://www.scmp.com/tech/tech-war/article/3374770/china-question-nvidia-crisis-and-new-us-chip-curbs-split-washington-and-silicon-valley",
             "outlets": [
               "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Nvidia\u2019s High-Stakes Moment",
+            "url": "https://www.nytimes.com/2026/11/17/business/dealbook/nvidia-ai-earnings-huang.html",
+            "outlets": [
+              "The New York Times"
             ]
           }
         ]
@@ -2423,6 +2673,25 @@
             ]
           }
         ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
+            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
+            "outlets": [
+              "CBC News",
+              "The Economic Times",
+              "The Guardian",
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch",
+              "The Verge"
+            ]
+          }
+        ]
       }
     ],
     "hiring": {
@@ -2442,7 +2711,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Nov 17",
-      "status": "Ukraine severely damaged Kerch bridge; Russia attacked Kyiv bridges and vows rebuild; Trump plans Ukraine talks at Xi-Putin summit.",
+      "status": "Ukraine severely damaged Kerch bridge; Russia struck Kyiv bridges and vows to rebuild; Trump plans Ukraine talks at Xi-Putin summit.",
       "market_impact": 2,
       "actors": [
         {
@@ -2456,12 +2725,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cq7825234lgmo"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/videos/cmlywvww3pzlo"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates"
             },
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/live/2026/nov/17/europe-ukraine-russia-crimea-kerch-bridge-attack-latest-news-updates"
+              "url": "https://www.theguardian.com/world/2026/nov/17/ukraine-strikes-critical-damage-russia-kerch-bridge-crimea"
             }
           ]
         },
@@ -2476,8 +2745,8 @@
               "url": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/17/first-thing-russia-crimea-kerch-bridge-ukraine-strike"
             },
             {
               "name": "BBC News",
@@ -2494,10 +2763,6 @@
             {
               "name": "NPR",
               "url": "https://www.npr.org/2026/11/17/g-s1-153950/up-first-newsletter-faa-ground-stop-trump-asia-trip-nvidia-lindsay-clancy"
-            },
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/11/17/nx-s1-6042448/trump-to-meet-chinese-leader-xi-jinping-and-russias-vladimir-putin-for-joint-summit"
             }
           ]
         },
@@ -2508,8 +2773,12 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197"
+            },
+            {
               "name": "NPR",
-              "url": "https://www.npr.org/2026/11/17/nx-s1-6042448/trump-to-meet-chinese-leader-xi-jinping-and-russias-vladimir-putin-for-joint-summit"
+              "url": "https://www.npr.org/2026/11/17/g-s1-153950/up-first-newsletter-faa-ground-stop-trump-asia-trip-nvidia-lindsay-clancy"
             }
           ]
         }
@@ -2523,7 +2792,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Nov 17",
-      "status": "Iran drones hit US Bahrain base, denies dirty bomb plot; tanker missing in Hormuz; US carrier arrives; peace talks stall.",
+      "status": "Iran drones hit US Bahrain base; tanker missing in Strait of Hormuz; US carrier arrives; dirty bomb plot denied; peace talks stall.",
       "market_impact": 2,
       "actors": [
         {
@@ -2541,8 +2810,8 @@
               "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3374775/iran-fires-drones-us-military-radar-system-bahrain-amid-gulf-tensions"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/15/iran-launches-drone-attacks-against-us-military-base-in-bahrain"
             }
           ]
         },
@@ -2689,7 +2958,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 7,
-      "articles": 19,
+      "articles": 20,
       "impact": 2
     },
     {
@@ -2775,5 +3044,5 @@
     "is_question_day": false
   },
   "concept_count": 4,
-  "built_line": "Built from 376 articles published Mon 12:35 p.m. to Tue 12:35 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (32,555 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 376 articles published Mon 12:42 p.m. to Tue 12:42 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (55,940 tokens) from those sources only; code rejects any number they don't contain."
 }
