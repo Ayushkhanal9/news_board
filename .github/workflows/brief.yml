@@ -5,11 +5,18 @@ name: Morning Brief
 
 on:
   schedule:
-    # GitHub cron is UTC. 10:30 UTC is 6:30 ET in daylight time (Mar–Nov),
-    # 11:30 UTC is 6:30 ET in standard time. `--scheduled` makes the early
-    # run a no-op in winter and the later run a retry if the first was partial.
-    - cron: "30 10 * * *"
-    - cron: "30 11 * * *"
+    # GitHub cron is UTC, and GitHub delays or drops scheduled runs when it is
+    # busy, worst on the hour and half hour (none of the old :30 slots fired on
+    # Nov 18). So: several off-peak slots from 6:07 ET in both daylight and
+    # standard time. `--scheduled` makes a slot before 6 a.m. ET, or after the
+    # edition is complete, stop in seconds; a partial edition gets retried.
+    - cron: "7 10 * * *"
+    - cron: "23 10 * * *"
+    - cron: "41 10 * * *"
+    - cron: "7 11 * * *"
+    - cron: "23 11 * * *"
+    - cron: "41 11 * * *"
+    - cron: "13 12 * * *"
   push:
     # A change to this workflow builds today's edition, to test it.
     branches: [main]
