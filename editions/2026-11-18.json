@@ -1,0 +1,3151 @@
+{
+  "date": "2026-11-18",
+  "date_long": "Wednesday, November 18, 2026",
+  "number": 7,
+  "compiled": "10:20 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Tue 10:20 a.m. to Wed 10:20 a.m. ET",
+  "read_minutes": 5,
+  "words": 1103,
+  "five": [
+    {
+      "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
+      "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
+      "summary": "Former Democratic Rep. Mary Peltola has won one of the U.S.' most watched Senate races.",
+      "short": "Former Democratic Rep. Mary Peltola has won one of the U.S.' most watched Senate races.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2en2vrxmdo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/business/nvidia-earnings-jensen-huang-9.7425620"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/technology/jensen-huang-nvidia-statement.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3374798/jensen-huang-agrees-face-congress-over-nvidia-scandal"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 25.257,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge",
+      "summary": "Russian President Vladimir Putin will meet Thursday with President Trump and Chinese President Xi, escaping the aftermath of a Ukrainian attack that partially collapsed a prized bridge.",
+      "short": "Russian President Vladimir Putin will meet Thursday with President Trump and Chinese President Xi, escaping the aftermath of a Ukrainian attack that partially collapsed a\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/shenzen-jinping-putin-trump-9.7426144"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/17/ukraine-kerch-bridge-attack-russia-crimea-analysis"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-putin-ukraine-war.html"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 22.776,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Democrats Assail Kennedy After U.S. Loses Measles Elimination Status",
+      "url": "https://www.nytimes.com/2026/11/17/us/politics/rfk-jr-measles-democrats.html",
+      "summary": "Incoming senators and prospective presidential candidates blamed the health secretary\u2019s history of vaccine skepticism for the rise of measles in the country.",
+      "short": "Incoming senators and prospective presidential candidates blamed the health secretary\u2019s history of vaccine skepticism for the rise of measles in the country.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c977p71jx0xxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/health/u-s-loses-measles-elimination-status-9.7425114"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/17/us-measles-outbreak-elimination-status"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/us/politics/rfk-jr-measles-democrats.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3374799/us-loses-measles-free-status-vaccinations-fall-cases-and-deaths-mount"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 17.145,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "UK sanctions firms over Israeli West Bank settlements",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o",
+      "summary": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
+      "short": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/united-kingdom-israel-west-bank-construction-companies-settlements-9.7425375"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 15.896,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Israeli parliament elects new speaker backed by Netanyahu\u2019s opponents",
+      "url": "https://www.theguardian.com/world/2026/nov/17/israeli-parliament-elects-new-knesset-speaker-backed-netanyahus-opponents",
+      "summary": "Knesset\u2019s appointment of Matan Kahana marks step towards reversing policies of outgoing government",
+      "short": "Knesset\u2019s appointment of Matan Kahana marks step towards reversing policies of outgoing government",
+      "outlets": [
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/17/israeli-parliament-elects-new-knesset-speaker-backed-netanyahus-opponents"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/world/middleeast/israel-opposition-selects-parliamentary-speaker.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374954/israels-parliament-moves-roll-back-netanyahus-divisive-legacy"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 13.973,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    }
+  ],
+  "regions": [
+    {
+      "key": "canada",
+      "label": "Canada",
+      "story": {
+        "title": "Asean, Canada speed up trade pact over Trump, but can it curb US reliance?",
+        "url": "https://www.scmp.com/week-asia/economics/article/3374945/asean-canada-speed-trade-pact-over-trump-can-it-curb-us-reliance",
+        "summary": "Canada and Asean are closing in on a free-trade agreement after five years of negotiations \u2013 a potential breakthrough that could deepen their economic ties and give businesses more opportunities amid growing uncertainty over global trade. Its greatest value, though, might come from strengthening supply\u2026",
+        "short": "Canada and Asean are closing in on a free-trade agreement after five years of negotiations \u2013 a potential breakthrough that could deepen their economic ties\u2026",
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/week-asia/economics/article/3374945/asean-canada-speed-trade-pact-over-trump-can-it-curb-us-reliance"
+          }
+        ],
+        "published": "Nov 18",
+        "score": 8.372,
+        "regions": [
+          "canada",
+          "us"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "canada",
+          "markets"
+        ],
+        "where": "canada",
+        "skip": false,
+        "label": "Canada"
+      },
+      "more": [
+        {
+          "title": "Carney hails \u2018real progress\u2019 in China-Canada ties but suggests US has no need to worry",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374907/carney-hails-real-progress-china-canada-ties-suggests-us-has-no-need-worry",
+          "summary": "Canadian Prime Minister Mark Carney said on Wednesday that ties with China were \u201cgrowing on every front\u201d after the two countries agreed to ease trade restrictions, but brushed off suggestions that it was a threat to the United States. Carney also said he had raised\u2026",
+          "short": "Canadian Prime Minister Mark Carney said on Wednesday that ties with China were \u201cgrowing on every front\u201d after the two countries agreed to ease trade\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3374907/carney-hails-real-progress-china-canada-ties-suggests-us-has-no-need-worry"
+            }
+          ],
+          "published": "Nov 18",
+          "score": 8.078,
+          "regions": [
+            "canada",
+            "china",
+            "us"
+          ],
+          "topics": [
+            "geopolitics",
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "canada",
+            "china"
+          ],
+          "where": "canada",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Oddly enough, this video game weighs in on Canada's fighter jet options",
+          "url": "https://www.cbc.ca/news/politics/ace-combat-grippen-f-35-canada-procurement-9.7425376",
+          "summary": "The gaming industry might not be the first place to look for military procurement advice, but a recently released video game offers a subtle suggestion for what Canada should pick for its new fighter jet fleet.",
+          "short": "The gaming industry might not be the first place to look for military procurement advice, but a recently released video game offers a subtle suggestion\u2026",
+          "outlets": [
+            "cbc"
+          ],
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/politics/ace-combat-grippen-f-35-canada-procurement-9.7425376"
+            }
+          ],
+          "published": "Nov 18",
+          "score": 7.972,
+          "regions": [
+            "canada"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "canada"
+          ],
+          "where": "canada",
+          "skip": false,
+          "label": "Canada"
+        }
+      ],
+      "why": "A Canada-Asean free-trade pact could deepen economic ties and give businesses more opportunities amid uncertainty over global trade."
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "Europe Is Racing to Make Air Defenses \u2018Cheaper Than What We Are Shooting Down\u2019",
+        "url": "https://www.nytimes.com/2026/11/18/business/russia-europe-defense-tytan-leonardo.html",
+        "summary": "Defense companies are facing calls to increase production, cut costs and keep pace with rapidly evolving technology as the Russian threat intensifies.",
+        "short": "Defense companies are facing calls to increase production, cut costs and keep pace with rapidly evolving technology as the Russian threat intensifies.",
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/11/18/business/russia-europe-defense-tytan-leonardo.html"
+          }
+        ],
+        "published": "Nov 18",
+        "score": 8.564,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [
+          "russia_ukraine"
+        ],
+        "in_title": [
+          "eu"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Labour faces double blow over UK fossil fuel projects",
+          "url": "https://www.theguardian.com/business/2026/nov/18/sse-threatens-to-close-yorkshire-gas-storage-site-unless-ministers-intervene",
+          "summary": "Big North Sea operator EnQuest says it is quitting oil basin, while SSE threatens to close Yorkshire gas storage site",
+          "short": "Big North Sea operator EnQuest says it is quitting oil basin, while SSE threatens to close Yorkshire gas storage site",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/nov/18/sse-threatens-to-close-yorkshire-gas-storage-site-unless-ministers-intervene"
+            }
+          ],
+          "published": "Nov 18",
+          "score": 8.405,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "UK government \u2018breaking the law\u2019 by not stopping decline of wild birds",
+          "url": "https://www.theguardian.com/environment/2026/nov/18/uk-government-angela-eagle-natural-england-wild-birds-decline-",
+          "summary": "Populations at lowest level on record with 45% of native breeding species in decline, environment regulator says",
+          "short": "Populations at lowest level on record with 45% of native breeding species in decline, environment regulator says",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/nov/18/uk-government-angela-eagle-natural-england-wild-birds-decline-"
+            }
+          ],
+          "published": "Nov 18",
+          "score": 8.399,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "geopolitics"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "Ministers to drop foie gras imports ban to help seal EU food trade deal",
+          "url": "https://www.theguardian.com/politics/2026/nov/18/labour-drops-foie-gras-import-ban-eu-food-trade-deal",
+          "summary": "Animal welfare charities criticise \u2018backwards step\u2019 on foie gras, production of which has been banned in UK since 2007",
+          "short": "Animal welfare charities criticise \u2018backwards step\u2019 on foie gras, production of which has been banned in UK since 2007",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/nov/18/labour-drops-foie-gras-import-ban-eu-food-trade-deal"
+            }
+          ],
+          "published": "Nov 18",
+          "score": 8.37,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "markets"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ],
+      "why": "European defense firms face calls to boost output and cut costs as air-defense demand grows, a signal for sector orders."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
+      "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
+      "summary": "Former Democratic Rep. Mary Peltola has won one of the U.S.' most watched Senate races.",
+      "short": "Former Democratic Rep. Mary Peltola has won one of the U.S.' most watched Senate races.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2en2vrxmdo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/business/nvidia-earnings-jensen-huang-9.7425620"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/technology/jensen-huang-nvidia-statement.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3374798/jensen-huang-agrees-face-congress-over-nvidia-scandal"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 25.257,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge",
+      "summary": "Russian President Vladimir Putin will meet Thursday with President Trump and Chinese President Xi, escaping the aftermath of a Ukrainian attack that partially collapsed a prized bridge.",
+      "short": "Russian President Vladimir Putin will meet Thursday with President Trump and Chinese President Xi, escaping the aftermath of a Ukrainian attack that partially collapsed a\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/shenzen-jinping-putin-trump-9.7426144"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/17/ukraine-kerch-bridge-attack-russia-crimea-analysis"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-putin-ukraine-war.html"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 22.776,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Democrats Assail Kennedy After U.S. Loses Measles Elimination Status",
+      "url": "https://www.nytimes.com/2026/11/17/us/politics/rfk-jr-measles-democrats.html",
+      "summary": "Incoming senators and prospective presidential candidates blamed the health secretary\u2019s history of vaccine skepticism for the rise of measles in the country.",
+      "short": "Incoming senators and prospective presidential candidates blamed the health secretary\u2019s history of vaccine skepticism for the rise of measles in the country.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c977p71jx0xxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/health/u-s-loses-measles-elimination-status-9.7425114"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/17/us-measles-outbreak-elimination-status"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/us/politics/rfk-jr-measles-democrats.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3374799/us-loses-measles-free-status-vaccinations-fall-cases-and-deaths-mount"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 17.145,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "UK sanctions firms over Israeli West Bank settlements",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o",
+      "summary": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
+      "short": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/united-kingdom-israel-west-bank-construction-companies-settlements-9.7425375"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 15.896,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Israeli parliament elects new speaker backed by Netanyahu\u2019s opponents",
+      "url": "https://www.theguardian.com/world/2026/nov/17/israeli-parliament-elects-new-knesset-speaker-backed-netanyahus-opponents",
+      "summary": "Knesset\u2019s appointment of Matan Kahana marks step towards reversing policies of outgoing government",
+      "short": "Knesset\u2019s appointment of Matan Kahana marks step towards reversing policies of outgoing government",
+      "outlets": [
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/17/israeli-parliament-elects-new-knesset-speaker-backed-netanyahus-opponents"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/17/world/middleeast/israel-opposition-selects-parliamentary-speaker.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3374954/israels-parliament-moves-roll-back-netanyahus-divisive-legacy"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 13.973,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "A tarmac hug with Xi and a handshake with Putin, how Trump began his China visit",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3374951/tarmac-hug-xi-and-handshake-putin-how-trump-began-his-china-visit",
+      "summary": "Handshakes, warm welcomes and carefully staged photo opportunities defined US President Donald Trump\u2019s first day in Shenzhen on Wednesday, as China showcased its diplomatic priorities ahead of a planned three-way summit with Russia. Here are the key moments from the day.",
+      "short": "Handshakes, warm welcomes and carefully staged photo opportunities defined US President Donald Trump\u2019s first day in Shenzhen on Wednesday, as China showcased its diplomatic priorities\u2026",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374951/tarmac-hug-xi-and-handshake-putin-how-trump-began-his-china-visit"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 11.928,
+      "regions": [
+        "china",
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "russia_ukraine"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    },
+    {
+      "title": "EU proposes \u20ac45bn loan for Ukraine to avert cash crisis and boost defences",
+      "url": "https://www.theguardian.com/world/2026/nov/18/eu-loan-ukraine-cash-crisis-defences-von-der-leyen-kyiv",
+      "summary": "Von der Leyen says she wants to give Kyiv \u2018strong hand\u2019 in talks and is confident all 27 member states will back idea",
+      "short": "Von der Leyen says she wants to give Kyiv \u2018strong hand\u2019 in talks and is confident all 27 member states will back idea",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/18/eu-loan-ukraine-cash-crisis-defences-von-der-leyen-kyiv"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3374925/eu-proposes-new-us49-billion-ukraine-loan-2027"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 11.926,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "\u2018Zero\u2019 evidence that recent cascade of tech outages are linked, says Rubio",
+      "url": "https://www.theguardian.com/us-news/2026/nov/18/zero-evidence-recent-tech-outages-linked-marco-rubio",
+      "summary": "US secretary of state\u2019s comments come as vulnerability in programming language Java highlighted",
+      "short": "US secretary of state\u2019s comments come as vulnerability in programming language Java highlighted",
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvxxwpwz2o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/18/zero-evidence-recent-tech-outages-linked-marco-rubio"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 11.453,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "\u2018Oh wow\u2019: how Philippine fried chicken diplomacy won over Donald Trump",
+      "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3374900/oh-wow-how-philippine-fried-chicken-diplomacy-won-over-donald-trump",
+      "summary": "US President Donald Trump is known for his love of fast food \u2013 and Philippine President Ferdinand Marcos Jnr delivered just that, treating the American delegation to Jollibee on their first night in Manila. Speaking to Trump during his visit to Malacanang Palace on Wednesday\u2026",
+      "short": "US President Donald Trump is known for his love of fast food \u2013 and Philippine President Ferdinand Marcos Jnr delivered just that, treating the American\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/world/asia/trump-marcos-philippines-fried-chicken-jollibee.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3374900/oh-wow-how-philippine-fried-chicken-diplomacy-won-over-donald-trump"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 11.035,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Pakistani man sentenced to 27 years for Iran-backed plot to kill Trump",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ezz8n394o",
+      "summary": "Asif Merchant was found guilty in March of trying to hire undercover FBI agents as hitmen to assassinate US officials, including the president.",
+      "short": "Asif Merchant was found guilty in March of trying to hire undercover FBI agents as hitmen to assassinate US officials, including the president.",
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ezz8n394o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/17/pakistani-man-jailed-trump-murder-plot"
+        }
+      ],
+      "published": "Nov 17",
+      "score": 10.93,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Wed)",
+        "change_pct": 0.28,
+        "date": "2026-11-18",
+        "date_text": "Wed Nov 18",
+        "close": 59024.28,
+        "close_text": "59,024.28",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Tue)",
+        "change_pct": -0.74,
+        "date": "2026-11-17",
+        "date_text": "Tue Nov 17",
+        "close": 24328.38,
+        "close_text": "24,328.38",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Tue)",
+        "change_pct": -1.64,
+        "date": "2026-11-17",
+        "date_text": "Tue Nov 17",
+        "close": 50759.42,
+        "close_text": "50,759.42",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Mon)",
+        "change_pct": -1.92,
+        "date": "2026-11-16",
+        "date_text": "Mon Nov 16",
+        "close": 7416.59,
+        "close_text": "7,416.59",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,416.59",
+        "note": "5.1% below 52-week high",
+        "date_text": "Nov 16"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$92.14",
+        "note": "+2.2%",
+        "date_text": "Nov 11"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "note": "+0.2% (weaker yen)",
+        "date_text": "Nov 13"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.12%",
+        "note": "\u22123 bp",
+        "date_text": "Nov 16"
+      }
+    ],
+    "headline": "Tuesday was red. Wednesday was green.",
+    "caption": "Latest daily closes: S&P 500 on Mon Nov 16; Nasdaq and Dow on Tue Nov 17; Nikkei on Wed Nov 18. Best: Nikkei +0.28%. Worst: S&P 500 \u22121.92%.",
+    "as_of": "2026-11-18"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-16",
+        "close": 7659.44
+      },
+      {
+        "date": "2026-10-19",
+        "close": 7690.73
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7712.57
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7757.17
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      }
+    ],
+    "change_pct": -3.17,
+    "headline": "S&P 500 down 3.2% in a month",
+    "caption": "Daily closes, Oct 16 to Nov 16. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 18",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 21 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 17",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 21 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 18",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 29 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 30 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22120.74%",
+      "sub": "Nasdaq \u22120.74% \u00b7 Nov 17",
+      "text": "Nasdaq: 24,328.38, \u22120.74% vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22121.92%",
+      "sub": "S&P 500 \u22121.92% \u00b7 Nov 16",
+      "text": "S&P 500: 7,416.59, \u22121.92% vs the previous reading (Mon Nov 16)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22121.64%",
+      "sub": "Dow \u22121.64% \u00b7 Nov 17",
+      "text": "Dow: 50,759.42, \u22121.64% vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +0.28%",
+      "sub": "Nikkei +0.28% \u00b7 Nov 18",
+      "text": "Nikkei: 59,024.28, +0.28% vs the previous reading (Wed Nov 18)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $92.14",
+      "sub": "Brent $92.14 \u00b7 Nov 11",
+      "text": "Brent oil: $92.14, +2.2% vs the previous reading (Wed Nov 11)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 159.93",
+      "sub": "Yen per $ 159.93 \u00b7 Nov 13",
+      "text": "Yen per dollar: 159.93, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.12%",
+      "sub": "10-yr yield 5.12% \u00b7 Nov 16",
+      "text": "10-yr Treasury: 5.12%, \u22123 bp vs the previous reading (Mon Nov 16)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.83%",
+      "sub": "2-yr yield 4.83% \u00b7 Nov 16",
+      "text": "2-yr Treasury: 4.83%, \u22125 bp vs the previous reading (Mon Nov 16)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.11%",
+      "sub": "30-yr mortgage 7.11% \u00b7 Nov 12",
+      "text": "30-yr US mortgage rate: 7.11%, \u22127 bp vs the previous reading (Thu Nov 12)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 122.65",
+      "sub": "Dollar index 122.65 \u00b7 Nov 13",
+      "text": "Broad US dollar index: 122.65, +0.1% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Nov 13",
+      "text": "Canadian dollars per US dollar: 1.43, 0.0% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 94.24",
+      "sub": "Rupees per $ 94.24 \u00b7 Nov 13",
+      "text": "Rupees per US dollar: 94.24, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 18); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 17); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 18); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22120.44%",
+      "sub": "NVDA \u22120.44% \u00b7 Nov 17",
+      "text": "Nvidia (NVDA) stock: $155.46, \u22120.44% on the day (Nov 17)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22121.24%",
+      "sub": "GOOGL \u22121.24% \u00b7 Nov 17",
+      "text": "Alphabet (GOOGL) stock: $280.20, \u22121.24% on the day (Nov 17)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22121.20%",
+      "sub": "META \u22121.20% \u00b7 Nov 17",
+      "text": "Meta (META) stock: $618.87, \u22121.20% on the day (Nov 17)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +0.05%",
+      "sub": "AMZN +0.05% \u00b7 Nov 17",
+      "text": "Amazon (AMZN) stock: $257.89, +0.05% on the day (Nov 17)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22124.92%",
+      "sub": "AMPX \u22124.92% \u00b7 Nov 17",
+      "text": "Amprius (AMPX) stock: $6.77, \u22124.92% on the day (Nov 17)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 21 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 21 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 22 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "ECB rate decision (Dec 17)",
+      "Bank of Japan rate decision (Dec 18)",
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Nvidia CEO exit",
+        "detail": "Huang not reinstated",
+        "tone": "risk",
+        "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
+        "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Guardian",
+          "NPR",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Ukraine bridge attack",
+        "detail": "Putin to meet Trump Xi",
+        "tone": "risk",
+        "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
+        "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Guardian",
+          "NPR",
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Canada ASEAN trade pact",
+        "detail": "Speed up trade pact",
+        "tone": "progress",
+        "title": "Asean, Canada speed up trade pact over Trump, but can it curb US reliance?",
+        "url": "https://www.scmp.com/week-asia/economics/article/3374945/asean-canada-speed-trade-pact-over-trump-can-it-curb-us-reliance",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "tech-stocks",
+        "label": "Tech stocks",
+        "fact": "NVDA",
+        "sub": "NVDA \u22120.44% \u00b7 Nov 17"
+      },
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $92.14 \u00b7 Nov 11"
+      },
+      {
+        "id": "canadian-dollar",
+        "label": "Canadian dollar",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.43 \u00b7 Nov 13"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "tech-stocks",
+        "lands": "tech",
+        "weight": 2
+      },
+      {
+        "event": "e2",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2
+      },
+      {
+        "event": "e3",
+        "channel": "canadian-dollar",
+        "lands": "currencies",
+        "weight": 1
+      }
+    ],
+    "rows": [
+      "Nvidia CEO exit \u2192 Tech stocks \u2192 Your tech stocks (notable)",
+      "Ukraine bridge attack \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Canada ASEAN trade pact \u2192 Canadian dollar \u2192 Currencies and travel (minor)"
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 2772,
+      "output_tokens": 6220
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "279 articles from 7 outlets, published Tue 10:20 a.m. to Wed 10:20 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,772 tokens in, 6,220 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,416.59",
+        "change": "\u22123.2%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 16",
+        "since_text": "Oct 16",
+        "size": 3.1705973282642006,
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 7659.44
+          },
+          {
+            "date": "2026-10-19",
+            "close": 7690.73
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7712.57
+          },
+          {
+            "date": "2026-10-21",
+            "close": 7757.17
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7663.43
+          },
+          {
+            "date": "2026-10-23",
+            "close": 7623.68
+          },
+          {
+            "date": "2026-10-26",
+            "close": 7676.77
+          },
+          {
+            "date": "2026-10-27",
+            "close": 7722.6
+          },
+          {
+            "date": "2026-10-28",
+            "close": 7743.98
+          },
+          {
+            "date": "2026-10-29",
+            "close": 7720.39
+          },
+          {
+            "date": "2026-10-30",
+            "close": 7580.07
+          },
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,328.38",
+        "change": "\u22128.0%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 17",
+        "since_text": "Oct 19",
+        "size": 7.9547453755813695,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 26430.89
+          },
+          {
+            "date": "2026-10-20",
+            "close": 26424.82
+          },
+          {
+            "date": "2026-10-21",
+            "close": 26702.86
+          },
+          {
+            "date": "2026-10-22",
+            "close": 26008.86
+          },
+          {
+            "date": "2026-10-23",
+            "close": 25955.34
+          },
+          {
+            "date": "2026-10-26",
+            "close": 26169.38
+          },
+          {
+            "date": "2026-10-27",
+            "close": 26477.81
+          },
+          {
+            "date": "2026-10-28",
+            "close": 26549.85
+          },
+          {
+            "date": "2026-10-29",
+            "close": 26184.72
+          },
+          {
+            "date": "2026-10-30",
+            "close": 25437.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 25164.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$92.14",
+        "change": "\u221229.1%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 11",
+        "since_text": "Oct 12",
+        "size": 29.095806079261248,
+        "points": [
+          {
+            "date": "2026-10-12",
+            "close": 129.95
+          },
+          {
+            "date": "2026-10-13",
+            "close": 125.78
+          },
+          {
+            "date": "2026-10-14",
+            "close": 126.55
+          },
+          {
+            "date": "2026-10-15",
+            "close": 126.35
+          },
+          {
+            "date": "2026-10-16",
+            "close": 119.33
+          },
+          {
+            "date": "2026-10-19",
+            "close": 118.82
+          },
+          {
+            "date": "2026-10-20",
+            "close": 115.22
+          },
+          {
+            "date": "2026-10-21",
+            "close": 117.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 125.39
+          },
+          {
+            "date": "2026-10-23",
+            "close": 128.3
+          },
+          {
+            "date": "2026-10-26",
+            "close": 128.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 123.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 119.2
+          },
+          {
+            "date": "2026-10-29",
+            "close": 115.28
+          },
+          {
+            "date": "2026-10-30",
+            "close": 120.15
+          },
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "change": "+1.0%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 13",
+        "since_text": "Oct 13",
+        "size": 0.9914119727203796,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 158.36
+          },
+          {
+            "date": "2026-10-14",
+            "close": 158.84
+          },
+          {
+            "date": "2026-10-15",
+            "close": 158.18
+          },
+          {
+            "date": "2026-10-16",
+            "close": 158.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 158.49
+          },
+          {
+            "date": "2026-10-20",
+            "close": 158.2
+          },
+          {
+            "date": "2026-10-21",
+            "close": 158.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 157.11
+          },
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.12%",
+        "change": "+3 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Nov 16",
+        "since_text": "Oct 16",
+        "size": 0.3,
+        "points": [
+          {
+            "date": "2026-10-16",
+            "close": 5.09
+          },
+          {
+            "date": "2026-10-19",
+            "close": 5.15
+          },
+          {
+            "date": "2026-10-20",
+            "close": 5.12
+          },
+          {
+            "date": "2026-10-21",
+            "close": 5.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4.96
+          },
+          {
+            "date": "2026-10-23",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4.99
+          },
+          {
+            "date": "2026-10-28",
+            "close": 5.05
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4.98
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 29.1%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-11-18",
+    "today": "2026-11-18",
+    "end": "2027-02-01",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-11-18",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-18",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-18",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.83,
+      "label": "2-yr yield 4.83%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.83% on Nov 16) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead. It stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$155.46",
+        "change": "\u22120.44%",
+        "dir": "down",
+        "date_text": "Nov 17",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 217.09
+          },
+          {
+            "date": "2026-10-20",
+            "close": 216.47
+          },
+          {
+            "date": "2026-10-21",
+            "close": 221.97
+          },
+          {
+            "date": "2026-10-22",
+            "close": 212.21
+          },
+          {
+            "date": "2026-10-23",
+            "close": 210.96
+          },
+          {
+            "date": "2026-10-26",
+            "close": 216.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 217.94
+          },
+          {
+            "date": "2026-10-28",
+            "close": 215.38
+          },
+          {
+            "date": "2026-10-29",
+            "close": 213.66
+          },
+          {
+            "date": "2026-10-30",
+            "close": 204.64
+          },
+          {
+            "date": "2026-11-02",
+            "close": 202.06
+          },
+          {
+            "date": "2026-11-03",
+            "close": 206.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 200.13
+          },
+          {
+            "date": "2026-11-05",
+            "close": 181.6
+          },
+          {
+            "date": "2026-11-06",
+            "close": 186.64
+          },
+          {
+            "date": "2026-11-09",
+            "close": 178.67
+          },
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          }
+        ],
+        "month": "\u221228.4%",
+        "stories": [
+          {
+            "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
+            "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai"
+          },
+          {
+            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
+            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement"
+          }
+        ],
+        "more": 5
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$280.20",
+        "change": "\u22121.24%",
+        "dir": "down",
+        "date_text": "Nov 17",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 344.18
+          },
+          {
+            "date": "2026-10-20",
+            "close": 340.275
+          },
+          {
+            "date": "2026-10-21",
+            "close": 334.76
+          },
+          {
+            "date": "2026-10-22",
+            "close": 324.22
+          },
+          {
+            "date": "2026-10-23",
+            "close": 320.21
+          },
+          {
+            "date": "2026-10-26",
+            "close": 316.8
+          },
+          {
+            "date": "2026-10-27",
+            "close": 320.58
+          },
+          {
+            "date": "2026-10-28",
+            "close": 324.89
+          },
+          {
+            "date": "2026-10-29",
+            "close": 283.82
+          },
+          {
+            "date": "2026-10-30",
+            "close": 279.84
+          },
+          {
+            "date": "2026-11-02",
+            "close": 278.99
+          },
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          }
+        ],
+        "month": "\u221218.6%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$618.87",
+        "change": "\u22121.20%",
+        "dir": "down",
+        "date_text": "Nov 17",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 705.44
+          },
+          {
+            "date": "2026-10-20",
+            "close": 694.25
+          },
+          {
+            "date": "2026-10-21",
+            "close": 697.52
+          },
+          {
+            "date": "2026-10-22",
+            "close": 648.85
+          },
+          {
+            "date": "2026-10-23",
+            "close": 642.62
+          },
+          {
+            "date": "2026-10-26",
+            "close": 630.56
+          },
+          {
+            "date": "2026-10-27",
+            "close": 620.19
+          },
+          {
+            "date": "2026-10-28",
+            "close": 612.49
+          },
+          {
+            "date": "2026-10-29",
+            "close": 624.52
+          },
+          {
+            "date": "2026-10-30",
+            "close": 614.99
+          },
+          {
+            "date": "2026-11-02",
+            "close": 606.73
+          },
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          }
+        ],
+        "month": "\u221212.3%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$257.89",
+        "change": "+0.05%",
+        "dir": "up",
+        "date_text": "Nov 17",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 262.45
+          },
+          {
+            "date": "2026-10-20",
+            "close": 262.63
+          },
+          {
+            "date": "2026-10-21",
+            "close": 262.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 250.38
+          },
+          {
+            "date": "2026-10-23",
+            "close": 248.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 249.09
+          },
+          {
+            "date": "2026-10-27",
+            "close": 253.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 254.6
+          },
+          {
+            "date": "2026-10-29",
+            "close": 243.79
+          },
+          {
+            "date": "2026-10-30",
+            "close": 240.35
+          },
+          {
+            "date": "2026-11-02",
+            "close": 245.63
+          },
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          }
+        ],
+        "month": "\u22121.7%",
+        "stories": [
+          {
+            "title": "This Town Revolted Against Amazon\u2019s \u2018Drone Highway\u2019",
+            "url": "https://www.nytimes.com/2026/11/18/us/politics/amazon-delivery-drones-massachusetts.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$6.77",
+        "change": "\u22124.92%",
+        "dir": "down",
+        "date_text": "Nov 17",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 7.59
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7.58
+          },
+          {
+            "date": "2026-10-21",
+            "close": 8.31
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7.91
+          },
+          {
+            "date": "2026-10-23",
+            "close": 8.18
+          },
+          {
+            "date": "2026-10-26",
+            "close": 8.35
+          },
+          {
+            "date": "2026-10-27",
+            "close": 8.88
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.16
+          },
+          {
+            "date": "2026-10-29",
+            "close": 9.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 8.38
+          },
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          }
+        ],
+        "month": "\u221210.8%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "How a trade pact lowers one-market dependence",
+    "steps": [
+      {
+        "label": "Lower tariffs",
+        "detail": "A free-trade deal cuts the tax on goods from partner countries."
+      },
+      {
+        "label": "Cheaper partner goods",
+        "detail": "Partner goods become more price-competitive than goods from non-members."
+      },
+      {
+        "label": "Buyers switch sources",
+        "detail": "Companies buy more from partners because the total import cost is lower."
+      },
+      {
+        "label": "Reliance falls",
+        "detail": "Trade shifts across more countries, so one partner has less leverage."
+      }
+    ],
+    "explain": "A free-trade agreement removes tariffs, making member countries' products cheaper relative to non-members. Importers shift orders toward those cheaper sources. Over time, a country's total trade spreads across more partners, so any single trading partner can cause less damage with tariffs or restrictions.",
+    "today": "Canada and Asean are speeding up a free-trade agreement to curb reliance on the US.",
+    "remember": "Cheaper partner goods spread trade, reducing any one partner's leverage.",
+    "story": {
+      "title": "Asean, Canada speed up trade pact over Trump, but can it curb US reliance?",
+      "url": "https://www.scmp.com/week-asia/economics/article/3374945/asean-canada-speed-trade-pact-over-trump-can-it-curb-us-reliance",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 5
+  },
+  "lead": {
+    "question": "Will Nvidia's leadership decision weigh on its stock?",
+    "bull": {
+      "headline": "Nvidia rides out leadership question",
+      "points": [
+        "If shareholders view the board's move as continuity, Nvidia may resume its prior trading range.",
+        "If product plans stay unchanged, customer orders for Nvidia chips may not shift.",
+        "If leadership uncertainty fades, the stock could follow the wider market higher."
+      ]
+    },
+    "bear": {
+      "headline": "Leadership doubts pressure Nvidia shares",
+      "points": [
+        "If investors treat the news as a governance warning, Nvidia shares may keep sliding.",
+        "If customers doubt the product roadmap, they may hedge by buying from competing chipmakers.",
+        "If index funds trim Nvidia on leadership risk, selling pressure could persist."
+      ]
+    },
+    "watch": "Watch whether Nvidia shares stabilize or fall further on the leadership headline.",
+    "story": {
+      "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
+      "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Guardian",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 6,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "India\u2019s Humyn Labs raises $47M to feed U.S. robotics companies the data they need",
+            "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "American A.I. Models Have Potential to Be Turned Against U.S., Study Finds",
+            "url": "https://www.nytimes.com/2026/11/18/us/politics/audit-ai-terrorist-attack-plans.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
+            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
+            "outlets": [
+              "BBC News",
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "US seeks stronger Southeast Asia ties to keep sensitive technology out of \u2018wrong hands\u2019",
+            "url": "https://www.scmp.com/week-asia/politics/article/3374937/us-seeks-stronger-southeast-asia-ties-keep-sensitive-technology-out-wrong-hands",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Nvidia isn\u2019t selling any more AI chips to China",
+            "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Jensen Huang says he would be \u2018honored\u2019 to return to Nvidia as CEO",
+            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement",
+            "outlets": [
+              "CBC News",
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch",
+              "The Verge"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "150 of 377 posts in Hacker News's November \"Who is hiring?\" thread mention AI (40%), up from 39% in October.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Nov 18",
+      "status": "EU proposes \u20ac45bn Ukraine loan; Putin, Xi, Trump hold trilateral summit; Russian nuclear bombers draw regional scrambles.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "To rebuild the Kerch bridge after Ukrainian strike.",
+          "leverage": "Flew nuclear bombers through region, prompting Japan and South Korea to scramble jets.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/nov/18/apec-summit-live-updates-xi-putin-trump-world-leaders-gather-in-china"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/live/2026/11/18/world/trump-china-asia-apec/putin-renews-his-warm-bond-with-xi"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/shenzen-jinping-putin-trump-9.7426144"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "To hit Russian infrastructure and receive EU loan to strengthen defences.",
+          "leverage": "Large-scale drone and missile operations; EU proposed \u20ac45bn loan to give Kyiv strong hand.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/eu-loan-ukraine-cash-crisis-defences-von-der-leyen-kyiv"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3374925/eu-proposes-new-us49-billion-ukraine-loan-2027"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To discuss Russia's war in Ukraine and world peace with Xi and Putin.",
+          "leverage": "Planned trilateral meeting with Xi and Putin.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/18/nx-s1-6027645/trump-to-meet-with-russias-putin-and-chinas-xi-for-historic-joint-meeting"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/18/nx-s1-6045518/trump-china-xi-putin"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "wants": "To host trilateral meeting and stand up against trade protectionism.",
+          "leverage": "Hosting trilateral meeting with Trump and Putin.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3374951/tarmac-hug-xi-and-handshake-putin-how-trump-began-his-china-visit"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d75x5wwwwo"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/shenzen-jinping-putin-trump-9.7426144"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-18"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Nov 18",
+      "status": "Iran fires missiles and drones at Kuwait and Bahrain; US retaliates; tanker missing; dirty bomb plot denied.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "To launch missile and drone attacks on Gulf Arab states and deny dirty bomb plot.",
+          "leverage": "Missile and drone attacks; threats to strike US first if escalation unavoidable.",
+          "red_line": "Will attack United States first if it decides another escalation cannot be avoided.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/world/middleeast/iran-attacks-bahrain-kuwait-ships-hormuz.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3374868/iran-us-trade-threats-over-dirty-bombs-and-first-strikes-new-war-wave-looms"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To strike Iranian targets and take seriously any plot against Washington.",
+          "leverage": "Air strikes on Iranian missile launch sites and third aircraft carrier in Middle East.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq808vzd3nnpo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/17/trump-reported-iranian-plot-dirty-bomb-washington"
+            }
+          ]
+        },
+        {
+          "name": "Bahrain",
+          "wants": "To repel Iranian attacks and host US Navy's 5th Fleet.",
+          "leverage": "Hosts US Navy's 5th Fleet and reports attacks.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/world/middleeast/iran-attacks-bahrain-kuwait-ships-hormuz.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "To repel Iranian attacks.",
+          "leverage": "Repelled first Iranian attack in two months.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/world/middleeast/iran-attacks-bahrain-kuwait-ships-hormuz.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-18"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Nov 18",
+      "status": "Israeli parliament elects anti-Netanyahu speaker; UK and allies sanction settler firms; settlers kill Palestinian woman; allies urge aid access.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "To track Palestinians using Amazon facial recognition and continue settlement expansion.",
+          "leverage": "Airstrikes on Hamas commanders, control of aid supplies, facial recognition technology.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/16/israel-amazon-facial-recognition-palestinians"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/hamas-killed-gaza-israel-9.7422641"
+            }
+          ]
+        },
+        {
+          "name": "Gaza health authorities",
+          "wants": "Not in recent coverage",
+          "leverage": "Reporting casualty counts to media.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3374264/israeli-strike-gaza-hospital-kills-11-deadliest-attack-election"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo"
+            }
+          ]
+        },
+        {
+          "name": "UK, Australia, Canada, Italy",
+          "wants": "To get Israel to allow rapid and unimpeded humanitarian access to Gaza.",
+          "leverage": "Public calls urging Israel to allow aid and sanctions on Israeli settler firms.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/united-kingdom-israel-west-bank-construction-companies-settlements-9.7425375"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/17/ed-miliband-israel-west-bank-settlements-sanctions"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-18"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 5,
+      "articles": 9,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 7,
+      "articles": 23,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 5,
+      "articles": 9,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [],
+    "score": {
+      "correct": 0,
+      "answered": 0,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 5,
+  "built_line": "Built from 352 articles published Tue 10:20 a.m. to Wed 10:20 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (37,456 tokens) from those sources only; code rejects any number they don't contain."
+}
