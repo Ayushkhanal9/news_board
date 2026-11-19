@@ -1,0 +1,3202 @@
+{
+  "date": "2026-11-19",
+  "date_long": "Thursday, November 19, 2026",
+  "number": 8,
+  "compiled": "1:56 p.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Wed 1:56 p.m. to Thu 1:56 p.m. ET",
+  "read_minutes": 4,
+  "words": 1002,
+  "five": [
+    {
+      "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
+      "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o",
+      "summary": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
+      "short": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trump-xi-putin-apec-meeting-9.7427718"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/symbolism-over-substance-what-trump-xi-and-putins-historic-meeting-achieved/articleshow/135999915.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/new-page-in-history-xi-trump-and-putin-summit-was-more-of-a-footnote"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/19/world/asia/xi-putin-trump-meeting-china-russia.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3375070/xi-trump-putin-trilateral-breaks-historic-ground"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 24.891,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "russia_ukraine"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+      "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
+      "summary": "Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of the House.",
+      "short": "Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49873dn95o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/world/business/dario-amodei-net-worth-soars-after-ant-ipo-how-anthropic-ceos-1-3-stake-at-83-a-share-boosted-his-fortune/articleshow/135997587.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/how-anthropics-dario-amodei-thinks-about-ai"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/big-tech/article/3375005/anthropics-record-us813-billion-ipo-arms-us-ai-giant-price-war-chinese-rivals"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 23.799,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech",
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "The U.N.'s top court rules Myanmar committed genocide against the Rohingya",
+      "url": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya",
+      "summary": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during military operations in the northern Rakhine state in 2017.",
+      "short": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during military operations in the northern Rakhine state\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/hague-icj-court-myanmar-rohingya-ruling-9.7427764"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/19/world/europe/myanmar-genocide-icj-decision-.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375102/un-top-court-says-myanmar-committed-genocide-against-rohingya"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 23.415,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Florida pastor found guilty over 2021 assassination of Haitian president",
+      "url": "https://www.theguardian.com/us-news/2026/nov/18/florida-pastor-guilty-haiti-president-assassination",
+      "summary": "Christian Emmanuel Sanon faces life in prison after conviction on charges arising from killing of Jovenel Mo\u00efse",
+      "short": "Christian Emmanuel Sanon faces life in prison after conviction on charges arising from killing of Jovenel Mo\u00efse",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm702q0lg50po"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/florida-pastor-haiti-president-assassination-9.7427251"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/18/florida-pastor-guilty-haiti-president-assassination"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/world/americas/haiti-pastor-assassination-moise.html"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 16.9,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Violence rises in Bangladesh as ex-PM Hasina\u2019s supporters escalate protests",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3375123/violence-rises-bangladesh-ex-pm-hasinas-supporters-escalate-protests",
+      "summary": "Fresh violence broke out in Bangladesh on Thursday as former prime minister Sheikh Hasina\u2019s supporters tried to bring businesses and public transport to a halt, with mixed success, and Prime Minister Tarique Rahman blamed India for the unrest. Unrelated protests by garment workers demanding higher\u2026",
+      "short": "Fresh violence broke out in Bangladesh on Thursday as former prime minister Sheikh Hasina\u2019s supporters tried to bring businesses and public transport to a halt\u2026",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/bangladesh-violent-protest-sheikh-hasina-planned-return"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3375123/violence-rises-bangladesh-ex-pm-hasinas-supporters-escalate-protests"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 11.194,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    }
+  ],
+  "regions": [
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "UK-EU reset talks will go \u2018down to the wire\u2019 as crunch summit approaches",
+        "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees",
+        "summary": "Britain understood to have made concessions on youth mobility scheme as negotiations on wider deal continue",
+        "short": "Britain understood to have made concessions on youth mobility scheme as negotiations on wider deal continue",
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/19/uk-eu-reset-talks-andy-burnham-food-farming-tuition-fees"
+          }
+        ],
+        "published": "Nov 19",
+        "score": 8.365,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "eu",
+          "geopolitics"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Europe"
+      },
+      "more": [
+        {
+          "title": "What is at stake at the EU-UK summit in Brussels?",
+          "url": "https://www.theguardian.com/politics/2026/nov/19/eu-uk-summit-explainer-burnham-brexit-brussels",
+          "summary": "Leaders will wrestle with easing Brexit red tape, restoring emissions trading and opening up youth mobility",
+          "short": "Leaders will wrestle with easing Brexit red tape, restoring emissions trading and opening up youth mobility",
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/nov/19/eu-uk-summit-explainer-burnham-brexit-brussels"
+            }
+          ],
+          "published": "Nov 19",
+          "score": 8.02,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "geopolitics"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "After Deadly Train Crash, Spain Asks: Did It Grow Too Much, Too Quickly?",
+          "url": "https://www.nytimes.com/2026/11/19/world/europe/spain-trains-infrastructure.html",
+          "summary": "As an election nears, a railway disaster in Spain has set off debate over whether maintenance of its infrastructure kept pace with its booming population.",
+          "short": "As an election nears, a railway disaster in Spain has set off debate over whether maintenance of its infrastructure kept pace with its booming population.",
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/world/europe/spain-trains-infrastructure.html"
+            }
+          ],
+          "published": "Nov 19",
+          "score": 7.339,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ],
+      "why": "A UK-EU deal would change trade terms and can move sterling; watch whether the summit closes."
+    },
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "Russia\u2019s Takeover of Japan Tobacco Units Deals $8.6 Billion Blow",
+        "url": "https://www.nytimes.com/2026/11/19/business/russia-japan-tobacco-loss.html",
+        "summary": "The move against the Japanese government-backed cigarette maker highlights worsening tensions between the countries, even as their leaders try to keep diplomatic channels open.",
+        "short": "The move against the Japanese government-backed cigarette maker highlights worsening tensions between the countries, even as their leaders try to keep diplomatic channels open.",
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/11/19/business/russia-japan-tobacco-loss.html"
+          }
+        ],
+        "published": "Nov 19",
+        "score": 8.372,
+        "regions": [
+          "japan"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [
+          "russia_ukraine"
+        ],
+        "in_title": [
+          "japan",
+          "russia_ukraine"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Japan"
+      },
+      "more": [],
+      "why": "Seizure of Japan Tobacco units is an $8.6bn hit and raises expropriation risk for other foreign companies in Russia."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "Anthropic Opens Trading on Wall Street as a $2 Trillion Company",
+        "url": "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html",
+        "summary": "The San Francisco company was the first major A.I. lab to go public in a highly anticipated moment for the tech industry.",
+        "short": "The San Francisco company was the first major A.I. lab to go public in a highly anticipated moment for the tech industry.",
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html"
+          }
+        ],
+        "published": "Nov 19",
+        "score": 8.426,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "China\u2019s abundant electricity is not yet a decisive AI edge",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3374771/chinas-abundant-electricity-not-yet-decisive-ai-edge",
+          "summary": "As Washington continues to tighten controls over advanced chip exports, China faces greater obstacles to accessing high-performance processors. The fall of Nvidia CEO Jensen Huang, a prominent advocate for selling chips to China, adds another layer of uncertainty.",
+          "short": "As Washington continues to tighten controls over advanced chip exports, China faces greater obstacles to accessing high-performance processors. The fall of Nvidia CEO Jensen Huang\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/china-opinion/article/3374771/chinas-abundant-electricity-not-yet-decisive-ai-edge"
+            }
+          ],
+          "published": "Nov 19",
+          "score": 7.963,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Alibaba accelerates pivot to in-house chips after reporting jump in sales",
+          "url": "https://www.scmp.com/tech/big-tech/article/3375093/alibabas-ai-bet-paying-cloud-services-drive-10-revenue-jump",
+          "summary": "Alibaba Group Holding is accelerating its pivot to domestic microchips, as chief executive Eddie Wu Yongming said the company was training its next-generation AI models on in-house chips after reporting a better-than-expected uptick in revenue and profit. \u201cInfrastructure powered by our own domestically developed chips\u2026",
+          "short": "Alibaba Group Holding is accelerating its pivot to domestic microchips, as chief executive Eddie Wu Yongming said the company was training its next-generation AI models\u2026",
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3375093/alibabas-ai-bet-paying-cloud-services-drive-10-revenue-jump"
+            }
+          ],
+          "published": "Nov 19",
+          "score": 7.838,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Anthropic\u2019s Trillion-Dollar Debut Is Watershed Moment for A.I.\u2019s Risks and Rewards",
+          "url": "https://www.nytimes.com/2026/11/19/business/anthropic-ipo-washington.html",
+          "summary": "As the technology surges ahead, policymakers in Washington have struggled to prepare for potential disruption to workers, businesses and the rest of the economy.",
+          "short": "As the technology surges ahead, policymakers in Washington have struggled to prepare for potential disruption to workers, businesses and the rest of the economy.",
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/business/anthropic-ipo-washington.html"
+            }
+          ],
+          "published": "Nov 19",
+          "score": 7.759,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "First major AI lab to list, setting a public valuation benchmark for AI stocks and drawing index and pension money."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
+      "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o",
+      "summary": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
+      "short": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trump-xi-putin-apec-meeting-9.7427718"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/symbolism-over-substance-what-trump-xi-and-putins-historic-meeting-achieved/articleshow/135999915.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/new-page-in-history-xi-trump-and-putin-summit-was-more-of-a-footnote"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/19/world/asia/xi-putin-trump-meeting-china-russia.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3375070/xi-trump-putin-trilateral-breaks-historic-ground"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 24.891,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "russia_ukraine"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+      "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
+      "summary": "Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of the House.",
+      "short": "Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmy49873dn95o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/business/anthropic-ipo-share-price-nasdaq-9.7426856"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/world/business/dario-amodei-net-worth-soars-after-ant-ipo-how-anthropic-ceos-1-3-stake-at-83-a-share-boosted-his-fortune/articleshow/135997587.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/11/19/technology/anthropic-ipo-ai/how-anthropics-dario-amodei-thinks-about-ai"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/big-tech/article/3375005/anthropics-record-us813-billion-ipo-arms-us-ai-giant-price-war-chinese-rivals"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 23.799,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech",
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "The U.N.'s top court rules Myanmar committed genocide against the Rohingya",
+      "url": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya",
+      "summary": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during military operations in the northern Rakhine state in 2017.",
+      "short": "The International Court of Justice found that Myanmar security forces \"acted with genocidal intent\" against the Rohingya during military operations in the northern Rakhine state\u2026",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/hague-icj-court-myanmar-rohingya-ruling-9.7427764"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/19/g-s1-154340/un-court-myanmar-genocide-rohingya"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/19/world/europe/myanmar-genocide-icj-decision-.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375102/un-top-court-says-myanmar-committed-genocide-against-rohingya"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 23.415,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Florida pastor found guilty over 2021 assassination of Haitian president",
+      "url": "https://www.theguardian.com/us-news/2026/nov/18/florida-pastor-guilty-haiti-president-assassination",
+      "summary": "Christian Emmanuel Sanon faces life in prison after conviction on charges arising from killing of Jovenel Mo\u00efse",
+      "short": "Christian Emmanuel Sanon faces life in prison after conviction on charges arising from killing of Jovenel Mo\u00efse",
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm702q0lg50po"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/florida-pastor-haiti-president-assassination-9.7427251"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/18/florida-pastor-guilty-haiti-president-assassination"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/world/americas/haiti-pastor-assassination-moise.html"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 16.9,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "China, Russia and US agree peace declaration with no mention of Ukraine and Iran wars",
+      "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars",
+      "summary": "Xi, Putin and Trump outline priorities that include UN reform, boosting oil supplies and \u2018protection of diplomatic immunity\u2019",
+      "short": "Xi, Putin and Trump outline priorities that include UN reform, boosting oil supplies and \u2018protection of diplomatic immunity\u2019",
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/china-and-russia-say-they-and-us-agree-on-un-reforms-boosting-fuel-supplies-dialogue-on-nuclear/articleshow/135990514.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 11.856,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [
+        "russia_ukraine",
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "middle_east",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Watch the Biggest Interviews at the DealBook Summit",
+      "url": "https://www.nytimes.com/2026/11/18/business/dealbook/watch-the-biggest-interviews-at-the-dealbook-summit.html",
+      "summary": "See the full conversations with Prime Minister Mark Carney of Canada, OpenAI\u2019s Sam Altman and Greg Brockman, Mayor Zohran Mamdani of New York, SpaceX\u2019s Elon Musk and more.",
+      "short": "See the full conversations with Prime Minister Mark Carney of Canada, OpenAI\u2019s Sam Altman and Greg Brockman, Mayor Zohran Mamdani of New York, SpaceX\u2019s Elon\u2026",
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/18/business/dealbook/watch-the-biggest-interviews-at-the-dealbook-summit.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375124/nuclear-arms-energy-supplies-no-kim-main-takeaways-historic-apec-summit"
+        }
+      ],
+      "published": "Nov 18",
+      "score": 11.737,
+      "regions": [
+        "canada",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "canada",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Violence rises in Bangladesh as ex-PM Hasina\u2019s supporters escalate protests",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3375123/violence-rises-bangladesh-ex-pm-hasinas-supporters-escalate-protests",
+      "summary": "Fresh violence broke out in Bangladesh on Thursday as former prime minister Sheikh Hasina\u2019s supporters tried to bring businesses and public transport to a halt, with mixed success, and Prime Minister Tarique Rahman blamed India for the unrest. Unrelated protests by garment workers demanding higher\u2026",
+      "short": "Fresh violence broke out in Bangladesh on Thursday as former prime minister Sheikh Hasina\u2019s supporters tried to bring businesses and public transport to a halt\u2026",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/bangladesh-violent-protest-sheikh-hasina-planned-return"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3375123/violence-rises-bangladesh-ex-pm-hasinas-supporters-escalate-protests"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 11.194,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Danish MPs approve Greenland security pact with US",
+      "url": "https://www.theguardian.com/world/2026/nov/19/danish-mps-approve-greenland-security-pact-us",
+      "summary": "Danish foreign minister says deal \u2018removes all uncertainty\u2019 over territory but warns trust in US needs rebuilding",
+      "short": "Danish foreign minister says deal \u2018removes all uncertainty\u2019 over territory but warns trust in US needs rebuilding",
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/19/danish-mps-approve-greenland-security-pact-us"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375094/danish-lawmakers-approve-us-greenland-security-deal"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 10.968,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Israeli military completes ground operation in Gaza beyond Yellow Line",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno",
+      "summary": "Hamas condemned the incursion, which the Israeli military said was to dismantle a \"terror tunnel\", as a \"flagrant\" ceasefire violation.",
+      "short": "Hamas condemned the incursion, which the Israeli military said was to dismantle a \"terror tunnel\", as a \"flagrant\" ceasefire violation.",
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 10.842,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "South Korea court orders retrial of ex-PM Han in 2024 martial law case",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3375086/south-korea-court-orders-retrial-ex-pm-han-2024-martial-law-case",
+      "summary": "South Korea\u2019s top court overturned former prime minister Han Duck-soo\u2019s 15-year sentence on Thursday for aiding a martial law declaration that briefly suspended civilian rule, sending the case back to a lower court. The 2024 decree issued by the president at the time, Yoon Suk-yeol\u2026",
+      "short": "South Korea\u2019s top court overturned former prime minister Han Duck-soo\u2019s 15-year sentence on Thursday for aiding a martial law declaration that briefly suspended civilian rule\u2026",
+      "outlets": [
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/south-korea-overturns-charges-against-ex-prime-minister-9.7427717"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3375086/south-korea-court-orders-retrial-ex-pm-han-2024-martial-law-case"
+        }
+      ],
+      "published": "Nov 19",
+      "score": 10.771,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "korea_taiwan"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Korea/Taiwan"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Thu)",
+        "change_pct": 0.71,
+        "date": "2026-11-19",
+        "date_text": "Thu Nov 19",
+        "close": 59444.21,
+        "close_text": "59,444.21",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Wed)",
+        "change_pct": 0.42,
+        "date": "2026-11-18",
+        "date_text": "Wed Nov 18",
+        "close": 24429.88,
+        "close_text": "24,429.88",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": -0.23,
+        "date": "2026-11-18",
+        "date_text": "Wed Nov 18",
+        "close": 7323.63,
+        "close_text": "7,323.63",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Wed)",
+        "change_pct": -1.11,
+        "date": "2026-11-18",
+        "date_text": "Wed Nov 18",
+        "close": 50198.17,
+        "close_text": "50,198.17",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,323.63",
+        "note": "6.3% below 52-week high",
+        "date_text": "Nov 18"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$92.94",
+        "note": "0.0%",
+        "date_text": "Nov 17"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "note": "+0.2% (weaker yen)",
+        "date_text": "Nov 13"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.10%",
+        "note": "\u22122 bp",
+        "date_text": "Nov 17"
+      }
+    ],
+    "headline": "Wednesday was mixed. Thursday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Wed Nov 18; Nikkei on Thu Nov 19. Best: Nikkei +0.71%. Worst: Dow \u22121.11%.",
+    "as_of": "2026-11-19"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-19",
+        "close": 7690.73
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7712.57
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7757.17
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      }
+    ],
+    "change_pct": -4.77,
+    "headline": "S&P 500 down 4.8% in a month",
+    "caption": "Daily closes, Oct 19 to Nov 18. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 19",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 20 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 18",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 20 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 19",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 28 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 29 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +0.42%",
+      "sub": "Nasdaq +0.42% \u00b7 Nov 18",
+      "text": "Nasdaq: 24,429.88, +0.42% vs the previous reading (Wed Nov 18)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.23%",
+      "sub": "S&P 500 \u22120.23% \u00b7 Nov 18",
+      "text": "S&P 500: 7,323.63, \u22120.23% vs the previous reading (Wed Nov 18)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22121.11%",
+      "sub": "Dow \u22121.11% \u00b7 Nov 18",
+      "text": "Dow: 50,198.17, \u22121.11% vs the previous reading (Wed Nov 18)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +0.71%",
+      "sub": "Nikkei +0.71% \u00b7 Nov 19",
+      "text": "Nikkei: 59,444.21, +0.71% vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $92.94",
+      "sub": "Brent $92.94 \u00b7 Nov 17",
+      "text": "Brent oil: $92.94, 0.0% vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 159.93",
+      "sub": "Yen per $ 159.93 \u00b7 Nov 13",
+      "text": "Yen per dollar: 159.93, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.10%",
+      "sub": "10-yr yield 5.10% \u00b7 Nov 17",
+      "text": "10-yr Treasury: 5.10%, \u22122 bp vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.80%",
+      "sub": "2-yr yield 4.80% \u00b7 Nov 17",
+      "text": "2-yr Treasury: 4.80%, \u22123 bp vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.28%",
+      "sub": "30-yr mortgage 7.28% \u00b7 Nov 19",
+      "text": "30-yr US mortgage rate: 7.28%, +17 bp vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 122.65",
+      "sub": "Dollar index 122.65 \u00b7 Nov 13",
+      "text": "Broad US dollar index: 122.65, +0.1% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Nov 13",
+      "text": "Canadian dollars per US dollar: 1.43, 0.0% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 94.24",
+      "sub": "Rupees per $ 94.24 \u00b7 Nov 13",
+      "text": "Rupees per US dollar: 94.24, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 19); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 18); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 19); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22122.89%",
+      "sub": "NVDA \u22122.89% \u00b7 Nov 18",
+      "text": "Nvidia (NVDA) stock: $150.96, \u22122.89% on the day (Nov 18)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL +0.80%",
+      "sub": "GOOGL +0.80% \u00b7 Nov 18",
+      "text": "Alphabet (GOOGL) stock: $282.44, +0.80% on the day (Nov 18)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22120.40%",
+      "sub": "META \u22120.40% \u00b7 Nov 18",
+      "text": "Meta (META) stock: $616.38, \u22120.40% on the day (Nov 18)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +3.82%",
+      "sub": "AMZN +3.82% \u00b7 Nov 18",
+      "text": "Amazon (AMZN) stock: $267.74, +3.82% on the day (Nov 18)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22120.59%",
+      "sub": "AMPX \u22120.59% \u00b7 Nov 18",
+      "text": "Amprius (AMPX) stock: $6.73, \u22120.59% on the day (Nov 18)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 20 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 20 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 21 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 17",
+        "in": "in 28 days",
+        "tag": "Rates",
+        "title": "ECB rate decision",
+        "why": "Two-day meeting, Dec 16\u201317. Sets euro-area rates. Moves the euro and European bond yields.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Dec 18)",
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Anthropic IPO",
+        "detail": "AI lab goes public",
+        "tone": "risk",
+        "title": "Anthropic Opens Trading on Wall Street as a $2 Trillion Company",
+        "url": "https://www.nytimes.com/2026/11/19/technology/anthropic-2-trillion.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Retail affordability",
+        "detail": "Shoppers seek savings",
+        "tone": "progress",
+        "title": "America\u2019s Biggest Retailers Sell Affordability This Holiday Season",
+        "url": "https://www.nytimes.com/2026/11/19/business/target-walmart-retail-affordability-holiday.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "India-US supply chains",
+        "detail": "Goyal seeks trusted ties",
+        "tone": "progress",
+        "title": "Goyal calls for trusted India-US supply chains",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/piyush-goyal-calls-for-trusted-india-us-supply-chains-deeper-economic-cooperation/articleshow/135998771.cms",
+        "outlets": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "ai_stocks",
+        "label": "AI stocks",
+        "fact": "NVDA",
+        "sub": "NVDA \u22122.89% \u00b7 Nov 18"
+      },
+      {
+        "id": "consumer_spending",
+        "label": "Consumer spending",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "global_supply_chains",
+        "label": "Global supply chains",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX"
+      },
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "ai_stocks",
+        "lands": "tech",
+        "weight": 3
+      },
+      {
+        "event": "e1",
+        "channel": "ai_stocks",
+        "lands": "funds",
+        "weight": 2
+      },
+      {
+        "event": "e2",
+        "channel": "consumer_spending",
+        "lands": "funds",
+        "weight": 2
+      },
+      {
+        "event": "e3",
+        "channel": "global_supply_chains",
+        "lands": "goods",
+        "weight": 1
+      }
+    ],
+    "rows": [
+      "Anthropic IPO \u2192 AI stocks \u2192 Your tech stocks (major)",
+      "Anthropic IPO \u2192 AI stocks \u2192 Your index funds (notable)",
+      "Retail affordability \u2192 Consumer spending \u2192 Your index funds (notable)",
+      "India-US supply chains \u2192 Global supply chains \u2192 Prices of imported goods (minor)"
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 2811,
+      "output_tokens": 6250
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "243 articles from 7 outlets, published Wed 1:56 p.m. to Thu 1:56 p.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,811 tokens in, 6,250 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,323.63",
+        "change": "\u22124.8%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 18",
+        "since_text": "Oct 19",
+        "size": 4.7732789995227956,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 7690.73
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7712.57
+          },
+          {
+            "date": "2026-10-21",
+            "close": 7757.17
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7663.43
+          },
+          {
+            "date": "2026-10-23",
+            "close": 7623.68
+          },
+          {
+            "date": "2026-10-26",
+            "close": 7676.77
+          },
+          {
+            "date": "2026-10-27",
+            "close": 7722.6
+          },
+          {
+            "date": "2026-10-28",
+            "close": 7743.98
+          },
+          {
+            "date": "2026-10-29",
+            "close": 7720.39
+          },
+          {
+            "date": "2026-10-30",
+            "close": 7580.07
+          },
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,429.88",
+        "change": "\u22127.6%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 18",
+        "since_text": "Oct 19",
+        "size": 7.5707250115300635,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 26430.89
+          },
+          {
+            "date": "2026-10-20",
+            "close": 26424.82
+          },
+          {
+            "date": "2026-10-21",
+            "close": 26702.86
+          },
+          {
+            "date": "2026-10-22",
+            "close": 26008.86
+          },
+          {
+            "date": "2026-10-23",
+            "close": 25955.34
+          },
+          {
+            "date": "2026-10-26",
+            "close": 26169.38
+          },
+          {
+            "date": "2026-10-27",
+            "close": 26477.81
+          },
+          {
+            "date": "2026-10-28",
+            "close": 26549.85
+          },
+          {
+            "date": "2026-10-29",
+            "close": 26184.72
+          },
+          {
+            "date": "2026-10-30",
+            "close": 25437.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 25164.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$92.94",
+        "change": "\u221221.8%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 17",
+        "since_text": "Oct 19",
+        "size": 21.780844975593332,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 118.82
+          },
+          {
+            "date": "2026-10-20",
+            "close": 115.22
+          },
+          {
+            "date": "2026-10-21",
+            "close": 117.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 125.39
+          },
+          {
+            "date": "2026-10-23",
+            "close": 128.3
+          },
+          {
+            "date": "2026-10-26",
+            "close": 128.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 123.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 119.2
+          },
+          {
+            "date": "2026-10-29",
+            "close": 115.28
+          },
+          {
+            "date": "2026-10-30",
+            "close": 120.15
+          },
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.42
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "change": "+1.0%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 13",
+        "since_text": "Oct 13",
+        "size": 0.9914119727203796,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 158.36
+          },
+          {
+            "date": "2026-10-14",
+            "close": 158.84
+          },
+          {
+            "date": "2026-10-15",
+            "close": 158.18
+          },
+          {
+            "date": "2026-10-16",
+            "close": 158.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 158.49
+          },
+          {
+            "date": "2026-10-20",
+            "close": 158.2
+          },
+          {
+            "date": "2026-10-21",
+            "close": 158.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 157.11
+          },
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.10%",
+        "change": "\u22125 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 17",
+        "since_text": "Oct 19",
+        "size": 0.5,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 5.15
+          },
+          {
+            "date": "2026-10-20",
+            "close": 5.12
+          },
+          {
+            "date": "2026-10-21",
+            "close": 5.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4.96
+          },
+          {
+            "date": "2026-10-23",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4.99
+          },
+          {
+            "date": "2026-10-28",
+            "close": 5.05
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4.98
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 21.8%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-11-19",
+    "today": "2026-11-19",
+    "end": "2027-02-02",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-11-19",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-19",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-19",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.8,
+      "label": "2-yr yield 4.80%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.80% on Nov 17) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead. It stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$150.96",
+        "change": "\u22122.89%",
+        "dir": "down",
+        "date_text": "Nov 18",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 217.09
+          },
+          {
+            "date": "2026-10-20",
+            "close": 216.47
+          },
+          {
+            "date": "2026-10-21",
+            "close": 221.97
+          },
+          {
+            "date": "2026-10-22",
+            "close": 212.21
+          },
+          {
+            "date": "2026-10-23",
+            "close": 210.96
+          },
+          {
+            "date": "2026-10-26",
+            "close": 216.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 217.94
+          },
+          {
+            "date": "2026-10-28",
+            "close": 215.38
+          },
+          {
+            "date": "2026-10-29",
+            "close": 213.66
+          },
+          {
+            "date": "2026-10-30",
+            "close": 204.64
+          },
+          {
+            "date": "2026-11-02",
+            "close": 202.06
+          },
+          {
+            "date": "2026-11-03",
+            "close": 206.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 200.13
+          },
+          {
+            "date": "2026-11-05",
+            "close": 181.6
+          },
+          {
+            "date": "2026-11-06",
+            "close": 186.64
+          },
+          {
+            "date": "2026-11-09",
+            "close": 178.67
+          },
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          }
+        ],
+        "month": "\u221230.5%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$282.44",
+        "change": "+0.80%",
+        "dir": "up",
+        "date_text": "Nov 18",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 344.18
+          },
+          {
+            "date": "2026-10-20",
+            "close": 340.275
+          },
+          {
+            "date": "2026-10-21",
+            "close": 334.76
+          },
+          {
+            "date": "2026-10-22",
+            "close": 324.22
+          },
+          {
+            "date": "2026-10-23",
+            "close": 320.21
+          },
+          {
+            "date": "2026-10-26",
+            "close": 316.8
+          },
+          {
+            "date": "2026-10-27",
+            "close": 320.58
+          },
+          {
+            "date": "2026-10-28",
+            "close": 324.89
+          },
+          {
+            "date": "2026-10-29",
+            "close": 283.82
+          },
+          {
+            "date": "2026-10-30",
+            "close": 279.84
+          },
+          {
+            "date": "2026-11-02",
+            "close": 278.99
+          },
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          }
+        ],
+        "month": "\u221217.9%",
+        "stories": [
+          {
+            "title": "Gemini on Mac can now use your computer",
+            "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$616.38",
+        "change": "\u22120.40%",
+        "dir": "down",
+        "date_text": "Nov 18",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 705.44
+          },
+          {
+            "date": "2026-10-20",
+            "close": 694.25
+          },
+          {
+            "date": "2026-10-21",
+            "close": 697.52
+          },
+          {
+            "date": "2026-10-22",
+            "close": 648.85
+          },
+          {
+            "date": "2026-10-23",
+            "close": 642.62
+          },
+          {
+            "date": "2026-10-26",
+            "close": 630.56
+          },
+          {
+            "date": "2026-10-27",
+            "close": 620.19
+          },
+          {
+            "date": "2026-10-28",
+            "close": 612.49
+          },
+          {
+            "date": "2026-10-29",
+            "close": 624.52
+          },
+          {
+            "date": "2026-10-30",
+            "close": 614.99
+          },
+          {
+            "date": "2026-11-02",
+            "close": 606.73
+          },
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          }
+        ],
+        "month": "\u221212.6%",
+        "stories": [
+          {
+            "title": "Meta\u2019s AI agent Muse is mixing up conversations and exposing private data, report says",
+            "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$267.74",
+        "change": "+3.82%",
+        "dir": "up",
+        "date_text": "Nov 18",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 262.45
+          },
+          {
+            "date": "2026-10-20",
+            "close": 262.63
+          },
+          {
+            "date": "2026-10-21",
+            "close": 262.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 250.38
+          },
+          {
+            "date": "2026-10-23",
+            "close": 248.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 249.09
+          },
+          {
+            "date": "2026-10-27",
+            "close": 253.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 254.6
+          },
+          {
+            "date": "2026-10-29",
+            "close": 243.79
+          },
+          {
+            "date": "2026-10-30",
+            "close": 240.35
+          },
+          {
+            "date": "2026-11-02",
+            "close": 245.63
+          },
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          }
+        ],
+        "month": "+2.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$6.73",
+        "change": "\u22120.59%",
+        "dir": "down",
+        "date_text": "Nov 18",
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 7.59
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7.58
+          },
+          {
+            "date": "2026-10-21",
+            "close": 8.31
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7.91
+          },
+          {
+            "date": "2026-10-23",
+            "close": 8.18
+          },
+          {
+            "date": "2026-10-26",
+            "close": 8.35
+          },
+          {
+            "date": "2026-10-27",
+            "close": 8.88
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.16
+          },
+          {
+            "date": "2026-10-29",
+            "close": 9.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 8.38
+          },
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          }
+        ],
+        "month": "\u221211.3%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why leader summits can reduce market tail risk",
+    "steps": [
+      {
+        "label": "Leaders talk directly",
+        "detail": "Three powers create a channel for communicating red lines before incidents."
+      },
+      {
+        "label": "Shared signals reduce misread",
+        "detail": "Each side sees clearer limits, lowering chance of accidental escalation."
+      },
+      {
+        "label": "Lower conflict odds lift multiples",
+        "detail": "Investors price less war risk, supporting stock and bond markets."
+      }
+    ],
+    "explain": "Direct meetings between major powers make their limits known. That narrows the chance that a small clash becomes a bigger conflict, so markets need less insurance against tail events.",
+    "today": "The first US-Russia-China peace declaration may reduce a key geopolitical risk premium for global investors.",
+    "remember": "Communication can reduce the price of uncertainty.",
+    "story": {
+      "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
+      "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Economic Times",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    },
+    "number": 6
+  },
+  "lead": {
+    "question": "Can Anthropic's IPO lift or pop the AI trade?",
+    "bull": {
+      "headline": "AI infrastructure demand gets validated",
+      "points": [
+        "If Anthropic\u2019s debut stays strong, institutional investors may keep buying AI companies.",
+        "Capital from the IPO lets Anthropic expand compute and enterprise sales, growing the AI spending pie.",
+        "A successful listing could make investors more comfortable owning AI-heavy stock portfolios."
+      ]
+    },
+    "bear": {
+      "headline": "AI bubble worries resurface",
+      "points": [
+        "If the IPO absorbs too much capital, other AI shares could fall as funds reallocate.",
+        "Anthropic may face high compute costs, and public markets punish losses if growth slows.",
+        "A hot debut can mark a sentiment peak, leaving late buyers with lower returns."
+      ]
+    },
+    "watch": "Watch whether Nvidia's decline continues or reverses as Anthropic begins trading, showing whether AI capital rotates or broadens.",
+    "story": {
+      "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+      "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Economic Times",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 4,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Gemini on Mac can now use your computer",
+            "url": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
+            "outlets": [
+              "TechCrunch",
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "China\u2019s abundant electricity is not yet a decisive AI edge",
+            "url": "https://www.scmp.com/opinion/china-opinion/article/3374771/chinas-abundant-electricity-not-yet-decisive-ai-edge",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Alibaba accelerates pivot to in-house chips after reporting jump in sales",
+            "url": "https://www.scmp.com/tech/big-tech/article/3375093/alibabas-ai-bet-paying-cloud-services-drive-10-revenue-jump",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "US Fed warns of fin stability risks from AI boom and elevated asset valuations",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-flags-financial-stability-risks-from-ai-investment-boom-elevated-asset-valuations/articleshow/135985195.cms",
+            "outlets": [
+              "The Economic Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "AI work-ready Hong Kong graduates? It\u2019s no longer an academic question",
+            "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3374793/ai-work-ready-hong-kong-graduates-its-no-longer-academic-question",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "149 of 377 posts in Hacker News's November \"Who is hiring?\" thread mention AI (40%), about the same as 39% in October.",
+      "dir": "flat",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Nov 19",
+      "status": "After bridge attack, Putin says Russia will not negotiate Ukraine ceasefire; Trump-Putin-Xi summit issues peace declaration; drones hit Kyiv embassies.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "To deliver far more painful response to bridge strike and not negotiate ceasefire.",
+          "leverage": "Threats of far more painful response; inviting Europeans to Moscow for negotiation role.",
+          "red_line": "Negotiating a Ukraine ceasefire.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/world/europe/putin-shenzhen-crimea-bridge.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm879dqn3e1jo"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "To hit Russian infrastructure, such as Crimean Bridge.",
+          "leverage": "Combined drone and missile attack on Crimean Bridge.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm879dqn3e1jo"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To discuss Ukraine and world peace with Xi and Putin.",
+          "leverage": "Trilateral summit with Xi and Putin and joint peace declaration.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/world/europe/trump-xi-putin-nuclear-weapons-ukraine.html"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "wants": "To host trilateral meeting and participate in peace declaration.",
+          "leverage": "Hosting Apec summit in Shenzhen and trilateral meeting.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/19/china-russia-us-agree-peace-statement-no-mention-ukraine-iran-wars"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3375122/power-plays-verbal-displays-xi-trump-putin-talk-historic-apec-summit-explained"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-19"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Nov 19",
+      "status": "Iran attacks Gulf states and ships; US strikes Qeshm and weighs more; oil shock may accelerate alternative energy.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "To launch missile and drone attacks on Gulf Arab states and deny dirty bomb plot.",
+          "leverage": "Missile and drone attacks; threats to strike US first if escalation cannot be avoided.",
+          "red_line": "Will attack United States first if it decides another escalation cannot be avoided.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/world/middleeast/iran-attacks-bahrain-kuwait-ships-hormuz.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3374868/iran-us-trade-threats-over-dirty-bombs-and-first-strikes-new-war-wave-looms"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To strike Iranian targets and weigh new strikes on Iran.",
+          "leverage": "Air strikes on Qeshm island and Iranian targets along shipping route.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain"
+            }
+          ]
+        },
+        {
+          "name": "Bahrain",
+          "wants": "To repel Iranian attacks and host US Navy's 5th Fleet.",
+          "leverage": "Hosts US Navy's 5th Fleet; reports attacks.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "To repel Iranian attacks.",
+          "leverage": "Repelled first Iranian attack in two months.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-19"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Nov 19",
+      "status": "Israeli tanks cross Yellow Line into central Gaza; Knesset elects anti-Netanyahu speaker; UK sanctions firms over West Bank settlements.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "To dismantle a tunnel it describes as a terror tunnel in central Gaza.",
+          "leverage": "Ground incursion beyond Yellow Line.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "To condemn Israeli incursion as flagrant ceasefire violation.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom and Australia",
+          "wants": "To sanction Israeli entities involved in illegal West Bank settlements.",
+          "leverage": "Sanctions on Israeli settler firms and individuals.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/australia-sanctions-construction-company-west-bank-settlement-expansion-ntwnfb"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/united-kingdom-israel-west-bank-construction-companies-settlements-9.7425375"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-19"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 4,
+      "articles": 6,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 2,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 7,
+      "articles": 26,
+      "impact": 1
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 3,
+      "articles": 5,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [],
+    "score": {
+      "correct": 0,
+      "answered": 0,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 6,
+  "built_line": "Built from 326 articles published Wed 1:56 p.m. to Thu 1:56 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (36,580 tokens) from those sources only; code rejects any number they don't contain."
+}
