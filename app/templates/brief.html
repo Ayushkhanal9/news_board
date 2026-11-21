@@ -74,7 +74,7 @@
     <div class="card{{ ' c-' ~ tone_class[tone] if tone in tone_class }}">
       <span class="num">{{ "%02d"|format(loop.index) }} · {{ st.label }}</span>
       <span class="big{{ ' long' if st.title|length > 28 }}"><a href="{{ st.url }}">{{ st.title }}</a></span>
-      {% if st.short %}<p>{{ st.short }}</p>{% endif %}
+      {% if st.situation %}<p class="now"><b>Now:</b> {{ st.situation }}</p>{% elif st.short %}<p>{{ st.short }}</p>{% endif %}
       <span class="src">{% for l in st.links %}{{ l.name }}{{ " · " if not loop.last }}{% endfor %}</span>
     </div>
     {% endfor %}

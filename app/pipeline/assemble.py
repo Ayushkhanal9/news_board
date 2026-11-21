@@ -71,6 +71,10 @@ def story_json(d: StoryDraft, sources: dict[str, Source], tags_cfg: dict) -> dic
         "url": lead.url,
         "summary": first_sentences(text, 2, 45),
         "short": first_sentences(text, 2, 25),
+        # what each outlet reported, for the "where it stands" line on the five
+        "reports": [{"source": sources[sid].name, "title": a.title,
+                     "text": first_sentences(a.text_or_abstract or "", 2, 45)}
+                    for sid, a in sorted(per_outlet.items())][:4],
         "outlets": d.source_ids,
         "links": [{"name": sources[sid].name, "url": a.url} for sid, a in sorted(per_outlet.items())],
         "published": f"{as_utc(lead.published_at).astimezone(tz()):%b %-d}",

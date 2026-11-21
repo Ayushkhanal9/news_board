@@ -55,6 +55,7 @@ svg text{font-family:var(--body)}
 .card.c-up .num::before{background:var(--up)} .card.c-down .num::before{background:var(--down)} .card.c-warn .num::before{background:var(--warn)}
 .card .big{font-family:var(--display);font-size:26px;font-weight:700;line-height:1.05}
 .card p{margin:0;font-size:14.5px;color:var(--ink)}
+.card p.now b{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#666);margin-right:2px}
 @media (max-width:900px){
   .five{grid-template-columns:1fr 1fr}
   .card,.card:first-child{border-left:0;padding-left:0;border-top:1px solid var(--rule)}

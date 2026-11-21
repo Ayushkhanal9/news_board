@@ -143,12 +143,18 @@ class AIItem(BaseModel):
     bucket: Literal["models", "chips", "regulation", "jobs", "skip"]
 
 
+class Situation(BaseModel):
+    id: int
+    situation: str
+
+
 class EditorOut(BaseModel):
     cards: list[CardVerdict]
     ai: list[AIItem]
+    five: list[Situation] = []
 
 
-EDITOR_SYSTEM = f"""You are the desk editor of a personal morning news brief. Two sorting jobs.
+EDITOR_SYSTEM = f"""You are the desk editor of a personal morning news brief. Two sorting jobs and one line of writing.
 
 {READER}
 
@@ -163,34 +169,47 @@ Job 2, <ai_items>: sort each AI and tech headline into one bucket:
 - jobs: hiring, layoffs, pay, skills, the AI job market
 - skip: not about AI or the tech industry, gadget reviews, opinion with no news, or a duplicate of an earlier item
 
-Give a verdict for every id in both lists.
+Job 3, <five>: the day's top stories, each with what the outlets reported. For each, write
+- situation: where things stand now and what comes next, at most 25 words, for a reader who has only seen the headline. Add what the headline leaves out (who, the current state, the next step or deadline) instead of repeating it. Use only what the reports say; if they don't say what comes next, just say where it stands. Plain words, no hedging filler.
+
+Give a verdict for every id in all three lists.
 
 {HOUSE_RULES}"""
 
 
-def editor(cards: list[dict], ai_items: list[dict], llm: dict, http: httpx.Client | None = None) -> tuple[dict | None, dict]:
-    if not cards and not ai_items:
-        return {"cards": {}, "ai": {}}, {"name": "editor", "note": None, "model": None, "tokens_in": 0, "tokens_out": 0}
+def editor(cards: list[dict], ai_items: list[dict], llm: dict, http: httpx.Client | None = None,
+           five: list[dict] | None = None) -> tuple[dict | None, dict]:
+    five = five or []
+    if not cards and not ai_items and not five:
+        return {"cards": {}, "ai": {}, "five": {}}, {"name": "editor", "note": None, "model": None, "tokens_in": 0, "tokens_out": 0}
     lines = ["<cards>"]
     for i, card in enumerate(cards, 1):
         st = card["story"]
         lines.append(f"{i}. [{card['label']}] {st['title']}" + (f" — {st['summary']}" if st.get("summary") else ""))
     lines += ["</cards>", "", "<ai_items>"]
     lines += [f"{i}. {st['title']}" for i, st in enumerate(ai_items, 1)]
-    lines.append("</ai_items>")
+    lines += ["</ai_items>", "", "<five>"]
+    for i, st in enumerate(five, 1):
+        lines.append(f"{i}. {st['title']}")
+        for r in st.get("reports") or [{"source": "", "title": st["title"], "text": st.get("summary", "")}]:
+            lines.append(f"   - {r['source']}: {r['title']}" + (f" — {r['text']}" if r.get("text") else ""))
+    lines.append("</five>")
     prompt = "\n".join(lines)
 
     def check(out: EditorOut) -> dict:
         c = Checker(prompt)
-        verdicts, buckets = {}, {}
+        verdicts, buckets, situations = {}, {}, {}
         for v in out.cards:
             if c.index("a card id", v.id, len(cards)) and v.market_moving:
                 verdicts[v.id - 1] = c.text(f"card {v.id} why", v.why, 26)
         for a in out.ai:
             if c.index("an ai item id", a.id, len(ai_items)):
                 buckets[a.id - 1] = a.bucket
+        for f in out.five:
+            if c.index("a five id", f.id, len(five)):
+                situations[f.id - 1] = c.text(f"five {f.id} situation", f.situation, 27, min_words=6)
         c.raise_if_any()
-        return {"cards": verdicts, "ai": buckets}
+        return {"cards": verdicts, "ai": buckets, "five": situations}
 
     return ask("Story sorting", EDITOR_SYSTEM, prompt, EditorOut, llm, tier="flash", check=check, http=http)
 

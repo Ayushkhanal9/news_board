@@ -277,7 +277,7 @@ def run(edition_date: date | None = None, client: httpx.Client | None = None,
         week, reads = (sections.week_stories(s, edition_date), sections.long_reads(s, cfg, end_utc)) if weekly else ([], [])
 
         # ---- the written sections, in parallel (none of them touches the database)
-        jobs = {"editor": lambda: editorial.editor(cards, ai_list, llm_cfg, http),
+        jobs = {"editor": lambda: editorial.editor(cards, ai_list, llm_cfg, http, five=[] if weekly else data["five"]),
                 "geo": lambda: editorial.geo(active, llm_cfg, http)}
         if weekly:
             jobs["weekly"] = lambda: editorial.weekly(week, data["facts"], reads, data["date_long"], llm_cfg, http)
@@ -319,6 +319,8 @@ def run(edition_date: date | None = None, client: httpx.Client | None = None,
         if verdict is not None:
             data["regions"] = [{**card, "why": verdict["cards"][i]} for i, card in enumerate(cards) if i in verdict["cards"]]
             buckets = verdict["ai"]
+            for i, line in verdict.get("five", {}).items():
+                data["five"][i]["situation"] = line
         else:  # model off: keep cards whose story is tagged markets or tech, sort AI news by keyword
             data["regions"] = [card for card in cards if {"markets", "ai_tech"} & set(card["story"]["topics"])]
             buckets = sections.keyword_buckets(ai_list, cfg)

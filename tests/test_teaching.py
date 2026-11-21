@@ -135,7 +135,21 @@ def test_editor_keeps_only_market_moving_cards_and_uses_flash(key):
                      "ai": [{"id": 1, "bucket": "chips"}]})
     out, _ = editorial.editor(cards, [story(3, "New GPU export rule")], LLM, http)
     assert http.seen[0]["model"] == "deepseek-flash"
-    assert out == {"cards": {1: "Export curbs hit chip supply chains."}, "ai": {0: "chips"}}
+    assert out == {"cards": {1: "Export curbs hit chip supply chains."}, "ai": {0: "chips"}, "five": {}}
+
+
+def test_editor_writes_a_checked_situation_line_for_the_five(key):
+    five = [{**story(1, "Ukraine talks resume in Geneva"),
+             "reports": [{"source": "BBC News", "title": "Ukraine talks resume in Geneva",
+                          "text": "Envoys meet Monday. Kyiv rejects ceding territory."}]}]
+    good = "Envoys meet Monday; Kyiv still rejects ceding territory, so a deal before the next round looks unlikely."
+    invented = {"cards": [], "ai": [], "five": [{"id": 1, "situation": "Envoys meet Monday after 40 days of fighting and 3 failed rounds."}]}
+    http = deepseek(invented, {"cards": [], "ai": [], "five": [{"id": 1, "situation": good}]})
+    out, meta = editorial.editor([], [], LLM, http, five=five)
+    prompt = http.seen[0]["messages"][1]["content"]
+    assert "<five>" in prompt and "BBC News: Ukraine talks resume in Geneva — Envoys meet Monday" in prompt
+    assert "the number 40" in http.seen[1]["messages"][1]["content"]        # invented figures are sent back
+    assert out["five"] == {0: good} and meta["note"] is None
 
 
 def test_geo_rows_must_cite_this_conflicts_articles(key):
