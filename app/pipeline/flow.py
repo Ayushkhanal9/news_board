@@ -86,8 +86,8 @@ The diagram has three columns, read left to right:
 A path is one story, through one channel, to one destination, with a weight: 3 means it moves the reader's money noticeably this week, 2 means it is worth watching, 1 means minor or indirect. A story can have several paths, and stories can share a channel or a destination.
 
 Think past the stock market. Most news reaches people through more than share prices: borrowing costs, prices at the pump and the store, imported goods, currencies and travel, jobs and pay. Follow each story one step further and ask where else it lands, then:
-- Use at least three different destinations across the diagram, and at least one that is not "funds" or "tech". Send a path to "funds" or "tech" only when share prices are a main effect, not by default.
-- A channel is the mechanism, never the destination restated: "AI spending", "Chip supply", "Oil prices", not "Tech stocks" or "Index funds".
+- Use at least three different destinations across the diagram. At most half of the paths may land on "funds" or "tech"; send a path there only when share prices are a main effect, not by default.
+- A channel is the mechanism, never the story or the destination restated: "AI spending", "Chip supply", "Oil prices", not "Tech stocks" or "Index funds".
 - For every path write why: one plain sentence, 6 to 24 words, saying how the story moves the channel and why that reaches this destination ("A tax on overseas data centres raises the cost of AI capacity, which squeezes the cloud giants' margins"). Explain the mechanism, not the headline.
 
 How to choose and label:
@@ -212,10 +212,17 @@ def validate(plan: FlowPlan, stories: list[dict], facts: list[dict], dests: dict
                       "follow each story past share prices to loans, prices, goods, currencies or jobs")
     elif used_dests <= STOCK_DESTINATIONS:
         errors.append('at least one path must land outside "funds" and "tech"')
+    on_stocks = sum(p.lands in STOCK_DESTINATIONS for p in paths)
+    if paths and on_stocks * 2 > len(paths):
+        errors.append(f'{on_stocks} of {len(paths)} paths land on "funds" or "tech"; at most half may. '
+                      "Follow the stories to loans, savings, prices, goods, currencies or jobs instead")
+    event_words = {e.label.strip().lower() for e in events.values()}
     dest_words = {re.sub(r"^your ", "", d["label"].lower()) for d in dests.values()}
     for cid in used_channels:
         if re.sub(r"^your ", "", channels[cid].label.strip().lower()) in dest_words:
             errors.append(f"channel {cid} ({channels[cid].label!r}) restates a destination; name the mechanism instead")
+        elif channels[cid].label.strip().lower() in event_words:
+            errors.append(f"channel {cid} ({channels[cid].label!r}) repeats a story label; name what the story moves")
 
     for n, e in events.items():
         source = f"{stories[n - 1]['title']} {stories[n - 1].get('summary', '')}"

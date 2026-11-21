@@ -343,7 +343,8 @@ def _paths(*lands, why="Higher costs feed through to what households and firms p
 
 @pytest.mark.parametrize("paths, expected", [
     (_paths("tech", "funds", "tech"), "at least 3 different destinations"),
-    (_paths("tech", "funds", "loans")[:2] + _paths("tech", "funds", "loans")[2:], None),
+    (_paths("tech", "funds", "loans"), "2 of 3 paths land"),
+    (_paths("tech", "prices", "loans"), None),
     (_paths("tech", "prices", "loans", why="Too short."), "has 2 words"),
     (_paths("tech", "prices", "loans", why="Prices could rise 15% as shipping costs climb for every importer."), "number 15"),
 ])
@@ -353,6 +354,14 @@ def test_the_diagram_must_reach_past_stocks_and_explain_each_path(paths, expecte
     else:
         with pytest.raises(FlowError, match=expected):
             validate(plan(paths=paths), STORIES, FACTS, DESTS)
+
+
+def test_a_channel_may_not_repeat_its_story():
+    p = plan(channels=[FlowChannel(id="fed", label="Fed rate path", fact="FED"),
+                       FlowChannel(id="chips", label="Nvidia CEO exit", fact="IXIC"),
+                       FlowChannel(id="oil", label="Oil prices", fact="BRENT")])
+    with pytest.raises(FlowError, match="repeats a story label"):
+        validate(p, STORIES, FACTS, DESTS)
 
 
 def test_a_channel_may_not_restate_a_destination():
