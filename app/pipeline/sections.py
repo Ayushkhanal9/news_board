@@ -96,6 +96,7 @@ def ratepath_json(s: Session, mcfg: dict, rates: list[dict], today: date) -> dic
     end = max(today + timedelta(days=75), (nxt.date + timedelta(days=25)) if nxt else today)
     hikes = sum(b[1] > a[1] for a, b in zip(fed_steps, fed_steps[1:]))
     cuts = sum(b[1] < a[1] for a, b in zip(fed_steps, fed_steps[1:]))
+    tip = "The shaded band is the future; the dashed line is the next Fed decision."
     caption = f"Two years of policy rates. Since {start:%b %Y} the Fed has cut {cuts} time{'s' if cuts != 1 else ''} and raised {hikes} time{'s' if hikes != 1 else ''}"
     if len(fed_steps) > 1:
         last_up = fed_steps[-1][1] > fed_steps[-2][1]
@@ -120,12 +121,13 @@ def ratepath_json(s: Session, mcfg: dict, rates: list[dict], today: date) -> dic
             read = "inside the Fed's range, so bond traders expect rates to stay about here"
         two_year = {"value": v, "label": f"2-yr yield {v:.2f}%"}
         caption += (f" The 2-year Treasury yield ({v:.2f}% on {two[-1].date:%b %-d}) is roughly where traders think the "
-                    f"Fed's rate will average over two years. It sits {read}. It stands in for futures pricing, "
-                    "which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.")
+                    f"Fed's rate will average over two years. It sits {read}.")
+    tip = ("The 2-year yield stands in for futures pricing, which has no free official feed. "
+           "The shaded band is the future; the dashed line is the next Fed decision.")
     decisions = [f"{row['name']} {row['next']['date']}" for row in rates if row.get("next")]
     return {"start": start.isoformat(), "today": today.isoformat(), "end": end.isoformat(), "series": series,
             "next": {"date": nxt.date.isoformat(), "label": f"Fed decides {nxt.date:%b %-d}"} if nxt else None,
-            "two_year": two_year, "headline": headline, "caption": caption,
+            "two_year": two_year, "headline": headline, "caption": caption, "tip": tip,
             "decisions": "Next decisions: " + " · ".join(decisions) + "." if decisions else ""}
 
 

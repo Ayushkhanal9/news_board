@@ -12,6 +12,7 @@
 </style>
 </head>
 <body>
+{% macro tips() %}<details class="tips"><summary>Tips</summary><p class="cap">{{ caller() }}</p></details>{% endmacro %}
 {% set weekly = e.mode == "weekly" %}
 <div class="wrap">
 
@@ -87,7 +88,7 @@
 <section class="panel" aria-labelledby="link-h">{% set f = e.flow %}
   <div><p class="kicker">The big picture</p><h2 id="link-h">{% if f and flow_svg %}{{ {2: "Two", 3: "Three", 4: "Four"}[f.events|length] }} stories, and where they land for you{% else %}Where today's news lands for you{% endif %}</h2></div>
   {% if f and flow_svg %}
-  <p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect.{% if f.destinations and f.destinations[0].direction %} The badge by each destination shows which way it moves: <b class="e-good">green</b> is good for you, <b class="e-bad">red</b> is bad, grey is neither or mixed.{% endif %}</p>
+  {% call tips() %}Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect.{% if f.destinations and f.destinations[0].direction %} The badge by each destination shows which way it moves: <b class="e-good">green</b> is good for you, <b class="e-bad">red</b> is bad, grey is neither or mixed.{% endif %}{% endcall %}
   <div class="svgbox wide">{{ flow_svg|safe }}</div>
   {% if f.how and f.how[0].why %}
   {% set arrows = {"up": "▲", "down": "▼"} %}
@@ -162,7 +163,7 @@
     </div>
     {% endfor %}
   </div>
-  <p class="cap">{{ sp.caption }}</p>
+  {% call tips() %}{{ sp.caption }}{% endcall %}
   <p class="src">Source: <a href="https://fred.stlouisfed.org">FRED, St. Louis Fed</a>. Some series post a day or more late; each shows its date.</p>
 </section>
 {% endif %}
@@ -173,6 +174,7 @@
   <div><p class="kicker">Your borrowing costs · where we are in the cycle</p><h2 id="cb-h">{{ rp.headline }}</h2></div>
   <div class="svgbox">{{ ratepath_svg|safe }}</div>
   <p class="cap">{{ rp.caption }}</p>
+  {% if rp.tip %}{% call tips() %}{{ rp.tip }}{% endcall %}{% endif %}
   {% if rp.decisions %}<p class="src">{{ rp.decisions }} Sources: FRED, Bank of Canada, each bank's calendar.</p>{% endif %}
 </section>
 {% endif %}
@@ -182,7 +184,7 @@
 <section class="panel" aria-labelledby="geo-h">
   <div><p class="kicker">Geopolitics · where risk lives</p><h2 id="geo-h">{% set live = e.hotspots|selectattr("impact")|list %}{% if live %}{{ live|length }} hotspot{{ "s" if live|length != 1 }} in today's news{% else %}Hotspots are quiet today{% endif %}</h2></div>
   <div class="svgbox">{{ map_svg|safe }}</div>
-  <p class="cap">Bigger dots move markets more: red is moving prices this week, amber is a live risk, blue has little market effect now. Hollow dots are quiet in today's coverage.</p>
+  {% call tips() %}Bigger dots move markets more: red is moving prices this week, amber is a live risk, blue has little market effect now. Hollow dots are quiet in today's coverage.{% endcall %}
   {% for g in e.conflicts %}
   <div class="conflict">
     <div class="grid-title"><b>{{ g.conflict }}: who wants what</b><span class="src">moves {{ g.moves }}{% if not g.fresh %} · last updated {{ g.updated_text }}{% endif %}</span></div>
@@ -266,7 +268,7 @@
 {% if k and (k.open or k.resolved) %}
 <section class="panel" aria-labelledby="calls-h">
   <div><p class="kicker">The prediction log · new questions every Friday</p><h2 id="calls-h">{{ "Make your calls for the week" if k.is_question_day else "Your calls" }}</h2></div>
-  <p class="cap">Answer yes or no. Each question is settled later from the data on this page, and your record builds here. Tracking your own calls is the fastest way to build judgement.</p>
+  {% call tips() %}Answer yes or no. Each question is settled later from the data on this page, and your record builds here. Tracking your own calls is the fastest way to build judgement.{% endcall %}
   <div id="calls" data-snapshot>
     <p class="score">{% if k.score.answered %}{{ k.score.correct }} of {{ k.score.answered }} right so far{% else %}No settled calls yet{% endif %}{% if k.score.missed %} <span class="src">· {{ k.score.missed }} left unanswered</span>{% endif %}</p>
     <div class="calls">

@@ -32,6 +32,11 @@ header.mast{border-bottom:3px double var(--ink);padding-bottom:12px;display:flex
 h2{font-family:var(--display);font-size:25px;margin:2px 0 0;text-wrap:balance}
 .panel{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
 .cap{font-size:13.5px;color:var(--muted);margin:0;max-width:75ch}
+.tips summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);list-style:none}
+.tips summary::-webkit-details-marker{display:none}
+.tips summary::before{content:"i";display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;border:1px solid currentColor;font:600 10px/1 var(--sans,inherit);text-transform:none;letter-spacing:0}
+.tips summary:hover{color:var(--accent)}
+.tips[open] summary{margin-bottom:6px}
 svg{display:block;width:100%;height:auto}
 .svgbox{overflow-x:auto}
 .svgbox svg{min-width:560px}
