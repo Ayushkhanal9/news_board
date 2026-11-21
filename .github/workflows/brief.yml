@@ -6,15 +6,17 @@ name: Morning Brief
 on:
   schedule:
     # GitHub cron is UTC, and GitHub delays or drops scheduled runs when it is
-    # busy, worst on the hour and half hour (none of the old :30 slots fired on
-    # Nov 18). So: several off-peak slots from 6:07 ET in both daylight and
-    # standard time. `--scheduled` makes a slot before 6 a.m. ET, or after the
-    # edition is complete, stop in seconds; a partial edition gets retried.
+    # busy, worst on the hour and half hour. So: off-peak slots from 4:07 a.m.
+    # ET (5:07 in daylight time) to about 7. `--scheduled` makes a slot before
+    # 4 a.m. ET, or after the edition is complete, stop in seconds; a partial
+    # edition gets retried by the next slot.
+    - cron: "7 9 * * *"
+    - cron: "23 9 * * *"
+    - cron: "41 9 * * *"
     - cron: "7 10 * * *"
     - cron: "23 10 * * *"
     - cron: "41 10 * * *"
     - cron: "7 11 * * *"
-    - cron: "23 11 * * *"
     - cron: "41 11 * * *"
     - cron: "13 12 * * *"
   push:

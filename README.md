@@ -82,9 +82,9 @@ next year's dates when the banks and agencies publish them.
 ## Where it runs
 
 The brief is built by GitHub Actions (`.github/workflows/brief.yml`), so the Mac
-can be asleep or off. The workflow has seven off-peak slots between 10:07 and 12:13
+can be asleep or off. The workflow has nine off-peak slots between 09:07 and 12:13
 UTC (GitHub delays or drops scheduled runs when busy, most on the hour and half
-hour), so the first one after 6 a.m. ET builds the edition. With `--scheduled`
+hour), so the first one after 4 a.m. ET builds the edition. With `--scheduled`
 the rest stop in seconds, or retry if the edition came out partial.
 Each run commits `editions/` and `data/brief.db` back to the repo, so the
 concepts, dossiers and prediction log carry over from day to day.

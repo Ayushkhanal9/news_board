@@ -146,7 +146,8 @@ def test_full_edition(tmp_path, client, monkeypatch):
 def test_scheduler_skips_early_runs_and_complete_editions(tmp_path, client):
     from app.pipeline.run import skip_reason
     eng = _engine(tmp_path)
-    assert "before 6 a.m." in skip_reason(datetime(2026, 11, 12, 5, 30, tzinfo=tz()), eng)
+    assert "before 4 a.m." in skip_reason(datetime(2026, 11, 12, 3, 30, tzinfo=tz()), eng)
+    assert skip_reason(datetime(2026, 11, 12, 4, 7, tzinfo=tz()), eng) is None
     assert skip_reason(NOW, eng) is None                        # nothing built yet
     with Session(eng) as s:
         s.add(Edition(date=DAY, number=1, status="partial"))

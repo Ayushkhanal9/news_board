@@ -34,6 +34,7 @@ from app.settings import ROOT, calendar, config, env, tz
 log = logging.getLogger("brief")
 RETENTION_DAYS = 30
 DEFAULT_HISTORY_DAYS = 400
+EARLIEST_HOUR = 4   # scheduled builds start at 4 a.m. ET; the news window is the 24 hours before the build
 
 
 def window(now_local: datetime) -> tuple[datetime, datetime]:
@@ -381,8 +382,8 @@ def skip_reason(now_local: datetime, eng=None) -> str | None:
     """The scheduler fires at two UTC times so one of them lands near 6:30 ET
     in both standard and daylight time; this lets the extra one do nothing,
     or retry a partial edition."""
-    if now_local.hour < 6:
-        return f"it is {now_local:%H:%M} ET, before 6 a.m."
+    if now_local.hour < EARLIEST_HOUR:
+        return f"it is {now_local:%H:%M} ET, before {EARLIEST_HOUR} a.m."
     init_db(eng)
     with Session(eng or engine()) as s:
         ed = s.exec(select(Edition).where(Edition.date == now_local.date())).first()
@@ -399,7 +400,7 @@ def main() -> int:
     p.add_argument("--date", type=date.fromisoformat, help="edition date (default: today ET)")
     p.add_argument("--mode", choices=["daily", "weekly"], help="force the layout (default: weekly on Sundays)")
     p.add_argument("--scheduled", action="store_true",
-                   help="for the scheduler: skip before 6 a.m. ET or when today's edition is already complete")
+                   help="for the scheduler: skip before 4 a.m. ET or when today's edition is already complete")
     args = p.parse_args()
     if args.scheduled and (reason := skip_reason(datetime.now(tz()))):
         print(f"Skipped: {reason}")
