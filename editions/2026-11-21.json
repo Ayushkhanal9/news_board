@@ -2,11 +2,11 @@
   "date": "2026-11-21",
   "date_long": "Saturday, November 21, 2026",
   "number": 10,
-  "compiled": "10:20 a.m.",
+  "compiled": "10:46 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 10:20 a.m. to Sat 10:20 a.m. ET",
+  "window": "Fri 10:46 a.m. to Sat 10:46 a.m. ET",
   "read_minutes": 5,
-  "words": 1092,
+  "words": 1108,
   "five": [
     {
       "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
@@ -65,7 +65,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 19.289,
+      "score": 19.252,
       "regions": [
         "us",
         "china"
@@ -82,7 +82,7 @@
       "where": "us",
       "skip": false,
       "label": "Tech",
-      "situation": "Trump said Friday that US tech firms building AI data centres abroad would face a 'tremendous tax,' but gave little detail and no clear mechanism."
+      "situation": "Trump said US firms building AI data centres abroad would face a 'tremendous tax', giving few details; it is unclear how the plan would work."
     },
     {
       "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
@@ -126,7 +126,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 14.592,
+      "score": 14.556,
       "regions": [
         "us"
       ],
@@ -142,7 +142,7 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Denmark is expelling Russia's defence attach\u00e9 after accusing Moscow of plotting to kill US-Ukrainian rapper Kyivstoner; Russia's embassy denied the allegation."
+      "situation": "Denmark is expelling Russia's defence attach\u00e9 over a suspected plot to kill a Ukrainian rapper; Moscow's embassy denies it and the Russian ambassador was summoned."
     },
     {
       "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
@@ -150,6 +150,11 @@
       "summary": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US law enforcement. Fausto Isidro Meza, alias \u201cChapo Isidro\u201d, and two other leaders of his drug gang were captured during a\u2026",
       "short": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US\u2026",
       "reports": [
+        {
+          "source": "BBC News",
+          "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
+          "text": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities."
+        },
         {
           "source": "The New York Times",
           "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
@@ -162,10 +167,15 @@
         }
       ],
       "outlets": [
+        "bbc",
         "nyt",
         "scmp"
       ],
       "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
+        },
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html"
@@ -176,7 +186,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 11.39,
+      "score": 14.353,
       "regions": [
         "us"
       ],
@@ -188,7 +198,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Mexico's military said Saturday it captured Fausto Isidro Meza Flores, a drug-trafficking leader on the FBI's 10 most-wanted list, plus two other gang leaders."
+      "situation": "Mexico's military captured Meza Flores, alias 'Chapo Isidro', on the FBI's 10 most wanted list, in a shoot-out; two other gang leaders were also caught."
     },
     {
       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
@@ -232,7 +242,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.844,
+      "score": 10.808,
       "regions": [
         "us",
         "india"
@@ -246,7 +256,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Nikhil Gupta was sentenced Friday to over 19 years in US prison for plotting with an Indian official to kill a Sikh separatist."
+      "situation": "Nikhil Gupta was sentenced to over 19 years in the US for plotting with an Indian official to kill a Sikh separatist in New York."
     },
     {
       "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
@@ -280,7 +290,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.699,
+      "score": 10.663,
       "regions": [
         "eu",
         "us"
@@ -299,7 +309,7 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Two Russian missiles and a suspected drone landed in Poland Friday; PM Tusk called it a likely provocation timed to European drills, with no injuries."
+      "situation": "Two Russian missiles and a suspected drone came down in Poland during European drills there; nobody was hurt and Warsaw called it a likely provocation."
     }
   ],
   "regions": [
@@ -328,7 +338,7 @@
           }
         ],
         "published": "Nov 21",
-        "score": 8.061,
+        "score": 8.024,
         "regions": [
           "us"
         ],
@@ -368,7 +378,7 @@
             }
           ],
           "published": "Nov 20",
-          "score": 7.903,
+          "score": 7.866,
           "regions": [
             "us",
             "korea_taiwan",
@@ -410,7 +420,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 7.89,
+          "score": 7.854,
           "regions": [
             "us"
           ],
@@ -448,7 +458,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 7.829,
+          "score": 7.793,
           "regions": [
             "us",
             "china"
@@ -470,7 +480,7 @@
           "label": "Tech"
         }
       ],
-      "why": "AI IPO swings and spending fears can move tech stocks and index funds, and signal hiring risk for AI job seekers."
+      "why": "Anthropic's listing and the selloff show investors rethinking AI spending, which moves your tech holdings and the AI job market."
     },
     {
       "key": "eu",
@@ -497,7 +507,7 @@
           }
         ],
         "published": "Nov 21",
-        "score": 8.37,
+        "score": 8.333,
         "regions": [
           "eu"
         ],
@@ -537,7 +547,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 8.21,
+          "score": 8.173,
           "regions": [
             "eu",
             "us"
@@ -579,7 +589,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 8.185,
+          "score": 8.148,
           "regions": [
             "eu"
           ],
@@ -618,7 +628,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 7.64,
+          "score": 7.604,
           "regions": [
             "eu"
           ],
@@ -635,7 +645,7 @@
           "label": "Europe"
         }
       ],
-      "why": "The EU-Indonesia trade pact can shift tariffs and market access for exporters and supply chains once it takes effect."
+      "why": "The EU-Indonesia pact opens market access and takes effect early next year, affecting exporters and supply chains in both regions."
     }
   ],
   "stories": [
@@ -696,7 +706,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 19.289,
+      "score": 19.252,
       "regions": [
         "us",
         "china"
@@ -756,7 +766,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 14.592,
+      "score": 14.556,
       "regions": [
         "us"
       ],
@@ -780,6 +790,11 @@
       "short": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US\u2026",
       "reports": [
         {
+          "source": "BBC News",
+          "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
+          "text": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities."
+        },
+        {
           "source": "The New York Times",
           "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
           "text": "The arrest of Fausto Isidro Meza Flores, who is known as El Chapo Isidro and was one of the F.B.I.\u2019s 10 most wanted, was a victory for the Mexican government."
@@ -791,10 +806,15 @@
         }
       ],
       "outlets": [
+        "bbc",
         "nyt",
         "scmp"
       ],
       "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
+        },
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html"
@@ -805,7 +825,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 11.39,
+      "score": 14.353,
       "regions": [
         "us"
       ],
@@ -860,7 +880,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.844,
+      "score": 10.808,
       "regions": [
         "us",
         "india"
@@ -907,7 +927,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.699,
+      "score": 10.663,
       "regions": [
         "eu",
         "us"
@@ -926,51 +946,6 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine"
-    },
-    {
-      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o",
-      "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-      "short": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "COP31 climate talks go into overtime as nations quarrel over fossil fuels",
-          "text": "The COP31 climate conference slipped into overtime on Friday as negotiators from nearly 200 \u2060countries struggled to bridge deep divisions \u2060over fossil fuels and climate finance. Environmental groups tracking the two-week conference \u2060heaped pressure on host Turkey and lead negotiator Australia, saying the meeting was\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/article/3375291/cop31-climate-talks-go-overtime-nations-quarrel-over-fossil-fuels"
-        }
-      ],
-      "published": "Nov 21",
-      "score": 10.464,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "geopolitics"
-      ],
-      "where": null,
-      "skip": false,
-      "label": "World"
     },
     {
       "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
@@ -994,7 +969,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.854,
+      "score": 8.818,
       "regions": [
         "us"
       ],
@@ -1031,7 +1006,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.83,
+      "score": 8.793,
       "regions": [
         "eu"
       ],
@@ -1072,7 +1047,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.778,
+      "score": 8.741,
       "regions": [
         "us",
         "eu",
@@ -1116,7 +1091,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.474,
+      "score": 8.437,
       "regions": [
         "china",
         "us"
@@ -1132,6 +1107,44 @@
       "where": "china",
       "skip": false,
       "label": "China"
+    },
+    {
+      "title": "Why a slow-paced show about broken friendships is China\u2019s antidote to AI fatigue",
+      "url": "https://www.scmp.com/news/china/politics/article/3375328/why-slow-paced-show-about-broken-friendships-chinas-antidote-ai-fatigue",
+      "summary": "A slow-paced Chinese reality show about fractured friendships has proved an unexpected cultural phenomenon, sparking a nationwide reckoning over huorengan \u2013 the messy, unscripted sense of being alive \u2013 as AI companions and algorithm-driven microdramas flourish. The show\u2019s emotional power is distilled in a viral\u2026",
+      "short": "A slow-paced Chinese reality show about fractured friendships has proved an unexpected cultural phenomenon, sparking a nationwide reckoning over huorengan \u2013 the messy, unscripted sense\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why a slow-paced show about broken friendships is China\u2019s antidote to AI fatigue",
+          "text": "A slow-paced Chinese reality show about fractured friendships has proved an unexpected cultural phenomenon, sparking a nationwide reckoning over huorengan \u2013 the messy, unscripted sense of being alive \u2013 as AI companions and algorithm-driven microdramas flourish. The show\u2019s emotional power is distilled in a viral\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3375328/why-slow-paced-show-about-broken-friendships-chinas-antidote-ai-fatigue"
+        }
+      ],
+      "published": "Nov 21",
+      "score": 8.352,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
     }
   ],
   "markets": {
@@ -1595,8 +1608,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "Trump AI data tax",
-        "detail": "US firms overseas",
+        "label": "AI data centre tax",
+        "detail": "Trump threatens tax",
         "tone": "risk",
         "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
         "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
@@ -1610,8 +1623,8 @@
       },
       {
         "key": "e2",
-        "label": "Anthropic IPO falls",
-        "detail": "AI spending worries",
+        "label": "Anthropic IPO debut",
+        "detail": "Rocky debut, AI worries",
         "tone": "bad",
         "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
         "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
@@ -1621,40 +1634,34 @@
       },
       {
         "key": "e3",
-        "label": "EU Big Tech tax",
-        "detail": "Funds next EU budget",
-        "tone": "risk",
-        "title": "EU eyes tax on Big Tech to boost budget",
-        "url": "https://www.scmp.com/news/world/europe/article/3375333/eu-eyes-tax-big-tech-boost-budget",
+        "label": "Chinese EVs to Canada",
+        "detail": "Carney visits Shenzhen hub",
+        "tone": "progress",
+        "title": "A Chinese Tech Hub Offers a Peek at the Electric Cars Headed for Canada",
+        "url": "https://www.nytimes.com/2026/11/21/world/canada/carney-china-electric-vehicles-tariffs.html",
         "outlets": [
-          "South China Morning Post"
+          "The New York Times"
         ]
       }
     ],
     "channels": [
       {
-        "id": "ai-data-centres",
-        "label": "AI data centres",
-        "fact": "GOOGL",
-        "sub": "GOOGL \u22122.70% \u00b7 Nov 20"
+        "id": "ai_data_centre_tax",
+        "label": "AI data centre tax",
+        "fact": null,
+        "sub": null
       },
       {
-        "id": "tech-stocks",
-        "label": "Tech stocks",
+        "id": "ai_valuations",
+        "label": "AI valuations",
         "fact": "NVDA",
         "sub": "NVDA \u221214.01% \u00b7 Nov 20"
       },
       {
-        "id": "index-funds",
-        "label": "Index funds",
-        "fact": "IXIC",
-        "sub": "Nasdaq \u22122.25% \u00b7 Nov 19"
-      },
-      {
-        "id": "eu-tech-tax",
-        "label": "EU tech tax",
-        "fact": "META",
-        "sub": "META \u22125.93% \u00b7 Nov 20"
+        "id": "ev_import_supply",
+        "label": "EV import supply",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
@@ -1667,54 +1674,93 @@
         "id": "funds",
         "label": "Your index funds",
         "sub": "S&P 500, Nasdaq, retirement"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "ai-data-centres",
+        "channel": "ai_data_centre_tax",
         "lands": "tech",
-        "weight": 2
+        "weight": 2,
+        "why": "A tax on overseas data centres raises AI capacity costs, squeezing margins at big cloud and chip suppliers."
       },
       {
         "event": "e2",
-        "channel": "tech-stocks",
+        "channel": "ai_valuations",
         "lands": "tech",
-        "weight": 3
+        "weight": 3,
+        "why": "Investors are re-pricing AI spending after Anthropic's rocky debut, and that hits Nvidia and other AI holdings."
       },
       {
         "event": "e2",
-        "channel": "index-funds",
+        "channel": "ai_valuations",
         "lands": "funds",
-        "weight": 3
+        "weight": 2,
+        "why": "Heavy AI downgrades drag tech-weighted index funds lower as the Nasdaq and S&P fall."
       },
       {
         "event": "e3",
-        "channel": "eu-tech-tax",
-        "lands": "tech",
-        "weight": 2
+        "channel": "ev_import_supply",
+        "lands": "goods",
+        "weight": 1,
+        "why": "A larger pipeline of Chinese EVs into Canada improves competition and may slow imported vehicle price growth."
       }
     ],
     "rows": [
-      "Trump AI data tax \u2192 AI data centres \u2192 Your tech stocks (notable)",
-      "Anthropic IPO falls \u2192 Tech stocks \u2192 Your tech stocks (major)",
-      "Anthropic IPO falls \u2192 Index funds \u2192 Your index funds (major)",
-      "EU Big Tech tax \u2192 EU tech tax \u2192 Your tech stocks (notable)"
+      "AI data centre tax \u2192 AI data centre tax \u2192 Your tech stocks (notable)",
+      "Anthropic IPO debut \u2192 AI valuations \u2192 Your tech stocks (major)",
+      "Anthropic IPO debut \u2192 AI valuations \u2192 Your index funds (notable)",
+      "Chinese EVs to Canada \u2192 EV import supply \u2192 Prices of imported goods (minor)"
+    ],
+    "how": [
+      {
+        "event": "AI data centre tax",
+        "tone": "risk",
+        "channel": "AI data centre tax",
+        "lands": "Your tech stocks",
+        "why": "A tax on overseas data centres raises AI capacity costs, squeezing margins at big cloud and chip suppliers."
+      },
+      {
+        "event": "Anthropic IPO debut",
+        "tone": "bad",
+        "channel": "AI valuations",
+        "lands": "Your tech stocks",
+        "why": "Investors are re-pricing AI spending after Anthropic's rocky debut, and that hits Nvidia and other AI holdings."
+      },
+      {
+        "event": "Anthropic IPO debut",
+        "tone": "bad",
+        "channel": "AI valuations",
+        "lands": "Your index funds",
+        "why": "Heavy AI downgrades drag tech-weighted index funds lower as the Nasdaq and S&P fall."
+      },
+      {
+        "event": "Chinese EVs to Canada",
+        "tone": "progress",
+        "channel": "EV import supply",
+        "lands": "Prices of imported goods",
+        "why": "A larger pipeline of Chinese EVs into Canada improves competition and may slow imported vehicle price growth."
+      }
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 2889,
-      "output_tokens": 6609
+      "input_tokens": 3126,
+      "output_tokens": 7036
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "216 articles from 7 outlets, published Fri 10:20 a.m. to Sat 10:20 a.m. ET.",
+    "214 articles from 7 outlets, published Fri 10:46 a.m. to Sat 10:46 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,889 tokens in, 6,609 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,126 tokens in, 7,036 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
@@ -2957,52 +3003,57 @@
     "note": null
   },
   "concept": {
-    "title": "Why a hot IPO can fall the next day",
+    "title": "How border drills raise miscalculation risk",
     "steps": [
       {
-        "label": "Private investors price growth",
-        "detail": "Early investors value a company's long-term AI story over current profits."
+        "label": "Exercises raise readiness",
+        "detail": "European military drills in Poland rehearse a possible post-war mission in Ukraine."
       },
       {
-        "label": "Public markets focus on cash",
-        "detail": "New stockholders weigh near-term spending and losses against uncertain future revenue."
+        "label": "Adversary tests response",
+        "detail": "Russian missiles landing in Poland may be timed to coincide with those exercises."
       },
       {
-        "label": "Macro fear hits selling",
-        "detail": "When broad markets fall, investors sell newly listed shares to cut risk."
+        "label": "Ambiguity raises escalation risk",
+        "detail": "An accidental strike near drills can be misread as an attack on exercises."
+      },
+      {
+        "label": "Leaders label provocation",
+        "detail": "Poland's leader calls it likely provocation, shaping the public response."
       }
     ],
-    "explain": "Private IPO investors often accept losses for growth. Public markets, however, demand clearer paths to cash. If market-wide worries about AI spending rise, newly public shares get sold first because they are volatile and unproven. That can turn a record debut into a weak first day even if the company's long-term plan is unchanged.",
-    "today": "Anthropic set records in its IPO, then had a rocky first full day as markets fell on AI spending worries.",
-    "remember": "First-day trading reflects market mood, not a company's future.",
+    "explain": "Armed forces train near borders to raise readiness, but this creates ambiguous events. A missile landing during drills can be accident or deliberate. Leaders must quickly name it provocation or accident to control public and allied response; if not, a small incident can trigger escalation. The label shapes whether drills deter or destabilize.",
+    "today": "Story 5 shows this mechanism: suspected Russian missiles landed in Poland during European drills, and the prime minister called it likely provocation.",
+    "remember": "Readiness exercises near borders raise both deterrence and miscalculation risk.",
     "story": {
-      "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
-      "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
+      "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby",
       "outlets": [
-        "The New York Times"
+        "BBC News",
+        "South China Morning Post"
       ]
     },
     "number": 8
   },
   "lead": {
-    "question": "Will threatened tax on overseas AI data centres hurt tech stocks?",
+    "question": "Will Trump's threatened tax on overseas AI data centres hurt AI stocks?",
     "bull": {
-      "headline": "Tax threat stays negotiation",
+      "headline": "Tax threat pushes AI buildout home",
       "points": [
-        "If the president's priority is winning the AI race, expansion continues despite threat.",
-        "If no tax follows, tech firms avoid new overseas costs.",
-        "If public skepticism fades, tech stocks recover from AI spending fears."
+        "If the tax applies only abroad, US companies might shift data centre construction to the United States.",
+        "Domestic data centre builders and US power suppliers could see more orders if investment relocates.",
+        "AI chip demand could hold up if total data centre spending stays steady or shifts location."
       ]
     },
     "bear": {
-      "headline": "Tax becomes real cost",
+      "headline": "Tax raises costs and slows AI",
       "points": [
-        "If the tax is enacted, building AI data centres abroad gets more expensive.",
-        "If expansion slows, demand for AI chips and cloud services weakens.",
-        "If overseas revenue falls, big tech earnings and stock prices drop."
+        "If overseas builds become more expensive, companies may delay or cancel data centre projects.",
+        "Slower data centre expansion could reduce orders for AI chips and related hardware.",
+        "Tech stocks could face earnings downgrades if the tax uncertainty persists."
       ]
     },
-    "watch": "Watch whether the administration issues a formal tax proposal or only repeats the threat.",
+    "watch": "Watch whether the administration issues specific tax rates or legislation, or whether companies announce new domestic data centre commitments.",
     "story": {
       "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
@@ -3018,6 +3069,19 @@
   "regions_held": 6,
   "ai": {
     "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
+            "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          }
+        ]
+      },
       {
         "key": "chips",
         "label": "Chips and export controls",
@@ -3039,6 +3103,13 @@
             "url": "https://www.scmp.com/tech/big-tech/article/3375287/nvidia-faces-further-blow-after-shock-us-export-permit-data-release-analysts",
             "outlets": [
               "South China Morning Post"
+            ]
+          },
+          {
+            "title": "\u2018Little room for error\u2019: what a debt-laden cloud computing company says about the AI boom",
+            "url": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
+            "outlets": [
+              "The Guardian"
             ]
           }
         ]
@@ -3088,7 +3159,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Nov 21",
-      "status": "Russia strikes Kryvyi Rih and Kyiv; Russian missile hits Poland; Denmark expels Russian diplomat; Trump meets Xi and Putin without Ukraine.",
+      "status": "Russia strikes Kryvyi Rih and Kyiv; Ukraine calls Crimean Bridge strikes fair response; Russian missile hits Poland; Trump meets Xi and Putin without Ukraine.",
       "market_impact": 2,
       "actors": [
         {
@@ -3129,6 +3200,10 @@
           "leverage": "Trilateral summit and joint nuclear risk pledge.",
           "red_line": "Not in recent coverage",
           "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/21/nx-s1-6047379/military-analyst-phillips-obrien-on-ukraine-and-europe-being-left-out-of-trumps-talks"
+            },
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/china/military/article/3375268/concrete-aims-or-just-symbolism-trump-xi-and-putin-talk-nuclear-risk-controls-stall"
@@ -3177,10 +3252,6 @@
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
             }
           ]
         },
@@ -3221,8 +3292,8 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 1,
-      "articles": 1,
+      "outlets": 0,
+      "articles": 0,
       "impact": null
     },
     {
@@ -3354,5 +3425,5 @@
     "is_question_day": false
   },
   "concept_count": 8,
-  "built_line": "Built from 263 articles published Fri 10:20 a.m. to Sat 10:20 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (41,315 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 261 articles published Fri 10:46 a.m. to Sat 10:46 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (36,953 tokens) from those sources only; code rejects any number they don't contain."
 }
