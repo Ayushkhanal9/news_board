@@ -89,7 +89,13 @@
   {% if f and flow_svg %}
   <p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect.</p>
   <div class="svgbox wide">{{ flow_svg|safe }}</div>
+  {% if f.how and f.how[0].why %}
+  <div class="how"><h3>How it moves</h3>
+    <ol>{% for h in f.how %}<li class="{{ 't-' ~ h.tone }}"><span class="path">{{ h.event }} <span aria-hidden="true">→</span> {{ h.channel }} <span aria-hidden="true">→</span> {{ h.lands }}</span>{{ h.why }}</li>{% endfor %}</ol>
+  </div>
+  {% else %}
   <details><summary>Read it as a list</summary><ul class="check">{% for r in f.rows %}<li>{{ r }}</li>{% endfor %}</ul></details>
+  {% endif %}
   <p class="src">Stories: {% for ev in f.events %}<a href="{{ ev.url }}">{{ ev.label }}</a> ({{ ev.outlets|join(", ") }}){{ " · " if not loop.last }}{% endfor %}. Chosen and labeled by {{ f.model }}; every figure comes from the dated data on this page.</p>
   {% else %}
   <p class="cap">Not drawn today. {{ e.flow_note }}</p>

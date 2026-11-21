@@ -57,8 +57,12 @@ def test_big_picture_is_drawn_from_claudes_plan(tmp_path, client):
                     FlowEvent(story=rate, label="Rates on hold", detail="Inflation cools", tone="progress")],
             channels=[FlowChannel(id="chips", label="Chip stocks", fact="IXIC"),
                       FlowChannel(id="rates", label="Rate path", fact="FED")],
-            paths=[FlowPath(story=chips, channel="chips", lands="tech", weight=3),
-                   FlowPath(story=rate, channel="rates", lands="loans", weight=2)]))
+            paths=[FlowPath(story=chips, channel="chips", lands="tech", weight=3,
+                            why="Tighter licences cut chipmakers' sales abroad, which weighs on their shares."),
+                   FlowPath(story=chips, channel="chips", lands="goods", weight=1,
+                            why="Fewer chips shipped means slower supply and dearer electronics down the line."),
+                   FlowPath(story=rate, channel="rates", lands="loans", weight=2,
+                            why="Cooling inflation lets the Fed hold, so borrowing costs stop climbing.")]))
 
     ed = run(DAY, client=client, now_local=NOW, eng=_engine(tmp_path), out_dir=tmp_path, llm=FakeLLM(answer))
     flow = ed.json_["flow"]
@@ -66,6 +70,7 @@ def test_big_picture_is_drawn_from_claudes_plan(tmp_path, client):
     assert flow["channels"][1]["sub"] == "Fed 3.75–4.00% · next Dec 9"
     assert "Two stories, and where they land for you" in ed.html
     assert "viewBox=\"0 0 980" in ed.html  # the flow diagram is drawn
+    assert "How it moves" in ed.html and "dearer electronics" in ed.html
     assert 'class="card c-down"' in ed.html and 'class="card c-up"' in ed.html  # tones color the five
     assert not any("Big picture" in w for w in ed.warnings)
     assert any("claude-opus-5-5 chose the stories" in n for n in ed.json_["notes"])

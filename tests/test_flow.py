@@ -47,10 +47,14 @@ def plan(**changes):
         "channels": [FlowChannel(id="fed", label="Fed rate path", fact="FED"),
                      FlowChannel(id="chips", label="Chip stocks", fact="IXIC"),
                      FlowChannel(id="oil", label="Oil prices", fact="BRENT")],
-        "paths": [FlowPath(story=1, channel="chips", lands="tech", weight=3),
-                  FlowPath(story=2, channel="oil", lands="prices", weight=2),
-                  FlowPath(story=3, channel="fed", lands="loans", weight=2),
-                  FlowPath(story=3, channel="fed", lands="tech", weight=1)],
+        "paths": [FlowPath(story=1, channel="chips", lands="tech", weight=3,
+                           why="A sudden exit at the biggest chipmaker makes investors doubt its roadmap and sell."),
+                  FlowPath(story=2, channel="oil", lands="prices", weight=2,
+                           why="Talks could reopen the strait, easing oil supply and, in time, prices at the pump."),
+                  FlowPath(story=3, channel="fed", lands="loans", weight=2,
+                           why="Hot inflation keeps the Fed from cutting, so mortgage and card rates stay high."),
+                  FlowPath(story=3, channel="fed", lands="tech", weight=1,
+                           why="Higher-for-longer rates lower what investors pay today for future tech profits.")],
     }
     p.update(changes)
     return FlowPlan(**p)
@@ -330,3 +334,37 @@ def test_a_copied_fact_line_is_trimmed_to_its_id():
     with pytest.raises(FlowError, match="not in <facts>"):
         validate(plan(channels=[FlowChannel(id="chips", label="Chip stocks", fact="GOLD | Gold $4,000")]),
                  STORIES, FACTS, DESTS)
+
+
+def _paths(*lands, why="Higher costs feed through to what households and firms pay over the coming months."):
+    return [FlowPath(story=i % 3 + 1, channel=["chips", "oil", "fed"][i % 3], lands=d, weight=2, why=why)
+            for i, d in enumerate(lands)]
+
+
+@pytest.mark.parametrize("paths, expected", [
+    (_paths("tech", "funds", "tech"), "at least 3 different destinations"),
+    (_paths("tech", "funds", "loans")[:2] + _paths("tech", "funds", "loans")[2:], None),
+    (_paths("tech", "prices", "loans", why="Too short."), "has 2 words"),
+    (_paths("tech", "prices", "loans", why="Prices could rise 15% as shipping costs climb for every importer."), "number 15"),
+])
+def test_the_diagram_must_reach_past_stocks_and_explain_each_path(paths, expected):
+    if expected is None:
+        assert len(validate(plan(paths=paths), STORIES, FACTS, DESTS)["how"]) == 3
+    else:
+        with pytest.raises(FlowError, match=expected):
+            validate(plan(paths=paths), STORIES, FACTS, DESTS)
+
+
+def test_a_channel_may_not_restate_a_destination():
+    p = plan(channels=[FlowChannel(id="fed", label="Fed rate path", fact="FED"),
+                       FlowChannel(id="chips", label="Tech stocks", fact="IXIC"),
+                       FlowChannel(id="oil", label="Oil prices", fact="BRENT")])
+    with pytest.raises(FlowError, match="restates a destination"):
+        validate(p, STORIES, FACTS, DESTS)
+
+
+def test_how_it_moves_is_listed_under_the_diagram():
+    flow = validate(plan(), STORIES, FACTS, DESTS)
+    assert flow["how"][0] == {"event": "Nvidia CEO exit", "tone": "bad", "channel": "Chip stocks",
+                              "lands": "Your tech stocks",
+                              "why": "A sudden exit at the biggest chipmaker makes investors doubt its roadmap and sell."}
