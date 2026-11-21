@@ -60,6 +60,7 @@ class FlowPath(BaseModel):
     lands: str  # destination id
     weight: Literal[1, 2, 3]
     why: str = ""  # how and why the story moves this channel and lands here
+    direction: Literal["up", "down", "unclear"] = "unclear"  # which way it pushes the destination's measure
 
 
 class FlowPlan(BaseModel):
@@ -89,6 +90,7 @@ Think past the stock market. Most news reaches people through more than share pr
 - Use at least three different destinations across the diagram. At most half of the paths may land on "funds" or "tech"; send a path there only when share prices are a main effect, not by default.
 - A channel is the mechanism, never the story or the destination restated: "AI spending", "Chip supply", "Oil prices", not "Tech stocks" or "Index funds".
 - For every path write why: one plain sentence, 6 to 24 words, saying how the story moves the channel and why that reaches this destination ("A tax on overseas data centres raises the cost of AI capacity, which squeezes the cloud giants' margins"). Explain the mechanism, not the headline.
+- For every path give direction: which way it pushes that destination's measure (given after "up or down means"), "up" or "down". Use "unclear" only when the reports truly point both ways. Prices going up is "up" even though it hurts; the page works out good or bad.
 
 How to choose and label:
 - Choose stories only from <stories>, by number. Prefer three. Skip stories without an economic consequence for the reader, however big the news.
@@ -103,8 +105,18 @@ How to choose and label:
 
 def destinations(cfg: dict) -> dict[str, dict]:
     watchlist = ", ".join(cfg.get("watchlist", []))
-    return {key: {"label": d["label"], "sub": d.get("sub", "").replace("{watchlist}", watchlist)}
+    return {key: {"label": d["label"], "sub": d.get("sub", "").replace("{watchlist}", watchlist),
+                  "measure": d.get("measure", d["label"].lower()), "good": d.get("good", "none")}
             for key, d in cfg.get("flow", {}).get("destinations", {}).items()}
+
+
+def effect(direction: str, good: str) -> str:
+    """good / bad / neutral for the reader, from the direction and the destination's good side."""
+    if direction not in ("up", "down"):
+        return "mixed"
+    if good not in ("up", "down"):
+        return "neutral"
+    return "good" if direction == good else "bad"
 
 
 def candidate_stories(data: dict) -> list[dict]:
@@ -130,7 +142,8 @@ def build_prompt(stories: list[dict], facts: list[dict], dests: dict[str, dict],
             lines.append(f"   {st['summary']}")
         lines.append(f"   Carried by: {', '.join(link['name'] for link in st['links'])}")
     lines += ["</stories>", "", "<facts>", *(f"{f['id']} | {f['text']}" for f in facts), "</facts>", "",
-              "<destinations>", *(f"{k} | {d['label']} ({d['sub']})" for k, d in dests.items()), "</destinations>"]
+              "<destinations>", *(f"{k} | {d['label']} ({d['sub']}); up or down means {d['measure']}" for k, d in dests.items()),
+              "</destinations>"]
     if errors:
         lines += ["", "Your previous answer failed these checks. Fix them and answer again:",
                   *(f"- {e}" for e in errors)]
@@ -268,15 +281,21 @@ def validate(plan: FlowPlan, stories: list[dict], facts: list[dict], dests: dict
 
     ch_out = [{"id": cid, "label": channels[cid].label.strip(), "fact": channels[cid].fact,
                "sub": fact_by_id[channels[cid].fact]["sub"] if channels[cid].fact else None} for cid in ch_order]
-    de_out = [{"id": d, **dests[d]} for d in de_order]
+    de_out = []
+    for d in de_order:
+        score = sum(p.weight * {"up": 1, "down": -1}.get(p.direction, 0) for p in paths if p.lands == d)
+        direction = "up" if score > 0 else "down" if score < 0 else "unclear"
+        de_out.append({"id": d, **dests[d], "direction": direction, "effect": effect(direction, dests[d]["good"])})
     pa_out = [{"event": keys[p.story], "channel": p.channel, "lands": p.lands, "weight": p.weight,
-               "why": p.why.strip()} for p in paths]
+               "why": p.why.strip(), "direction": p.direction,
+               "effect": effect(p.direction, dests[p.lands]["good"])} for p in paths]
     ev_label = {ev["key"]: ev["label"] for ev in ev_out}
     ch_label = {c["id"]: c["label"] for c in ch_out}
     rows = [f"{ev_label[p['event']]} → {ch_label[p['channel']]} → {dests[p['lands']]['label']} ({WEIGHT_WORDS[p['weight']]})"
             for p in sorted(pa_out, key=lambda p: (ev_rank[p["event"]], ch_order.index(p["channel"])))]
     how = [{"event": ev_label[p["event"]], "tone": next(ev["tone"] for ev in ev_out if ev["key"] == p["event"]),
-            "channel": ch_label[p["channel"]], "lands": dests[p["lands"]]["label"], "why": p["why"]}
+            "channel": ch_label[p["channel"]], "lands": dests[p["lands"]]["label"], "why": p["why"],
+            "direction": p["direction"], "effect": p["effect"]}
            for p in sorted(pa_out, key=lambda p: (ev_rank[p["event"]], ch_order.index(p["channel"])))]
     return {"events": ev_out, "channels": ch_out, "destinations": de_out, "paths": pa_out, "rows": rows, "how": how}
 

@@ -69,7 +69,7 @@ def test_big_picture_is_drawn_from_claudes_plan(tmp_path, client):
     assert [e["label"] for e in flow["events"]] == ["Chip export curbs", "Rates on hold"]
     assert flow["channels"][1]["sub"] == "Fed 3.75–4.00% · next Dec 9"
     assert "Two stories, and where they land for you" in ed.html
-    assert "viewBox=\"0 0 980" in ed.html  # the flow diagram is drawn
+    assert "viewBox=\"0 0 1000" in ed.html  # the flow diagram is drawn
     assert "How it moves" in ed.html and "dearer electronics" in ed.html
     assert 'class="card c-down"' in ed.html and 'class="card c-up"' in ed.html  # tones color the five
     assert not any("Big picture" in w for w in ed.warnings)

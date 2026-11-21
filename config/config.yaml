@@ -108,15 +108,17 @@ llm:
 # Fixed "where it lands for you" column. Claude picks from these ids and never
 # writes this text, so the right-hand column stays neutral.
 flow:
+  # measure: what a path's "up" or "down" refers to. good: which way helps the
+  # reader (up, down or none); it colors the arrow badge next to each destination.
   destinations:
-    loans: {label: Borrowing costs, sub: "mortgages, cards, auto loans"}
-    savings: {label: Savings and bonds, sub: "deposit rates, bond yields"}
-    funds: {label: Your index funds, sub: "S&P 500, Nasdaq, retirement"}
-    tech: {label: Your tech stocks, sub: "{watchlist}"}
-    prices: {label: Gas and grocery prices, sub: "fuel and food costs"}
-    goods: {label: Prices of imported goods, sub: "tariffs, supply chains"}
-    currencies: {label: Currencies and travel, sub: "CAD, INR, JPY vs USD"}
-    jobs: {label: Jobs and wages, sub: "hiring and pay"}
+    loans: {label: Borrowing costs, sub: "mortgages, cards, auto loans", measure: interest rates on loans, good: down}
+    savings: {label: Savings and bonds, sub: "deposit rates, bond yields", measure: interest earned on savings and bonds, good: up}
+    funds: {label: Your index funds, sub: "S&P 500, Nasdaq, retirement", measure: the value of index funds, good: up}
+    tech: {label: Your tech stocks, sub: "{watchlist}", measure: the value of these stocks, good: up}
+    prices: {label: Gas and grocery prices, sub: "fuel and food costs", measure: fuel and food prices, good: down}
+    goods: {label: Prices of imported goods, sub: "tariffs, supply chains", measure: prices of imported goods, good: down}
+    currencies: {label: Currencies and travel, sub: "CAD, INR, JPY vs USD", measure: the US dollar against those currencies, good: none}
+    jobs: {label: Jobs and wages, sub: "hiring and pay", measure: hiring and pay, good: up}
 
 # Keyword tagging until the LLM step exists. A keyword with a capital letter
 # matches case-sensitively ("US", "AI", "Fed"); lowercase ones ignore case.

@@ -7,9 +7,12 @@ from collections import defaultdict
 
 from app.pipeline.visuals import escape
 
-W = 980
+W = 1000
 UNIT, GAP, TOP = 17, 26, 48           # px per weight unit, gap between nodes, top of the band
-X_EVENT, X_CHANNEL, X_DEST, BAR = 215, 505, 765, 12
+X_EVENT, X_CHANNEL, X_DEST, BAR = 215, 505, 740, 12
+BADGE_R = 10                          # the up/down badge between a destination bar and its label
+EFFECT = {"good": "var(--up)", "bad": "var(--down)", "neutral": "var(--muted)", "mixed": "var(--muted)"}
+EFFECT_WORDS = {"good": "good for you", "bad": "bad for you", "neutral": "neither good nor bad", "mixed": "mixed"}
 TONE = {"bad": "var(--down)", "risk": "var(--warn)", "progress": "var(--up)", "neutral": "var(--accent)"}
 WEIGHT_WORDS = {3: "major", 2: "notable", 1: "minor"}
 
@@ -26,6 +29,22 @@ def _labels(x: float, anchor: str, ymid: float, label: str, sub: str | None) -> 
         return (f'<text x="{x}" y="{ymid - 3:.1f}" text-anchor="{anchor}" class="s-ink t-md halo">{escape(label)}</text>'
                 f'<text x="{x}" y="{ymid + 14:.1f}" text-anchor="{anchor}" class="s-muted t-sm halo">{escape(sub)}</text>')
     return f'<text x="{x}" y="{ymid + 4.5:.1f}" text-anchor="{anchor}" class="s-ink t-md halo">{escape(label)}</text>'
+
+
+def _badge(cx: float, cy: float, direction: str, eff: str, label: str) -> str:
+    """A filled circle with a white arrow: which way the destination moves,
+    colored by whether that helps the reader."""
+    r = BADGE_R
+    if direction in ("up", "down"):
+        s = -1 if direction == "up" else 1   # arrow tip toward s * r
+        pts = [(0, s * 6.5), (5.5, s * 0.5), (2.4, s * 0.5), (2.4, -s * 6), (-2.4, -s * 6), (-2.4, s * 0.5), (-5.5, s * 0.5)]
+        mark = '<polygon points="' + " ".join(f"{cx + x:.1f},{cy + y:.1f}" for x, y in pts) + '" style="fill:var(--sheet)"/>'
+        words = f"{label}: {direction}, {EFFECT_WORDS[eff]}"
+    else:
+        mark = f'<rect x="{cx - 5:.1f}" y="{cy - 1.5:.1f}" width="10" height="3" rx="1" style="fill:var(--sheet)"/>'
+        words = f"{label}: mixed"
+    return (f'<g class="badge"><title>{escape(words)}</title>'
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" style="fill:{EFFECT.get(eff, EFFECT["mixed"])}"/>{mark}</g>')
 
 
 def flow_svg(flow: dict | None) -> str:
@@ -106,7 +125,11 @@ def flow_svg(flow: dict | None) -> str:
     for d in dests:
         y, h = top[("d", d["id"])], size[("d", d["id"])] * UNIT
         nodes.append(f'<rect x="{X_DEST}" y="{y:.1f}" width="{BAR}" height="{h}" style="fill:var(--ink)"/>')
-        labels.append(_labels(X_DEST + BAR + 10, "start", y + h / 2, d["label"], d.get("sub")))
+        if "direction" in d:
+            nodes.append(_badge(X_DEST + BAR + 8 + BADGE_R, y + h / 2, d["direction"], d.get("effect", "mixed"), d["label"]))
+            labels.append(_labels(X_DEST + BAR + 16 + 2 * BADGE_R, "start", y + h / 2, d["label"], d.get("sub")))
+        else:  # editions built before the badges
+            labels.append(_labels(X_DEST + BAR + 10, "start", y + h / 2, d["label"], d.get("sub")))
 
     summary = "; ".join(
         f"{e['label']} moves {', '.join(ch_label[c] for (ee, c) in left if ee == e['key'])}, landing on "

@@ -48,13 +48,13 @@ def plan(**changes):
                      FlowChannel(id="chips", label="Chip stocks", fact="IXIC"),
                      FlowChannel(id="oil", label="Oil prices", fact="BRENT")],
         "paths": [FlowPath(story=1, channel="chips", lands="tech", weight=3,
-                           why="A sudden exit at the biggest chipmaker makes investors doubt its roadmap and sell."),
+                           why="A sudden exit at the biggest chipmaker makes investors doubt its roadmap and sell.", direction="down"),
                   FlowPath(story=2, channel="oil", lands="prices", weight=2,
-                           why="Talks could reopen the strait, easing oil supply and, in time, prices at the pump."),
+                           why="Talks could reopen the strait, easing oil supply and, in time, prices at the pump.", direction="down"),
                   FlowPath(story=3, channel="fed", lands="loans", weight=2,
-                           why="Hot inflation keeps the Fed from cutting, so mortgage and card rates stay high."),
+                           why="Hot inflation keeps the Fed from cutting, so mortgage and card rates stay high.", direction="up"),
                   FlowPath(story=3, channel="fed", lands="tech", weight=1,
-                           why="Higher-for-longer rates lower what investors pay today for future tech profits.")],
+                           why="Higher-for-longer rates lower what investors pay today for future tech profits.", direction="down")],
     }
     p.update(changes)
     return FlowPlan(**p)
@@ -375,5 +375,20 @@ def test_a_channel_may_not_restate_a_destination():
 def test_how_it_moves_is_listed_under_the_diagram():
     flow = validate(plan(), STORIES, FACTS, DESTS)
     assert flow["how"][0] == {"event": "Nvidia CEO exit", "tone": "bad", "channel": "Chip stocks",
-                              "lands": "Your tech stocks",
+                              "lands": "Your tech stocks", "direction": "down", "effect": "bad",
                               "why": "A sudden exit at the biggest chipmaker makes investors doubt its roadmap and sell."}
+
+
+def test_each_destination_gets_a_direction_and_a_good_or_bad_badge():
+    flow = validate(plan(), STORIES, FACTS, DESTS)
+    by = {d["id"]: (d["direction"], d["effect"]) for d in flow["destinations"]}
+    assert by == {"tech": ("down", "bad"),        # stocks falling hurts
+                  "prices": ("down", "good"),     # pump prices falling helps
+                  "loans": ("up", "bad")}         # borrowing costs rising hurts
+    svg = flow_svg(flow)
+    assert svg.count('class="badge"') == 3
+    assert "Gas and grocery prices: down, good for you" in svg and "fill:var(--up)" in svg
+    mixed = plan(paths=[*plan().paths[:3], FlowPath(story=1, channel="chips", lands="loans", weight=2, direction="down",
+                                                     why="A chip selloff pulls money into bonds, nudging loan rates lower.")])
+    loans = next(d for d in validate(mixed, STORIES, FACTS, DESTS)["destinations"] if d["id"] == "loans")
+    assert (loans["direction"], loans["effect"]) == ("unclear", "mixed")   # +2 and -2 cancel
