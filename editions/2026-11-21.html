@@ -42,6 +42,11 @@ header.mast{border-bottom:3px double var(--ink);padding-bottom:12px;display:flex
 h2{font-family:var(--display);font-size:25px;margin:2px 0 0;text-wrap:balance}
 .panel{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
 .cap{font-size:13.5px;color:var(--muted);margin:0;max-width:75ch}
+.tips summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);list-style:none}
+.tips summary::-webkit-details-marker{display:none}
+.tips summary::before{content:"i";display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;border:1px solid currentColor;font:600 10px/1 var(--sans,inherit);text-transform:none;letter-spacing:0}
+.tips summary:hover{color:var(--accent)}
+.tips[open] summary{margin-bottom:6px}
 svg{display:block;width:100%;height:auto}
 .svgbox{overflow-x:auto}
 .svgbox svg{min-width:560px}
@@ -238,6 +243,7 @@ ol.week span{font-size:14.5px}
 </head>
 <body>
 
+
 <div class="wrap">
 
 <header class="mast">
@@ -245,7 +251,7 @@ ol.week span{font-size:14.5px}
     <p class="kicker">Daily brief · US · Canada · EU · Asia</p>
     <h1>The Morning Brief</h1>
   </div>
-  <div class="meta">Saturday, November 21, 2026<br>Compiled 11:21 a.m. ET · Edition #10 · ~5 min read</div>
+  <div class="meta">Saturday, November 21, 2026<br>Compiled 11:33 a.m. ET · Edition #10 · ~5 min read</div>
 </header>
 
 
@@ -260,38 +266,38 @@ ol.week span{font-size:14.5px}
   <div><p class="kicker">If you read nothing else</p><h2 id="five-h">Today in five</h2></div>
   <div class="five">
     
-    <div class="card c-warn">
+    <div class="card c-down">
       <span class="num">01 · Tech</span>
       <span class="big long"><a href="https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas">Trump threatens ‘tremendous tax’ on US firms building AI data centres overseas</a></span>
-      <p class="now"><b>Now:</b> Trump said Friday US tech firms building AI data centres abroad would face a &#39;tremendous tax&#39;; he gave little detail and no mechanism was clear.</p>
+      <p class="now"><b>Now:</b> Trump said US firms building AI data centres abroad would face a &#39;tremendous tax&#39;; he gave little detail and how it would work is unclear.</p>
       <span class="src">BBC News · CBC News · The Guardian · The New York Times · South China Morning Post</span>
     </div>
     
     <div class="card">
       <span class="num">02 · Ukraine</span>
       <span class="big long"><a href="https://www.scmp.com/news/world/europe/article/3375295/denmark-expels-russian-diplomat-over-plot-kill-ukraine-rapper">Denmark expels Russian diplomat over plot to kill Ukraine rapper</a></span>
-      <p class="now"><b>Now:</b> Denmark is expelling Russia&#39;s defence attaché in Copenhagen over a suspected plot to kill Ukrainian rapper Kyivstoner; the Russian embassy denies the allegation.</p>
+      <p class="now"><b>Now:</b> Denmark said it would expel Russia&#39;s defence attaché in Copenhagen over a suspected plot to kill Ukrainian rapper Kyivstoner; the Russian embassy denies the allegation.</p>
       <span class="src">BBC News · The Guardian · South China Morning Post</span>
     </div>
     
     <div class="card">
       <span class="num">03 · US</span>
       <span class="big long"><a href="https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list">Mexico captures drug kingpin on FBI’s most wanted list</a></span>
-      <p class="now"><b>Now:</b> Mexico&#39;s military said Saturday it captured Fausto Isidro Meza Flores, known as &#39;Chapo Isidro&#39;, and two other leaders of his gang in a shoot-out.</p>
-      <span class="src">BBC News · The New York Times · South China Morning Post</span>
+      <p class="now"><b>Now:</b> Mexico&#39;s military said it captured Fausto Isidro Meza, alias &#39;Chapo Isidro&#39;, a top-10 FBI fugitive, and two other gang leaders in a shoot-out.</p>
+      <span class="src">BBC News · South China Morning Post</span>
     </div>
     
     <div class="card">
       <span class="num">04 · US</span>
       <span class="big long"><a href="https://www.bbc.co.uk/news/articles/cq702ez8d4lwo">Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader</a></span>
-      <p class="now"><b>Now:</b> Nikhil Gupta was sentenced in the US to more than 19 years after admitting a plot to kill a Sikh separatist in New York.</p>
+      <p class="now"><b>Now:</b> Gupta admitted plotting with an Indian official to hire a hitman to kill a Sikh separatist in New York; sentenced to over 19 years.</p>
       <span class="src">BBC News · The Guardian · South China Morning Post</span>
     </div>
     
     <div class="card c-warn">
       <span class="num">05 · Ukraine</span>
       <span class="big long"><a href="https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby">Russian missiles land in Poland, as Europe holds military drills nearby</a></span>
-      <p class="now"><b>Now:</b> Two Russian missiles and a suspected drone came down in Poland; Tusk called it a likely provocation tied to European drills there. Nobody was hurt.</p>
+      <p class="now"><b>Now:</b> Tusk said two Russian missiles and a suspected drone landed in Poland, which he called likely a provocation timed to European drills; nobody was hurt.</p>
       <span class="src">BBC News · South China Morning Post</span>
     </div>
     
@@ -302,55 +308,50 @@ ol.week span{font-size:14.5px}
 <!-- 2. THE BIG PICTURE -->
 
 <section class="panel" aria-labelledby="link-h">
-  <div><p class="kicker">The big picture</p><h2 id="link-h">Four stories, and where they land for you</h2></div>
+  <div><p class="kicker">The big picture</p><h2 id="link-h">Three stories, and where they land for you</h2></div>
   
-  <p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect. The badge by each destination shows which way it moves: <b class="e-good">green</b> is good for you, <b class="e-bad">red</b> is bad, grey is neither or mixed.</p>
-  <div class="svgbox wide"><svg viewBox="0 0 1000 280" role="img" aria-label="Flow diagram. Overseas AI data tax moves AI data centre costs, landing on Your tech stocks; Anthropic IPO stumble moves AI market sentiment, landing on Your index funds; Chinese EVs to Canada moves Auto import competition, landing on Prices of imported goods; Missiles land in Poland moves Oil supply risk, landing on Gas and grocery prices.">
+  <details class="tips"><summary>Tips</summary><p class="cap">Read left to right. Each colored stream starts with one of today's events and flows to the parts of your life and money it touches. Wider streams mean a bigger effect. The badge by each destination shows which way it moves: <b class="e-good">green</b> is good for you, <b class="e-bad">red</b> is bad, grey is neither or mixed.</p></details>
+  <div class="svgbox wide"><svg viewBox="0 0 1000 280" role="img" aria-label="Flow diagram. Overseas AI tax moves AI spending, landing on Your tech stocks; Chinese EVs to Canada moves EV import competition, landing on Jobs and wages, Prices of imported goods; Missiles hit Poland moves Oil prices, landing on Gas and grocery prices.">
 <text x="227" y="22" text-anchor="end" class="s-muted t-mono">WHAT HAPPENED</text><text x="505" y="22" class="s-muted t-mono">WHAT IT MOVES</text><text x="740" y="22" class="s-muted t-mono">WHERE IT LANDS FOR YOU</text>
-<path d="M227,48.0 C366.0,48.0 366.0,48.0 505,48.0 L505,99.0 C366.0,99.0 366.0,99.0 227,99.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>Overseas AI data tax → AI data centre costs (major)</title></path>
-<path d="M227,125.0 C366.0,125.0 366.0,125.0 505,125.0 L505,176.0 C366.0,176.0 366.0,176.0 227,176.0 Z" style="fill:var(--down);fill-opacity:.22"><title>Anthropic IPO stumble → AI market sentiment (major)</title></path>
-<path d="M227,202.0 C366.0,202.0 366.0,202.0 505,202.0 L505,219.0 C366.0,219.0 366.0,219.0 227,219.0 Z" style="fill:var(--accent);fill-opacity:.22"><title>Chinese EVs to Canada → Auto import competition (minor)</title></path>
-<path d="M227,245.0 C366.0,245.0 366.0,245.0 505,245.0 L505,262.0 C366.0,262.0 366.0,262.0 227,262.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>Missiles land in Poland → Oil supply risk (minor)</title></path>
-<path d="M517,48.0 C628.5,48.0 628.5,48.0 740,48.0 L740,99.0 C628.5,99.0 628.5,99.0 517,99.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>AI data centre costs → Your tech stocks (Overseas AI data tax)</title></path>
-<path d="M517,125.0 C628.5,125.0 628.5,125.0 740,125.0 L740,176.0 C628.5,176.0 628.5,176.0 517,176.0 Z" style="fill:var(--down);fill-opacity:.22"><title>AI market sentiment → Your index funds (Anthropic IPO stumble)</title></path>
-<path d="M517,202.0 C628.5,202.0 628.5,202.0 740,202.0 L740,219.0 C628.5,219.0 628.5,219.0 517,219.0 Z" style="fill:var(--accent);fill-opacity:.22"><title>Auto import competition → Prices of imported goods (Chinese EVs to Canada)</title></path>
-<path d="M517,245.0 C628.5,245.0 628.5,245.0 740,245.0 L740,262.0 C628.5,262.0 628.5,262.0 517,262.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>Oil supply risk → Gas and grocery prices (Missiles land in Poland)</title></path>
-<rect x="215" y="48.0" width="12" height="51" style="fill:var(--warn)"/>
-<rect x="215" y="125.0" width="12" height="51" style="fill:var(--down)"/>
-<rect x="215" y="202.0" width="12" height="17" style="fill:var(--accent)"/>
-<rect x="215" y="245.0" width="12" height="17" style="fill:var(--warn)"/>
-<rect x="505" y="48.0" width="12" height="51" style="fill:var(--warn)"/>
-<rect x="505" y="125.0" width="12" height="51" style="fill:var(--down)"/>
-<rect x="505" y="202.0" width="12" height="17" style="fill:var(--accent)"/>
-<rect x="505" y="245.0" width="12" height="17" style="fill:var(--warn)"/>
+<path d="M227,61.0 C366.0,61.0 366.0,61.0 505,61.0 L505,112.0 C366.0,112.0 366.0,112.0 227,112.0 Z" style="fill:var(--down);fill-opacity:.22"><title>Overseas AI tax → AI spending (major)</title></path>
+<path d="M227,138.0 C366.0,138.0 366.0,138.0 505,138.0 L505,189.0 C366.0,189.0 366.0,189.0 227,189.0 Z" style="fill:var(--accent);fill-opacity:.22"><title>Chinese EVs to Canada → EV import competition (major)</title></path>
+<path d="M227,215.0 C366.0,215.0 366.0,215.0 505,215.0 L505,249.0 C366.0,249.0 366.0,249.0 227,249.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>Missiles hit Poland → Oil prices (notable)</title></path>
+<path d="M517,61.0 C628.5,61.0 628.5,48.0 740,48.0 L740,99.0 C628.5,99.0 628.5,112.0 517,112.0 Z" style="fill:var(--down);fill-opacity:.22"><title>AI spending → Your tech stocks (Overseas AI tax)</title></path>
+<path d="M517,138.0 C628.5,138.0 628.5,125.0 740,125.0 L740,159.0 C628.5,159.0 628.5,172.0 517,172.0 Z" style="fill:var(--accent);fill-opacity:.22"><title>EV import competition → Prices of imported goods (Chinese EVs to Canada)</title></path>
+<path d="M517,172.0 C628.5,172.0 628.5,185.0 740,185.0 L740,202.0 C628.5,202.0 628.5,189.0 517,189.0 Z" style="fill:var(--accent);fill-opacity:.22"><title>EV import competition → Jobs and wages (Chinese EVs to Canada)</title></path>
+<path d="M517,215.0 C628.5,215.0 628.5,228.0 740,228.0 L740,262.0 C628.5,262.0 628.5,249.0 517,249.0 Z" style="fill:var(--warn);fill-opacity:.22"><title>Oil prices → Gas and grocery prices (Missiles hit Poland)</title></path>
+<rect x="215" y="61.0" width="12" height="51" style="fill:var(--down)"/>
+<rect x="215" y="138.0" width="12" height="51" style="fill:var(--accent)"/>
+<rect x="215" y="215.0" width="12" height="34" style="fill:var(--warn)"/>
+<rect x="505" y="61.0" width="12" height="51" style="fill:var(--down)"/>
+<rect x="505" y="138.0" width="12" height="51" style="fill:var(--accent)"/>
+<rect x="505" y="215.0" width="12" height="34" style="fill:var(--warn)"/>
 <rect x="740" y="48.0" width="12" height="51" style="fill:var(--ink)"/>
 <g class="badge"><title>Your tech stocks: down, bad for you</title><circle cx="770.0" cy="73.5" r="10" style="fill:var(--down)"/><polygon points="770.0,80.0 775.5,74.0 772.4,74.0 772.4,67.5 767.6,67.5 767.6,74.0 764.5,74.0" style="fill:var(--sheet)"/></g>
-<rect x="740" y="125.0" width="12" height="51" style="fill:var(--ink)"/>
-<g class="badge"><title>Your index funds: down, bad for you</title><circle cx="770.0" cy="150.5" r="10" style="fill:var(--down)"/><polygon points="770.0,157.0 775.5,151.0 772.4,151.0 772.4,144.5 767.6,144.5 767.6,151.0 764.5,151.0" style="fill:var(--sheet)"/></g>
-<rect x="740" y="202.0" width="12" height="17" style="fill:var(--ink)"/>
-<g class="badge"><title>Prices of imported goods: down, good for you</title><circle cx="770.0" cy="210.5" r="10" style="fill:var(--up)"/><polygon points="770.0,217.0 775.5,211.0 772.4,211.0 772.4,204.5 767.6,204.5 767.6,211.0 764.5,211.0" style="fill:var(--sheet)"/></g>
-<rect x="740" y="245.0" width="12" height="17" style="fill:var(--ink)"/>
-<g class="badge"><title>Gas and grocery prices: up, bad for you</title><circle cx="770.0" cy="253.5" r="10" style="fill:var(--down)"/><polygon points="770.0,247.0 775.5,253.0 772.4,253.0 772.4,259.5 767.6,259.5 767.6,253.0 764.5,253.0" style="fill:var(--sheet)"/></g>
-<text x="205" y="70.5" text-anchor="end" class="s-ink t-md halo">Overseas AI data tax</text><text x="205" y="87.5" text-anchor="end" class="s-muted t-sm halo">Trump threatens tax</text>
-<text x="205" y="147.5" text-anchor="end" class="s-ink t-md halo">Anthropic IPO stumble</text><text x="205" y="164.5" text-anchor="end" class="s-muted t-sm halo">AI spending worries</text>
-<text x="205" y="207.5" text-anchor="end" class="s-ink t-md halo">Chinese EVs to Canada</text><text x="205" y="224.5" text-anchor="end" class="s-muted t-sm halo">Carney visits Shenzhen</text>
-<text x="205" y="250.5" text-anchor="end" class="s-ink t-md halo">Missiles land in Poland</text><text x="205" y="267.5" text-anchor="end" class="s-muted t-sm halo">Escalation risk</text>
-<text x="527" y="70.5" text-anchor="start" class="s-ink t-md halo">AI data centre costs</text><text x="527" y="87.5" text-anchor="start" class="s-muted t-sm halo">NVDA −14.01% · Nov 20</text>
-<text x="527" y="147.5" text-anchor="start" class="s-ink t-md halo">AI market sentiment</text><text x="527" y="164.5" text-anchor="start" class="s-muted t-sm halo">Nasdaq −2.25% · Nov 19</text>
-<text x="527" y="215.0" text-anchor="start" class="s-ink t-md halo">Auto import competition</text>
-<text x="527" y="250.5" text-anchor="start" class="s-ink t-md halo">Oil supply risk</text><text x="527" y="267.5" text-anchor="start" class="s-muted t-sm halo">Brent $92.94 · Nov 17</text>
+<rect x="740" y="125.0" width="12" height="34" style="fill:var(--ink)"/>
+<g class="badge"><title>Prices of imported goods: down, good for you</title><circle cx="770.0" cy="142.0" r="10" style="fill:var(--up)"/><polygon points="770.0,148.5 775.5,142.5 772.4,142.5 772.4,136.0 767.6,136.0 767.6,142.5 764.5,142.5" style="fill:var(--sheet)"/></g>
+<rect x="740" y="185.0" width="12" height="17" style="fill:var(--ink)"/>
+<g class="badge"><title>Jobs and wages: down, bad for you</title><circle cx="770.0" cy="193.5" r="10" style="fill:var(--down)"/><polygon points="770.0,200.0 775.5,194.0 772.4,194.0 772.4,187.5 767.6,187.5 767.6,194.0 764.5,194.0" style="fill:var(--sheet)"/></g>
+<rect x="740" y="228.0" width="12" height="34" style="fill:var(--ink)"/>
+<g class="badge"><title>Gas and grocery prices: up, bad for you</title><circle cx="770.0" cy="245.0" r="10" style="fill:var(--down)"/><polygon points="770.0,238.5 775.5,244.5 772.4,244.5 772.4,251.0 767.6,251.0 767.6,244.5 764.5,244.5" style="fill:var(--sheet)"/></g>
+<text x="205" y="83.5" text-anchor="end" class="s-ink t-md halo">Overseas AI tax</text><text x="205" y="100.5" text-anchor="end" class="s-muted t-sm halo">Levy on overseas data centres</text>
+<text x="205" y="160.5" text-anchor="end" class="s-ink t-md halo">Chinese EVs to Canada</text><text x="205" y="177.5" text-anchor="end" class="s-muted t-sm halo">Shenzhen electric cars preview</text>
+<text x="205" y="229.0" text-anchor="end" class="s-ink t-md halo">Missiles hit Poland</text><text x="205" y="246.0" text-anchor="end" class="s-muted t-sm halo">Missiles land during drills</text>
+<text x="527" y="91.0" text-anchor="start" class="s-ink t-md halo">AI spending</text>
+<text x="527" y="168.0" text-anchor="start" class="s-ink t-md halo">EV import competition</text>
+<text x="527" y="229.0" text-anchor="start" class="s-ink t-md halo">Oil prices</text><text x="527" y="246.0" text-anchor="start" class="s-muted t-sm halo">Brent $92.94 · Nov 17</text>
 <text x="788" y="70.5" text-anchor="start" class="s-ink t-md halo">Your tech stocks</text><text x="788" y="87.5" text-anchor="start" class="s-muted t-sm halo">NVDA, GOOGL, META, AMZN, AMPX</text>
-<text x="788" y="147.5" text-anchor="start" class="s-ink t-md halo">Your index funds</text><text x="788" y="164.5" text-anchor="start" class="s-muted t-sm halo">S&amp;P 500, Nasdaq, retirement</text>
-<text x="788" y="207.5" text-anchor="start" class="s-ink t-md halo">Prices of imported goods</text><text x="788" y="224.5" text-anchor="start" class="s-muted t-sm halo">tariffs, supply chains</text>
-<text x="788" y="250.5" text-anchor="start" class="s-ink t-md halo">Gas and grocery prices</text><text x="788" y="267.5" text-anchor="start" class="s-muted t-sm halo">fuel and food costs</text>
+<text x="788" y="139.0" text-anchor="start" class="s-ink t-md halo">Prices of imported goods</text><text x="788" y="156.0" text-anchor="start" class="s-muted t-sm halo">tariffs, supply chains</text>
+<text x="788" y="190.5" text-anchor="start" class="s-ink t-md halo">Jobs and wages</text><text x="788" y="207.5" text-anchor="start" class="s-muted t-sm halo">hiring and pay</text>
+<text x="788" y="242.0" text-anchor="start" class="s-ink t-md halo">Gas and grocery prices</text><text x="788" y="259.0" text-anchor="start" class="s-muted t-sm halo">fuel and food costs</text>
 </svg></div>
   
   
   <details class="how"><summary>How it moves <span class="n">4 streams</span></summary>
-    <ol><li class="t-risk"><span class="path">Overseas AI data tax <span aria-hidden="true">→</span> AI data centre costs <span aria-hidden="true">→</span> Your tech stocks <span class="dir e-bad" title="down, bad for you">▼</span></span>A tax on overseas data centres raises the cost of AI capacity, which squeezes the cloud giants&#39; margins.</li><li class="t-bad"><span class="path">Anthropic IPO stumble <span aria-hidden="true">→</span> AI market sentiment <span aria-hidden="true">→</span> Your index funds <span class="dir e-bad" title="down, bad for you">▼</span></span>The rocky Anthropic debut and sinking AI stocks pull index funds lower as investors reassess AI spending.</li><li class="t-neutral"><span class="path">Chinese EVs to Canada <span aria-hidden="true">→</span> Auto import competition <span aria-hidden="true">→</span> Prices of imported goods <span class="dir e-good" title="down, good for you">▼</span></span>Chinese electric vehicles entering Canada increase competition and can push imported vehicle prices lower.</li><li class="t-risk"><span class="path">Missiles land in Poland <span aria-hidden="true">→</span> Oil supply risk <span aria-hidden="true">→</span> Gas and grocery prices <span class="dir e-bad" title="up, bad for you">▲</span></span>A missile landing in Poland raises fears of disrupted energy supplies, which can push oil and fuel prices higher.</li></ol>
+    <ol><li class="t-bad"><span class="path">Overseas AI tax <span aria-hidden="true">→</span> AI spending <span aria-hidden="true">→</span> Your tech stocks <span class="dir e-bad" title="down, bad for you">▼</span></span>A tax on overseas data centres raises the cost of AI capacity, which squeezes cloud giants&#39; margins.</li><li class="t-neutral"><span class="path">Chinese EVs to Canada <span aria-hidden="true">→</span> EV import competition <span aria-hidden="true">→</span> Prices of imported goods <span class="dir e-good" title="down, good for you">▼</span></span>Cheaper Chinese electric vehicles entering Canada increase supply and lower prices for imported cars and parts.</li><li class="t-neutral"><span class="path">Chinese EVs to Canada <span aria-hidden="true">→</span> EV import competition <span aria-hidden="true">→</span> Jobs and wages <span class="dir e-bad" title="down, bad for you">▼</span></span>A surge of imported electric vehicles heightens competition for Canadian and US autoworkers, weakening manufacturing hiring.</li><li class="t-risk"><span class="path">Missiles hit Poland <span aria-hidden="true">→</span> Oil prices <span aria-hidden="true">→</span> Gas and grocery prices <span class="dir e-bad" title="up, bad for you">▲</span></span>Russian missiles landing in Poland raise the risk of wider conflict, which can disrupt oil supply and push fuel prices higher.</li></ol>
   </details>
   
-  <p class="src">Stories: <a href="https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas">Overseas AI data tax</a> (BBC News, CBC News, The Guardian, The New York Times, South China Morning Post) · <a href="https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html">Anthropic IPO stumble</a> (The New York Times) · <a href="https://www.nytimes.com/2026/11/21/world/canada/carney-china-electric-vehicles-tariffs.html">Chinese EVs to Canada</a> (The New York Times) · <a href="https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby">Missiles land in Poland</a> (BBC News, South China Morning Post). Chosen and labeled by deepseek-v4-pro; every figure comes from the dated data on this page.</p>
+  <p class="src">Stories: <a href="https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas">Overseas AI tax</a> (BBC News, CBC News, The Guardian, The New York Times, South China Morning Post) · <a href="https://www.nytimes.com/2026/11/21/world/canada/carney-china-electric-vehicles-tariffs.html">Chinese EVs to Canada</a> (The New York Times) · <a href="https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby">Missiles hit Poland</a> (BBC News, South China Morning Post). Chosen and labeled by deepseek-v4-pro; every figure comes from the dated data on this page.</p>
   
 </section>
 
@@ -409,12 +410,12 @@ ol.week span{font-size:14.5px}
 <!-- 4. BULL AND BEAR -->
 
 <section class="panel" aria-labelledby="bb-h">
-  <div><p class="kicker">Two readings of the biggest story · <a href="https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas">BBC News, CBC News, The Guardian, The New York Times, South China Morning Post</a></p><h2 id="bb-h">Will threatened taxes shift AI data centre builds to the US?</h2></div>
+  <div><p class="kicker">Two readings of the biggest story · <a href="https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas">BBC News, CBC News, The Guardian, The New York Times, South China Morning Post</a></p><h2 id="bb-h">Will US AI firms gain or lose from the tax threat?</h2></div>
   <div class="cases">
-    <div class="case"><span class="side up">The bull case</span><h3>Tax threat brings AI data centres home</h3><ul><li>If overseas builds face a new tax, US firms may shift projects to American sites.</li><li>Domestic data centre construction, power, and equipment suppliers could see more orders.</li><li>US AI capacity could expand at home, supporting the goal of winning the AI race.</li></ul></div>
-    <div class="case"><span class="side down">The bear case</span><h3>Tax threat scatters AI investment elsewhere</h3><ul><li>If the US taxes overseas builds, firms may choose third countries not covered by the threat.</li><li>Higher costs and uncertainty could slow total AI data centre spending.</li><li>Rivals outside the US may build more capacity while US firms face a tax disadvantage.</li></ul></div>
+    <div class="case"><span class="side up">The bull case</span><h3>Tax pushes data centres home</h3><ul><li>If firms redirect planned overseas AI data centres to the US, domestic construction and energy projects gain.</li><li>US data centre builders and suppliers may see more orders if the threat becomes credible policy.</li><li>Keeping AI infrastructure onshore could lower political and regulatory risk for US firms.</li></ul></div>
+    <div class="case"><span class="side down">The bear case</span><h3>Tax hurts global AI expansion</h3><ul><li>If the tax raises the cost of building abroad, US firms may lose orders to non-US competitors.</li><li>Rivals in countries without such a tax could capture overseas AI infrastructure demand.</li><li>Uncertainty from the threat may delay investment and pressure AI-related stocks.</li></ul></div>
   </div>
-  <p class="why"><b>What settles it:</b> Watch whether US companies announce new domestic data centre projects or shift planned overseas builds to third countries.</p>
+  <p class="why"><b>What settles it:</b> Watch whether US companies announce new data centre sites in the US or abroad after the tax threat.</p>
   <p class="src">Both sides are possibilities drawn from today's coverage, not forecasts and not advice. Holding both is the skill.</p>
 </section>
 
@@ -422,11 +423,11 @@ ol.week span{font-size:14.5px}
 <!-- 5. ONE CONCEPT -->
 
 <section class="panel" aria-labelledby="oc-h">
-  <div><p class="kicker">One concept · No. 8 in <a href="/concepts">your collection</a></p><h2 id="oc-h">Human approval slows AI weapons mistakes</h2></div>
-  <ol class="chain"><li><b>Leaders agree on human control</b><span>They commit to keeping humans in military AI decisions.</span></li><li><b>Rules shape weapons design</b><span>Systems require human sign-off before lethal action.</span></li><li><b>Approval creates a pause</b><span>A person can stop errors or escalation from becoming automatic.</span></li><li><b>Risk of accidents falls</b><span>Fewer autonomous strikes means less chance of unintended war.</span></li></ol>
-  <p>If military AI requires human approval before lethal action, every decision gets a human checkpoint. That checkpoint can catch mistaken targets, faulty data, or unintended escalation that an autonomous system might not judge well. The result is slower, more deliberate use of force. It is a form of arms control that reduces the chance of accidental conflict without banning the technology.</p>
-  <p><b>In today's news:</b> The Xi-Trump agreement at APEC applies this principle to military AI, showing leaders using human control to manage escalation risk. <a class="src" href="https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says">South China Morning Post</a></p>
-  <p class="why"><b>Rule of thumb:</b> Human sign-offs are speed limits on AI warfare.</p>
+  <div><p class="kicker">One concept · No. 8 in <a href="/concepts">your collection</a></p><h2 id="oc-h">Why ambiguous attacks delay a response</h2></div>
+  <ol class="chain"><li><b>Object lands in ally</b><span>Missiles and a suspected drone came down in Poland on Friday.</span></li><li><b>Intent is unclear</b><span>Poland&#39;s leader said it was likely a provocation tied to nearby military exercises.</span></li><li><b>Allies avoid immediate escalation</b><span>Uncertainty lets governments investigate before choosing a military or diplomatic response.</span></li><li><b>Response is calibrated</b><span>A delayed or limited response reduces the chance of a wider war.</span></li></ol>
+  <p>When an attack is ambiguous, governments first need to establish who fired and whether it was intentional. Acting before that is risky: a mistaken retaliation can escalate. Calling an incident a likely provocation buys time to investigate and consult allies, so the response is slower and narrower. That is how ambiguity manages escalation.</p>
+  <p><b>In today's news:</b> Poland&#39;s prime minister called Friday&#39;s missile and drone incidents a likely provocation, which lets Warsaw and its allies investigate before responding. <a class="src" href="https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby">BBC News, South China Morning Post</a></p>
+  <p class="why"><b>Rule of thumb:</b> Before retaliating, confirm who fired and why.</p>
 </section>
 
 
@@ -477,7 +478,7 @@ ol.week span{font-size:14.5px}
     </div>
     
   </div>
-  <p class="cap">One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day&#39;s move matters less than the slope.</p>
+  <details class="tips"><summary>Tips</summary><p class="cap">One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day&#39;s move matters less than the slope.</p></details>
   <p class="src">Source: <a href="https://fred.stlouisfed.org">FRED, St. Louis Fed</a>. Some series post a day or more late; each shows its date.</p>
 </section>
 
@@ -514,7 +515,8 @@ ol.week span{font-size:14.5px}
 <line x1="518.7" y1="212.0" x2="566" y2="227.0" class="s-grid"/>
 <text x="570" y="231.0" class="s-muted t-sm halo">ECB 2.50%</text>
 </svg></div>
-  <p class="cap">Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.76% on Nov 19) is roughly where traders think the Fed&#39;s rate will average over two years. It sits above the Fed&#39;s range, so bond traders are pricing higher rates ahead. It stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.</p>
+  <p class="cap">Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.76% on Nov 19) is roughly where traders think the Fed&#39;s rate will average over two years. It sits above the Fed&#39;s range, so bond traders are pricing higher rates ahead.</p>
+  <details class="tips"><summary>Tips</summary><p class="cap">The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.</p></details>
   <p class="src">Next decisions: US Fed Dec 9 · Bank of Canada Dec 9 · ECB (deposit rate) Dec 17 · Bank of Japan Dec 18. Sources: FRED, Bank of Canada, each bank's calendar.</p>
 </section>
 
@@ -540,11 +542,11 @@ ol.week span{font-size:14.5px}
 <circle cx="614.4" cy="106.2" r="3" style="fill:var(--sheet);stroke:var(--muted);stroke-width:1.2"><title>Korean Peninsula: quiet in today's coverage</title></circle>
 <text x="607.4" y="110.2" text-anchor="end" class="s-muted t-sm halo">Korean Peninsula</text>
 </svg></div>
-  <p class="cap">Bigger dots move markets more: red is moving prices this week, amber is a live risk, blue has little market effect now. Hollow dots are quiet in today's coverage.</p>
+  <details class="tips"><summary>Tips</summary><p class="cap">Bigger dots move markets more: red is moving prices this week, amber is a live risk, blue has little market effect now. Hollow dots are quiet in today's coverage.</p></details>
   
   <div class="conflict">
     <div class="grid-title"><b>Russia and Ukraine: who wants what</b><span class="src">moves gas and grain</span></div>
-    <p class="cap">Russia strikes Kryvyi Rih and Kyiv; Ukraine calls Crimean Bridge strikes fair response; missile hits Poland; Denmark expels Russian diplomat; Trump meets Xi Putin.</p>
+    <p class="cap">Russia strikes Kryvyi Rih and Kyiv; Ukraine calls Crimean Bridge strikes fair; missile hits Poland; Denmark expels Russian diplomat; Trump meets Xi and Putin.</p>
     <div class="tbl"><table class="www">
       <thead><tr><th>Actor</th><th>Wants</th><th>Leverage</th><th>Red line</th></tr></thead>
       <tbody>
@@ -562,12 +564,12 @@ ol.week span{font-size:14.5px}
         </tr>
       </tbody>
     </table></div>
-    <p class="src">From: <a href="https://www.cbc.ca/news/world/russia-ukraine-zelenskyy-hometown-9.7431164">CBC News</a> · <a href="https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo">BBC News</a> · <a href="https://www.bbc.co.uk/news/videos/c65y19wy3xl8o">BBC News</a> · <a href="https://www.scmp.com/news/china/military/article/3375268/concrete-aims-or-just-symbolism-trump-xi-and-putin-talk-nuclear-risk-controls-stall">South China Morning Post</a> · <a href="https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference">NPR</a>. Positions as reported, not verified claims.</p>
+    <p class="src">From: <a href="https://www.cbc.ca/news/world/russia-ukraine-zelenskyy-hometown-9.7431164">CBC News</a> · <a href="https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo">BBC News</a> · <a href="https://www.bbc.co.uk/news/videos/c65y19wy3xl8o">BBC News</a> · <a href="https://www.npr.org/2026/11/21/nx-s1-6047379/military-analyst-phillips-obrien-on-ukraine-and-europe-being-left-out-of-trumps-talks">NPR</a> · <a href="https://www.scmp.com/news/china/military/article/3375268/concrete-aims-or-just-symbolism-trump-xi-and-putin-talk-nuclear-risk-controls-stall">South China Morning Post</a> · <a href="https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference">NPR</a>. Positions as reported, not verified claims.</p>
   </div>
   
   <div class="conflict">
     <div class="grid-title"><b>Israel and Gaza: who wants what</b><span class="src">moves regional risk</span></div>
-    <p class="cap">Israeli strike kills three in aid vehicle; ground operation beyond Yellow Line ended; settler kills Palestinian woman; ICJ genocide ruling seen relevant to Israel.</p>
+    <p class="cap">Israeli strike kills three in aid vehicle; ground operation beyond Yellow Line; settler violence unprecedented; infant dies of hypothermia; ICJ ruling relevant.</p>
     <div class="tbl"><table class="www">
       <thead><tr><th>Actor</th><th>Wants</th><th>Leverage</th><th>Red line</th></tr></thead>
       <tbody>
@@ -599,7 +601,7 @@ ol.week span{font-size:14.5px}
   <div class="aicols">
     
     <div class="aicol"><span class="tag">Model releases</span>
-      <ul><li><a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/">Is selling an AI version of your face to this microdrama startup the future of Hollywood?</a><span class="src">TechCrunch</span></li><li><a href="https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html">Anthropic’s Debut Shows the Disconnect Between Wall Street and Silicon Valley</a><span class="src">The New York Times</span></li></ul>
+      <ul><li><a href="https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/">Is selling an AI version of your face to this microdrama startup the future of Hollywood?</a><span class="src">TechCrunch</span></li></ul>
     </div>
     
     <div class="aicol"><span class="tag">Chips and export controls</span>
@@ -624,11 +626,11 @@ ol.week span{font-size:14.5px}
     
     <article class="rc">
       <span class="tag">United States<span class="pill one">1 outlet</span></span>
-      <h3><a href="https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html">Anthropic’s Debut Shows the Disconnect Between Wall Street and Silicon Valley</a></h3>
+      <h3><a href="https://www.nytimes.com/2026/11/21/business/anthropic-stock-wall-street-silicon-valley.html">Anthropic’s Debut Shows the Disconnect Between Wall Street and Silicon Valley</a></h3>
       <p>The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on worries about artificial intelligence spending.</p>
-      <p class="why"><b>Why it matters:</b> Anthropic&#39;s record IPO and weak first trading day set a pricing benchmark for AI listings and signal investor nerves on AI spending.</p>
+      <p class="why"><b>Why it matters:</b> Anthropic&#39;s IPO swing and an AI-spending selloff hit markets; watch whether listed tech&#39;s spending plans hold, since you own NVDA and peers.</p>
       <details><summary>More</summary>
-        <p class="src">Coverage: <a href="https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html">The New York Times</a> · Nov 21</p>
+        <p class="src">Coverage: <a href="https://www.nytimes.com/2026/11/21/business/anthropic-stock-wall-street-silicon-valley.html">The New York Times</a> · Nov 21</p>
         
         <ul class="more">
           <li><a href="https://www.scmp.com/news/asia/east-asia/article/3375305/north-koreas-kim-jong-un-visits-school-gear-factories-after-apparent-trump-snub">North Korea’s Kim Jong-un visits school gear factories after apparent Trump snub</a><span class="src">South China Morning Post</span></li><li><a href="https://economictimes.indiatimes.com/news/politics-and-nation/youth-congress-vandalises-meta-offices-in-hyderabad-and-mumbai-over-suspension-of-social-media-accounts/articleshow/136048468.cms">Youth Congress vandalises Meta offices in Hyd, Bom</a><span class="src">The Economic Times</span></li><li><a href="https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says">Xi, Trump agree military AI decisions must involve humans, Bessent says</a><span class="src">South China Morning Post</span></li>
@@ -641,7 +643,7 @@ ol.week span{font-size:14.5px}
       <span class="tag">Europe<span class="pill one">1 outlet</span></span>
       <h3><a href="https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal">Indonesia, EU sign ‘ambitious’ trade deal</a></h3>
       <p>The EU and Indonesia officially signed a trade deal to open up their markets in Brussels on Saturday, paving the way for the accord to come into force early next year. EU chief Ursula von der Leyen and Indonesian Minister of Economic Affairs Airlangga Hartarto…</p>
-      <p class="why"><b>Why it matters:</b> Signed EU-Indonesia trade pact opens market access and takes effect early next year, shifting trade terms for exporters in both markets.</p>
+      <p class="why"><b>Why it matters:</b> The EU-Indonesia pact opens market access and is due to take effect early next year; watch ratification and which exporters gain.</p>
       <details><summary>More</summary>
         <p class="src">Coverage: <a href="https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal">South China Morning Post</a> · Nov 21</p>
         
@@ -703,7 +705,7 @@ ol.week span{font-size:14.5px}
 
 <section class="panel" aria-labelledby="calls-h">
   <div><p class="kicker">The prediction log · new questions every Friday</p><h2 id="calls-h">Your calls</h2></div>
-  <p class="cap">Answer yes or no. Each question is settled later from the data on this page, and your record builds here. Tracking your own calls is the fastest way to build judgement.</p>
+  <details class="tips"><summary>Tips</summary><p class="cap">Answer yes or no. Each question is settled later from the data on this page, and your record builds here. Tracking your own calls is the fastest way to build judgement.</p></details>
   <div id="calls" data-snapshot>
     <p class="score">No settled calls yet</p>
     <div class="calls">
@@ -737,7 +739,7 @@ ol.week span{font-size:14.5px}
 </script>
 
 
-<p class="oneline">Built from 259 articles published Fri 11:21 a.m. to Sat 11:21 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (38,147 tokens) from those sources only; code rejects any number they don&#39;t contain.</p>
+<p class="oneline">Built from 263 articles published Fri 11:33 a.m. to Sat 11:33 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (37,967 tokens) from those sources only; code rejects any number they don&#39;t contain.</p>
 <footer>Sources: BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics. Headlines and short abstracts only; follow the links for full reporting. <a href="/concepts">8 concepts learned</a> · <a href="/archive">Archive</a>.</footer>
 
 </div>
