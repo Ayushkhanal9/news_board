@@ -2,17 +2,39 @@
   "date": "2026-11-21",
   "date_long": "Saturday, November 21, 2026",
   "number": 10,
-  "compiled": "10:05 a.m.",
+  "compiled": "10:20 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 10:05 a.m. to Sat 10:05 a.m. ET",
+  "window": "Fri 10:20 a.m. to Sat 10:20 a.m. ET",
   "read_minutes": 5,
-  "words": 1078,
+  "words": 1092,
   "five": [
     {
       "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
       "summary": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president who sees their expansion as critical to winning the AI race and an American public that is deeply sceptical of\u2026",
       "short": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump threatens ban on US firms building AI data centres overseas",
+          "text": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump threatens to penalize U.S. tech companies that build AI data centres in other countries",
+          "text": "U.S. tech companies that build artificial intelligence data centers in other countries will face \"a tremendous tax,\" President Donald Trump said on Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump threatens \u2018tremendous penalties\u2019 for US tech firms that build datacenters abroad",
+          "text": "President gives wide-ranging White House press conference and says he has \u2018fantastic relationships\u2019 with Putin and Xi"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
+          "text": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference."
+        }
+      ],
       "outlets": [
         "bbc",
         "cbc",
@@ -43,7 +65,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 19.309,
+      "score": 19.289,
       "regions": [
         "us",
         "china"
@@ -59,13 +81,31 @@
       ],
       "where": "us",
       "skip": false,
-      "label": "Tech"
+      "label": "Tech",
+      "situation": "Trump said Friday that US tech firms building AI data centres abroad would face a 'tremendous tax,' but gave little detail and no clear mechanism."
     },
     {
       "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
       "url": "https://www.scmp.com/news/world/europe/article/3375295/denmark-expels-russian-diplomat-over-plot-kill-ukraine-rapper",
       "summary": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026",
       "short": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
+          "text": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attach\u00e9 being expelled."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Denmark to expel Russian diplomat over attempt to kill US-Ukrainian rapper",
+          "text": "Moscow intelligence thought to be behind plan to kill musician Kyivstoner before concert in Denmark"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
+          "text": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "guardian",
@@ -86,7 +126,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 14.613,
+      "score": 14.592,
       "regions": [
         "us"
       ],
@@ -101,13 +141,26 @@
       ],
       "where": "russia_ukraine",
       "skip": false,
-      "label": "Ukraine"
+      "label": "Ukraine",
+      "situation": "Denmark is expelling Russia's defence attach\u00e9 after accusing Moscow of plotting to kill US-Ukrainian rapper Kyivstoner; Russia's embassy denied the allegation."
     },
     {
       "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
       "url": "https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list",
       "summary": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US law enforcement. Fausto Isidro Meza, alias \u201cChapo Isidro\u201d, and two other leaders of his drug gang were captured during a\u2026",
       "short": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
+          "text": "The arrest of Fausto Isidro Meza Flores, who is known as El Chapo Isidro and was one of the F.B.I.\u2019s 10 most wanted, was a victory for the Mexican government."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
+          "text": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US law enforcement. Fausto Isidro Meza, alias \u201cChapo Isidro\u201d, and two other leaders of his drug gang were captured during a\u2026"
+        }
+      ],
       "outlets": [
         "nyt",
         "scmp"
@@ -123,7 +176,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 11.41,
+      "score": 11.39,
       "regions": [
         "us"
       ],
@@ -134,13 +187,31 @@
       "in_title": [],
       "where": "us",
       "skip": false,
-      "label": "US"
+      "label": "US",
+      "situation": "Mexico's military said Saturday it captured Fausto Isidro Meza Flores, a drug-trafficking leader on the FBI's 10 most-wanted list, plus two other gang leaders."
     },
     {
       "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
       "url": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo",
       "summary": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February.",
       "short": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
+          "text": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
+          "text": "Nikhil Gupta admitted to plotting with Indian government official to hire hitman to murder dual US-Canadian citizen"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Indian man jailed over US murder plot against Sikh separatist",
+          "text": "An Indian man was sentenced to more than 19 years in US prison on Friday after admitting to orchestrating a failed Indian government-backed plot to \u200ckill a Sikh separatist in New York, in connection with what US and Canadian authorities have called a broader effort\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "guardian",
@@ -161,7 +232,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.865,
+      "score": 10.844,
       "regions": [
         "us",
         "india"
@@ -174,13 +245,26 @@
       ],
       "where": "us",
       "skip": false,
-      "label": "US"
+      "label": "US",
+      "situation": "Nikhil Gupta was sentenced Friday to over 19 years in US prison for plotting with an Indian official to kill a Sikh separatist."
     },
     {
-      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o",
-      "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-      "short": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
+      "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby",
+      "summary": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation timed to coincide with European military exercises in his country for a possible post-war mission in Ukraine. The incidents occurred\u2026",
+      "short": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+          "text": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
+          "text": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation timed to coincide with European military exercises in his country for a possible post-war mission in Ukraine. The incidents occurred\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "scmp"
@@ -188,26 +272,34 @@
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/article/3375291/cop31-climate-talks-go-overtime-nations-quarrel-over-fossil-fuels"
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby"
         }
       ],
-      "published": "Nov 21",
-      "score": 10.485,
-      "regions": [],
+      "published": "Nov 20",
+      "score": 10.699,
+      "regions": [
+        "eu",
+        "us"
+      ],
       "topics": [
         "geopolitics"
       ],
-      "places": [],
-      "in_title": [
-        "geopolitics"
+      "places": [
+        "russia_ukraine"
       ],
-      "where": null,
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
       "skip": false,
-      "label": "World"
+      "label": "Ukraine",
+      "situation": "Two Russian missiles and a suspected drone landed in Poland Friday; PM Tusk called it a likely provocation timed to European drills, with no injuries."
     }
   ],
   "regions": [
@@ -215,78 +307,57 @@
       "key": "us",
       "label": "United States",
       "story": {
-        "title": "It\u2019s a Bill on Energy Permits, but Trump\u2019s Pet Projects Are Part of the Debate",
-        "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html",
-        "summary": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that are advancing through Congress.",
-        "short": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that are advancing through Congress.",
+        "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
+        "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
+        "summary": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on worries about artificial intelligence spending.",
+        "short": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on\u2026",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
+            "text": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on worries about artificial intelligence spending."
+          }
+        ],
         "outlets": [
-          "guardian",
           "nyt"
         ],
         "links": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/2026/nov/20/senate-energy-datacenters-review-bill"
-          },
-          {
             "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html"
+            "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html"
           }
         ],
-        "published": "Nov 20",
-        "score": 10.323,
+        "published": "Nov 21",
+        "score": 8.061,
         "regions": [
           "us"
         ],
         "topics": [
-          "geopolitics"
+          "ai_tech",
+          "markets"
         ],
         "places": [],
         "in_title": [
-          "us"
+          "us",
+          "ai_tech"
         ],
         "where": "us",
         "skip": false,
-        "label": "US"
+        "label": "Tech"
       },
       "more": [
-        {
-          "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
-          "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
-          "summary": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on worries about artificial intelligence spending.",
-          "short": "The A.I. giant broke records with its initial public offering this week before a rocky first full day of trading, as the markets plunged on\u2026",
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html"
-            }
-          ],
-          "published": "Nov 21",
-          "score": 8.081,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech",
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
-        },
         {
           "title": "North Korea\u2019s Kim Jong-un visits school gear factories after apparent Trump snub",
           "url": "https://www.scmp.com/news/asia/east-asia/article/3375305/north-koreas-kim-jong-un-visits-school-gear-factories-after-apparent-trump-snub",
           "summary": "North Korean leader Kim Jong-un was seen inspecting school equipment and teaching aids, state media said on Saturday, after an apparent snub of US President Donald Trump during his Asia tour. Trump met Kim three times during his first term and has repeatedly floated another\u2026",
           "short": "North Korean leader Kim Jong-un was seen inspecting school equipment and teaching aids, state media said on Saturday, after an apparent snub of US President\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "North Korea\u2019s Kim Jong-un visits school gear factories after apparent Trump snub",
+              "text": "North Korean leader Kim Jong-un was seen inspecting school equipment and teaching aids, state media said on Saturday, after an apparent snub of US President Donald Trump during his Asia tour. Trump met Kim three times during his first term and has repeatedly floated another\u2026"
+            }
+          ],
           "outlets": [
             "scmp"
           ],
@@ -297,7 +368,7 @@
             }
           ],
           "published": "Nov 20",
-          "score": 7.923,
+          "score": 7.903,
           "regions": [
             "us",
             "korea_taiwan",
@@ -322,6 +393,13 @@
           "url": "https://economictimes.indiatimes.com/news/politics-and-nation/youth-congress-vandalises-meta-offices-in-hyderabad-and-mumbai-over-suspension-of-social-media-accounts/articleshow/136048468.cms",
           "summary": "",
           "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Youth Congress vandalises Meta offices in Hyd, Bom",
+              "text": ""
+            }
+          ],
           "outlets": [
             "et"
           ],
@@ -332,7 +410,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 7.911,
+          "score": 7.89,
           "regions": [
             "us"
           ],
@@ -347,9 +425,52 @@
           "where": "us",
           "skip": false,
           "label": "Tech"
+        },
+        {
+          "title": "Xi, Trump agree military AI decisions must involve humans, Bessent says",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says",
+          "summary": "Presidents Xi Jinping and Donald Trump agreed during talks at the Asia-Pacific Economic Cooperation summit that \u201chumans should always be involved\u201d in military decisions involving AI, according to US Treasury Secretary Scott Bessent. Speaking to US broadcaster CNBC on Friday, Bessent said the consensus was\u2026",
+          "short": "Presidents Xi Jinping and Donald Trump agreed during talks at the Asia-Pacific Economic Cooperation summit that \u201chumans should always be involved\u201d in military decisions involving\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Xi, Trump agree military AI decisions must involve humans, Bessent says",
+              "text": "Presidents Xi Jinping and Donald Trump agreed during talks at the Asia-Pacific Economic Cooperation summit that \u201chumans should always be involved\u201d in military decisions involving AI, according to US Treasury Secretary Scott Bessent. Speaking to US broadcaster CNBC on Friday, Bessent said the consensus was\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says"
+            }
+          ],
+          "published": "Nov 21",
+          "score": 7.829,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics",
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech",
+            "geopolitics"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
         }
       ],
-      "why": "The energy-project permitting bill could change construction timelines and costs for energy companies and infrastructure investors."
+      "why": "AI IPO swings and spending fears can move tech stocks and index funds, and signal hiring risk for AI job seekers."
     },
     {
       "key": "eu",
@@ -359,6 +480,13 @@
         "url": "https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal",
         "summary": "The EU and Indonesia officially signed a trade deal to open up their markets in Brussels on Saturday, paving the way for the accord to come into force early next year. EU chief Ursula von der Leyen and Indonesian Minister of Economic Affairs Airlangga Hartarto\u2026",
         "short": "The EU and Indonesia officially signed a trade deal to open up their markets in Brussels on Saturday, paving the way for the accord to\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "Indonesia, EU sign \u2018ambitious\u2019 trade deal",
+            "text": "The EU and Indonesia officially signed a trade deal to open up their markets in Brussels on Saturday, paving the way for the accord to come into force early next year. EU chief Ursula von der Leyen and Indonesian Minister of Economic Affairs Airlangga Hartarto\u2026"
+          }
+        ],
         "outlets": [
           "scmp"
         ],
@@ -369,7 +497,7 @@
           }
         ],
         "published": "Nov 21",
-        "score": 8.39,
+        "score": 8.37,
         "regions": [
           "eu"
         ],
@@ -392,6 +520,13 @@
           "url": "https://www.scmp.com/news/world/europe/article/3375333/eu-eyes-tax-big-tech-boost-budget",
           "summary": "The EU put forward plans to tax the world\u2019s biggest digital companies to fund its next budget on Saturday, as it seeks to bridge divisions among member states over the bloc\u2019s long-term funding. European Council President Antonio Costa unveiled a new spending proposal that slashes\u2026",
           "short": "The EU put forward plans to tax the world\u2019s biggest digital companies to fund its next budget on Saturday, as it seeks to bridge divisions\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "EU eyes tax on Big Tech to boost budget",
+              "text": "The EU put forward plans to tax the world\u2019s biggest digital companies to fund its next budget on Saturday, as it seeks to bridge divisions among member states over the bloc\u2019s long-term funding. European Council President Antonio Costa unveiled a new spending proposal that slashes\u2026"
+            }
+          ],
           "outlets": [
             "scmp"
           ],
@@ -402,7 +537,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 8.231,
+          "score": 8.21,
           "regions": [
             "eu",
             "us"
@@ -427,6 +562,13 @@
           "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
           "summary": "All options open in future talks, says Ed Miliband, while prime minister hails \u2018a good day for Britain and Europe\u2019",
           "short": "All options open in future talks, says Ed Miliband, while prime minister hails \u2018a good day for Britain and Europe\u2019",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Rejoining EU \u2018on the table\u2019 as UK makes deals on trade and young people",
+              "text": "All options open in future talks, says Ed Miliband, while prime minister hails \u2018a good day for Britain and Europe\u2019"
+            }
+          ],
           "outlets": [
             "guardian"
           ],
@@ -437,7 +579,7 @@
             }
           ],
           "published": "Nov 21",
-          "score": 8.205,
+          "score": 8.185,
           "regions": [
             "eu"
           ],
@@ -455,42 +597,45 @@
           "label": "Europe"
         },
         {
-          "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby",
-          "summary": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation timed to coincide with European military exercises in his country for a possible post-war mission in Ukraine. The incidents occurred\u2026",
-          "short": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation\u2026",
+          "title": "On the Trail With Spain\u2019s Prime Minister, as He Tries to Pull Out a Win",
+          "url": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html",
+          "summary": "Pedro S\u00e1nchez, Europe\u2019s most prominent left-wing leader, seems set to lose power in an election next week. Our reporter trailed his last-ditch effort to turn his campaign around.",
+          "short": "Pedro S\u00e1nchez, Europe\u2019s most prominent left-wing leader, seems set to lose power in an election next week. Our reporter trailed his last-ditch effort to turn\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "On the Trail With Spain\u2019s Prime Minister, as He Tries to Pull Out a Win",
+              "text": "Pedro S\u00e1nchez, Europe\u2019s most prominent left-wing leader, seems set to lose power in an election next week. Our reporter trailed his last-ditch effort to turn his campaign around."
+            }
+          ],
           "outlets": [
-            "scmp"
+            "nyt"
           ],
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html"
             }
           ],
-          "published": "Nov 20",
-          "score": 7.72,
+          "published": "Nov 21",
+          "score": 7.64,
           "regions": [
-            "eu",
-            "us"
+            "eu"
           ],
           "topics": [
             "geopolitics"
           ],
-          "places": [
-            "russia_ukraine"
-          ],
+          "places": [],
           "in_title": [
             "eu",
-            "geopolitics",
-            "russia_ukraine"
+            "geopolitics"
           ],
           "where": "eu",
           "skip": false,
           "label": "Europe"
         }
       ],
-      "why": "The signed EU-Indonesia trade deal could lower market barriers and shift trade flows for exporters and importers."
+      "why": "The EU-Indonesia trade pact can shift tariffs and market access for exporters and supply chains once it takes effect."
     }
   ],
   "stories": [
@@ -499,6 +644,28 @@
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
       "summary": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president who sees their expansion as critical to winning the AI race and an American public that is deeply sceptical of\u2026",
       "short": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump threatens ban on US firms building AI data centres overseas",
+          "text": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump threatens to penalize U.S. tech companies that build AI data centres in other countries",
+          "text": "U.S. tech companies that build artificial intelligence data centers in other countries will face \"a tremendous tax,\" President Donald Trump said on Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump threatens \u2018tremendous penalties\u2019 for US tech firms that build datacenters abroad",
+          "text": "President gives wide-ranging White House press conference and says he has \u2018fantastic relationships\u2019 with Putin and Xi"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
+          "text": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference."
+        }
+      ],
       "outlets": [
         "bbc",
         "cbc",
@@ -529,7 +696,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 19.309,
+      "score": 19.289,
       "regions": [
         "us",
         "china"
@@ -552,6 +719,23 @@
       "url": "https://www.scmp.com/news/world/europe/article/3375295/denmark-expels-russian-diplomat-over-plot-kill-ukraine-rapper",
       "summary": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026",
       "short": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
+          "text": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attach\u00e9 being expelled."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Denmark to expel Russian diplomat over attempt to kill US-Ukrainian rapper",
+          "text": "Moscow intelligence thought to be behind plan to kill musician Kyivstoner before concert in Denmark"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
+          "text": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "guardian",
@@ -572,7 +756,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 14.613,
+      "score": 14.592,
       "regions": [
         "us"
       ],
@@ -594,6 +778,18 @@
       "url": "https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list",
       "summary": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US law enforcement. Fausto Isidro Meza, alias \u201cChapo Isidro\u201d, and two other leaders of his drug gang were captured during a\u2026",
       "short": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
+          "text": "The arrest of Fausto Isidro Meza Flores, who is known as El Chapo Isidro and was one of the F.B.I.\u2019s 10 most wanted, was a victory for the Mexican government."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
+          "text": "Mexico\u2019s military announced on Saturday that it had captured the leader of a drug-trafficking group who was among the 10 most-wanted fugitives sought by US law enforcement. Fausto Isidro Meza, alias \u201cChapo Isidro\u201d, and two other leaders of his drug gang were captured during a\u2026"
+        }
+      ],
       "outlets": [
         "nyt",
         "scmp"
@@ -609,7 +805,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 11.41,
+      "score": 11.39,
       "regions": [
         "us"
       ],
@@ -627,6 +823,23 @@
       "url": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo",
       "summary": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February.",
       "short": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
+          "text": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Indian man sentenced to 19 years in prison for conspiring to kill Sikh separatist in New York",
+          "text": "Nikhil Gupta admitted to plotting with Indian government official to hire hitman to murder dual US-Canadian citizen"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Indian man jailed over US murder plot against Sikh separatist",
+          "text": "An Indian man was sentenced to more than 19 years in US prison on Friday after admitting to orchestrating a failed Indian government-backed plot to \u200ckill a Sikh separatist in New York, in connection with what US and Canadian authorities have called a broader effort\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "guardian",
@@ -647,7 +860,7 @@
         }
       ],
       "published": "Nov 20",
-      "score": 10.865,
+      "score": 10.844,
       "regions": [
         "us",
         "india"
@@ -663,10 +876,74 @@
       "label": "US"
     },
     {
+      "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby",
+      "summary": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation timed to coincide with European military exercises in his country for a possible post-war mission in Ukraine. The incidents occurred\u2026",
+      "short": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+          "text": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Russian missiles land in Poland, as Europe holds military drills nearby",
+          "text": "Two Russian missiles and a suspected drone came down in Poland on Friday in what its prime minister said was likely to be a provocation timed to coincide with European military exercises in his country for a possible post-war mission in Ukraine. The incidents occurred\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3375302/russian-missiles-land-poland-europe-holds-military-drills-nearby"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 10.699,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
       "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
       "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o",
       "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
       "short": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "COP31 climate talks go into overtime as nations quarrel over fossil fuels",
+          "text": "The COP31 climate conference slipped into overtime on Friday as negotiators from nearly 200 \u2060countries struggled to bridge deep divisions \u2060over fossil fuels and climate finance. Environmental groups tracking the two-week conference \u2060heaped pressure on host Turkey and lead negotiator Australia, saying the meeting was\u2026"
+        }
+      ],
       "outlets": [
         "bbc",
         "scmp"
@@ -682,7 +959,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 10.485,
+      "score": 10.464,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -696,45 +973,17 @@
       "label": "World"
     },
     {
-      "title": "It\u2019s a Bill on Energy Permits, but Trump\u2019s Pet Projects Are Part of the Debate",
-      "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html",
-      "summary": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that are advancing through Congress.",
-      "short": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that are advancing through Congress.",
-      "outlets": [
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/nov/20/senate-energy-datacenters-review-bill"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html"
-        }
-      ],
-      "published": "Nov 20",
-      "score": 10.323,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
       "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
       "url": "https://www.nytimes.com/2026/11/21/world/europe/un-lethal-autonomous-weapons.html",
       "summary": "Major military powers like the United States and Russia expressed strong resistance to binding restrictions.",
       "short": "Major military powers like the United States and Russia expressed strong resistance to binding restrictions.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "U.N. Fails to Regulate Lethal Autonomous Weapons, but Plans to Try Again",
+          "text": "Major military powers like the United States and Russia expressed strong resistance to binding restrictions."
+        }
+      ],
       "outlets": [
         "nyt"
       ],
@@ -745,7 +994,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.875,
+      "score": 8.854,
       "regions": [
         "us"
       ],
@@ -765,6 +1014,13 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo",
       "summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
       "short": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
+          "text": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine."
+        }
+      ],
       "outlets": [
         "bbc"
       ],
@@ -775,7 +1031,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.85,
+      "score": 8.83,
       "regions": [
         "eu"
       ],
@@ -799,6 +1055,13 @@
       "url": "https://www.npr.org/2026/11/21/nx-s1-6047379/military-analyst-phillips-obrien-on-ukraine-and-europe-being-left-out-of-trumps-talks",
       "summary": "As President Trump met with Russian and Chinese counterparts, Ukraine and its European allies were left out of the talks. NPR's Scott Simon talks with Phillips O'Brien of St.",
       "short": "As President Trump met with Russian and Chinese counterparts, Ukraine and its European allies were left out of the talks. NPR's Scott Simon talks with\u2026",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Military analyst Phillips O'Brien on Ukraine and Europe being left out of Trump's talks",
+          "text": "As President Trump met with Russian and Chinese counterparts, Ukraine and its European allies were left out of the talks. NPR's Scott Simon talks with Phillips O'Brien of St."
+        }
+      ],
       "outlets": [
         "npr"
       ],
@@ -809,7 +1072,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.799,
+      "score": 8.778,
       "regions": [
         "us",
         "eu",
@@ -836,6 +1099,13 @@
       "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375343/hong-kong-pledges-extra-us20m-aiib-special-fund-bank-sets-city-office",
       "summary": "Hong Kong will inject a further US$20 million into a special fund of the Asian Infrastructure Investment Bank (AIIB) following the signing of an agreement on Saturday allowing it to set up an office in Hong Kong. Financial Secretary Paul Chan Mo-po said at the\u2026",
       "short": "Hong Kong will inject a further US$20 million into a special fund of the Asian Infrastructure Investment Bank (AIIB) following the signing of an agreement\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Hong Kong pledges extra US$20m to AIIB special fund as bank sets up city office",
+          "text": "Hong Kong will inject a further US$20 million into a special fund of the Asian Infrastructure Investment Bank (AIIB) following the signing of an agreement on Saturday allowing it to set up an office in Hong Kong. Financial Secretary Paul Chan Mo-po said at the\u2026"
+        }
+      ],
       "outlets": [
         "scmp"
       ],
@@ -846,7 +1116,7 @@
         }
       ],
       "published": "Nov 21",
-      "score": 8.494,
+      "score": 8.474,
       "regions": [
         "china",
         "us"
@@ -1325,8 +1595,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "AI data centre tax",
-        "detail": "Trump threatens overseas",
+        "label": "Trump AI data tax",
+        "detail": "US firms overseas",
         "tone": "risk",
         "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
         "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
@@ -1340,8 +1610,8 @@
       },
       {
         "key": "e2",
-        "label": "Anthropic IPO rocky",
-        "detail": "AI spending fears",
+        "label": "Anthropic IPO falls",
+        "detail": "AI spending worries",
         "tone": "bad",
         "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
         "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
@@ -1352,7 +1622,7 @@
       {
         "key": "e3",
         "label": "EU Big Tech tax",
-        "detail": "New digital tax plan",
+        "detail": "Funds next EU budget",
         "tone": "risk",
         "title": "EU eyes tax on Big Tech to boost budget",
         "url": "https://www.scmp.com/news/world/europe/article/3375333/eu-eyes-tax-big-tech-boost-budget",
@@ -1363,20 +1633,26 @@
     ],
     "channels": [
       {
-        "id": "chip-stocks",
-        "label": "Chip stocks",
+        "id": "ai-data-centres",
+        "label": "AI data centres",
+        "fact": "GOOGL",
+        "sub": "GOOGL \u22122.70% \u00b7 Nov 20"
+      },
+      {
+        "id": "tech-stocks",
+        "label": "Tech stocks",
         "fact": "NVDA",
         "sub": "NVDA \u221214.01% \u00b7 Nov 20"
       },
       {
-        "id": "nasdaq",
-        "label": "Nasdaq",
+        "id": "index-funds",
+        "label": "Index funds",
         "fact": "IXIC",
         "sub": "Nasdaq \u22122.25% \u00b7 Nov 19"
       },
       {
-        "id": "big-tech",
-        "label": "Big Tech",
+        "id": "eu-tech-tax",
+        "label": "EU tech tax",
         "fact": "META",
         "sub": "META \u22125.93% \u00b7 Nov 20"
       }
@@ -1396,49 +1672,49 @@
     "paths": [
       {
         "event": "e1",
-        "channel": "chip-stocks",
+        "channel": "ai-data-centres",
         "lands": "tech",
         "weight": 2
       },
       {
         "event": "e2",
-        "channel": "chip-stocks",
+        "channel": "tech-stocks",
         "lands": "tech",
         "weight": 3
       },
       {
         "event": "e2",
-        "channel": "nasdaq",
+        "channel": "index-funds",
         "lands": "funds",
         "weight": 3
       },
       {
         "event": "e3",
-        "channel": "big-tech",
+        "channel": "eu-tech-tax",
         "lands": "tech",
         "weight": 2
       }
     ],
     "rows": [
-      "AI data centre tax \u2192 Chip stocks \u2192 Your tech stocks (notable)",
-      "Anthropic IPO rocky \u2192 Chip stocks \u2192 Your tech stocks (major)",
-      "Anthropic IPO rocky \u2192 Nasdaq \u2192 Your index funds (major)",
-      "EU Big Tech tax \u2192 Big Tech \u2192 Your tech stocks (notable)"
+      "Trump AI data tax \u2192 AI data centres \u2192 Your tech stocks (notable)",
+      "Anthropic IPO falls \u2192 Tech stocks \u2192 Your tech stocks (major)",
+      "Anthropic IPO falls \u2192 Index funds \u2192 Your index funds (major)",
+      "EU Big Tech tax \u2192 EU tech tax \u2192 Your tech stocks (notable)"
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 2843,
-      "output_tokens": 6347
+      "input_tokens": 2889,
+      "output_tokens": 6609
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "218 articles from 7 outlets, published Fri 10:05 a.m. to Sat 10:05 a.m. ET.",
+    "216 articles from 7 outlets, published Fri 10:20 a.m. to Sat 10:20 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,843 tokens in, 6,347 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (2,889 tokens in, 6,609 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
@@ -2681,57 +2957,52 @@
     "note": null
   },
   "concept": {
-    "title": "Why shared benefits, private costs stall cooperation",
+    "title": "Why a hot IPO can fall the next day",
     "steps": [
       {
-        "label": "Shared benefit",
-        "detail": "Nearly 200 countries are meeting to agree on global climate rules."
+        "label": "Private investors price growth",
+        "detail": "Early investors value a company's long-term AI story over current profits."
       },
       {
-        "label": "Private cost",
-        "detail": "Each country bears the immediate cost of cutting fossil fuels at home."
+        "label": "Public markets focus on cash",
+        "detail": "New stockholders weigh near-term spending and losses against uncertain future revenue."
       },
       {
-        "label": "Weak incentive to cut",
-        "detail": "One country acting alone pays full costs but receives only a fraction of climate benefit."
-      },
-      {
-        "label": "Stalled negotiations",
-        "detail": "The fight over fossil fuels leaves COP31 climate talks in deadlock."
+        "label": "Macro fear hits selling",
+        "detail": "When broad markets fall, investors sell newly listed shares to cut risk."
       }
     ],
-    "explain": "Climate stability is a shared benefit, but cutting fossil fuels imposes local costs. Each country hopes others will cut first. If one country cuts alone, it pays the full cost while enjoying only a small share of the world\u2019s cleaner air. That mismatch makes commitments hard to agree. The result is deadlock even when many governments agree the problem is urgent.",
-    "today": "That mismatch is on display in story five, where the fight over fossil fuels leaves COP31 climate talks deadlocked.",
-    "remember": "When benefits are shared and costs are private, agreements stall.",
+    "explain": "Private IPO investors often accept losses for growth. Public markets, however, demand clearer paths to cash. If market-wide worries about AI spending rise, newly public shares get sold first because they are volatile and unproven. That can turn a record debut into a weak first day even if the company's long-term plan is unchanged.",
+    "today": "Anthropic set records in its IPO, then had a rocky first full day as markets fell on AI spending worries.",
+    "remember": "First-day trading reflects market mood, not a company's future.",
     "story": {
-      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o",
+      "title": "Anthropic\u2019s Debut Shows the Disconnect Between Wall Street and Silicon Valley",
+      "url": "https://www.nytimes.com/2026/11/21/business/anthropics-debut-shows-the-disconnect-between-wall-street-and-silicon-valley.html",
       "outlets": [
-        "BBC News",
-        "South China Morning Post"
+        "The New York Times"
       ]
     },
     "number": 8
   },
   "lead": {
-    "question": "Does Trump's threat to tax overseas AI data centres chill expansion?",
+    "question": "Will threatened tax on overseas AI data centres hurt tech stocks?",
     "bull": {
-      "headline": "Threat stays talk, AI build continues",
+      "headline": "Tax threat stays negotiation",
       "points": [
-        "If no tax follows, US companies build data centres abroad without added cost.",
-        "If the threat pushes firms to seek incentives, construction may proceed elsewhere.",
-        "If AI demand keeps rising, providers spend through uncertainty."
+        "If the president's priority is winning the AI race, expansion continues despite threat.",
+        "If no tax follows, tech firms avoid new overseas costs.",
+        "If public skepticism fades, tech stocks recover from AI spending fears."
       ]
     },
     "bear": {
-      "headline": "Tax threat slows global AI expansion",
+      "headline": "Tax becomes real cost",
       "points": [
-        "If companies delay foreign data-centre projects, chip and server orders weaken.",
-        "If the threat becomes actual tax, overseas data centres cost more to build.",
-        "If spending worries spread, AI chip and cloud stocks may fall further."
+        "If the tax is enacted, building AI data centres abroad gets more expensive.",
+        "If expansion slows, demand for AI chips and cloud services weakens.",
+        "If overseas revenue falls, big tech earnings and stock prices drop."
       ]
     },
-    "watch": "Watch whether US firms announce new overseas AI data-centre projects or delay existing plans after the threat.",
+    "watch": "Watch whether the administration issues a formal tax proposal or only repeats the threat.",
     "story": {
       "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
       "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
@@ -2752,6 +3023,18 @@
         "label": "Chips and export controls",
         "items": [
           {
+            "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+            "outlets": [
+              "BBC News",
+              "CBC News",
+              "The Guardian",
+              "The New York Times",
+              "South China Morning Post",
+              "The Verge"
+            ]
+          },
+          {
             "title": "Nvidia faces further blow after shock US export permit data release: analysts",
             "url": "https://www.scmp.com/tech/big-tech/article/3375287/nvidia-faces-further-blow-after-shock-us-export-permit-data-release-analysts",
             "outlets": [
@@ -2765,18 +3048,6 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
-            "outlets": [
-              "BBC News",
-              "CBC News",
-              "The Guardian",
-              "The New York Times",
-              "South China Morning Post",
-              "The Verge"
-            ]
-          },
-          {
             "title": "EU eyes tax on Big Tech to boost budget",
             "url": "https://www.scmp.com/news/world/europe/article/3375333/eu-eyes-tax-big-tech-boost-budget",
             "outlets": [
@@ -2788,6 +3059,13 @@
             "url": "https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says",
             "outlets": [
               "South China Morning Post"
+            ]
+          },
+          {
+            "title": "International talks on controlling use of autonomous weapons collapse",
+            "url": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
+            "outlets": [
+              "The Guardian"
             ]
           }
         ]
@@ -2810,7 +3088,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Nov 21",
-      "status": "Russia strikes Kryvyi Rih and Kyiv bridges; Denmark expels Russian diplomat over assassination plot; Ukraine calls Crimean Bridge strikes fair response.",
+      "status": "Russia strikes Kryvyi Rih and Kyiv; Russian missile hits Poland; Denmark expels Russian diplomat; Trump meets Xi and Putin without Ukraine.",
       "market_impact": 2,
       "actors": [
         {
@@ -2829,7 +3107,7 @@
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/videos/c65y19wy3xl8o"
+              "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
             }
           ]
         },
@@ -2847,14 +3125,10 @@
         },
         {
           "name": "United States",
-          "wants": "To discuss Ukraine and world peace with Xi and Putin.",
-          "leverage": "Trilateral summit with Xi and Putin and joint statements.",
+          "wants": "To meet Xi and Putin and issue joint statement on unity and nuclear risk.",
+          "leverage": "Trilateral summit and joint nuclear risk pledge.",
           "red_line": "Not in recent coverage",
           "links": [
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/11/21/nx-s1-6047379/military-analyst-phillips-obrien-on-ukraine-and-europe-being-left-out-of-trumps-talks"
-            },
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/china/military/article/3375268/concrete-aims-or-just-symbolism-trump-xi-and-putin-talk-nuclear-risk-controls-stall"
@@ -2874,6 +3148,10 @@
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/china/military/article/3375268/concrete-aims-or-just-symbolism-trump-xi-and-putin-talk-nuclear-risk-controls-stall"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference"
             }
           ]
         }
@@ -2887,12 +3165,12 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Nov 21",
-      "status": "Israeli strike kills three in aid vehicle; ground operation beyond Yellow Line ends; Knesset elects new speaker; UK sanctions delay settlement contracts.",
+      "status": "Israeli strike kills three in aid vehicle; ground operation beyond Yellow Line ends; Knesset elects speaker; UK sanctions delay settlements; child dies of hypothermia.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Israel",
-          "wants": "To dismantle a tunnel it describes as a terror tunnel in central Gaza.",
+          "wants": "To dismantle a tunnel described as a terror tunnel in central Gaza.",
           "leverage": "Ground incursion beyond Yellow Line.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -2908,7 +3186,7 @@
         },
         {
           "name": "Hamas",
-          "wants": "To condemn Israeli incursion as flagrant ceasefire violation.",
+          "wants": "To condemn Israeli incursion as a flagrant ceasefire violation.",
           "leverage": "Not in recent coverage",
           "red_line": "Not in recent coverage",
           "links": [
@@ -2919,9 +3197,9 @@
           ]
         },
         {
-          "name": "United Kingdom and Australia",
-          "wants": "To sanction Israeli entities involved in illegal West Bank settlements.",
-          "leverage": "Sanctions on Israeli settlement entities.",
+          "name": "United Kingdom",
+          "wants": "To sanction Israeli settlement entities involved in illegal West Bank settlements.",
+          "leverage": "Sanctions on settlement entities.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -2968,7 +3246,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 6,
-      "articles": 12,
+      "articles": 11,
       "impact": 2
     },
     {
@@ -3076,5 +3354,5 @@
     "is_question_day": false
   },
   "concept_count": 8,
-  "built_line": "Built from 265 articles published Fri 10:05 a.m. to Sat 10:05 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (34,553 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 263 articles published Fri 10:20 a.m. to Sat 10:20 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (41,315 tokens) from those sources only; code rejects any number they don't contain."
 }
