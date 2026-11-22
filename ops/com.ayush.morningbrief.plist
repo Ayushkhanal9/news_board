@@ -2,8 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Template: `make schedule` fills __REPO__ and installs it to
      ~/Library/LaunchAgents. The brief is built by GitHub Actions
-     (.github/workflows/brief.yml); this job only pulls the finished edition
-     every 30 minutes, which takes a second and survives sleep. -->
+     (.github/workflows/brief.yml); this job runs ops/sync.py every 30 minutes:
+     it sends your prediction answers up and pulls the finished edition, which takes a second and survives sleep. -->
 <plist version="1.0">
 <dict>
   <key>Label</key>
@@ -18,8 +18,7 @@
     <string>--project</string>
     <string>__REPO__</string>
     <string>python</string>
-    <string>-c</string>
-    <string>import subprocess, sys; sys.exit(subprocess.call(["git", "-C", "__REPO__", "pull", "--ff-only", "--quiet"]))</string>
+    <string>__REPO__/ops/sync.py</string>
   </array>
 
   <key>WorkingDirectory</key>

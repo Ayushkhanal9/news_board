@@ -80,5 +80,6 @@ jobs:
             echo "Nothing new to save."
           else
             git commit -m "Edition $(TZ=America/New_York date +%F)"
+            git pull --rebase   # the Mac may have pushed prediction answers meanwhile
             git push
           fi

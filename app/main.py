@@ -78,16 +78,17 @@ class Call(BaseModel):
 @app.get("/api/predictions")
 def api_predictions() -> dict:
     with Session(engine()) as s:
-        return predictions.snapshot(s, datetime.now(tz()).date())
+        return predictions.snapshot(s, datetime.now(tz()).date(), predictions.load_answers())
 
 
 @app.post("/api/predictions/{prediction_id}")
 def api_answer(prediction_id: int, body: Call) -> dict:
     with Session(engine()) as s:
         today = datetime.now(tz()).date()
-        if predictions.answer(s, prediction_id, body.call, today) is None:
+        # saved to data/answers.json, which the Mac's sync job commits for GitHub's build
+        if not predictions.record_answer(s, prediction_id, body.call, today):
             raise HTTPException(400, "That question is closed, or the call was not yes or no")
-        return predictions.snapshot(s, today)
+        return predictions.snapshot(s, today, predictions.load_answers())
 
 
 @app.get("/concepts", response_class=HTMLResponse)

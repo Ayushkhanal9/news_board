@@ -3,6 +3,7 @@ secrets/
 # The edition and its database are built by GitHub Actions and committed.
 data/*
 !data/brief.db
+!data/answers.json
 logs/
 .venv/
 __pycache__/

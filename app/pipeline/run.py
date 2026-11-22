@@ -270,9 +270,10 @@ def run(edition_date: date | None = None, client: httpx.Client | None = None,
         data["facts"] += sections.watchlist_facts(data["watchlist"])
         ai_list = sections.ai_items(ai_drafts, sources, tags_cfg)
         spots, active = sections.hotspot_inputs(s, cfg, start_utc, end_utc, news_ids)
+        applied = predictions.apply_answers(s)
         settled = predictions.resolve(s, today)
         asked = predictions.generate(s, cfg, today)
-        log.info("calls: %d settled, %d new", settled, asked)
+        log.info("calls: %d answers applied, %d settled, %d new", applied, settled, asked)
         taught = sections.taught_titles(s)
         cards = data["regions"]
         week, reads = (sections.week_stories(s, edition_date), sections.long_reads(s, cfg, end_utc)) if weekly else ([], [])

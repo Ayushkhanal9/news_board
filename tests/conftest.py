@@ -63,3 +63,9 @@ def _no_real_deepseek(monkeypatch):
     monkeypatch.setattr("app.pipeline.flow.deepseek_key", lambda llm: None)
     monkeypatch.setattr("app.pipeline.flow.time.sleep", lambda s: None)  # retries don't wait in tests
     monkeypatch.setattr("app.pipeline.run.time.sleep", lambda s: None)
+
+
+@pytest.fixture(autouse=True)
+def _answers_file(tmp_path, monkeypatch):
+    """Tests never read or write the real data/answers.json."""
+    monkeypatch.setattr("app.pipeline.predictions.ANSWERS_FILE", tmp_path / "answers.json")

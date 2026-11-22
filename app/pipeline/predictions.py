@@ -2,11 +2,19 @@
 reader on the page, and settled later from stored data, never by opinion."""
 from __future__ import annotations
 
+import json
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 
 from sqlmodel import Session, select
 
 from app.models import Event, MarketPoint, Prediction, Session_
+from app.settings import ROOT
+
+# The reader's answers live in this small file, not in the database: the Mac
+# commits it and GitHub's build reads it, so the database stays GitHub's alone
+# and the Mac's download never has local changes to trip over.
+ANSWERS_FILE = ROOT / "data" / "answers.json"
 
 RATE_SERIES = {"fed": ("FED_HI", "the Fed"), "boc": ("BOC_ON", "the Bank of Canada"), "ecb": ("ECB_DFR", "the ECB")}
 LOOKAHEAD_DAYS = 45
@@ -114,6 +122,43 @@ def generate(s: Session, cfg: dict, today: date) -> int:
 
 # ---- answer and show ---------------------------------------------------------
 
+def load_answers(path: Path | None = None) -> dict[int, dict]:
+    path = path or ANSWERS_FILE
+    try:
+        raw = json.loads(path.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+    return {int(k): v for k, v in raw.items() if isinstance(v, dict) and v.get("call") in ("yes", "no")}
+
+
+def record_answer(s: Session, prediction_id: int, call: str, today: date, path: Path | None = None) -> bool:
+    """The page's answer button: checks the question is still open, then writes the answers file."""
+    path = path or ANSWERS_FILE
+    p = s.get(Prediction, prediction_id)
+    if p is None or call not in ("yes", "no") or p.outcome is not None or today > p.resolve_date:
+        return False
+    answers = load_answers(path)
+    answers[prediction_id] = {"call": call, "answered_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({str(k): v for k, v in sorted(answers.items())}, indent=1) + "\n")
+    return True
+
+
+def apply_answers(s: Session, path: Path | None = None) -> int:
+    """In the build: copy answers from the file onto questions not yet settled. Returns how many changed."""
+    changed = 0
+    for pid, a in load_answers(path).items():
+        p = s.get(Prediction, pid)
+        if p is None or p.outcome is not None or p.my_call == a["call"]:
+            continue
+        p.my_call = a["call"]
+        p.answered_at = datetime.fromisoformat(a["answered_at"]) if a.get("answered_at") else datetime.now(timezone.utc)
+        s.add(p)
+        changed += 1
+    s.commit()
+    return changed
+
+
 def answer(s: Session, prediction_id: int, call: str, today: date) -> Prediction | None:
     p = s.get(Prediction, prediction_id)
     if p is None or call not in ("yes", "no") or p.outcome is not None or today > p.resolve_date:
@@ -124,13 +169,17 @@ def answer(s: Session, prediction_id: int, call: str, today: date) -> Prediction
     return p
 
 
-def snapshot(s: Session, today: date) -> dict:
+def snapshot(s: Session, today: date, answers: dict[int, dict] | None = None) -> dict:
+    """answers: the answers file, laid over the database (the page shows a call
+    as soon as it is made; the database gets it at the next build)."""
     rows = s.exec(select(Prediction).order_by(Prediction.resolve_date, Prediction.id)).all()
+    answers = answers or {}
 
     def view(p: Prediction) -> dict:
+        call = p.my_call if p.outcome is not None or p.id not in answers else answers[p.id]["call"]
         return {"id": p.id, "question": p.question, "asked": f"{p.created:%b %-d}", "settles": f"{p.resolve_date:%a %b %-d}",
-                "call": p.my_call, "outcome": p.outcome, "detail": p.detail,
-                "correct": (p.my_call == p.outcome) if (p.outcome and p.my_call) else None,
+                "call": call, "outcome": p.outcome, "detail": p.detail,
+                "correct": (call == p.outcome) if (p.outcome and call) else None,
                 "locked": today > p.resolve_date}
 
     open_ = [view(p) for p in rows if p.outcome is None]

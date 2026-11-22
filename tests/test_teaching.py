@@ -8,7 +8,7 @@ import pytest
 from sqlmodel import Session, create_engine
 
 from app.db import init_db
-from app.models import Event, MarketPoint, Source, SourceKind
+from app.models import Event, MarketPoint, Prediction, Source, SourceKind
 from app.pipeline import editorial, predictions
 from app.pipeline.gather.markets import parse_alphavantage_daily
 from app.pipeline.llm import bad_numbers
@@ -67,6 +67,19 @@ def test_calls_are_settled_from_data_and_scored(db):
     assert by_q["Will the Fed"]["outcome"] == "yes" and by_q["Will the Fed"]["correct"] is None  # never answered
     assert snap["score"] == {"correct": 0, "answered": 1, "missed": 1}
     assert predictions.answer(db, rate["id"], "yes", date(2026, 12, 11)) is None   # closed
+
+
+def test_answers_go_to_a_file_and_reach_the_database_at_the_next_build(db, tmp_path):
+    predictions.generate(db, CFG, FRI)
+    q = predictions.snapshot(db, FRI)["open"][0]
+    f = tmp_path / "answers.json"
+    assert predictions.record_answer(db, q["id"], "yes", FRI, f)
+    assert not predictions.record_answer(db, q["id"], "maybe", FRI, f)
+    assert json.loads(f.read_text())[str(q["id"])]["call"] == "yes"
+    assert db.get(Prediction, q["id"]).my_call is None                     # the database is untouched...
+    assert predictions.snapshot(db, FRI, predictions.load_answers(f))["open"][0]["call"] == "yes"   # ...but the page shows it
+    assert predictions.apply_answers(db, f) == 1 and db.get(Prediction, q["id"]).my_call == "yes"
+    assert predictions.apply_answers(db, f) == 0                               # applying twice changes nothing
 
 
 # ---- written sections: the checks ------------------------------------------------
