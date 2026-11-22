@@ -2,11 +2,11 @@
   "date": "2026-11-22",
   "date_long": "Sunday, November 22, 2026",
   "number": 11,
-  "compiled": "9:38 a.m.",
+  "compiled": "11:08 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 9:38 a.m. to Sun 9:38 a.m. ET",
+  "window": "Sat 11:08 a.m. to Sun 11:08 a.m. ET",
   "read_minutes": 4,
-  "words": 965,
+  "words": 894,
   "five": [
     {
       "title": "South Korea education minister resigns over exam cheating scandal",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 17.297,
+      "score": 17.172,
       "regions": [
         "korea_taiwan"
       ],
@@ -78,38 +78,48 @@
       "label": "Tech"
     },
     {
-      "title": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels",
-      "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-      "summary": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
-      "short": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
+      "title": "COP31 climate talks collapse as EU and others reject deal",
+      "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal",
+      "summary": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect world governments\u2019 struggle this\u2026",
+      "short": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
+          "source": "The Guardian",
+          "title": "Cop31 climate talks break down as key deal rejected",
+          "text": "EU, UK and some of developing world object to main text that \u2018failed to meet the moment\u2019 and did not mention fossil fuels"
         },
         {
           "source": "The New York Times",
           "title": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels",
           "text": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "COP31 climate talks collapse as EU and others reject deal",
+          "text": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect world governments\u2019 struggle this\u2026"
         }
       ],
       "outlets": [
-        "bbc",
-        "nyt"
+        "guardian",
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected"
         },
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal"
         }
       ],
       "published": "Nov 22",
-      "score": 11.816,
+      "score": 14.402,
       "regions": [
         "eu"
       ],
@@ -117,10 +127,9 @@
         "geopolitics",
         "markets"
       ],
-      "places": [
-        "middle_east"
-      ],
+      "places": [],
       "in_title": [
+        "eu",
         "geopolitics"
       ],
       "where": "eu",
@@ -179,7 +188,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 11.454,
+      "score": 11.329,
       "regions": [],
       "topics": [],
       "places": [],
@@ -220,7 +229,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 11.104,
+      "score": 10.98,
       "regions": [
         "china"
       ],
@@ -268,7 +277,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.881,
+      "score": 8.756,
       "regions": [
         "eu"
       ],
@@ -308,7 +317,7 @@
           }
         ],
         "published": "Nov 22",
-        "score": 8.822,
+        "score": 8.697,
         "regions": [
           "china",
           "us"
@@ -329,6 +338,46 @@
         "label": "China"
       },
       "more": [
+        {
+          "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+          "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china",
+          "summary": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on Friday as a major conference opened in southern China\u2019s Shenzhen, where world-leading mathematicians have gathered until Monday to mark the\u2026",
+          "short": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+              "text": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on Friday as a major conference opened in southern China\u2019s Shenzhen, where world-leading mathematicians have gathered until Monday to mark the\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 8.49,
+          "regions": [
+            "china",
+            "us",
+            "eu"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
         {
           "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
           "url": "https://www.scmp.com/tech/tech-trends/article/3375374/tencent-touts-latest-ai-model-hy4s-performance-independent-safety-assessment",
@@ -351,7 +400,7 @@
             }
           ],
           "published": "Nov 22",
-          "score": 8.405,
+          "score": 8.28,
           "regions": [
             "china"
           ],
@@ -389,7 +438,7 @@
             }
           ],
           "published": "Nov 22",
-          "score": 8.323,
+          "score": 8.198,
           "regions": [
             "china"
           ],
@@ -404,46 +453,9 @@
           "where": "china",
           "skip": false,
           "label": "Tech"
-        },
-        {
-          "title": "Despite Serbia\u2019s political earthquake, China hopes ties will stay rock solid",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3375340/despite-serbias-political-earthquake-china-hopes-ties-will-stay-rock-solid",
-          "summary": "Beijing has signalled its readiness to maintain close ties with Serbia\u2019s new government, as the victorious Student List prepares to take power and scrutinise major public projects, including those involving Chinese firms. The message was delivered by Li Ming, China\u2019s ambassador to the country, in\u2026",
-          "short": "Beijing has signalled its readiness to maintain close ties with Serbia\u2019s new government, as the victorious Student List prepares to take power and scrutinise major\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Despite Serbia\u2019s political earthquake, China hopes ties will stay rock solid",
-              "text": "Beijing has signalled its readiness to maintain close ties with Serbia\u2019s new government, as the victorious Student List prepares to take power and scrutinise major public projects, including those involving Chinese firms. The message was delivered by Li Ming, China\u2019s ambassador to the country, in\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3375340/despite-serbias-political-earthquake-china-hopes-ties-will-stay-rock-solid"
-            }
-          ],
-          "published": "Nov 22",
-          "score": 8.113,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
         }
       ],
-      "why": "Joint US-China-Russia declaration on peace and energy security may shift oil, defence and trade expectations; no binding terms reported."
+      "why": "A joint declaration by the three leaders on peace and energy security could shift oil prices and risk appetite."
     },
     {
       "key": "japan",
@@ -470,7 +482,7 @@
           }
         ],
         "published": "Nov 21",
-        "score": 7.28,
+        "score": 7.156,
         "regions": [
           "japan",
           "us"
@@ -489,168 +501,7 @@
         "label": "Japan"
       },
       "more": [],
-      "why": "Japan's next five-year defence budget and weak yen affect defence suppliers and government spending; US pressure could raise outlays."
-    },
-    {
-      "key": "ai_tech",
-      "label": "Tech & AI",
-      "story": {
-        "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3375374/tencent-touts-latest-ai-model-hy4s-performance-independent-safety-assessment",
-        "summary": "Tencent Holdings has teamed up with an international group of artificial intelligence safety organisations to assess the risk level of its latest open-weight model, amid growing concerns over AI-assisted cyberattacks and biological misuse. The development marks the first time a leading Chinese tech company has\u2026",
-        "short": "Tencent Holdings has teamed up with an international group of artificial intelligence safety organisations to assess the risk level of its latest open-weight model, amid\u2026",
-        "reports": [
-          {
-            "source": "South China Morning Post",
-            "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
-            "text": "Tencent Holdings has teamed up with an international group of artificial intelligence safety organisations to assess the risk level of its latest open-weight model, amid growing concerns over AI-assisted cyberattacks and biological misuse. The development marks the first time a leading Chinese tech company has\u2026"
-          }
-        ],
-        "outlets": [
-          "scmp"
-        ],
-        "links": [
-          {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3375374/tencent-touts-latest-ai-model-hy4s-performance-independent-safety-assessment"
-          }
-        ],
-        "published": "Nov 22",
-        "score": 8.405,
-        "regions": [
-          "china"
-        ],
-        "topics": [
-          "ai_tech"
-        ],
-        "places": [],
-        "in_title": [
-          "china",
-          "ai_tech"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "Tech"
-      },
-      "more": [
-        {
-          "title": "How Hong Kong is using AI alerts and a tank to cut flood risks during storms",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3375384/how-hong-kong-using-ai-alerts-and-tank-cut-flood-risks-during-storms",
-          "summary": "Hong Kong drainage authorities have built a stormwater storage tank and deployed AI to reduce flood risks, as the city bolsters its resilience against increasingly frequent extreme weather. In a Sunday blog post, Secretary for Development Bernadette Linn Hon-ho highlighted flood-prevention projects and artificial intelligence\u2026",
-          "short": "Hong Kong drainage authorities have built a stormwater storage tank and deployed AI to reduce flood risks, as the city bolsters its resilience against increasingly\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "How Hong Kong is using AI alerts and a tank to cut flood risks during storms",
-              "text": "Hong Kong drainage authorities have built a stormwater storage tank and deployed AI to reduce flood risks, as the city bolsters its resilience against increasingly frequent extreme weather. In a Sunday blog post, Secretary for Development Bernadette Linn Hon-ho highlighted flood-prevention projects and artificial intelligence\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3375384/how-hong-kong-using-ai-alerts-and-tank-cut-flood-risks-during-storms"
-            }
-          ],
-          "published": "Nov 22",
-          "score": 8.323,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "ai_tech"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Indian opposition party\u2019s youth wing warns of more Meta protests after police clashes",
-          "url": "https://www.theguardian.com/world/2026/nov/22/india-congress-meta-protests-police-hyderabad",
-          "summary": "Members of Congress party clashed with police outside tech company\u2019s offices on Friday",
-          "short": "Members of Congress party clashed with police outside tech company\u2019s offices on Friday",
-          "reports": [
-            {
-              "source": "The Guardian",
-              "title": "Indian opposition party\u2019s youth wing warns of more Meta protests after police clashes",
-              "text": "Members of Congress party clashed with police outside tech company\u2019s offices on Friday"
-            }
-          ],
-          "outlets": [
-            "guardian"
-          ],
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/22/india-congress-meta-protests-police-hyderabad"
-            }
-          ],
-          "published": "Nov 22",
-          "score": 8.05,
-          "regions": [
-            "india",
-            "us"
-          ],
-          "topics": [
-            "ai_tech",
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "india",
-            "ai_tech",
-            "geopolitics"
-          ],
-          "where": "india",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "\u2018Serious error of judgment\u2019: outrage over military AI event at Berlin arts complex",
-          "url": "https://www.theguardian.com/world/2026/nov/22/military-ai-event-berlin-kraftwerk-arts-complex",
-          "summary": "Kraftwerk Berlin, part of same development as techno club Tresor, transformed into \u2018war room\u2019 for arms firm event",
-          "short": "Kraftwerk Berlin, part of same development as techno club Tresor, transformed into \u2018war room\u2019 for arms firm event",
-          "reports": [
-            {
-              "source": "The Guardian",
-              "title": "\u2018Serious error of judgment\u2019: outrage over military AI event at Berlin arts complex",
-              "text": "Kraftwerk Berlin, part of same development as techno club Tresor, transformed into \u2018war room\u2019 for arms firm event"
-            }
-          ],
-          "outlets": [
-            "guardian"
-          ],
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/22/military-ai-event-berlin-kraftwerk-arts-complex"
-            }
-          ],
-          "published": "Nov 22",
-          "score": 6.78,
-          "regions": [],
-          "topics": [
-            "ai_tech",
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "ai_tech",
-            "geopolitics"
-          ],
-          "where": null,
-          "skip": false,
-          "label": "Tech"
-        }
-      ],
-      "why": "Tencent's latest model was put through independent safety tests; how regulators treat Chinese AI models is at stake."
+      "why": "Defence budget wrangling and US pressure on Tokyo bear on the yen, government bonds and defence contractors as spending is set."
     }
   ],
   "stories": [
@@ -706,7 +557,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 17.297,
+      "score": 17.172,
       "regions": [
         "korea_taiwan"
       ],
@@ -724,38 +575,48 @@
       "label": "Tech"
     },
     {
-      "title": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels",
-      "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html",
-      "summary": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
-      "short": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas.",
+      "title": "COP31 climate talks collapse as EU and others reject deal",
+      "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal",
+      "summary": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect world governments\u2019 struggle this\u2026",
+      "short": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
+          "source": "The Guardian",
+          "title": "Cop31 climate talks break down as key deal rejected",
+          "text": "EU, UK and some of developing world object to main text that \u2018failed to meet the moment\u2019 and did not mention fossil fuels"
         },
         {
           "source": "The New York Times",
           "title": "U.N. Climate Talks Collapse in a Bitter Clash Over Fossil Fuels",
           "text": "European and vulnerable nations rejected a proposed agreement after Saudi Arabia and other oil producers blocked any mention of phasing out coal, oil and gas."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "COP31 climate talks collapse as EU and others reject deal",
+          "text": "UN climate talks collapsed on Sunday as \u2060the European Union and others rejected a final draft deal put forward by COP31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect world governments\u2019 struggle this\u2026"
         }
       ],
       "outlets": [
-        "bbc",
-        "nyt"
+        "guardian",
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected"
         },
         {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal"
         }
       ],
       "published": "Nov 22",
-      "score": 11.816,
+      "score": 14.402,
       "regions": [
         "eu"
       ],
@@ -763,10 +624,9 @@
         "geopolitics",
         "markets"
       ],
-      "places": [
-        "middle_east"
-      ],
+      "places": [],
       "in_title": [
+        "eu",
         "geopolitics"
       ],
       "where": "eu",
@@ -825,7 +685,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 11.454,
+      "score": 11.329,
       "regions": [],
       "topics": [],
       "places": [],
@@ -866,7 +726,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 11.104,
+      "score": 10.98,
       "regions": [
         "china"
       ],
@@ -914,7 +774,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.881,
+      "score": 8.756,
       "regions": [
         "eu"
       ],
@@ -949,7 +809,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.831,
+      "score": 8.707,
       "regions": [
         "us",
         "eu"
@@ -991,7 +851,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.822,
+      "score": 8.697,
       "regions": [
         "china",
         "us"
@@ -1010,6 +870,46 @@
       "where": "china",
       "skip": false,
       "label": "China"
+    },
+    {
+      "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+      "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china",
+      "summary": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on Friday as a major conference opened in southern China\u2019s Shenzhen, where world-leading mathematicians have gathered until Monday to mark the\u2026",
+      "short": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+          "text": "A US-based mathematician has stunned the community by claiming to have solved the nearly 170-year-old Riemann hypothesis using artificial intelligence (AI). The news broke on Friday as a major conference opened in southern China\u2019s Shenzhen, where world-leading mathematicians have gathered until Monday to mark the\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 8.49,
+      "regions": [
+        "china",
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
     },
     {
       "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
@@ -1033,7 +933,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.405,
+      "score": 8.28,
       "regions": [
         "china"
       ],
@@ -1071,7 +971,7 @@
         }
       ],
       "published": "Nov 22",
-      "score": 8.395,
+      "score": 8.27,
       "regions": [
         "india"
       ],
@@ -1086,43 +986,6 @@
       "where": "india",
       "skip": false,
       "label": "India"
-    },
-    {
-      "title": "Zohran Mamdani on Trump, Wall Street and Wealth Taxes",
-      "url": "https://www.nytimes.com/2026/11/22/business/dealbook/zohran-mamdani-dealbook-summit.html",
-      "summary": "The mayor of New York City spoke with Andrew Ross Sorkin at the DealBook Summit.",
-      "short": "The mayor of New York City spoke with Andrew Ross Sorkin at the DealBook Summit.",
-      "reports": [
-        {
-          "source": "The New York Times",
-          "title": "Zohran Mamdani on Trump, Wall Street and Wealth Taxes",
-          "text": "The mayor of New York City spoke with Andrew Ross Sorkin at the DealBook Summit."
-        }
-      ],
-      "outlets": [
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/22/business/dealbook/zohran-mamdani-dealbook-summit.html"
-        }
-      ],
-      "published": "Nov 22",
-      "score": 8.363,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
     }
   ],
   "markets": {
@@ -1586,7 +1449,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "165 articles from 7 outlets, published Sat 9:38 a.m. to Sun 9:38 a.m. ET.",
+    "166 articles from 7 outlets, published Sat 11:08 a.m. to Sun 11:08 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2707,12 +2570,7 @@
           }
         ],
         "month": "\u22126.0%",
-        "stories": [
-          {
-            "title": "FDA suspends Amazon, BigBasket licences in Pune",
-            "url": "https://economictimes.indiatimes.com/news/india/fda-suspends-licences-of-amazon-bigbasket-dark-stores-in-pune-over-food-safety-violations/articleshow/136056880.cms"
-          }
-        ],
+        "stories": [],
         "more": 0
       },
       {
@@ -2828,7 +2686,7 @@
     "priced": 5,
     "note": null
   },
-  "regions_held": 3,
+  "regions_held": 4,
   "ai": {
     "buckets": [
       {
@@ -2836,15 +2694,15 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3375374/tencent-touts-latest-ai-model-hy4s-performance-independent-safety-assessment",
+            "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+            "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china",
             "outlets": [
               "South China Morning Post"
             ]
           },
           {
-            "title": "How Hong Kong is using AI alerts and a tank to cut flood risks during storms",
-            "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3375384/how-hong-kong-using-ai-alerts-and-tank-cut-flood-risks-during-storms",
+            "title": "Tencent touts latest AI model Hy4\u2019s performance on independent safety assessments",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3375374/tencent-touts-latest-ai-model-hy4s-performance-independent-safety-assessment",
             "outlets": [
               "South China Morning Post"
             ]
@@ -2891,17 +2749,17 @@
             ]
           },
           {
-            "title": "UN talks on AI in warfare end with no commitment to binding rules",
-            "url": "https://www.cbc.ca/news/world/ai-warfare-regulations-un-talks-9.7431398",
+            "title": "Signal restricts mobile screenshots as it confronts \u2018existential threat\u2019 of AI surveillance",
+            "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
             "outlets": [
-              "CBC News"
+              "TechCrunch"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "151 of 381 posts in Hacker News's November \"Who is hiring?\" thread mention AI (40%), about the same as 39% in October.",
+      "text": "151 of 380 posts in Hacker News's November \"Who is hiring?\" thread mention AI (40%), about the same as 39% in October.",
       "dir": "flat",
       "source": {
         "name": "HN Search API",
@@ -2917,26 +2775,26 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Nov 22",
-      "status": "Iran attacks ships and Gulf states but says Hormuz may reopen on reasonable terms; US weighs new strikes; oil shock seen accelerating energy shift.",
+      "status": "Iran attacks ships and Gulf states; Hormuz may reopen on reasonable terms; US weighs new strikes; China, Russia, US peace declaration omits Iran war.",
       "market_impact": 3,
       "actors": [
         {
           "name": "Iran",
-          "wants": "To attack ships in Hormuz and fire missiles and drones at Gulf Arab states.",
+          "wants": "To attack ships in the Strait of Hormuz and fire missiles and drones at Gulf Arab states.",
           "leverage": "Missile and drone attacks on ships and Gulf Arab states; rebuilding missile stockpile.",
-          "red_line": "Will attack United States first if it decides another escalation cannot be avoided.",
+          "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/11/19/business/iran-tanker-attack-strait-of-hormuz.html"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/11/19/nx-s1-6044206/irans-attacks-on-ships-in-the-strait-of-hormuz-escalate"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html"
             },
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html"
+              "url": "https://www.nytimes.com/2026/11/18/world/middleeast/iran-attacks-bahrain-kuwait-ships-hormuz.html"
             }
           ]
         },
@@ -2959,7 +2817,7 @@
         {
           "name": "Bahrain",
           "wants": "To repel Iranian missile and drone attacks.",
-          "leverage": "Hosts US Navy's 5th Fleet; reports attacks.",
+          "leverage": "Not in recent coverage",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -2971,7 +2829,7 @@
         {
           "name": "Kuwait",
           "wants": "To repel Iranian missile and drone attacks.",
-          "leverage": "Repelled first Iranian attack in two months.",
+          "leverage": "Not in recent coverage",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -2990,22 +2848,18 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Nov 22",
-      "status": "Russia strikes Ukrainian cities; Ukraine calls Crimean Bridge strikes fair; Russian missile hits Poland; Denmark expels diplomat; Xi-Trump-Putin meet leaves Ukraine out.",
+      "status": "Russia strikes Kryvyi Rih and Kyiv; Ukraine calls Crimean Bridge strikes fair; Russian missile hits Poland; Denmark expels diplomat; Xi-Trump-Putin meet leaves Ukraine out.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
           "wants": "To strike Ukrainian bridges, railway stations, and Kryvyi Rih.",
           "leverage": "Missile and drone attacks on Ukrainian bridges, railway stations, and Kryvyi Rih.",
-          "red_line": "Security guarantees for Ukraine.",
+          "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "CBC News",
               "url": "https://www.cbc.ca/news/world/russia-ukraine-zelenskyy-hometown-9.7431164"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/21/kyiv-russian-attacks-bridges"
             },
             {
               "name": "BBC News",
@@ -3016,7 +2870,7 @@
         {
           "name": "Ukraine",
           "wants": "To strike Russian infrastructure such as the Crimean Bridge.",
-          "leverage": "Drone and missile attack on the Crimean Bridge.",
+          "leverage": "Strikes on the Crimean Bridge.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3134,16 +2988,16 @@
   "weekly": {
     "week": [
       {
-        "headline": "US, Russia, China declare peace",
-        "line": "Trump, Putin and Xi held their first trilateral meeting and released a peace declaration, discussing nuclear weapons and Russia's war in Ukraine.",
+        "headline": "Trilateral peace declaration issued",
+        "line": "The first U.S.-Russia-China trilateral meeting ended with a peace declaration and a U.S. push for nuclear weapons talks.",
         "story": {
           "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
           "url": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o"
         }
       },
       {
-        "headline": "Ukraine damages Crimean bridge",
-        "line": "Ukraine's drone and missile strike destroyed a central road section of the Russia-Crimea bridge, prompting Kremlin vows to restore it and Russian retaliation.",
+        "headline": "Ukraine strikes Crimea bridge",
+        "line": "Ukrainian drones and missiles destroyed a central road section of the Russia-Crimea bridge, and Russia retaliated with one of its largest air attacks on Ukraine.",
         "story": {
           "title": "Ukraine damages Russia\u2019s Crimean bridge in major strike",
           "url": "https://www.scmp.com/news/world/russia-central-asia/article/3374785/ukraine-damages-russias-crimean-bridge-major-strike"
@@ -3151,23 +3005,23 @@
       },
       {
         "headline": "Nvidia won't reinstate Huang",
-        "line": "Nvidia said it would not reinstate former CEO Jensen Huang after his resignation over affairs with an employee and a woman linked to Chinese intelligence.",
+        "line": "Jensen Huang resigned as Nvidia CEO over affairs with an alleged Chinese spy and multiple employees, and Nvidia will not reinstate him; its stock fell sharply.",
         "story": {
           "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
           "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai"
         }
       },
       {
-        "headline": "Anthropic raises record AI IPO",
-        "line": "Anthropic's $81.3 billion IPO created a war chest to challenge Chinese AI rivals, while Democrats nominated Hakeem Jeffries for House speaker.",
+        "headline": "Anthropic's record IPO",
+        "line": "Anthropic priced shares at $83 and raised $81.3 billion in a record AI IPO, giving it cash for a global price war.",
         "story": {
           "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
           "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic"
         }
       },
       {
-        "headline": "Iran fires on U.S. base",
-        "line": "Iran fired drones at a U.S. military radar system in Bahrain and the U.S. struck an Iranian missile launch site, despite talks with mediators.",
+        "headline": "US-Iran exchange fire",
+        "line": "Iran fired drones at a U.S. military radar system in Bahrain, and the U.S. struck an Iranian missile launch site despite talks to end the conflict.",
         "story": {
           "title": "Iran fires drones at U.S. base in Bahrain, denies reports of planned dirty bomb attack in D.C.",
           "url": "https://www.cbc.ca/news/world/iran-us-war-bahrain-drones-dirty-bomb-report-9.7424686"
@@ -3175,29 +3029,29 @@
       }
     ],
     "deep_dive": {
-      "title": "Nvidia Won't Reinstate Jensen Huang",
+      "title": "Anthropic's record IPO arms it for AI price war",
       "paragraphs": [
-        "Jensen Huang resigned as Nvidia's chief executive after reports that he had affairs with an employee and a woman linked to Chinese intelligence. The board said it would not reinstate him, even as President Trump backed calls for his return and Huang said he would be honored to return.",
-        "The scandal created a leadership problem for the top AI chipmaker. Trump played down the fallout before a visit to China, but the board's decision held. Nvidia shares fell 14.01% on the day, reflecting uncertainty about leadership.",
-        "Shareholders and employees of Nvidia, customers that depend on its AI chips, and the broader AI sector all face questions about leadership and security. The alleged link to Chinese intelligence also puts the issue at the center of US-China technology tensions.",
-        "Watch whether the board reconsiders, who is named permanent CEO, and whether the scandal slows Nvidia's chip roadmap or invites further scrutiny from customers or governments. Rival chipmakers may try to exploit the leadership gap."
+        "Anthropic's initial public offering priced at $83 per share and raised $81.3 billion before shares began trading on Nasdaq. The IPO was record-breaking and came despite growing concern that AI valuations may be in a bubble.",
+        "The listing gives Anthropic a massive war chest to wage a global price war, according to analysts. That creates fresh valuation and monetisation pressure on lower-cost Chinese rivals, shifting competitive pressure in AI.",
+        "Anthropic and its investors gain capital, while Chinese AI rivals face pressure on prices and valuation. Broader markets are watching whether monetisation supports the new valuation.",
+        "Watch whether Anthropic uses its cash to undercut competitors, whether revenue justifies the IPO price, and whether bubble concerns grow as price competition intensifies."
       ],
-      "takeaway": "Nvidia is a top AI chipmaker, so its leadership and security questions carry broad market and geopolitical weight.",
+      "takeaway": "A record AI IPO gives Anthropic cash to compete on price, but monetisation and valuation pressure may spread to rivals and investors.",
       "story": {
-        "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
-        "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
+        "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+        "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
         "links": [
           {
             "name": "NPR",
-            "url": "https://www.npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai"
+            "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic"
           },
           {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/11/17/technology/jensen-huang-nvidia-statement.html"
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/business/dario-amodei-net-worth-soars-after-ant-ipo-how-anthropic-ceos-1-3-stake-at-83-a-share-boosted-his-fortune/articleshow/135997587.cms"
           },
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-jensen-huang-statement"
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/world/us/anthropic-ant-stock-wont-trade-at-the-opening-bell-why-a-market-order-on-ipo-day-could-cost-investors-more-than-83/articleshow/135989520.cms"
           }
         ]
       }
@@ -3208,7 +3062,7 @@
       "source": "Stratechery",
       "text": "Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.",
       "published": "Nov 18",
-      "why": "It ties Nvidia's leadership question to Anthropic and Microsoft's AI product moves, matching this week's biggest AI stories."
+      "why": "It addresses this week's two central AI issues: Jensen Huang's probable exit and Microsoft-Anthropic rivalry after Anthropic's IPO."
     }
   },
   "week_concepts": [
@@ -3434,7 +3288,7 @@
         "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
         "asked": "Nov 20",
         "settles": "Fri Nov 27",
-        "call": null,
+        "call": "yes",
         "outcome": null,
         "detail": null,
         "correct": null,
@@ -3456,7 +3310,7 @@
         "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
         "asked": "Nov 20",
         "settles": "Wed Dec 9",
-        "call": null,
+        "call": "yes",
         "outcome": null,
         "detail": null,
         "correct": null,
@@ -3472,5 +3326,5 @@
     "is_question_day": false
   },
   "concept_count": 8,
-  "built_line": "Built from 189 articles published Sat 9:38 a.m. to Sun 9:38 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (26,474 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 189 articles published Sat 11:08 a.m. to Sun 11:08 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (29,235 tokens) from those sources only; code rejects any number they don't contain."
 }
