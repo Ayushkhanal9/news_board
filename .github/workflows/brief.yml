@@ -31,6 +31,11 @@ on:
         default: ""
         type: choice
         options: ["", daily, weekly]
+      scheduled:
+        description: "Skip if today's edition is already complete (for outside timers)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -58,7 +63,7 @@ jobs:
           MARKET_DATA_API_KEY: ${{ secrets.MARKET_DATA_API_KEY }}
         run: |
           mkdir -p data editions logs
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.scheduled }}" = "true" ]; then
             uv run python -m app.pipeline.run --scheduled
           elif [ -n "${{ inputs.mode }}" ]; then
             uv run python -m app.pipeline.run --mode "${{ inputs.mode }}"
