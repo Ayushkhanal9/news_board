@@ -1,0 +1,4285 @@
+{
+  "date": "2026-11-23",
+  "date_long": "Monday, November 23, 2026",
+  "number": 12,
+  "compiled": "4:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 4:00 a.m. to Mon 4:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1160,
+  "five": [
+    {
+      "title": "COP31 climate talks collapse as EU and others reject deal",
+      "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal",
+      "summary": "UN climate talks ended in collapse on Sunday as the European \u2060Union and others rejected a final deal put forward by Cop31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect the struggle by\u2026",
+      "short": "UN climate talks ended in collapse on Sunday as the European \u2060Union and others rejected a final deal put forward by Cop31 presidents Turkey and\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
+        },
+        {
+          "source": "CBC News",
+          "title": "COP31 climate talks collapse after member states reject deal for not mentioning fossil fuels",
+          "text": "Climate talks collapsed on Sunday at COP31 in Turkey, ending the longest ever United Nations climate summit with no deal to show for it."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "No deal, no fossil fuel consensus at COP31",
+          "text": "Antalya: Chaotic United Nations climate talks in Turkey couldn't reach an overarching agreement on Sunday because of disagreements over whether to mention the fossil fuels that cause global warming.Expectations had already been low heading into the two-week negotiations, but discussions about explicitly including fossil fuels\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Cop31 climate talks break down as key deal rejected",
+          "text": "EU, UK and some of developing world object to main text that \u2018failed to meet the moment\u2019 and did not mention fossil fuels"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/cop31-talks-collapse-fossil-fuel-9.7431847"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/un-climate-talks-in-turkey-end-without-overarching-deal-over-fossil-fuel-divisions/articleshow/136076112.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 28.296,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "No deal at COP31: talks in Turkey collapsed Sunday after the EU, UK and some developing countries rejected a text not mentioning fossil fuels."
+    },
+    {
+      "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+      "summary": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president who sees their expansion as critical to winning the AI race and an American public that is deeply sceptical of\u2026",
+      "short": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump threatens ban on US firms building AI data centres overseas",
+          "text": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump threatens to penalize U.S. tech companies that build AI data centres in other countries",
+          "text": "U.S. tech companies that build artificial intelligence data centers in other countries will face \"a tremendous tax,\" President Donald Trump said on Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump threatens \u2018tremendous penalties\u2019 for US tech firms that build datacenters abroad",
+          "text": "President gives wide-ranging White House press conference and says he has \u2018fantastic relationships\u2019 with Putin and Xi"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
+          "text": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/ai-data-centres-us-tech-companies-trump-9.7430426"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 18.5,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech",
+      "situation": "Trump said Friday US firms building AI data centres abroad would face a 'tremendous tax'; he gave few details and enforcement is unclear."
+    },
+    {
+      "title": "A Landmark Genocide Ruling",
+      "url": "https://www.nytimes.com/2026/11/22/world/genocide-myanmar-un-climate-talks.html",
+      "summary": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza.",
+      "short": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "What an international court's historic genocide ruling could mean for future cases",
+          "text": "Legal experts say the International Court of Justice's first finding of genocide committed by a state may also help shape how others like it are decided in the future. Victims and activists also hoped it would open up new ways of delivering justice on the\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "US reacts cautiously to Myanmar genocide ruling as EU praises \u2018critical\u2019 role of UN\u2019s top court",
+          "text": "Reactions to ICJ ruling underline global divisions over court with China raising concerns about judicial overreach"
+        },
+        {
+          "source": "The New York Times",
+          "title": "A Landmark Genocide Ruling",
+          "text": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "French police officers jailed for racist violence against black man in landmark ruling",
+          "text": "The lawyer for a black man who was beaten up by three French police officers hailed a \u201chistoric ruling\u201d on Saturday after a court acknowledged the racist nature of the violence and sentenced them to between one and two years in prison. The assault on\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/icj-genocide-decision-9.7429041"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/law/2026/nov/20/us-eu-reaction-myanmar-rohingya-genocide-icj-ruling-trump-international-law"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/world/genocide-myanmar-un-climate-talks.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375350/french-police-officers-jailed-racist-violence-against-black-man-landmark-ruling"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 16.952,
+      "regions": [
+        "eu",
+        "us",
+        "china"
+      ],
+      "topics": [],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "The ICJ found Myanmar committed genocide, its first such ruling; the US reacted cautiously, the EU praised the court and China warned of judicial overreach."
+    },
+    {
+      "title": "South Korea education minister resigns over exam cheating scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no",
+      "summary": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos.",
+      "short": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "South Korea education minister resigns over exam cheating scandal",
+          "text": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos."
+        },
+        {
+          "source": "The Guardian",
+          "title": "South Korean minister quits after AI cheating scandal engulfs university exams",
+          "text": "Choi Kyo-jin says he \u2018failed to prepare adequately\u2019 for entrance exams following last-minute scramble to tighten measures"
+        },
+        {
+          "source": "The New York Times",
+          "title": "South Korea\u2019s Education Minister Resigns Over Anti-A.I. Cheating Rules",
+          "text": "Two days before South Korea\u2019s college entrance exam, new measures were announced, including loud phone alerts and eyeglass inspections. Public backlash came fast."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "South Korea\u2019s education minister quits amid backlash over anti-cheating exam checks",
+          "text": "South Korea\u2019s education minister resigned on Sunday over an artificial intelligence-assisted cheating scandal that erupted ahead of the country\u2019s major college entrance exam this week. The country has been gripped by fears of AI-assisted exam cheating since last Sunday, when the top scorer in a\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/world/asia/korea-csat-exam-ai-cheating.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3375362/south-koreas-education-minister-quits-amid-backlash-over-anti-cheating-exam-checks"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 16.266,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "korea_taiwan",
+        "geopolitics"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Tech",
+      "situation": "Choi Kyo-jin quit as education minister on Sunday after last-minute anti-AI exam measures, including loud phone alerts and eyeglass inspections, brought a public backlash."
+    },
+    {
+      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro",
+      "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
+      "short": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+          "text": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Russia fires 400 drones, 110 missiles at Ukraine",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "8 killed in Ukraine as Russia hits back after Crimea bridge attacks",
+          "text": "Russia launched one of the largest missile and drone attacks of the war on Ukraine on Friday, pummelling electricity facilities and killing eight people, after President Vladimir Putin vowed to retaliate for Ukrainian attacks on a bridge to Crimea. Overnight strikes on the three bridges\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/russia-launches-over-400-drones-110-missiles-at-ukraine-in-one-of-its-biggest-attacks-zelenskiy-says/articleshow/136024709.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375281/8-killed-ukraine-russia-hits-back-after-crimea-bridge-attacks"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 14.5,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "A Russian missile hit Poland during a military exercise by Ukraine's allies, Tusk said; nobody was hurt and Warsaw called it a provocation."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "US Democrats clinch biggest House majority since 1992 with at least 258 seats",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3375405/us-democrats-clinch-historic-house-majority-least-258-seats-largest-1992",
+        "summary": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities. Democrats have gained\u2026",
+        "short": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates\u2026",
+        "reports": [
+          {
+            "source": "BBC News",
+            "title": "Democrats win largest House majority since 1992 after flipping North Carolina seat",
+            "text": "Democrats have now won at least 258 seats in the midterms compared to Republicans, who hold at least 173 seats."
+          },
+          {
+            "source": "The New York Times",
+            "title": "Democrats Clinch 258 House Seats, an Election-Year Record This Century",
+            "text": "After sweeping midterm wins, Democrats have secured the largest House majority in a national election for either party in three decades."
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "US Democrats clinch biggest House majority since 1992 with at least 258 seats",
+            "text": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities. Democrats have gained\u2026"
+          }
+        ],
+        "outlets": [
+          "bbc",
+          "nyt",
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/11/22/us/politics/democrats-midterm-house-majority-record.html"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375405/us-democrats-clinch-historic-house-majority-least-258-seats-largest-1992"
+          }
+        ],
+        "published": "Nov 22",
+        "score": 14.366,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "us"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "US"
+      },
+      "more": [
+        {
+          "title": "US intelligence chief backs Trump calling Putin his \u2018friend\u2019",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375403/us-intelligence-chief-says-trumps-friend-label-putin-entirely-appropriate",
+          "summary": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir Putin his friend. Clayton defended comments that Democrats have characterised as a betrayal of American values after Trump met Putin\u2026",
+          "short": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir\u2026",
+          "reports": [
+            {
+              "source": "CBC News",
+              "title": "Trump calling Putin a friend is 'appalling,' says former ambassador to NATO",
+              "text": "Kurt Volker, former U.S. Ambassador to NATO, tells CBC's Rosemary Barton that it\u2019s 'appalling' to hear U.S."
+            },
+            {
+              "source": "The Guardian",
+              "title": "US intelligence chief says he trusts Trump\u2019s description of Putin as \u2018my friend\u2019",
+              "text": "Jay Clayton was pressed on Trump\u2019s characterization of Putin during media appearances on Sunday"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "US intelligence chief backs Trump calling Putin his \u2018friend\u2019",
+              "text": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir Putin his friend. Clayton defended comments that Democrats have characterised as a betrayal of American values after Trump met Putin\u2026"
+            }
+          ],
+          "outlets": [
+            "cbc",
+            "guardian",
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/player/play/9.7431916"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3375403/us-intelligence-chief-says-trumps-friend-label-putin-entirely-appropriate"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 13.993,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "russia_ukraine"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "It\u2019s a Bill on Energy Permits, but Trump\u2019s Pet Projects Are Part of the Debate",
+          "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html",
+          "summary": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that is advancing through Congress.",
+          "short": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that is advancing through Congress.",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "US Senate approves bill to speed up permitting reviews for energy projects and datacenters",
+              "text": "Bipartisan legislation now goes to the House amid concerns by some Democrats and environmental groups"
+            },
+            {
+              "source": "The New York Times",
+              "title": "It\u2019s a Bill on Energy Permits, but Trump\u2019s Pet Projects Are Part of the Debate",
+              "text": "The pervasive presence of the president hovers over the bipartisan legislation to speed up construction of energy projects that is advancing through Congress."
+            }
+          ],
+          "outlets": [
+            "guardian",
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/20/senate-energy-datacenters-review-bill"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html"
+            }
+          ],
+          "published": "Nov 20",
+          "score": 9.5,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
+          "url": "https://www.theguardian.com/us-news/2026/nov/22/trump-cryptocurrency-gala-meme-coin",
+          "summary": "Virginia dinner comes as Democrats accuse president of improperly profiting from his cryptocurrency ventures",
+          "short": "Virginia dinner comes as Democrats accuse president of improperly profiting from his cryptocurrency ventures",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
+              "text": "Virginia dinner comes as Democrats accuse president of improperly profiting from his cryptocurrency ventures"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/22/trump-cryptocurrency-gala-meme-coin"
+            }
+          ],
+          "published": "Nov 23",
+          "score": 8.462,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ],
+      "why": "A bigger House majority changes what can pass on taxes, spending and regulation, shifting the odds for whole sectors and index holdings."
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+        "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+        "summary": "Jump in price follows slowdown in Qatar supplies and depleted summer stocks due to heatwaves",
+        "short": "Jump in price follows slowdown in Qatar supplies and depleted summer stocks due to heatwaves",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+            "text": "Jump in price follows slowdown in Qatar supplies and depleted summer stocks due to heatwaves"
+          }
+        ],
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears"
+          }
+        ],
+        "published": "Nov 23",
+        "score": 8.479,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "eu",
+          "markets"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Europe"
+      },
+      "more": [
+        {
+          "title": "Monday briefing: What could Andy Burnham\u2019s reset mean for the UK?",
+          "url": "https://www.theguardian.com/world/2026/nov/23/monday-briefing-what-could-andy-burnhams-reset-mean-for-the-uk",
+          "summary": "In today\u2019s newsletter: The prime minister has reopened the debate over a future relationship with a changed EU \u2013 as the bloc faces the rise of the far right, a protectionist economic agenda and growing defence ambitions",
+          "short": "In today\u2019s newsletter: The prime minister has reopened the debate over a future relationship with a changed EU \u2013 as the bloc faces the rise\u2026",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Monday briefing: What could Andy Burnham\u2019s reset mean for the UK?",
+              "text": "In today\u2019s newsletter: The prime minister has reopened the debate over a future relationship with a changed EU \u2013 as the bloc faces the rise of the far right, a protectionist economic agenda and growing defence ambitions"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/23/monday-briefing-what-could-andy-burnhams-reset-mean-for-the-uk"
+            }
+          ],
+          "published": "Nov 23",
+          "score": 8.314,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "Burnham not \u2018backtracking\u2019 on creating closer links with EU, officials say",
+          "url": "https://www.theguardian.com/politics/2026/nov/23/andy-burnham-not-backtracking-creating-closer-links-eu-officials-say",
+          "summary": "Government wants to let trade deal \u2018breathe a bit\u2019, insiders say, after speculation No 10 is dialling back ambitions",
+          "short": "Government wants to let trade deal \u2018breathe a bit\u2019, insiders say, after speculation No 10 is dialling back ambitions",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Burnham not \u2018backtracking\u2019 on creating closer links with EU, officials say",
+              "text": "Government wants to let trade deal \u2018breathe a bit\u2019, insiders say, after speculation No 10 is dialling back ambitions"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/nov/23/andy-burnham-not-backtracking-creating-closer-links-eu-officials-say"
+            }
+          ],
+          "published": "Nov 23",
+          "score": 8.25,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "MPs urge Miliband to force UK overseas territories to publish public company registers",
+          "url": "https://www.theguardian.com/world/2026/nov/23/mps-urge-miliband-force-uk-overseas-territories-publish-public-company-registers",
+          "summary": "Improvements in corporate transparency \u2018essential\u2019 amid \u2018outright disregard for the will of parliament\u2019, says cross-party group",
+          "short": "Improvements in corporate transparency \u2018essential\u2019 amid \u2018outright disregard for the will of parliament\u2019, says cross-party group",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "MPs urge Miliband to force UK overseas territories to publish public company registers",
+              "text": "Improvements in corporate transparency \u2018essential\u2019 amid \u2018outright disregard for the will of parliament\u2019, says cross-party group"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/23/mps-urge-miliband-force-uk-overseas-territories-publish-public-company-registers"
+            }
+          ],
+          "published": "Nov 23",
+          "score": 8.25,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ],
+      "why": "Higher European gas prices feed power costs and inflation, weighing on rate-cut expectations and energy-heavy index exposure."
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "US seeks answers on Nvidia\u2019s sale of chips to China, Bessent says",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says",
+        "summary": "The US \u2060is seeking answers from Nvidia on \u2060its chip sales to China and will find out who was in charge of compliance at the company formerly led by Jensen Huang, who resigned following an affair with a suspected Chinese spy, US Treasury Secretary \u200cScott\u2026",
+        "short": "The US \u2060is seeking answers from Nvidia on \u2060its chip sales to China and will find out who was in charge of compliance at the\u2026",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "Bessent Calls on Nvidia to Provide Answers on Chip Sales to China",
+            "text": "The treasury secretary said on CBS that it was too soon to say if Jensen Huang should return as the company\u2019s chief executive."
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "US seeks answers on Nvidia\u2019s sale of chips to China, Bessent says",
+            "text": "The US \u2060is seeking answers from Nvidia on \u2060its chip sales to China and will find out who was in charge of compliance at the company formerly led by Jensen Huang, who resigned following an affair with a suspected Chinese spy, US Treasury Secretary \u200cScott\u2026"
+          }
+        ],
+        "outlets": [
+          "nyt",
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/11/22/business/scott-bessent-jensen-huang-nvidia.html"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says"
+          }
+        ],
+        "published": "Nov 22",
+        "score": 10.42,
+        "regions": [
+          "china",
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "No grand bargain at Xi-Trump-Putin meeting? That was never the point",
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3375166/no-grand-bargain-xi-trump-putin-meeting-was-never-point",
+          "summary": "When Chinese President Xi Jinping hosted US President Donald Trump and Russian President Vladimir Putin in Shenzhen on November 19, the images were historic. The three leaders issued a four-point declaration towards peace, addressing UN reform, energy security, concerns over abuses of jurisdiction by the\u2026",
+          "short": "When Chinese President Xi Jinping hosted US President Donald Trump and Russian President Vladimir Putin in Shenzhen on November 19, the images were historic. The\u2026",
+          "reports": [
+            {
+              "source": "NPR",
+              "title": "Trump holds press conference after meeting with Xi and Putin",
+              "text": "At a White House press conference Friday, Trump offered little in actual results of the meetings, beyond a joint statement on unity over some issues."
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "No grand bargain at Xi-Trump-Putin meeting? That was never the point",
+              "text": "When Chinese President Xi Jinping hosted US President Donald Trump and Russian President Vladimir Putin in Shenzhen on November 19, the images were historic. The three leaders issued a four-point declaration towards peace, addressing UN reform, energy security, concerns over abuses of jurisdiction by the\u2026"
+            }
+          ],
+          "outlets": [
+            "npr",
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/20/nx-s1-6047594/trump-asia-trip-xi-putin-press-conference"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/china-opinion/article/3375166/no-grand-bargain-xi-trump-putin-meeting-was-never-point"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 10.291,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "china",
+            "russia_ukraine"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Chinese spies set sights on AI chips yrs before Nvidia",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/chinas-spies-set-sights-on-ai-chips-years-before-nvidia-scandal-report/articleshow/136071430.cms",
+          "summary": "China\u2019s espionage agency has been running a secret campaign to help the country\u2019s companies acquire advanced A.I. chips and to gather intelligence on the sector, officials say.",
+          "short": "China\u2019s espionage agency has been running a secret campaign to help the country\u2019s companies acquire advanced A.I. chips and to gather intelligence on the sector\u2026",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Chinese spies set sights on AI chips yrs before Nvidia",
+              "text": ""
+            },
+            {
+              "source": "The New York Times",
+              "title": "China\u2019s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
+              "text": "China\u2019s espionage agency has been running a secret campaign to help the country\u2019s companies acquire advanced A.I. chips and to gather intelligence on the sector, officials say."
+            }
+          ],
+          "outlets": [
+            "et",
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/chinas-spies-set-sights-on-ai-chips-years-before-nvidia-scandal-report/articleshow/136071430.cms"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 9.574,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "US detains Chinese Princeton student; China\u2019s space mining road map: 5 weekend reads you missed",
+          "url": "https://www.scmp.com/news/world/article/3375414/us-detains-chinese-princeton-student-chinas-space-mining-road-map-5-weekend-reads-you-missed",
+          "summary": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing.",
+          "short": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "US detains Chinese Princeton student; China\u2019s space mining road map: 5 weekend reads you missed",
+              "text": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing."
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/article/3375414/us-detains-chinese-princeton-student-chinas-space-mining-road-map-5-weekend-reads-you-missed"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 9.104,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "Questions over Nvidia's China sales revive export-control risk, a direct swing factor for the stock and for AI chip supply chains."
+    },
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "Weak yen, tax cuts put Japan\u2019s defence plans in a Trump bind",
+        "url": "https://www.scmp.com/week-asia/politics/article/3375224/weak-yen-tax-cuts-put-japans-defence-plans-trump-bind",
+        "summary": "Japanese Prime Minister Sanae Takaichi is facing growing backlash from fellow conservatives over plans to rein in the country\u2019s next five-year defence budget, but analysts say pressure from Washington could pose an even bigger challenge. The dispute pits demands for a stronger military against Japan\u2019s\u2026",
+        "short": "Japanese Prime Minister Sanae Takaichi is facing growing backlash from fellow conservatives over plans to rein in the country\u2019s next five-year defence budget, but analysts\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "Weak yen, tax cuts put Japan\u2019s defence plans in a Trump bind",
+            "text": "Japanese Prime Minister Sanae Takaichi is facing growing backlash from fellow conservatives over plans to rein in the country\u2019s next five-year defence budget, but analysts say pressure from Washington could pose an even bigger challenge. The dispute pits demands for a stronger military against Japan\u2019s\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/week-asia/politics/article/3375224/weak-yen-tax-cuts-put-japans-defence-plans-trump-bind"
+          }
+        ],
+        "published": "Nov 21",
+        "score": 6.5,
+        "regions": [
+          "japan",
+          "us"
+        ],
+        "topics": [
+          "geopolitics",
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "japan"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Japan"
+      },
+      "more": [
+        {
+          "title": "Japan wants an Asian energy agency. Will the region buy in?",
+          "url": "https://www.scmp.com/week-asia/economics/article/3375246/japan-wants-asian-energy-agency-will-region-buy",
+          "summary": "Asia already has oil-sharing pacts it has never used. Now, Japan wants to add another that critics warn will do little to solve the region\u2019s dependence on energy imports and may simply add another level of bureaucracy.",
+          "short": "Asia already has oil-sharing pacts it has never used. Now, Japan wants to add another that critics warn will do little to solve the region\u2019s\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Japan wants an Asian energy agency. Will the region buy in?",
+              "text": "Asia already has oil-sharing pacts it has never used. Now, Japan wants to add another that critics warn will do little to solve the region\u2019s dependence on energy imports and may simply add another level of bureaucracy."
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3375246/japan-wants-asian-energy-agency-will-region-buy"
+            }
+          ],
+          "published": "Nov 20",
+          "score": 6.5,
+          "regions": [
+            "japan"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "japan"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        },
+        {
+          "title": "Japan government criticised over conspiracy-theory YouTuber in security PR push",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3375304/japan-government-criticised-over-conspiracy-theory-youtuber-security-pr-push",
+          "summary": "The Japanese government has faced a wave of criticism for featuring a conspiracy-theory-oriented YouTuber in its public outreach regarding national security policy, with the controversy putting Prime Minister Sanae Takaichi\u2019s administration under pressure. While the government argues that the initiative is intended to reach younger\u2026",
+          "short": "The Japanese government has faced a wave of criticism for featuring a conspiracy-theory-oriented YouTuber in its public outreach regarding national security policy, with the controversy\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Japan government criticised over conspiracy-theory YouTuber in security PR push",
+              "text": "The Japanese government has faced a wave of criticism for featuring a conspiracy-theory-oriented YouTuber in its public outreach regarding national security policy, with the controversy putting Prime Minister Sanae Takaichi\u2019s administration under pressure. While the government argues that the initiative is intended to reach younger\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3375304/japan-government-criticised-over-conspiracy-theory-youtuber-security-pr-push"
+            }
+          ],
+          "published": "Nov 20",
+          "score": 6.5,
+          "regions": [
+            "japan"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "japan",
+            "geopolitics"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        }
+      ],
+      "why": "Japan's defence budget path and a weak yen decide spending on ships, jets and missiles \u2014 revenue visibility for defence suppliers."
+    },
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "Tata Sons working on IPO to counter Noel rejig plan",
+        "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/chandrasekaran-to-push-tata-sons-ipo-plan-at-board-meet-company-valued-at-up-to-rs-18-lakh-crore/articleshow/136082694.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "Tata Sons working on IPO to counter Noel rejig plan",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/chandrasekaran-to-push-tata-sons-ipo-plan-at-board-meet-company-valued-at-up-to-rs-18-lakh-crore/articleshow/136082694.cms"
+          }
+        ],
+        "published": "Nov 22",
+        "score": 8.249,
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": [
+        {
+          "title": "India to test all bottled water brands after Bisleri sample found unsafe",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3375438/india-test-all-bottled-water-brands-after-bisleri-sample-found-unsafe",
+          "summary": "India\u2019s food safety regulator has found a sample of Bisleri International\u2019s packaged drinking water \u200cunsafe in a major setback for the country\u2019s biggest and best-known bottled water brand, and a government source said samples from all companies would now be tested. In light of the\u2026",
+          "short": "India\u2019s food safety regulator has found a sample of Bisleri International\u2019s packaged drinking water \u200cunsafe in a major setback for the country\u2019s biggest and best-known\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "India to test all bottled water brands after Bisleri sample found unsafe",
+              "text": "India\u2019s food safety regulator has found a sample of Bisleri International\u2019s packaged drinking water \u200cunsafe in a major setback for the country\u2019s biggest and best-known bottled water brand, and a government source said samples from all companies would now be tested. In light of the\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3375438/india-test-all-bottled-water-brands-after-bisleri-sample-found-unsafe"
+            }
+          ],
+          "published": "Nov 23",
+          "score": 8.248,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "india"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
+        {
+          "title": "India\u2019s tech talent meets Singapore\u2019s capital: match made in AI heaven?",
+          "url": "https://www.scmp.com/week-asia/economics/article/3375271/indias-tech-talent-meets-singapores-capital-match-made-ai-heaven",
+          "summary": "India may struggle to catch up with the United States and China in the race to develop cutting-edge artificial intelligence, but analysts say its growing partnership with Singapore could offer it another path to becoming a major AI player. By combining India\u2019s vast software talent\u2026",
+          "short": "India may struggle to catch up with the United States and China in the race to develop cutting-edge artificial intelligence, but analysts say its growing\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "India\u2019s tech talent meets Singapore\u2019s capital: match made in AI heaven?",
+              "text": "India may struggle to catch up with the United States and China in the race to develop cutting-edge artificial intelligence, but analysts say its growing partnership with Singapore could offer it another path to becoming a major AI player. By combining India\u2019s vast software talent\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3375271/indias-tech-talent-meets-singapores-capital-match-made-ai-heaven"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 7.833,
+          "regions": [
+            "india",
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "ai_tech"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "'Petrol, diesel prices rose 7% in India vs 70% globally'",
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/petrol-diesel-prices-rose-7-in-india-vs-50-70-globally-over-four-years-hardeep-puri/articleshow/136075385.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "'Petrol, diesel prices rose 7% in India vs 70% globally'",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/petrol-diesel-prices-rose-7-in-india-vs-50-70-globally-over-four-years-hardeep-puri/articleshow/136075385.cms"
+            }
+          ],
+          "published": "Nov 22",
+          "score": 6.864,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        }
+      ],
+      "why": "A Tata Sons IPO would list the group's holding company, giving public investors a new route into Tata businesses."
+    }
+  ],
+  "stories": [
+    {
+      "title": "COP31 climate talks collapse as EU and others reject deal",
+      "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal",
+      "summary": "UN climate talks ended in collapse on Sunday as the European \u2060Union and others rejected a final deal put forward by Cop31 presidents Turkey and Australia, saying it was too weak to advance the fight against global warming. The failed talks reflect the struggle by\u2026",
+      "short": "UN climate talks ended in collapse on Sunday as the European \u2060Union and others rejected a final deal put forward by Cop31 presidents Turkey and\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
+          "text": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement."
+        },
+        {
+          "source": "CBC News",
+          "title": "COP31 climate talks collapse after member states reject deal for not mentioning fossil fuels",
+          "text": "Climate talks collapsed on Sunday at COP31 in Turkey, ending the longest ever United Nations climate summit with no deal to show for it."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "No deal, no fossil fuel consensus at COP31",
+          "text": "Antalya: Chaotic United Nations climate talks in Turkey couldn't reach an overarching agreement on Sunday because of disagreements over whether to mention the fossil fuels that cause global warming.Expectations had already been low heading into the two-week negotiations, but discussions about explicitly including fossil fuels\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Cop31 climate talks break down as key deal rejected",
+          "text": "EU, UK and some of developing world object to main text that \u2018failed to meet the moment\u2019 and did not mention fossil fuels"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/cop31-talks-collapse-fossil-fuel-9.7431847"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/un-climate-talks-in-turkey-end-without-overarching-deal-over-fossil-fuel-divisions/articleshow/136076112.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/article/3375393/cop31-climate-talks-collapse-eu-and-others-reject-deal"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 28.296,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+      "summary": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president who sees their expansion as critical to winning the AI race and an American public that is deeply sceptical of\u2026",
+      "short": "President Donald Trump on Friday threatened \u201ca tremendous tax\u201d on US companies that build artificial intelligence data centres abroad, highlighting a divide between a president\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump threatens ban on US firms building AI data centres overseas",
+          "text": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump threatens to penalize U.S. tech companies that build AI data centres in other countries",
+          "text": "U.S. tech companies that build artificial intelligence data centers in other countries will face \"a tremendous tax,\" President Donald Trump said on Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump threatens \u2018tremendous penalties\u2019 for US tech firms that build datacenters abroad",
+          "text": "President gives wide-ranging White House press conference and says he has \u2018fantastic relationships\u2019 with Putin and Xi"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad",
+          "text": "The president suggested he would tax the same companies, though it was not clear how he would carry out the plan unveiled at a news conference."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/ai-data-centres-us-tech-companies-trump-9.7430426"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/20/trump-datacenters-white-house"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/20/us/politics/trump-data-centers-ban.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 18.5,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "A Landmark Genocide Ruling",
+      "url": "https://www.nytimes.com/2026/11/22/world/genocide-myanmar-un-climate-talks.html",
+      "summary": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza.",
+      "short": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "What an international court's historic genocide ruling could mean for future cases",
+          "text": "Legal experts say the International Court of Justice's first finding of genocide committed by a state may also help shape how others like it are decided in the future. Victims and activists also hoped it would open up new ways of delivering justice on the\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "US reacts cautiously to Myanmar genocide ruling as EU praises \u2018critical\u2019 role of UN\u2019s top court",
+          "text": "Reactions to ICJ ruling underline global divisions over court with China raising concerns about judicial overreach"
+        },
+        {
+          "source": "The New York Times",
+          "title": "A Landmark Genocide Ruling",
+          "text": "A U.N. court\u2019s decision against Myanmar sets a precedent in international law with important implications for a similar case over Israel\u2019s actions in Gaza."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "French police officers jailed for racist violence against black man in landmark ruling",
+          "text": "The lawyer for a black man who was beaten up by three French police officers hailed a \u201chistoric ruling\u201d on Saturday after a court acknowledged the racist nature of the violence and sentenced them to between one and two years in prison. The assault on\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/icj-genocide-decision-9.7429041"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/law/2026/nov/20/us-eu-reaction-myanmar-rohingya-genocide-icj-ruling-trump-international-law"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/world/genocide-myanmar-un-climate-talks.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375350/french-police-officers-jailed-racist-violence-against-black-man-landmark-ruling"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 16.952,
+      "regions": [
+        "eu",
+        "us",
+        "china"
+      ],
+      "topics": [],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "South Korea education minister resigns over exam cheating scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no",
+      "summary": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos.",
+      "short": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "South Korea education minister resigns over exam cheating scandal",
+          "text": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos."
+        },
+        {
+          "source": "The Guardian",
+          "title": "South Korean minister quits after AI cheating scandal engulfs university exams",
+          "text": "Choi Kyo-jin says he \u2018failed to prepare adequately\u2019 for entrance exams following last-minute scramble to tighten measures"
+        },
+        {
+          "source": "The New York Times",
+          "title": "South Korea\u2019s Education Minister Resigns Over Anti-A.I. Cheating Rules",
+          "text": "Two days before South Korea\u2019s college entrance exam, new measures were announced, including loud phone alerts and eyeglass inspections. Public backlash came fast."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "South Korea\u2019s education minister quits amid backlash over anti-cheating exam checks",
+          "text": "South Korea\u2019s education minister resigned on Sunday over an artificial intelligence-assisted cheating scandal that erupted ahead of the country\u2019s major college entrance exam this week. The country has been gripped by fears of AI-assisted exam cheating since last Sunday, when the top scorer in a\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/world/asia/korea-csat-exam-ai-cheating.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3375362/south-koreas-education-minister-quits-amid-backlash-over-anti-cheating-exam-checks"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 16.266,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "korea_taiwan",
+        "geopolitics"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro",
+      "summary": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
+      "short": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+          "text": "Nobody was hurt and no damage has been reported, but Warsaw described the incident as a \"provocation\" from Moscow."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Russia fires 400 drones, 110 missiles at Ukraine",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "8 killed in Ukraine as Russia hits back after Crimea bridge attacks",
+          "text": "Russia launched one of the largest missile and drone attacks of the war on Ukraine on Friday, pummelling electricity facilities and killing eight people, after President Vladimir Putin vowed to retaliate for Ukrainian attacks on a bridge to Crimea. Overnight strikes on the three bridges\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/russia-launches-over-400-drones-110-missiles-at-ukraine-in-one-of-its-biggest-attacks-zelenskiy-says/articleshow/136024709.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375281/8-killed-ukraine-russia-hits-back-after-crimea-bridge-attacks"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 14.5,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "US Democrats clinch biggest House majority since 1992 with at least 258 seats",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375405/us-democrats-clinch-historic-house-majority-least-258-seats-largest-1992",
+      "summary": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities. Democrats have gained\u2026",
+      "short": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Democrats win largest House majority since 1992 after flipping North Carolina seat",
+          "text": "Democrats have now won at least 258 seats in the midterms compared to Republicans, who hold at least 173 seats."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Democrats Clinch 258 House Seats, an Election-Year Record This Century",
+          "text": "After sweeping midterm wins, Democrats have secured the largest House majority in a national election for either party in three decades."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US Democrats clinch biggest House majority since 1992 with at least 258 seats",
+          "text": "House Democrats have secured their best general election result in decades, winning at least 258 seats in an election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities. Democrats have gained\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg29g7dlyno"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/22/us/politics/democrats-midterm-house-majority-record.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375405/us-democrats-clinch-historic-house-majority-least-258-seats-largest-1992"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 14.366,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "US intelligence chief backs Trump calling Putin his \u2018friend\u2019",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375403/us-intelligence-chief-says-trumps-friend-label-putin-entirely-appropriate",
+      "summary": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir Putin his friend. Clayton defended comments that Democrats have characterised as a betrayal of American values after Trump met Putin\u2026",
+      "short": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Trump calling Putin a friend is 'appalling,' says former ambassador to NATO",
+          "text": "Kurt Volker, former U.S. Ambassador to NATO, tells CBC's Rosemary Barton that it\u2019s 'appalling' to hear U.S."
+        },
+        {
+          "source": "The Guardian",
+          "title": "US intelligence chief says he trusts Trump\u2019s description of Putin as \u2018my friend\u2019",
+          "text": "Jay Clayton was pressed on Trump\u2019s characterization of Putin during media appearances on Sunday"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US intelligence chief backs Trump calling Putin his \u2018friend\u2019",
+          "text": "The US Director of National Intelligence Jay Clayton said on Sunday it was \u201centirely appropriate\u201d for US President Donald Trump to call Russian leader Vladimir Putin his friend. Clayton defended comments that Democrats have characterised as a betrayal of American values after Trump met Putin\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7431916"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375403/us-intelligence-chief-says-trumps-friend-label-putin-entirely-appropriate"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 13.993,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
+      "url": "https://www.scmp.com/news/world/europe/article/3375295/denmark-expels-russian-diplomat-over-plot-kill-ukraine-rapper",
+      "summary": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026",
+      "short": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
+          "text": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attach\u00e9 being expelled."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Denmark to expel Russian diplomat over attempt to kill US-Ukrainian rapper",
+          "text": "Moscow intelligence thought to be behind plan to kill musician Kyivstoner before concert in Denmark"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Denmark expels Russian diplomat over plot to kill Ukraine rapper",
+          "text": "Denmark\u2019s foreign minister on Friday said Moscow\u2019s defence attache in Copenhagen would be expelled after Russia was suspected of being behind an attempted assassination of a Ukrainian rapper. \u201cWe have just summoned the Russian ambassador to the ministry of foreign affairs and notified him of\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/20/denmark-russian-diplomat-us-ukrainian-rapper-attempted-killing"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375295/denmark-expels-russian-diplomat-over-plot-kill-ukraine-rapper"
+        }
+      ],
+      "published": "Nov 20",
+      "score": 13.0,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Zelensky says Ukraine sank Russian warship in sea drone attack off Libya",
+      "url": "https://www.scmp.com/news/world/africa/article/3375407/suspected-ukrainian-sea-drones-hit-russian-warship-libyan-naval-base-officials-say",
+      "summary": "Ukrainian President Volodymyr Zelensky said his country was behind an attack on a Russian warship off Libya on Sunday, claiming Ukrainian naval drones sank the vessel. Zelensky said Monday in a post on X that Ukrainian forces deployed seven domestically made naval drones in the\u2026",
+      "short": "Ukrainian President Volodymyr Zelensky said his country was behind an attack on a Russian warship off Libya on Sunday, claiming Ukrainian naval drones sank the\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
+          "text": "No one has claimed responsibility for the strike on the vessel, which had docked on its way back to Russia"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Zelensky says Ukraine sank Russian warship in sea drone attack off Libya",
+          "text": "Ukrainian President Volodymyr Zelensky said his country was behind an attack on a Russian warship off Libya on Sunday, claiming Ukrainian naval drones sank the vessel. Zelensky said Monday in a post on X that Ukrainian forces deployed seven domestically made naval drones in the\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3375407/suspected-ukrainian-sea-drones-hit-russian-warship-libyan-naval-base-officials-say"
+        }
+      ],
+      "published": "Nov 22",
+      "score": 12.486,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
+      "url": "https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list",
+      "summary": "Mexico\u2019s military announced on Saturday that it had captured a drug kingpin on the FBI\u2019s list of 10 most wanted fugitives in an operation that left four soldiers and seven suspected gunmen dead. Fausto Isidro Meza, alias \u201cChapo Isidro,\u201d was captured on Friday night during\u2026",
+      "short": "Mexico\u2019s military announced on Saturday that it had captured a drug kingpin on the FBI\u2019s list of 10 most wanted fugitives in an operation that\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
+          "text": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
+          "text": "U.S. and Mexican authorities shared intelligence for weeks to track Fausto Isidro Meza Flores, a drug cartel leader that a U.S. official called the most dangerous man in Mexico."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Mexico captures drug kingpin on FBI\u2019s most wanted list",
+          "text": "Mexico\u2019s military announced on Saturday that it had captured a drug kingpin on the FBI\u2019s list of 10 most wanted fugitives in an operation that left four soldiers and seven suspected gunmen dead. Fausto Isidro Meza, alias \u201cChapo Isidro,\u201d was captured on Friday night during\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/21/world/americas/mexico-captures-drug-kingpin.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3375342/mexico-captures-drug-kingpin-fbis-most-wanted-list"
+        }
+      ],
+      "published": "Nov 21",
+      "score": 11.5,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Fri)",
+        "change_pct": -1.93,
+        "date": "2026-11-20",
+        "date_text": "Fri Nov 20",
+        "close": 48147.33,
+        "close_text": "48,147.33",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Thu)",
+        "change_pct": -2.02,
+        "date": "2026-11-19",
+        "date_text": "Thu Nov 19",
+        "close": 7175.83,
+        "close_text": "7,175.83",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Thu)",
+        "change_pct": -2.25,
+        "date": "2026-11-19",
+        "date_text": "Thu Nov 19",
+        "close": 23879.2,
+        "close_text": "23,879.20",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": -5.06,
+        "date": "2026-11-20",
+        "date_text": "Fri Nov 20",
+        "close": 56436.65,
+        "close_text": "56,436.65",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,175.83",
+        "note": "8.2% below 52-week high",
+        "date_text": "Nov 19"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$92.94",
+        "note": "0.0%",
+        "date_text": "Nov 17"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "note": "+0.2% (weaker yen)",
+        "date_text": "Nov 13"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.04%",
+        "note": "\u22123 bp",
+        "date_text": "Nov 19"
+      }
+    ],
+    "headline": "Thursday was red. Friday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 on Thu Nov 19; Dow and Nikkei on Fri Nov 20. Best: Dow \u22121.93%. Worst: Nikkei \u22125.06%.",
+    "as_of": "2026-11-20"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-19",
+        "close": 7690.73
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7712.57
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7757.17
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7663.43
+      },
+      {
+        "date": "2026-10-23",
+        "close": 7623.68
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      }
+    ],
+    "change_pct": -6.7,
+    "headline": "S&P 500 down 6.7% in a month",
+    "caption": "Daily closes, Oct 19 to Nov 19. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 22",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 16 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 19",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 16 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 20",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 24 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 25 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22122.25%",
+      "sub": "Nasdaq \u22122.25% \u00b7 Nov 19",
+      "text": "Nasdaq: 23,879.20, \u22122.25% vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22122.02%",
+      "sub": "S&P 500 \u22122.02% \u00b7 Nov 19",
+      "text": "S&P 500: 7,175.83, \u22122.02% vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22121.93%",
+      "sub": "Dow \u22121.93% \u00b7 Nov 20",
+      "text": "Dow: 48,147.33, \u22121.93% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22125.06%",
+      "sub": "Nikkei \u22125.06% \u00b7 Nov 20",
+      "text": "Nikkei: 56,436.65, \u22125.06% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $92.94",
+      "sub": "Brent $92.94 \u00b7 Nov 17",
+      "text": "Brent oil: $92.94, 0.0% vs the previous reading (Tue Nov 17)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 159.93",
+      "sub": "Yen per $ 159.93 \u00b7 Nov 13",
+      "text": "Yen per dollar: 159.93, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.04%",
+      "sub": "10-yr yield 5.04% \u00b7 Nov 19",
+      "text": "10-yr Treasury: 5.04%, \u22123 bp vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.76%",
+      "sub": "2-yr yield 4.76% \u00b7 Nov 19",
+      "text": "2-yr Treasury: 4.76%, \u22124 bp vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.28%",
+      "sub": "30-yr mortgage 7.28% \u00b7 Nov 19",
+      "text": "30-yr US mortgage rate: 7.28%, +17 bp vs the previous reading (Thu Nov 19)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 122.65",
+      "sub": "Dollar index 122.65 \u00b7 Nov 13",
+      "text": "Broad US dollar index: 122.65, +0.1% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Nov 13",
+      "text": "Canadian dollars per US dollar: 1.43, 0.0% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 94.24",
+      "sub": "Rupees per $ 94.24 \u00b7 Nov 13",
+      "text": "Rupees per US dollar: 94.24, +0.2% vs the previous reading (Fri Nov 13)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 22); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 19); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 20); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u221214.01%",
+      "sub": "NVDA \u221214.01% \u00b7 Nov 20",
+      "text": "Nvidia (NVDA) stock: $125.53, \u221214.01% on the day (Nov 20)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22122.70%",
+      "sub": "GOOGL \u22122.70% \u00b7 Nov 20",
+      "text": "Alphabet (GOOGL) stock: $265.29, \u22122.70% on the day (Nov 20)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22125.93%",
+      "sub": "META \u22125.93% \u00b7 Nov 20",
+      "text": "Meta (META) stock: $560.84, \u22125.93% on the day (Nov 20)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22124.10%",
+      "sub": "AMZN \u22124.10% \u00b7 Nov 20",
+      "text": "Amazon (AMZN) stock: $246.82, \u22124.10% on the day (Nov 20)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22129.84%",
+      "sub": "AMPX \u22129.84% \u00b7 Nov 20",
+      "text": "Amprius (AMPX) stock: $5.77, \u22129.84% on the day (Nov 20)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 16 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 16 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 17 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 17",
+        "in": "in 24 days",
+        "tag": "Rates",
+        "title": "ECB rate decision",
+        "why": "Two-day meeting, Dec 16\u201317. Sets euro-area rates. Moves the euro and European bond yields.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Dec 18",
+        "in": "in 25 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Dec 17\u201318. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "AI data centre tax",
+        "detail": "Trump overseas AI tax threat",
+        "tone": "bad",
+        "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Guardian",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Energy permit bill",
+        "detail": "Speeds energy project permits",
+        "tone": "progress",
+        "title": "It\u2019s a Bill on Energy Permits, but Trump\u2019s Pet Projects Are Part of the Debate",
+        "url": "https://www.nytimes.com/2026/11/20/us/politics/baaja-permitting-bill-trump.html",
+        "outlets": [
+          "The Guardian",
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Europe gas surge",
+        "detail": "Cold snap supply fears",
+        "tone": "bad",
+        "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+        "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+        "outlets": [
+          "The Guardian"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "ai-spending",
+        "label": "AI spending",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "energy-supply",
+        "label": "Energy supply",
+        "fact": "BRENT",
+        "sub": "Brent $92.94 \u00b7 Nov 17"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "ai-spending",
+        "lands": "tech",
+        "weight": 3,
+        "why": "A US tax on overseas data centres raises AI buildout costs, squeezing cloud and chip earnings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "ai-spending",
+        "lands": "funds",
+        "weight": 2,
+        "why": "Higher AI capex taxes hit megacap tech profits, dragging the broad indexes that hold them.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "energy-supply",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Faster energy project permits expand supply, easing fuel costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "energy-supply",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "More approved energy projects mean more construction and extraction hiring.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e3",
+        "channel": "energy-supply",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Cold snap and reduced Qatari LNG tighten gas supply, raising heating and electricity costs.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "AI data centre tax \u2192 AI spending \u2192 Your tech stocks (major)",
+      "AI data centre tax \u2192 AI spending \u2192 Your index funds (notable)",
+      "Energy permit bill \u2192 Energy supply \u2192 Gas and grocery prices (notable)",
+      "Energy permit bill \u2192 Energy supply \u2192 Jobs and wages (minor)",
+      "Europe gas surge \u2192 Energy supply \u2192 Gas and grocery prices (notable)"
+    ],
+    "how": [
+      {
+        "event": "AI data centre tax",
+        "tone": "bad",
+        "channel": "AI spending",
+        "lands": "Your tech stocks",
+        "why": "A US tax on overseas data centres raises AI buildout costs, squeezing cloud and chip earnings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "AI data centre tax",
+        "tone": "bad",
+        "channel": "AI spending",
+        "lands": "Your index funds",
+        "why": "Higher AI capex taxes hit megacap tech profits, dragging the broad indexes that hold them.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Energy permit bill",
+        "tone": "progress",
+        "channel": "Energy supply",
+        "lands": "Gas and grocery prices",
+        "why": "Faster energy project permits expand supply, easing fuel costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Energy permit bill",
+        "tone": "progress",
+        "channel": "Energy supply",
+        "lands": "Jobs and wages",
+        "why": "More approved energy projects mean more construction and extraction hiring.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "Europe gas surge",
+        "tone": "bad",
+        "channel": "Energy supply",
+        "lands": "Gas and grocery prices",
+        "why": "Cold snap and reduced Qatari LNG tighten gas supply, raising heating and electricity costs.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 3209,
+      "output_tokens": 6917
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "628 articles from 7 outlets, published Fri 4:00 a.m. to Mon 4:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,209 tokens in, 6,917 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,175.83",
+        "change": "\u22126.7%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 19",
+        "since_text": "Oct 19",
+        "size": 6.695073159505011,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 7690.73
+          },
+          {
+            "date": "2026-10-20",
+            "close": 7712.57
+          },
+          {
+            "date": "2026-10-21",
+            "close": 7757.17
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7663.43
+          },
+          {
+            "date": "2026-10-23",
+            "close": 7623.68
+          },
+          {
+            "date": "2026-10-26",
+            "close": 7676.77
+          },
+          {
+            "date": "2026-10-27",
+            "close": 7722.6
+          },
+          {
+            "date": "2026-10-28",
+            "close": 7743.98
+          },
+          {
+            "date": "2026-10-29",
+            "close": 7720.39
+          },
+          {
+            "date": "2026-10-30",
+            "close": 7580.07
+          },
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "23,879.20",
+        "change": "\u22129.7%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 19",
+        "since_text": "Oct 19",
+        "size": 9.654196283212555,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 26430.89
+          },
+          {
+            "date": "2026-10-20",
+            "close": 26424.82
+          },
+          {
+            "date": "2026-10-21",
+            "close": 26702.86
+          },
+          {
+            "date": "2026-10-22",
+            "close": 26008.86
+          },
+          {
+            "date": "2026-10-23",
+            "close": 25955.34
+          },
+          {
+            "date": "2026-10-26",
+            "close": 26169.38
+          },
+          {
+            "date": "2026-10-27",
+            "close": 26477.81
+          },
+          {
+            "date": "2026-10-28",
+            "close": 26549.85
+          },
+          {
+            "date": "2026-10-29",
+            "close": 26184.72
+          },
+          {
+            "date": "2026-10-30",
+            "close": 25437.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 25164.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$92.94",
+        "change": "\u221221.8%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 17",
+        "since_text": "Oct 19",
+        "size": 21.780844975593332,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 118.82
+          },
+          {
+            "date": "2026-10-20",
+            "close": 115.22
+          },
+          {
+            "date": "2026-10-21",
+            "close": 117.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 125.39
+          },
+          {
+            "date": "2026-10-23",
+            "close": 128.3
+          },
+          {
+            "date": "2026-10-26",
+            "close": 128.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 123.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 119.2
+          },
+          {
+            "date": "2026-10-29",
+            "close": 115.28
+          },
+          {
+            "date": "2026-10-30",
+            "close": 120.15
+          },
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.42
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "159.93",
+        "change": "+1.0%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 13",
+        "since_text": "Oct 13",
+        "size": 0.9914119727203796,
+        "points": [
+          {
+            "date": "2026-10-13",
+            "close": 158.36
+          },
+          {
+            "date": "2026-10-14",
+            "close": 158.84
+          },
+          {
+            "date": "2026-10-15",
+            "close": 158.18
+          },
+          {
+            "date": "2026-10-16",
+            "close": 158.0
+          },
+          {
+            "date": "2026-10-19",
+            "close": 158.49
+          },
+          {
+            "date": "2026-10-20",
+            "close": 158.2
+          },
+          {
+            "date": "2026-10-21",
+            "close": 158.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 157.11
+          },
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.04%",
+        "change": "\u221211 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 19",
+        "since_text": "Oct 19",
+        "size": 1.1,
+        "points": [
+          {
+            "date": "2026-10-19",
+            "close": 5.15
+          },
+          {
+            "date": "2026-10-20",
+            "close": 5.12
+          },
+          {
+            "date": "2026-10-21",
+            "close": 5.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 4.96
+          },
+          {
+            "date": "2026-10-23",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4.99
+          },
+          {
+            "date": "2026-10-28",
+            "close": 5.05
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4.98
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 21.8%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-11-23",
+    "today": "2026-11-23",
+    "end": "2027-02-06",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-11-23",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-23",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-23",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.76,
+      "label": "2-yr yield 4.76%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.76% on Nov 19) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$125.53",
+        "change": "\u221214.01%",
+        "dir": "down",
+        "date_text": "Nov 20",
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 216.47
+          },
+          {
+            "date": "2026-10-21",
+            "close": 221.97
+          },
+          {
+            "date": "2026-10-22",
+            "close": 212.21
+          },
+          {
+            "date": "2026-10-23",
+            "close": 210.96
+          },
+          {
+            "date": "2026-10-26",
+            "close": 216.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 217.94
+          },
+          {
+            "date": "2026-10-28",
+            "close": 215.38
+          },
+          {
+            "date": "2026-10-29",
+            "close": 213.66
+          },
+          {
+            "date": "2026-10-30",
+            "close": 204.64
+          },
+          {
+            "date": "2026-11-02",
+            "close": 202.06
+          },
+          {
+            "date": "2026-11-03",
+            "close": 206.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 200.13
+          },
+          {
+            "date": "2026-11-05",
+            "close": 181.6
+          },
+          {
+            "date": "2026-11-06",
+            "close": 186.64
+          },
+          {
+            "date": "2026-11-09",
+            "close": 178.67
+          },
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          }
+        ],
+        "month": "\u221242.0%",
+        "stories": [
+          {
+            "title": "US seeks answers on Nvidia\u2019s sale of chips to China, Bessent says",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says"
+          },
+          {
+            "title": "Chinese spies set sights on AI chips yrs before Nvidia",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/chinas-spies-set-sights-on-ai-chips-years-before-nvidia-scandal-report/articleshow/136071430.cms"
+          }
+        ],
+        "more": 6
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$265.29",
+        "change": "\u22122.70%",
+        "dir": "down",
+        "date_text": "Nov 20",
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 340.275
+          },
+          {
+            "date": "2026-10-21",
+            "close": 334.76
+          },
+          {
+            "date": "2026-10-22",
+            "close": 324.22
+          },
+          {
+            "date": "2026-10-23",
+            "close": 320.21
+          },
+          {
+            "date": "2026-10-26",
+            "close": 316.8
+          },
+          {
+            "date": "2026-10-27",
+            "close": 320.58
+          },
+          {
+            "date": "2026-10-28",
+            "close": 324.89
+          },
+          {
+            "date": "2026-10-29",
+            "close": 283.82
+          },
+          {
+            "date": "2026-10-30",
+            "close": 279.84
+          },
+          {
+            "date": "2026-11-02",
+            "close": 278.99
+          },
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          }
+        ],
+        "month": "\u221222.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$560.84",
+        "change": "\u22125.93%",
+        "dir": "down",
+        "date_text": "Nov 20",
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 694.25
+          },
+          {
+            "date": "2026-10-21",
+            "close": 697.52
+          },
+          {
+            "date": "2026-10-22",
+            "close": 648.85
+          },
+          {
+            "date": "2026-10-23",
+            "close": 642.62
+          },
+          {
+            "date": "2026-10-26",
+            "close": 630.56
+          },
+          {
+            "date": "2026-10-27",
+            "close": 620.19
+          },
+          {
+            "date": "2026-10-28",
+            "close": 612.49
+          },
+          {
+            "date": "2026-10-29",
+            "close": 624.52
+          },
+          {
+            "date": "2026-10-30",
+            "close": 614.99
+          },
+          {
+            "date": "2026-11-02",
+            "close": 606.73
+          },
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          }
+        ],
+        "month": "\u221219.2%",
+        "stories": [
+          {
+            "title": "Indian opposition party\u2019s youth wing warns of more Meta protests after police clashes",
+            "url": "https://www.theguardian.com/world/2026/nov/22/india-congress-meta-protests-police-hyderabad"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$246.82",
+        "change": "\u22124.10%",
+        "dir": "down",
+        "date_text": "Nov 20",
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 262.63
+          },
+          {
+            "date": "2026-10-21",
+            "close": 262.37
+          },
+          {
+            "date": "2026-10-22",
+            "close": 250.38
+          },
+          {
+            "date": "2026-10-23",
+            "close": 248.0
+          },
+          {
+            "date": "2026-10-26",
+            "close": 249.09
+          },
+          {
+            "date": "2026-10-27",
+            "close": 253.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 254.6
+          },
+          {
+            "date": "2026-10-29",
+            "close": 243.79
+          },
+          {
+            "date": "2026-10-30",
+            "close": 240.35
+          },
+          {
+            "date": "2026-11-02",
+            "close": 245.63
+          },
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          }
+        ],
+        "month": "\u22126.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$5.77",
+        "change": "\u22129.84%",
+        "dir": "down",
+        "date_text": "Nov 20",
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 7.58
+          },
+          {
+            "date": "2026-10-21",
+            "close": 8.31
+          },
+          {
+            "date": "2026-10-22",
+            "close": 7.91
+          },
+          {
+            "date": "2026-10-23",
+            "close": 8.18
+          },
+          {
+            "date": "2026-10-26",
+            "close": 8.35
+          },
+          {
+            "date": "2026-10-27",
+            "close": 8.88
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.16
+          },
+          {
+            "date": "2026-10-29",
+            "close": 9.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 8.38
+          },
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          }
+        ],
+        "month": "\u221223.9%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "How a cold snap raises gas prices",
+    "steps": [
+      {
+        "label": "Cold snap forecast",
+        "detail": "Traders expect heating demand to rise as temperatures drop."
+      },
+      {
+        "label": "Buyers secure gas now",
+        "detail": "Utilities bid for stored gas before the cold arrives, pushing spot prices up."
+      },
+      {
+        "label": "Tight supplies amplify move",
+        "detail": "Depleted summer stocks and slower Qatar supply leave less gas available."
+      }
+    ],
+    "explain": "A cold forecast makes traders expect more heating demand. Utilities buy gas ahead of time, bidding up stored supplies. If stocks are low or imports are slow, the scramble is sharper, so prices jump before the weather hits.",
+    "today": "Europe\u2019s gas price jump follows a forecast cold snap, depleted summer stocks, and slower Qatar supplies.",
+    "remember": "Expected scarcity moves today\u2019s price before the cold actually arrives.",
+    "story": {
+      "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+      "url": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+      "outlets": [
+        "The Guardian"
+      ]
+    },
+    "number": 9
+  },
+  "lead": {
+    "question": "Will overseas AI data centre investment survive Trump\u2019s tax threat?",
+    "bull": {
+      "headline": "AI race outweighs tax threat",
+      "points": [
+        "If the president sees AI data centre expansion as critical, he may avoid imposing the tax.",
+        "If the tax threat pushes companies to accelerate builds, near-term orders could rise.",
+        "If US firms keep building abroad, demand for their AI services can grow."
+      ]
+    },
+    "bear": {
+      "headline": "Tax threat curbs global builds",
+      "points": [
+        "If the tax becomes law, overseas data centre projects turn more costly for US companies.",
+        "If public scepticism grows, Congress may back the tax despite AI race arguments.",
+        "If rivals win contracts while US firms hesitate, market share could shift away."
+      ]
+    },
+    "watch": "Watch whether US firms announce new overseas data centre builds or delay them after the threat.",
+    "story": {
+      "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 3,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Has AI solved the Riemann hypothesis? Claim makes waves at 200th birthday event in China",
+            "url": "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Trump threatens \u2018tremendous tax\u2019 on US firms building AI data centres overseas",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375303/trump-threatens-tremendous-tax-us-firms-building-ai-data-centres-overseas",
+            "outlets": [
+              "BBC News",
+              "CBC News",
+              "The Guardian",
+              "The New York Times",
+              "South China Morning Post",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "US seeks answers on Nvidia\u2019s sale of chips to China, Bessent says",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says",
+            "outlets": [
+              "The New York Times",
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Chinese spies set sights on AI chips yrs before Nvidia",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/chinas-spies-set-sights-on-ai-chips-years-before-nvidia-scandal-report/articleshow/136071430.cms",
+            "outlets": [
+              "The Economic Times",
+              "The New York Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "US Treasury Secretary leaves door open for Jensen Huang\u2019s return to Nvidia",
+            "url": "https://www.scmp.com/tech/tech-war/article/3375427/us-treasury-secretary-leaves-door-open-jensen-huangs-return-nvidia",
+            "outlets": [
+              "South China Morning Post",
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "The UN fails to agree on rules regulating \u2018killer robots\u2019",
+            "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+            "outlets": [
+              "NPR",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "U.S. Tracked Alice Huang\u2019s Contacts With China Spy Agency During Nvidia Affair",
+            "url": "https://www.nytimes.com/2026/11/22/us/politics/alice-huang-china-spy-agency-nvidia.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "India\u2019s tech talent meets Singapore\u2019s capital: match made in AI heaven?",
+            "url": "https://www.scmp.com/week-asia/economics/article/3375271/indias-tech-talent-meets-singapores-capital-match-made-ai-heaven",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "150 of 379 posts in Hacker News's November \"Who is hiring?\" thread mention AI (40%), about the same as 39% in October.",
+      "dir": "flat",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Nov 23",
+      "status": "Ukraine claims sinking Russian warship off Libya; Russian strikes kill in Kyiv region and Kryvyi Rih; Trump calls Putin friend.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "To strike Ukrainian bridges and residential areas in Kyiv region and Kryvyi Rih.",
+          "leverage": "Missile and drone attacks on those targets.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3375401/russian-strikes-kill-6-kyiv-region-ukraine-says"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-zelenskyy-hometown-9.7431164"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "To sink Russian warship and drone cargo vessel; Crimean Bridge strikes fair response.",
+          "leverage": "Naval drones, strikes on Crimean Bridge.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/nov/23/russia-ukraine-war-zelenskyy-libya-benghazi-drone-attack-ship-merkury-un-nato-europe-latest-news-updates"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/africa/article/3375407/suspected-ukrainian-sea-drones-hit-russian-warship-libyan-naval-base-officials-say"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To support Trump's description of Putin as friend; back channels to both sides.",
+          "leverage": "Diplomatic back channels, intelligence chief statements.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3375403/us-intelligence-chief-says-trumps-friend-label-putin-entirely-appropriate"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/22/us/politics/melania-trump-ukraine-diplomacy.html"
+            }
+          ]
+        },
+        {
+          "name": "China",
+          "wants": "To host Xi-Trump-Putin meeting; no grand bargain was the point.",
+          "leverage": "Hosting trilateral summit in Shenzhen.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/china-opinion/article/3375166/no-grand-bargain-xi-trump-putin-meeting-was-never-point"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-23"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Nov 23",
+      "status": "Iran attacks ships in Strait of Hormuz; Hormuz may reopen on reasonable terms; US weighs new strikes; oil shocks accelerate EV shift.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "To attack ships in Strait of Hormuz and fire missiles and drones at Gulf Arab states.",
+          "leverage": "Missile and drone attacks on ships and Gulf states; rebuilding missile stockpile.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/business/iran-tanker-attack-strait-of-hormuz.html"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/19/nx-s1-6044206/irans-attacks-on-ships-in-the-strait-of-hormuz-escalate"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To weigh new strikes on Iran; Senate Republicans block limits on war.",
+          "leverage": "Potential military strikes on Iran; Israel pressing for action.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/19/us/politics/senate-iran-war-powers-trump.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/18/us/politics/trump-israel-iran-war.html"
+            }
+          ]
+        },
+        {
+          "name": "Bahrain",
+          "wants": "To repel Iranian missile and drone attacks.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/19/nx-s1-6044206/irans-attacks-on-ships-in-the-strait-of-hormuz-escalate"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "To repel Iranian missile and drone attacks.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/19/nx-s1-6044206/irans-attacks-on-ships-in-the-strait-of-hormuz-escalate"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-23"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Nov 23",
+      "status": "Israeli strike kills three in aid vehicle; ground operation beyond Yellow Line; settler violence; infant dies of hypothermia.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "To dismantle a tunnel described as a terror tunnel in central Gaza.",
+          "leverage": "Ground incursion beyond Yellow Line.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "To condemn Israeli incursion as a flagrant ceasefire violation.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "wants": "To sanction Israeli settlement entities involved in illegal West Bank settlements.",
+          "leverage": "Sanctions on settlement entities.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To navigate party tussle over Israel; conflicting visions on policy.",
+          "leverage": "Senate Democratic leadership race.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/21/senate-democrats-chuck-schumer-chris-van-hollen"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-23"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 5,
+      "articles": 6,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 7,
+      "articles": 31,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 5,
+      "articles": 9,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 5,
+        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
+        "asked": "Nov 20",
+        "settles": "Fri Nov 27",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [],
+    "score": {
+      "correct": 0,
+      "answered": 0,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 9,
+  "built_line": "Built from 740 articles published Fri 4:00 a.m. to Mon 4:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (43,920 tokens) from those sources only; code rejects any number they don't contain."
+}
