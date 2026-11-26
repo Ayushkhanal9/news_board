@@ -2,11 +2,11 @@
   "date": "2026-11-26",
   "date_long": "Thursday, November 26, 2026",
   "number": 15,
-  "compiled": "7:00 a.m.",
+  "compiled": "1:57 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Wed 7:00 a.m. to Thu 7:00 a.m. ET",
-  "read_minutes": 4,
-  "words": 1026,
+  "window": "Wed 1:57 p.m. to Thu 1:57 p.m. ET",
+  "read_minutes": 5,
+  "words": 1126,
   "five": [
     {
       "title": "FedEx cargo plane overshoots runway at Miami airport",
@@ -17,7 +17,7 @@
         {
           "source": "BBC News",
           "title": "FedEx plane overshoots Miami runway, causing brief suspension of flights at airport",
-          "text": "The brief stoppage came on the eve of the US Thanksgiving holiday, one of the busiest travel days of the year."
+          "text": "Massive storms are descending on both US coasts as an estimated 80 million Americans hit the road for Thanksgiving holiday."
         },
         {
           "source": "CBC News",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 16.325,
+      "score": 15.745,
       "regions": [],
       "topics": [
         "ai_tech"
@@ -70,7 +70,68 @@
       "where": null,
       "skip": false,
       "label": "Tech",
-      "situation": "A FedEx cargo plane overran a runway after landing Wednesday night; no injuries were reported, all but one runway briefly closed, disrupting flights before Thanksgiving."
+      "situation": "A FedEx cargo jet overran a Miami runway after landing Wednesday night; no injuries reported, all but one runway closed, as storms hit Thanksgiving travel."
+    },
+    {
+      "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+      "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
+      "summary": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall.",
+      "short": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+          "text": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry."
+        },
+        {
+          "source": "CBC News",
+          "title": "2 Italians killed in Iranian drone attack in Kuwait, Italy says",
+          "text": "Two Italians were killed in an Iranian drone attack in Kuwait on Thursday, Italy's foreign minister said, adding that the victims were technicians working for the Italian unit of German defence group Rheinmetall."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+          "text": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html"
+        }
+      ],
+      "published": "Nov 26",
+      "score": 14.945,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Two Italian Rheinmetall technicians were killed in a drone strike in Kuwait; Italy blames Iran, which denies it, amid stalled talks to end the war."
     },
     {
       "title": "Macy's postpones Thanksgiving parade due to severe weather",
@@ -124,7 +185,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 15.339,
+      "score": 14.759,
       "regions": [
         "us"
       ],
@@ -134,13 +195,13 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Macy's postponed its 100th Thanksgiving parade from Thursday to Saturday, the first weather delay, as high winds were forecast for New York."
+      "situation": "Macy's moved its 100th Thanksgiving parade from Thursday to Saturday, the first weather postponement, with high winds forecast for New York."
     },
     {
-      "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-      "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
-      "summary": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress.",
-      "short": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress.",
+      "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+      "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
+      "summary": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China, that he is ready to escalate tariffs.",
+      "short": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China\u2026",
       "reports": [
         {
           "source": "BBC News",
@@ -148,19 +209,19 @@
           "text": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs."
         },
         {
-          "source": "CBC News",
-          "title": "Where big U.S. unions stand on Trump's Canada tariffs",
-          "text": "While U.S. President Donald Trump insists his tariffs will bring a boom in factory jobs, the unions who represent hundreds of thousands of manufacturing workers are largely skeptical of his approach."
+          "source": "The Guardian",
+          "title": "Trump tariff threat \u2018unacceptable\u2019, says Brazil, as China denounces levies as baseless",
+          "text": "Beijing says new levies amount to \u2018political manipulation\u2019, while Brazil \u2018will not yield to this type of threat\u2019"
         },
         {
           "source": "The New York Times",
-          "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-          "text": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress."
+          "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+          "text": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China, that he is ready to escalate tariffs."
         }
       ],
       "outlets": [
         "bbc",
-        "cbc",
+        "guardian",
         "nyt"
       ],
       "links": [
@@ -169,146 +230,90 @@
           "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo"
         },
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/trump-tariffs-canada-unions-auto-steel-uaw-usw-afl-cio-9.7435501"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html"
+          "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html"
         }
       ],
-      "published": "Nov 25",
-      "score": 14.249,
+      "published": "Nov 26",
+      "score": 14.087,
       "regions": [
         "us",
-        "canada"
+        "china"
       ],
       "topics": [
-        "markets"
+        "markets",
+        "geopolitics"
       ],
       "places": [],
       "in_title": [
         "us",
+        "china",
         "markets"
       ],
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "New tariffs target China, the EU and 12 other jurisdictions, a step taken as the administration faces court challenges and an incoming Democratic-led Congress."
+      "situation": "Trump's new tariffs target China, the EU and 12 other jurisdictions; Beijing calls them baseless and Brazil says it will not yield."
     },
     {
-      "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
-      "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit",
-      "summary": "Pitt filed the lawsuit against Jolie in 2022 after she sold her stake in Ch\u00e2teau Miraval, saying she broke their agreement not to sell their interests",
-      "short": "Pitt filed the lawsuit against Jolie in 2022 after she sold her stake in Ch\u00e2teau Miraval, saying she broke their agreement not to sell their\u2026",
+      "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
+      "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
+      "summary": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash.",
+      "short": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash.",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "Brad Pitt, Angelina Jolie settle dispute over French estate Ch\u00e2teau Miraval",
-          "text": "Brad Pitt and Angelina Jolie have reached a settlement in their contentious dispute over the French winery and estate Ch\u00e2teau Miraval, where they were wed."
+          "source": "The Guardian",
+          "title": "Net migration to UK falls to lowest level since 1997 excluding pandemic",
+          "text": "Latest figures show difference between number of people arriving and leaving UK was \u206077,000 in \u200byear \u200cto \u200cJune"
         },
         {
-          "source": "The Guardian",
-          "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
-          "text": "Pitt filed the lawsuit against Jolie in 2022 after she sold her stake in Ch\u00e2teau Miraval, saying she broke their agreement not to sell their interests"
+          "source": "The New York Times",
+          "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
+          "text": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash."
         },
         {
           "source": "South China Morning Post",
-          "title": "Jolie and Pitt settle French winery fight a decade after bitter split",
-          "text": "The long-running legal battles between Angelina Jolie and Brad Pitt have come to an end a decade after the A-list celebrity couple split, with the actors settling a dispute over the ownership of a French winery. The actors said in a joint statement Wednesday that\u2026"
+          "title": "UK net migration falls to 77,000, lowest annual level in nearly 30 years",
+          "text": "Net migration to the UK fell to 77,000 for the year to June, the lowest annual figure since 1997 excluding the Covid years, statistics showed on Thursday. The net migration figures \u2013 the difference between the numbers of people arriving in and leaving Britain \u2026"
         }
       ],
       "outlets": [
-        "cbc",
         "guardian",
+        "nyt",
         "scmp"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/entertainment/pitt-jolie-miraval-lawsuits-allegations-9.7436552"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/nov/25/brad-pitt-angelina-jolie-settle-french-winery-lawsuit"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375827/jolie-and-pitt-settle-french-winery-fight-decade-after-bitter-split"
+          "url": "https://www.scmp.com/news/world/europe/article/3375952/uk-net-migration-falls-77000-lowest-annual-level-nearly-30-years"
         }
       ],
-      "published": "Nov 25",
-      "score": 11.661,
+      "published": "Nov 26",
+      "score": 14.03,
       "regions": [
         "eu"
       ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "eu"
+      "topics": [
+        "geopolitics"
       ],
+      "places": [],
+      "in_title": [],
       "where": "eu",
       "skip": false,
       "label": "Europe",
-      "situation": "Pitt sued Jolie in 2022 after she sold her stake in Ch\u00e2teau Miraval, where they married; the actors said Wednesday they had settled."
-    },
-    {
-      "title": "California warns of flooding as King Tides peak over Thanksgiving",
-      "url": "https://www.bbc.co.uk/news/articles/ckn806qq760po",
-      "summary": "Parts of the Canadian province of British Columbia may also be affected by the storms and flooding, which come as millions of people travel for the holiday.",
-      "short": "Parts of the Canadian province of British Columbia may also be affected by the storms and flooding, which come as millions of people travel for\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "California warns of flooding as King Tides peak over Thanksgiving",
-          "text": "Parts of the Canadian province of British Columbia may also be affected by the storms and flooding, which come as millions of people travel for the holiday."
-        },
-        {
-          "source": "CBC News",
-          "title": "IN PHOTOS | King tides hit California",
-          "text": "Potentially record-breaking king tides, combined with elevated surf and a large Pacific swell are bringing coastal flooding to Southern California during U.S. Thanksgiving week, with the greatest impacts anticipated Wednesday and Thursday."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Record-breaking California tides cause major flooding of roads and businesses",
-          "text": "Beaches close as Los Angeles and La Jolla see all-time high tides and big waves batter landmark pier in Pacifica"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckn806qq760po"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/science/photos/in-photos-king-tides-hit-california-9.7436078"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/nov/25/california-flooding-high-tides"
-        }
-      ],
-      "published": "Nov 25",
-      "score": 11.614,
-      "regions": [
-        "us",
-        "canada",
-        "eu"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US",
-      "situation": "King tides, elevated surf and a large Pacific swell flooded Southern California roads and businesses, with the greatest impacts expected Wednesday and Thursday; beaches closed."
+      "situation": "UK net migration was 77,000 in the year to June, the lowest since 1997 outside the pandemic, driven by fewer non-EU arrivals after government restrictions."
     }
   ],
   "regions": [
@@ -347,7 +352,7 @@
           }
         ],
         "published": "Nov 25",
-        "score": 10.658,
+        "score": 10.078,
         "regions": [
           "us"
         ],
@@ -363,6 +368,83 @@
         "label": "US"
       },
       "more": [
+        {
+          "title": "Trump calls GDP figures \u2018fake\u2019, demands probe of his own Commerce Department",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3375962/trump-calls-gdp-figures-fake-demands-probe-his-own-commerce-department",
+          "summary": "US President Donald Trump on Thursday accused his Commerce Department of purposely issuing incorrect economic growth figures before the midterm elections and said he wants to launch an investigation. Trump has repeatedly sought to undermine trust in economic data that fails to match his claims\u2026",
+          "short": "US President Donald Trump on Thursday accused his Commerce Department of purposely issuing incorrect economic growth figures before the midterm elections and said he wants\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Trump calls GDP figures \u2018fake\u2019, demands probe of his own Commerce Department",
+              "text": "US President Donald Trump on Thursday accused his Commerce Department of purposely issuing incorrect economic growth figures before the midterm elections and said he wants to launch an investigation. Trump has repeatedly sought to undermine trust in economic data that fails to match his claims\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3375962/trump-calls-gdp-figures-fake-demands-probe-his-own-commerce-department"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.346,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Georgia judge blocks own order to turn over US election ballot copies to state board",
+          "url": "https://www.theguardian.com/us-news/2026/nov/26/georgia-election-ballots-seized",
+          "summary": "Superior court judge Kelly Lee Ellerbe paused the order after county election officials filed a notice of appeal",
+          "short": "Superior court judge Kelly Lee Ellerbe paused the order after county election officials filed a notice of appeal",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Georgia judge blocks own order to turn over US election ballot copies to state board",
+              "text": "Superior court judge Kelly Lee Ellerbe paused the order after county election officials filed a notice of appeal"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/26/georgia-election-ballots-seized"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.264,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "geopolitics"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
         {
           "title": "Why US-China rivalry narrows Southeast Asia\u2019s trade and foreign policy options",
           "url": "https://www.scmp.com/week-asia/politics/article/3375897/why-us-china-rivalry-narrows-southeast-asias-trade-and-foreign-policy-options",
@@ -385,7 +467,7 @@
             }
           ],
           "published": "Nov 26",
-          "score": 8.75,
+          "score": 8.17,
           "regions": [
             "us",
             "china"
@@ -405,101 +487,23 @@
           "where": "us",
           "skip": false,
           "label": "US"
-        },
-        {
-          "title": "Government publishes more documents on Mandelson appointment as US ambassador \u2013 UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates",
-          "summary": "The peer was sacked from his position in 2025 after his close links with Jeffrey Epstein emerged",
-          "short": "The peer was sacked from his position in 2025 after his close links with Jeffrey Epstein emerged",
-          "reports": [
-            {
-              "source": "The Guardian",
-              "title": "Government publishes more documents on Mandelson appointment as US ambassador \u2013 UK politics live",
-              "text": "The peer was sacked from his position in 2025 after his close links with Jeffrey Epstein emerged"
-            }
-          ],
-          "outlets": [
-            "guardian"
-          ],
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/politics/live/2026/nov/26/uk-eu-food-deal-farage-penalty-compensation-reform-net-migration-latest-news-updates"
-            }
-          ],
-          "published": "Nov 26",
-          "score": 8.476,
-          "regions": [
-            "us",
-            "eu"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "eu",
-            "geopolitics"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
-          "url": "https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html",
-          "summary": "Members of both parties say they want to tackle artificial intelligence policy, but the slow pace of legislating and turf battles could stand in the way.",
-          "short": "Members of both parties say they want to tackle artificial intelligence policy, but the slow pace of legislating and turf battles could stand in the\u2026",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
-              "text": "Members of both parties say they want to tackle artificial intelligence policy, but the slow pace of legislating and turf battles could stand in the way."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html"
-            }
-          ],
-          "published": "Nov 26",
-          "score": 8.338,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
         }
       ],
-      "why": "Disney's eight ABC station licences are at stake; the ruling limits a regulatory threat hanging over US broadcasters and media stocks."
+      "why": "Disney-owned ABC stations keep their licences; the ruling limits FCC leverage over broadcasters, a regulatory risk for media holdings."
     },
     {
       "key": "eu",
       "label": "Europe",
       "story": {
-        "title": "EU leaders \u2018light-years away\u2019 on agreeing budget at summit, warns Giorgia Meloni \u2013 Europe live",
-        "url": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates",
-        "summary": "A number of leaders hope to agree to a budget before consequential elections around the continent",
-        "short": "A number of leaders hope to agree to a budget before consequential elections around the continent",
+        "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
+        "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
+        "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU\u2019s biggest countries",
+        "short": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU\u2019s biggest countries",
         "reports": [
           {
             "source": "The Guardian",
-            "title": "EU leaders \u2018light-years away\u2019 on agreeing budget at summit, warns Giorgia Meloni \u2013 Europe live",
-            "text": "A number of leaders hope to agree to a budget before consequential elections around the continent"
+            "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
+            "text": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU\u2019s biggest countries"
           }
         ],
         "outlets": [
@@ -508,22 +512,20 @@
         "links": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/live/2026/nov/26/eu-budget-summit-ukraine-russia-spain-serbia-elections-latest-news-updates"
+            "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president"
           }
         ],
         "published": "Nov 26",
-        "score": 8.475,
+        "score": 8.407,
         "regions": [
           "eu"
         ],
         "topics": [
-          "markets",
           "geopolitics"
         ],
         "places": [],
         "in_title": [
           "eu",
-          "markets",
           "geopolitics"
         ],
         "where": "eu",
@@ -532,15 +534,15 @@
       },
       "more": [
         {
-          "title": "China and Netherlands send \u2018positive signal\u2019 over global controls on military AI",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai",
-          "summary": "China and the Netherlands have agreed on the need for international regulations on the military use of AI, a move hailed as an encouraging step forward. The two countries agreed on the necessity of global cooperation on artificial intelligence and the opportunities and risks from\u2026",
-          "short": "China and the Netherlands have agreed on the need for international regulations on the military use of AI, a move hailed as an encouraging step\u2026",
+          "title": "Spain\u2019s Pablo Hernandez de Cos to succeed Lagarde as European Central Bank chief",
+          "url": "https://www.scmp.com/news/world/europe/article/3375963/spains-pablo-hernandez-de-cos-succeed-lagarde-european-central-bank-chief",
+          "summary": "Spain\u2019s Pablo Hernandez de Cos will be the next head of the European Central Bank, taking over from Christine Lagarde, diplomats said on Thursday. His nomination comes at a time of tension on European bond markets and before a series of high-stakes elections in Europe\u2026",
+          "short": "Spain\u2019s Pablo Hernandez de Cos will be the next head of the European Central Bank, taking over from Christine Lagarde, diplomats said on Thursday. His\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "China and Netherlands send \u2018positive signal\u2019 over global controls on military AI",
-              "text": "China and the Netherlands have agreed on the need for international regulations on the military use of AI, a move hailed as an encouraging step forward. The two countries agreed on the necessity of global cooperation on artificial intelligence and the opportunities and risks from\u2026"
+              "title": "Spain\u2019s Pablo Hernandez de Cos to succeed Lagarde as European Central Bank chief",
+              "text": "Spain\u2019s Pablo Hernandez de Cos will be the next head of the European Central Bank, taking over from Christine Lagarde, diplomats said on Thursday. His nomination comes at a time of tension on European bond markets and before a series of high-stakes elections in Europe\u2026"
             }
           ],
           "outlets": [
@@ -549,110 +551,275 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai"
+              "url": "https://www.scmp.com/news/world/europe/article/3375963/spains-pablo-hernandez-de-cos-succeed-lagarde-european-central-bank-chief"
             }
           ],
           "published": "Nov 26",
-          "score": 8.439,
-          "regions": [
-            "eu",
-            "china"
-          ],
-          "topics": [
-            "ai_tech",
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "eu",
-            "china",
-            "ai_tech",
-            "geopolitics"
-          ],
-          "where": "eu",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Could EU delisting of Chinese firm pave way for wider sanctions relief?",
-          "url": "https://www.scmp.com/economy/policy/article/3375920/could-eu-delisting-chinese-firm-pave-way-wider-sanctions-relief",
-          "summary": "After the European Union lifted sanctions on Chinese home textiles maker Yusha Group, Beijing says it hopes the bloc will remove more domestic firms from its blacklist, as it reviews applications from EU companies seeking relief from its own export-control restrictions. \u201cWe welcome the move\u2026",
-          "short": "After the European Union lifted sanctions on Chinese home textiles maker Yusha Group, Beijing says it hopes the bloc will remove more domestic firms from\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Could EU delisting of Chinese firm pave way for wider sanctions relief?",
-              "text": "After the European Union lifted sanctions on Chinese home textiles maker Yusha Group, Beijing says it hopes the bloc will remove more domestic firms from its blacklist, as it reviews applications from EU companies seeking relief from its own export-control restrictions. \u201cWe welcome the move\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/economy/policy/article/3375920/could-eu-delisting-chinese-firm-pave-way-wider-sanctions-relief"
-            }
-          ],
-          "published": "Nov 26",
-          "score": 8.333,
-          "regions": [
-            "eu",
-            "china"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "eu",
-            "china",
-            "geopolitics"
-          ],
-          "where": "eu",
-          "skip": false,
-          "label": "Europe"
-        },
-        {
-          "title": "New UK-EU treaty has 10-year termination clause",
-          "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo",
-          "summary": "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.",
-          "short": "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.",
-          "reports": [
-            {
-              "source": "BBC News",
-              "title": "New UK-EU treaty has 10-year termination clause",
-              "text": "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal."
-            }
-          ],
-          "outlets": [
-            "bbc"
-          ],
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo"
-            }
-          ],
-          "published": "Nov 26",
-          "score": 8.332,
+          "score": 8.373,
           "regions": [
             "eu"
           ],
           "topics": [
+            "markets",
             "geopolitics"
           ],
           "places": [],
           "in_title": [
             "eu",
-            "geopolitics"
+            "markets"
           ],
           "where": "eu",
           "skip": false,
           "label": "Europe"
+        },
+        {
+          "title": "Europe Assembles a New Team to Steer Its Economy",
+          "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html",
+          "summary": "The early exit of Christine Lagarde as president of the European Central Bank, and two looming vacancies on the board, will make way for new leadership at the institution.",
+          "short": "The early exit of Christine Lagarde as president of the European Central Bank, and two looming vacancies on the board, will make way for new\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Europe Assembles a New Team to Steer Its Economy",
+              "text": "The early exit of Christine Lagarde as president of the European Central Bank, and two looming vacancies on the board, will make way for new leadership at the institution."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/26/business/ecb-pablo-hernandez-de-cos.html"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.295,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "markets"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        },
+        {
+          "title": "Spanish opposition criticised for AI video of Pedro S\u00e1nchez in Morocco shirt",
+          "url": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt",
+          "summary": "People\u2019s party alters video of PM putting on Lamine Yamal\u2019s Spain shirt in latest contentious use of AI in election race",
+          "short": "People\u2019s party alters video of PM putting on Lamine Yamal\u2019s Spain shirt in latest contentious use of AI in election race",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Spanish opposition criticised for AI video of Pedro S\u00e1nchez in Morocco shirt",
+              "text": "People\u2019s party alters video of PM putting on Lamine Yamal\u2019s Spain shirt in latest contentious use of AI in election race"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/26/spain-peoples-party-ai-video-pedro-sanchez-morocco-shirt"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.132,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "ai_tech"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Tech"
         }
       ],
-      "why": "Stalled EU budget talks delay spending decisions across the bloc, a fiscal risk for European assets ahead of elections."
+      "why": "De Cos, former Bank of Spain governor, becomes ECB president backed by the EU's biggest countries, in charge of euro-area rates."
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "China\u2019s tech ambitions to stay on track despite Shanghai party chief\u2019s ouster: analysts",
+        "url": "https://www.scmp.com/tech/big-tech/article/3375938/chinas-tech-ambitions-stay-track-despite-shanghai-party-chiefs-ouster-analysts",
+        "summary": "The ousting of Shanghai Communist Party chief Chen Jining, a prominent technocrat who championed the city\u2019s artificial intelligence and semiconductor sectors, could heighten scrutiny of state-backed tech investments, although analysts see little sign of a shift in China\u2019s broader tech ambitions. State media reported on\u2026",
+        "short": "The ousting of Shanghai Communist Party chief Chen Jining, a prominent technocrat who championed the city\u2019s artificial intelligence and semiconductor sectors, could heighten scrutiny of\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "China\u2019s tech ambitions to stay on track despite Shanghai party chief\u2019s ouster: analysts",
+            "text": "The ousting of Shanghai Communist Party chief Chen Jining, a prominent technocrat who championed the city\u2019s artificial intelligence and semiconductor sectors, could heighten scrutiny of state-backed tech investments, although analysts see little sign of a shift in China\u2019s broader tech ambitions. State media reported on\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3375938/chinas-tech-ambitions-stay-track-despite-shanghai-party-chiefs-ouster-analysts"
+          }
+        ],
+        "published": "Nov 26",
+        "score": 8.503,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Will Solomon Islands\u2019 Australia treaty prompt China to rethink its Pacific strategy?",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375923/will-solomon-islands-australia-treaty-prompt-china-rethink-its-pacific-strategy",
+          "summary": "The Solomon Islands\u2019 decision to replace its 2022 security pact with China with a sweeping new Australian treaty may push Beijing to rethink its Pacific playbook, observers say. While some analysts said Honiara\u2019s pivot reflected hard-nosed domestic pragmatism rather than a regional rush to shut\u2026",
+          "short": "The Solomon Islands\u2019 decision to replace its 2022 security pact with China with a sweeping new Australian treaty may push Beijing to rethink its Pacific\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Will Solomon Islands\u2019 Australia treaty prompt China to rethink its Pacific strategy?",
+              "text": "The Solomon Islands\u2019 decision to replace its 2022 security pact with China with a sweeping new Australian treaty may push Beijing to rethink its Pacific playbook, observers say. While some analysts said Honiara\u2019s pivot reflected hard-nosed domestic pragmatism rather than a regional rush to shut\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3375923/will-solomon-islands-australia-treaty-prompt-china-rethink-its-pacific-strategy"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.42,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "geopolitics",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "geopolitics"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "China\u2019s appetite for Russian farm goods grows despite thaw in US trade ties",
+          "url": "https://www.scmp.com/economy/policy/article/3375878/chinas-appetite-russian-farm-goods-grows-despite-thaw-us-trade-ties",
+          "summary": "From vegetable oil to seafood, Russia\u2019s agricultural exports to China are hitting new milestones, even as US and Chinese officials move to stabilise a farm trade relationship increasingly overshadowed by geopolitics. Three Russian exports \u2013 rapeseed oil, crab and frozen pollock \u2013 each surpassed US$1\u2026",
+          "short": "From vegetable oil to seafood, Russia\u2019s agricultural exports to China are hitting new milestones, even as US and Chinese officials move to stabilise a farm\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "China\u2019s appetite for Russian farm goods grows despite thaw in US trade ties",
+              "text": "From vegetable oil to seafood, Russia\u2019s agricultural exports to China are hitting new milestones, even as US and Chinese officials move to stabilise a farm trade relationship increasingly overshadowed by geopolitics. Three Russian exports \u2013 rapeseed oil, crab and frozen pollock \u2013 each surpassed US$1\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/policy/article/3375878/chinas-appetite-russian-farm-goods-grows-despite-thaw-us-trade-ties"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.337,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "china",
+            "markets",
+            "russia_ukraine"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Reopened China-Mongolia-Russia railway expected to boost cross-border trade and tourism",
+          "url": "https://www.scmp.com/economy/china-economy/article/3375880/reopened-china-mongolia-russia-railway-expected-boost-cross-border-trade-and-tourism",
+          "summary": "After a six-year hiatus, a direct China-Mongolia-Russia passenger railway service reopened this week in a move expected to boost trade and tourism among the three countries. The first international passenger train to traverse the 2,666km (1,657-mile) route since 2020 left from Beijing Railway Station on\u2026",
+          "short": "After a six-year hiatus, a direct China-Mongolia-Russia passenger railway service reopened this week in a move expected to boost trade and tourism among the three\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Reopened China-Mongolia-Russia railway expected to boost cross-border trade and tourism",
+              "text": "After a six-year hiatus, a direct China-Mongolia-Russia passenger railway service reopened this week in a move expected to boost trade and tourism among the three countries. The first international passenger train to traverse the 2,666km (1,657-mile) route since 2020 left from Beijing Railway Station on\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/china-economy/article/3375880/reopened-china-mongolia-russia-railway-expected-boost-cross-border-trade-and-tourism"
+            }
+          ],
+          "published": "Nov 26",
+          "score": 8.003,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "china",
+            "markets",
+            "russia_ukraine"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ],
+      "why": "The Shanghai party chief who championed AI and chip investment is out; state-backed tech funding could face more scrutiny."
     }
   ],
   "stories": [
@@ -665,7 +832,7 @@
         {
           "source": "BBC News",
           "title": "FedEx plane overshoots Miami runway, causing brief suspension of flights at airport",
-          "text": "The brief stoppage came on the eve of the US Thanksgiving holiday, one of the busiest travel days of the year."
+          "text": "Massive storms are descending on both US coasts as an estimated 80 million Americans hit the road for Thanksgiving holiday."
         },
         {
           "source": "CBC News",
@@ -708,7 +875,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 16.325,
+      "score": 15.745,
       "regions": [],
       "topics": [
         "ai_tech"
@@ -718,6 +885,66 @@
       "where": null,
       "skip": false,
       "label": "Tech"
+    },
+    {
+      "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+      "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
+      "summary": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall.",
+      "short": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
+          "text": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry."
+        },
+        {
+          "source": "CBC News",
+          "title": "2 Italians killed in Iranian drone attack in Kuwait, Italy says",
+          "text": "Two Italians were killed in an Iranian drone attack in Kuwait on Thursday, Italy's foreign minister said, adding that the victims were technicians working for the Italian unit of German defence group Rheinmetall."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+          "text": "The deaths follow a series of strikes on Gulf Arab states that host U.S. military facilities in recent weeks as talks to end the war continue to stall."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html"
+        }
+      ],
+      "published": "Nov 26",
+      "score": 14.945,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
     },
     {
       "title": "Macy's postpones Thanksgiving parade due to severe weather",
@@ -771,7 +998,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 15.339,
+      "score": 14.759,
       "regions": [
         "us"
       ],
@@ -783,10 +1010,10 @@
       "label": "US"
     },
     {
-      "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-      "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
-      "summary": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress.",
-      "short": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress.",
+      "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+      "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
+      "summary": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China, that he is ready to escalate tariffs.",
+      "short": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China\u2026",
       "reports": [
         {
           "source": "BBC News",
@@ -794,19 +1021,19 @@
           "text": "Donald Trump is targeting China, the European Union and 12 other jurisdictions in a new round of tariffs."
         },
         {
-          "source": "CBC News",
-          "title": "Where big U.S. unions stand on Trump's Canada tariffs",
-          "text": "While U.S. President Donald Trump insists his tariffs will bring a boom in factory jobs, the unions who represent hundreds of thousands of manufacturing workers are largely skeptical of his approach."
+          "source": "The Guardian",
+          "title": "Trump tariff threat \u2018unacceptable\u2019, says Brazil, as China denounces levies as baseless",
+          "text": "Beijing says new levies amount to \u2018political manipulation\u2019, while Brazil \u2018will not yield to this type of threat\u2019"
         },
         {
           "source": "The New York Times",
-          "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-          "text": "The latest escalation came as the administration confronts continued legal obstacles and new scrutiny from an incoming Democratic-led Congress."
+          "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+          "text": "President Trump sent a message to trading partners across Asia, many of which depend on trade and investment from both the United States and China, that he is ready to escalate tariffs."
         }
       ],
       "outlets": [
         "bbc",
-        "cbc",
+        "guardian",
         "nyt"
       ],
       "links": [
@@ -815,31 +1042,198 @@
           "url": "https://www.bbc.co.uk/news/videos/c3x29v11ed1xo"
         },
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/trump-tariffs-canada-unions-auto-steel-uaw-usw-afl-cio-9.7435501"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html"
+          "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html"
         }
       ],
-      "published": "Nov 25",
-      "score": 14.249,
+      "published": "Nov 26",
+      "score": 14.087,
       "regions": [
         "us",
-        "canada"
+        "china"
       ],
       "topics": [
-        "markets"
+        "markets",
+        "geopolitics"
       ],
       "places": [],
       "in_title": [
         "us",
+        "china",
         "markets"
       ],
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
+      "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
+      "summary": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash.",
+      "short": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash.",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Net migration to UK falls to lowest level since 1997 excluding pandemic",
+          "text": "Latest figures show difference between number of people arriving and leaving UK was \u206077,000 in \u200byear \u200cto \u200cJune"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
+          "text": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "UK net migration falls to 77,000, lowest annual level in nearly 30 years",
+          "text": "Net migration to the UK fell to 77,000 for the year to June, the lowest annual figure since 1997 excluding the Covid years, statistics showed on Thursday. The net migration figures \u2013 the difference between the numbers of people arriving in and leaving Britain \u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375952/uk-net-migration-falls-77000-lowest-annual-level-nearly-30-years"
+        }
+      ],
+      "published": "Nov 26",
+      "score": 14.03,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "India asks Netflix to keep Pakistani Urdu drama off local screens",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens",
+      "summary": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a prominent film workers\u2019 union wrote to Modi asking for a ban. The first part of Netflix\u2019s first Urdu-language \u200cseries, Jo\u2026",
+      "short": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Two screenings of Pakistani TV show cancelled in India after backlash",
+          "text": "The show, Dar-e-Nijaat, has become a sensation in India but is now embroiled in a political row."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "No streaming of Pakistani content: India to Netflix",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "India asks Netflix to keep Pakistani Urdu drama off local screens",
+          "text": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a prominent film workers\u2019 union wrote to Modi asking for a ban. The first part of Netflix\u2019s first Urdu-language \u200cseries, Jo\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cky97x7delz9o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/industry/media/entertainment/centre-asks-netflix-to-ensure-that-content-originating-in-pakistan-is-not-streamed-in-india-jo-bachay-hain-sang-samait-lo/articleshow/136182184.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens"
+        }
+      ],
+      "published": "Nov 26",
+      "score": 13.757,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "india"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "G\u00e9rard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o",
+      "summary": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+      "short": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "G\u00e9rard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
+          "text": "A Paris appeals court rules Depardieu will go on trial for the alleged rape of Charlotte Arnould."
+        },
+        {
+          "source": "The New York Times",
+          "title": "G\u00e9rard Depardieu Is Ordered to Stand Trial Over Rape Accusation",
+          "text": "The actress Charlotte Arnould has accused the French movie star of raping her in 2018. He has denied any wrongdoing in the case."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "French actor Gerard Depardieu to stand trial for rape after Paris court rejects appeal",
+          "text": "Film star \u2060Gerard Depardieu, one of the \u2060leading faces of French cinema, will face trial on charges of raping actress Charlotte Arnould in 2018, after a Paris appeal court on Thursday rejected his bid to avoid having the case tried. Arnould first accused Depardieu of\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/26/world/europe/france-depardieu-rape-trial.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3375961/french-actor-gerard-depardieu-stand-trial-rape-after-paris-court-rejects-appeal"
+        }
+      ],
+      "published": "Nov 26",
+      "score": 12.15,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
     },
     {
       "title": "Brad Pitt and Angelina Jolie settle years-long legal battle over joint French winery",
@@ -883,7 +1277,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 11.661,
+      "score": 11.082,
       "regions": [
         "eu"
       ],
@@ -938,7 +1332,7 @@
         }
       ],
       "published": "Nov 25",
-      "score": 11.614,
+      "score": 11.035,
       "regions": [
         "us",
         "canada",
@@ -954,238 +1348,64 @@
       "label": "US"
     },
     {
-      "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
-      "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
-      "summary": "The drop was largely driven by fewer people arriving from outside Europe. It reflects government action to restrict immigration after a public backlash.",
-      "short": "The drop was largely driven by fewer people arriving from outside Europe. It reflects government action to restrict immigration after a public backlash.",
+      "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
+      "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo",
+      "summary": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
+      "short": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area.",
       "reports": [
         {
-          "source": "The Guardian",
-          "title": "Net migration to UK falls to lowest level since 1997 excluding pandemic",
-          "text": "Latest figures show difference between number of people arriving and leaving UK was \u206077,000 in \u200byear \u200cto \u200cJune"
+          "source": "BBC News",
+          "title": "Nine injured, three critically, after Bangkok oil refinery explosion",
+          "text": "Black smoke could be seen across Bangkok's skyline after the blast, as officials urged residents to leave the area."
         },
-        {
-          "source": "The New York Times",
-          "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
-          "text": "The drop was largely driven by fewer people arriving from outside Europe. It reflects government action to restrict immigration after a public backlash."
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html"
-        }
-      ],
-      "published": "Nov 26",
-      "score": 11.408,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "India asks Netflix to keep Pakistani Urdu drama off local screens",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens",
-      "summary": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a prominent film workers\u2019 union wrote to Modi asking for a ban. The first part of Netflix\u2019s first Urdu-language \u200cseries, Jo\u2026",
-      "short": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a\u2026",
-      "reports": [
         {
           "source": "The Economic Times",
-          "title": "No streaming of Pakistani content: India to Netflix",
+          "title": "Seven hurt in Bangkok oil facility explosion",
           "text": ""
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "India asks Netflix to keep Pakistani Urdu drama off local screens",
-          "text": "Prime Minister Narendra Modi\u2019s government has asked \u2060global streaming \u2060giant Netflix not to air \u2060a Pakistani series in India, media reported on Thursday, after a prominent film workers\u2019 union wrote to Modi asking for a ban. The first part of Netflix\u2019s first Urdu-language \u200cseries, Jo\u2026"
         }
       ],
       "outlets": [
-        "et",
-        "scmp"
+        "bbc",
+        "et"
       ],
       "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crx209kwk4kzo"
+        },
         {
           "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/industry/media/entertainment/centre-asks-netflix-to-ensure-that-content-originating-in-pakistan-is-not-streamed-in-india-jo-bachay-hain-sang-samait-lo/articleshow/136182184.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3375924/modis-government-urges-netflix-keep-pakistani-urdu-drama-indian-screens"
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/bangkok-oil-depot-explosion-injures-seven-four-critical-nearby-schools-evacuated-as-fire-breaks-out/articleshow/136186497.cms"
         }
       ],
       "published": "Nov 26",
-      "score": 11.337,
-      "regions": [
-        "india"
-      ],
+      "score": 10.283,
+      "regions": [],
       "topics": [
-        "geopolitics"
+        "markets"
       ],
       "places": [],
       "in_title": [
-        "india"
+        "markets"
       ],
-      "where": "india",
+      "where": null,
       "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "U.S. judge blocks FCC from revoking licences of Disney-owned ABC stations",
-      "url": "https://www.cbc.ca/news/world/judge-blocks-fcc-revoking-abc-licences-9.7436635",
-      "summary": "A U.S. \u200cjudge on Wednesday barred the Federal Communications Commission from revoking Walt Disney's licences for its eight company-owned ABC TV stations, in a dramatic blow to President Donald Trump's efforts to rein in American media companies.",
-      "short": "A U.S. \u200cjudge on Wednesday barred the Federal Communications Commission from revoking Walt Disney's licences for its eight company-owned ABC TV stations, in a dramatic\u2026",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "U.S. judge blocks FCC from revoking licences of Disney-owned ABC stations",
-          "text": "A U.S. \u200cjudge on Wednesday barred the Federal Communications Commission from revoking Walt Disney's licences for its eight company-owned ABC TV stations, in a dramatic blow to President Donald Trump's efforts to rein in American media companies."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Judge Blocks F.C.C. From Targeting Disney\u2019s Local ABC Licenses",
-          "text": "A preliminary injunction halted an early regulatory review of the network\u2019s operations in eight cities, including New York, Los Angeles and Chicago."
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/judge-blocks-fcc-revoking-abc-licences-9.7436635"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/25/business/media/disney-fcc-abc-ruling.html"
-        }
-      ],
-      "published": "Nov 25",
-      "score": 10.658,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Tai Po fire: remembering the victims",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3375926/tai-po-fire-remembering-victims",
-      "summary": "Hong Kong is still healing, one year after a devastating inferno engulfed Tai Po\u2019s Wang Fuk Court residential complex. Survivors are trying to move forward while grieving loved ones \u2013 parents, spouses, siblings and children \u2013 whom they lost without the chance to say goodbye.",
-      "short": "Hong Kong is still healing, one year after a devastating inferno engulfed Tai Po\u2019s Wang Fuk Court residential complex. Survivors are trying to move forward\u2026",
-      "reports": [
-        {
-          "source": "The New York Times",
-          "title": "Hong Kong Grieves Fire Victims Under Watchful Eye of Authorities",
-          "text": "The city\u2019s residents quietly mourned the 168 lives lost in a high-rise complex blaze a year ago, as officials warned against using the disaster to sow division."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Tai Po fire: remembering the victims",
-          "text": "Hong Kong is still healing, one year after a devastating inferno engulfed Tai Po\u2019s Wang Fuk Court residential complex. Survivors are trying to move forward while grieving loved ones \u2013 parents, spouses, siblings and children \u2013 whom they lost without the chance to say goodbye."
-        }
-      ],
-      "outlets": [
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/26/world/asia/hong-kong-fire-wang-fuk-court-anniversary.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3375926/tai-po-fire-remembering-victims"
-        }
-      ],
-      "published": "Nov 26",
-      "score": 9.862,
-      "regions": [
-        "china"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "china",
-      "skip": false,
-      "label": "China"
-    },
-    {
-      "title": "Wife of detained Japanese reporter Yuki Imai pleads for his release from Russia",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3375882/wife-detained-japanese-reporter-yuki-imai-pleads-his-release-russia",
-      "summary": "The wife of Japanese reporter Yuki Imai, who has been detained in Russia for over a month, on Thursday called for his early release, saying the family including their young daughter and his ageing parents continues to be \u201ctrapped in grief\u201d. \u201cYuki Imai is not\u2026",
-      "short": "The wife of Japanese reporter Yuki Imai, who has been detained in Russia for over a month, on Thursday called for his early release, saying\u2026",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "\u2018Trapped in grief\u2019: wife of Japanese journalist detained by Russia pleads for his release",
-          "text": "Yuki Imai being held in Moscow on allegations he conducted \u2018espionage\u2019 while working for a newspaper in Sakhalin island in Russia\u2019s far east"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Wife of detained Japanese reporter Yuki Imai pleads for his release from Russia",
-          "text": "The wife of Japanese reporter Yuki Imai, who has been detained in Russia for over a month, on Thursday called for his early release, saying the family including their young daughter and his ageing parents continues to be \u201ctrapped in grief\u201d. \u201cYuki Imai is not\u2026"
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3375882/wife-detained-japanese-reporter-yuki-imai-pleads-his-release-russia"
-        }
-      ],
-      "published": "Nov 26",
-      "score": 9.559,
-      "regions": [
-        "japan"
-      ],
-      "topics": [],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "japan",
-        "russia_ukraine"
-      ],
-      "where": "japan",
-      "skip": false,
-      "label": "Japan"
+      "label": "Economy"
     }
   ],
   "markets": {
     "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Thu)",
+        "change_pct": 0.86,
+        "date": "2026-11-26",
+        "date_text": "Thu Nov 26",
+        "close": 57499.16,
+        "close_text": "57,499.16",
+        "source_id": "fred"
+      },
       {
         "symbol": "DJI",
         "name": "Dow",
@@ -1218,17 +1438,6 @@
         "close": 23585.8,
         "close_text": "23,585.80",
         "source_id": "fred"
-      },
-      {
-        "symbol": "N225",
-        "name": "Nikkei",
-        "label": "Nikkei (Wed)",
-        "change_pct": -2.78,
-        "date": "2026-11-25",
-        "date_text": "Wed Nov 25",
-        "close": 57011.62,
-        "close_text": "57,011.62",
-        "source_id": "fred"
       }
     ],
     "tiles": [
@@ -1257,9 +1466,9 @@
         "date_text": "Nov 24"
       }
     ],
-    "headline": "Tuesday was red. Wednesday was mixed.",
-    "caption": "Latest daily closes: S&P 500 on Tue Nov 24; Nasdaq and Dow and Nikkei on Wed Nov 25. Best: Dow +0.33%. Worst: Nikkei \u22122.78%.",
-    "as_of": "2026-11-25"
+    "headline": "Wednesday was mixed. Thursday was green.",
+    "caption": "Latest daily closes: S&P 500 on Tue Nov 24; Nasdaq and Dow on Wed Nov 25; Nikkei on Thu Nov 26. Best: Nikkei +0.86%. Worst: Nasdaq \u22120.62%.",
+    "as_of": "2026-11-26"
   },
   "trend": {
     "symbol": "SPX",
@@ -1372,7 +1581,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Nov 25",
+      "as_of": "Nov 26",
       "next": {
         "date": "Dec 9",
         "in": "in 13 days"
@@ -1391,7 +1600,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Nov 24",
+      "as_of": "Nov 25",
       "next": {
         "date": "Dec 9",
         "in": "in 13 days"
@@ -1410,7 +1619,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Nov 25",
+      "as_of": "Nov 26",
       "next": {
         "date": "Dec 17",
         "in": "in 21 days"
@@ -1454,9 +1663,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei \u22122.78%",
-      "sub": "Nikkei \u22122.78% \u00b7 Nov 25",
-      "text": "Nikkei: 57,011.62, \u22122.78% vs the previous reading (Wed Nov 25)"
+      "short": "Nikkei +0.86%",
+      "sub": "Nikkei +0.86% \u00b7 Nov 26",
+      "text": "Nikkei: 57,499.16, +0.86% vs the previous reading (Thu Nov 26)"
     },
     {
       "id": "BRENT",
@@ -1510,19 +1719,19 @@
       "id": "FED",
       "short": "Fed 3.75\u20134.00%",
       "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
-      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 25); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 26); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
     },
     {
       "id": "BOC",
       "short": "BoC 2.50%",
       "sub": "BoC 2.50% \u00b7 next Dec 9",
-      "text": "Bank of Canada policy rate 2.50% (as of Nov 24); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 25); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50% \u00b7 next Dec 17",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 25); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 26); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
     },
     {
       "id": "NVDA",
@@ -1637,11 +1846,11 @@
     "events": [
       {
         "key": "e1",
-        "label": "New tariffs",
-        "detail": "Dozens of countries targeted",
+        "label": "Iran drone attack",
+        "detail": "Kuwait attack kills two",
         "tone": "bad",
-        "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-        "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
+        "title": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+        "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
         "outlets": [
           "BBC News",
           "CBC News",
@@ -1650,56 +1859,59 @@
       },
       {
         "key": "e2",
-        "label": "AI regulation stalls",
-        "detail": "Congress facing obstacles",
-        "tone": "neutral",
-        "title": "Bipartisan Desire to Regulate A.I. Faces Obstacles in Congress",
-        "url": "https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html",
+        "label": "Trump tariffs",
+        "detail": "Pressure on China revived",
+        "tone": "bad",
+        "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+        "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
         "outlets": [
+          "BBC News",
+          "The Guardian",
           "The New York Times"
         ]
       },
       {
         "key": "e3",
-        "label": "California floods",
-        "detail": "King Tides peak",
-        "tone": "bad",
-        "title": "California warns of flooding as King Tides peak over Thanksgiving",
-        "url": "https://www.bbc.co.uk/news/articles/ckn806qq760po",
+        "label": "ECB picks new chief",
+        "detail": "Hern\u00e1ndez de Cos chosen",
+        "tone": "neutral",
+        "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos wins race to be next ECB president",
+        "url": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
         "outlets": [
-          "BBC News",
-          "CBC News",
           "The Guardian"
         ]
       }
     ],
     "channels": [
       {
-        "id": "import_tariffs",
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $91.80 \u00b7 Nov 24"
+      },
+      {
+        "id": "import-tariffs",
         "label": "Import tariffs",
         "fact": null,
         "sub": null
       },
       {
-        "id": "fed_path",
-        "label": "Fed rate path",
-        "fact": "FED",
-        "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9"
-      },
-      {
-        "id": "ai_compliance_costs",
-        "label": "AI compliance costs",
-        "fact": null,
-        "sub": null
-      },
-      {
-        "id": "produce_supply",
-        "label": "Produce supply",
-        "fact": null,
-        "sub": null
+        "id": "ecb-rate-path",
+        "label": "ECB rate path",
+        "fact": "ECB",
+        "sub": "ECB 2.50% \u00b7 next Dec 17"
       }
     ],
     "destinations": [
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
       {
         "id": "goods",
         "label": "Prices of imported goods",
@@ -1710,135 +1922,96 @@
         "effect": "bad"
       },
       {
-        "id": "loans",
-        "label": "Borrowing costs",
-        "sub": "mortgages, cards, auto loans",
-        "measure": "interest rates on loans",
-        "good": "down",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "id": "tech",
-        "label": "Your tech stocks",
-        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
-        "measure": "the value of these stocks",
+        "id": "savings",
+        "label": "Savings and bonds",
+        "sub": "deposit rates, bond yields",
+        "measure": "interest earned on savings and bonds",
         "good": "up",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "id": "prices",
-        "label": "Gas and grocery prices",
-        "sub": "fuel and food costs",
-        "measure": "fuel and food prices",
-        "good": "down",
-        "direction": "up",
-        "effect": "bad"
+        "direction": "unclear",
+        "effect": "mixed"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "import_tariffs",
-        "lands": "goods",
-        "weight": 3,
-        "why": "New tariffs raise duties on imported goods, making foreign products costlier for American shoppers.",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "event": "e1",
-        "channel": "fed_path",
-        "lands": "loans",
+        "channel": "oil-prices",
+        "lands": "prices",
         "weight": 2,
-        "why": "Tariff-driven inflation may keep the Fed from cutting rates, holding borrowing costs higher.",
+        "why": "A drone attack on Gulf oil facilities raises supply risk, lifting crude and pushing up fuel costs.",
         "direction": "up",
         "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "ai_compliance_costs",
-        "lands": "tech",
-        "weight": 2,
-        "why": "Congressional obstacles delay new AI rules, keeping compliance costs down and supporting tech earnings.",
+        "channel": "import-tariffs",
+        "lands": "goods",
+        "weight": 3,
+        "why": "New tariffs on Asian trading partners raise the cost of imported goods, which feeds into store prices.",
         "direction": "up",
-        "effect": "good"
+        "effect": "bad"
       },
       {
         "event": "e3",
-        "channel": "produce_supply",
-        "lands": "prices",
-        "weight": 1,
-        "why": "Flooding in California farming regions can cut produce yields, pushing grocery prices higher.",
-        "direction": "up",
-        "effect": "bad"
+        "channel": "ecb-rate-path",
+        "lands": "savings",
+        "weight": 2,
+        "why": "A new ECB president may shift euro-area rate policy, changing global bond yields and savings returns.",
+        "direction": "unclear",
+        "effect": "mixed"
       }
     ],
     "rows": [
-      "New tariffs \u2192 Import tariffs \u2192 Prices of imported goods (major)",
-      "New tariffs \u2192 Fed rate path \u2192 Borrowing costs (notable)",
-      "AI regulation stalls \u2192 AI compliance costs \u2192 Your tech stocks (notable)",
-      "California floods \u2192 Produce supply \u2192 Gas and grocery prices (minor)"
+      "Iran drone attack \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Trump tariffs \u2192 Import tariffs \u2192 Prices of imported goods (major)",
+      "ECB picks new chief \u2192 ECB rate path \u2192 Savings and bonds (notable)"
     ],
     "how": [
       {
-        "event": "New tariffs",
+        "event": "Iran drone attack",
+        "tone": "bad",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "A drone attack on Gulf oil facilities raises supply risk, lifting crude and pushing up fuel costs.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Trump tariffs",
         "tone": "bad",
         "channel": "Import tariffs",
         "lands": "Prices of imported goods",
-        "why": "New tariffs raise duties on imported goods, making foreign products costlier for American shoppers.",
+        "why": "New tariffs on Asian trading partners raise the cost of imported goods, which feeds into store prices.",
         "direction": "up",
         "effect": "bad"
       },
       {
-        "event": "New tariffs",
-        "tone": "bad",
-        "channel": "Fed rate path",
-        "lands": "Borrowing costs",
-        "why": "Tariff-driven inflation may keep the Fed from cutting rates, holding borrowing costs higher.",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "event": "AI regulation stalls",
+        "event": "ECB picks new chief",
         "tone": "neutral",
-        "channel": "AI compliance costs",
-        "lands": "Your tech stocks",
-        "why": "Congressional obstacles delay new AI rules, keeping compliance costs down and supporting tech earnings.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "California floods",
-        "tone": "bad",
-        "channel": "Produce supply",
-        "lands": "Gas and grocery prices",
-        "why": "Flooding in California farming regions can cut produce yields, pushing grocery prices higher.",
-        "direction": "up",
-        "effect": "bad"
+        "channel": "ECB rate path",
+        "lands": "Savings and bonds",
+        "why": "A new ECB president may shift euro-area rate policy, changing global bond yields and savings returns.",
+        "direction": "unclear",
+        "effect": "mixed"
       }
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 3194,
-      "output_tokens": 6632
+      "input_tokens": 3217,
+      "output_tokens": 5147
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "214 articles from 7 outlets, published Wed 7:00 a.m. to Thu 7:00 a.m. ET.",
+    "279 articles from 7 outlets, published Wed 1:57 p.m. to Thu 1:57 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,194 tokens in, 6,632 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,217 tokens in, 5,147 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
-  "warnings": [
-    "Not fetched: AI hiring pulse"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -2585,15 +2758,15 @@
         "month": "\u221230.9%",
         "stories": [
           {
-            "title": "Nvidia scandal has put Singapore in U.S. sights. What's at stake for the city-state",
-            "url": "https://www.cbc.ca/news/world/nvidia-singapore-9.7436761"
+            "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+            "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html"
           },
           {
-            "title": "Huawei advances home-grown chip design ecosystem while eyeing global push to rival Nvidia",
-            "url": "https://www.scmp.com/tech/big-tech/article/3375902/huawei-advances-home-grown-chip-design-ecosystem-while-eyeing-global-push-rival-nvidia"
+            "title": "Nvidia scandal has put Singapore in U.S. sights. What's at stake for the city-state",
+            "url": "https://www.cbc.ca/news/world/nvidia-singapore-9.7436761"
           }
         ],
-        "more": 10
+        "more": 9
       },
       {
         "ticker": "GOOGL",
@@ -2912,12 +3085,7 @@
           }
         ],
         "month": "\u22121.9%",
-        "stories": [
-          {
-            "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-            "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
-          }
-        ],
+        "stories": [],
         "more": 0
       },
       {
@@ -3030,31 +3198,31 @@
     "note": null
   },
   "concept": {
-    "title": "Why sanctions relief starts with one company",
+    "title": "Why bond markets care who leads the ECB",
     "steps": [
       {
-        "label": "One firm delisted",
-        "detail": "The EU lifts sanctions on one Chinese home textiles maker."
+        "label": "New leader is chosen",
+        "detail": "Markets infer whether the next leader will favor higher or lower rates."
       },
       {
-        "label": "Precedent forms",
-        "detail": "Other listed firms can point to Yusha as a model."
+        "label": "Rate expectations shift",
+        "detail": "The expected future path for eurozone interest rates changes."
       },
       {
-        "label": "Beijing signals reciprocity",
-        "detail": "China says it hopes more Chinese firms are removed from the blacklist."
+        "label": "Bond yields reprice",
+        "detail": "Government bond yields adjust to the new expected rate path."
       },
       {
-        "label": "Broader thaw possible",
-        "detail": "The EU reviews applications from EU companies seeking relief from Chinese export controls."
+        "label": "Borrowing costs change",
+        "detail": "Yields feed into loan, mortgage, and corporate debt pricing."
       }
     ],
-    "explain": "Sanctions relief often opens with one small, low-risk company. Removing it tests the legal path and sets a precedent. The counterpart then signals it may ease its own restrictions, creating room for a wider bargain.",
-    "today": "The EU's delisting of one Chinese textiles firm is being read as a possible first step toward wider sanctions relief.",
-    "remember": "Sanctions thaw begins with a single test case.",
+    "explain": "A central bank president sets the tone for rate decisions. When a new person is chosen, markets infer their likely preferences and reprice future interest rates. Because bond yields embed those expectations, longer-term yields move before any official policy change. Those yields influence borrowing costs across the economy, so the appointment affects real financing conditions.",
+    "today": "Spain\u2019s Pablo Hernandez de Cos is chosen as next ECB president while European bond markets face tension.",
+    "remember": "When a central bank leader changes, bond yields reprice future policy expectations.",
     "story": {
-      "title": "Could EU delisting of Chinese firm pave way for wider sanctions relief?",
-      "url": "https://www.scmp.com/economy/policy/article/3375920/could-eu-delisting-chinese-firm-pave-way-wider-sanctions-relief",
+      "title": "Spain\u2019s Pablo Hernandez de Cos to succeed Lagarde as European Central Bank chief",
+      "url": "https://www.scmp.com/news/world/europe/article/3375963/spains-pablo-hernandez-de-cos-succeed-lagarde-european-central-bank-chief",
       "outlets": [
         "South China Morning Post"
       ]
@@ -3062,74 +3230,60 @@
     "number": 12
   },
   "lead": {
-    "question": "Will new tariffs hit US equities and tech profits?",
+    "question": "Will new China tariff pressure hit tech stocks and index funds?",
     "bull": {
-      "headline": "Tariffs shield US firms",
+      "headline": "Tariff talk stays mostly a threat",
       "points": [
-        "If tariffs reduce foreign competition, domestic producers may hold or raise prices.",
-        "If trading partners negotiate instead of retaliating, global demand could remain steady.",
-        "If markets treat tariffs as leverage, equity volatility may stay contained."
+        "If Trump uses the message as leverage without immediate action, existing trade arrangements remain intact.",
+        "If Asian trading partners seek US exemptions, American tech firms keep access to regional supply chains.",
+        "If no concrete tariff rates are announced, earnings estimates stay unchanged and tech valuations hold."
       ]
     },
     "bear": {
-      "headline": "Input costs squeeze margins",
+      "headline": "Escalating tariffs squeeze tech margins",
       "points": [
-        "If imported inputs cost more, tech and retail margins could compress.",
-        "If trading partners retaliate, US exporters and overseas sales may fall.",
-        "If inflation rises, the Fed may keep policy tight, pressuring stock valuations."
+        "If new tariffs raise import costs for components, tech companies face lower profit margins.",
+        "If China retaliates, US tech firms lose sales in a major market.",
+        "If supply chains shift, companies incur delays and higher logistics costs, pressuring shares."
       ]
     },
-    "watch": "Watch whether affected countries announce retaliation or negotiations, and whether US import prices and inflation expectations rise.",
+    "watch": "Watch whether Trump follows the tariff message with specific rates, deadlines, or negotiations with Asian trading partners.",
     "story": {
-      "title": "Trump Administration Unveils New Tariffs for Dozens of Countries, Citing Unfair Practices",
-      "url": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
+      "title": "Trump\u2019s Latest Tariffs Revive Focus on Pressuring China",
+      "url": "https://www.nytimes.com/2026/11/26/business/trump-tariffs-asia.html",
       "outlets": [
         "BBC News",
-        "CBC News",
+        "The Guardian",
         "The New York Times"
       ]
     }
   },
-  "regions_held": 6,
+  "regions_held": 5,
   "ai": {
     "buckets": [
-      {
-        "key": "models",
-        "label": "Model releases",
-        "items": [
-          {
-            "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-            "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-            "outlets": [
-              "TechCrunch",
-              "The Verge"
-            ]
-          }
-        ]
-      },
       {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "Trump Tried to Cripple Huawei. Now It Is Central to China\u2019s A.I. Push.",
-            "url": "https://www.nytimes.com/2026/11/26/business/huawei-trump-china-ai.html",
+            "title": "Can Elon Musk really put AI datacentres in space? - The Latest",
+            "url": "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest",
             "outlets": [
-              "The New York Times"
+              "The Guardian"
             ]
           },
           {
-            "title": "Nvidia scandal has put Singapore in U.S. sights. What's at stake for the city-state",
-            "url": "https://www.cbc.ca/news/world/nvidia-singapore-9.7436761",
-            "outlets": [
-              "CBC News"
-            ]
-          },
-          {
-            "title": "Hong Kong exports post fastest growth in 70 years on AI-related goods",
-            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3375917/hong-kong-exports-post-fastest-growth-70-years-ai-related-goods",
+            "title": "China\u2019s tech ambitions to stay on track despite Shanghai party chief\u2019s ouster: analysts",
+            "url": "https://www.scmp.com/tech/big-tech/article/3375938/chinas-tech-ambitions-stay-track-despite-shanghai-party-chiefs-ouster-analysts",
             "outlets": [
               "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
+            "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
+            "outlets": [
+              "The New York Times"
             ]
           }
         ]
@@ -3138,14 +3292,6 @@
         "key": "regulation",
         "label": "AI regulation",
         "items": [
-          {
-            "title": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
-            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-            "outlets": [
-              "TechCrunch",
-              "The Verge"
-            ]
-          },
           {
             "title": "China and Netherlands send \u2018positive signal\u2019 over global controls on military AI",
             "url": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai",
@@ -3158,6 +3304,13 @@
             "url": "https://www.nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html",
             "outlets": [
               "The New York Times"
+            ]
+          },
+          {
+            "title": "42 state AGs are trying to stop Character.AI from selling users\u2019 chats",
+            "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+            "outlets": [
+              "The Verge"
             ]
           }
         ]
@@ -3173,6 +3326,47 @@
     }
   },
   "conflicts": [
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Nov 26",
+      "status": "Iran drone attack kills two Italians in Kuwait; Iran denies responsibility; Iraq forces enter Iran-backed militia stronghold.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Attack Gulf Arab states hosting US facilities; say Hormuz may reopen on reasonable terms.",
+          "leverage": "Drone attacks on Gulf Arab states.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-says-hormuz-reopening-possible-if-us-accepts-reasonable-terms-as-trump-insists-on-permanent-nuclear-deal/articleshow/136065543.cms"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "To avoid congressional limits on Iran war funding; avoid shutdown.",
+          "leverage": "Congress must pass funding measure to avoid shutdown.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/20/g-s1-154582/up-first-newsletter-democrats-iran-war-trump-xi-jinping-iowa-army"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-26"
+    },
     {
       "key": "donbas",
       "conflict": "Russia and Ukraine",
@@ -3190,10 +3384,6 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo"
-            },
-            {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/live/2026/nov/25/ukraine-russia-energy-strikes-mark-rutte-donald-trump-friedrich-merz-germany-latest-news-updates"
             },
@@ -3206,7 +3396,7 @@
         {
           "name": "Ukraine",
           "wants": "To strike Russian airfield and warships off Libya.",
-          "leverage": "Naval drones launched from a mothership.",
+          "leverage": "Naval drones.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3216,10 +3406,6 @@
             {
               "name": "CBC News",
               "url": "https://www.cbc.ca/player/play/9.7433139"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya"
             }
           ]
         },
@@ -3238,6 +3424,18 @@
               "url": "https://www.nytimes.com/2026/11/25/world/middleeast/libya-ukraine-russia-haftar.html"
             }
           ]
+        },
+        {
+          "name": "European Union",
+          "wants": "To maintain Ukraine aid amid divisions; protect funding from far-right French presidency.",
+          "leverage": "EU leaders discuss \u20ac45bn loan; Germany tries to protect funding.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/26/eu-leaders-braced-for-clashes-over-ukraine-aid-at-budget-talks"
+            }
+          ]
         }
       ],
       "updated": "2026-11-26"
@@ -3249,7 +3447,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Nov 26",
-      "status": "Israeli strikes killed Hamas security chief and other officials; Gaza faces meningitis and toxic contamination; US envoy casts doubt on ending military aid.",
+      "status": "Israeli strikes kill Hamas officials and schoolchildren; Gaza issues meningitis alert; US envoy casts doubt on ending aid.",
       "market_impact": 1,
       "actors": [
         {
@@ -3259,12 +3457,32 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo"
+            },
+            {
               "name": "CBC News",
               "url": "https://www.cbc.ca/news/world/gaza-hamas-israel-kills-two-hamas-officials-9.7435419"
             },
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/middle-east/article/3375752/israeli-strike-gaza-kills-hamas-security-chief-wife-and-teenage-daughters"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Not in recent coverage",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/gaza-hamas-israel-kills-two-hamas-officials-9.7435419"
             },
             {
               "name": "BBC News",
@@ -3273,25 +3491,9 @@
           ]
         },
         {
-          "name": "Hamas",
-          "wants": "To condemn Israeli incursion as a flagrant ceasefire violation.",
-          "leverage": "Not in recent coverage",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza"
-            }
-          ]
-        },
-        {
           "name": "United States",
-          "wants": "To navigate party tussle over Israel and debate military aid to Israel.",
-          "leverage": "Senate Democratic leadership race; annual military aid to Israel.",
+          "wants": "To navigate party division over Israel and debate military aid.",
+          "leverage": "Senate Democratic leadership race; annual military aid of US$3.8 billion.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3301,18 +3503,6 @@
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/middle-east/article/3375634/us-envoy-casts-doubt-trumps-promise-end-us38b-israeli-military-funding"
-            }
-          ]
-        },
-        {
-          "name": "United Kingdom",
-          "wants": "To sanction Israeli settlement entities involved in illegal West Bank settlements.",
-          "leverage": "Sanctions on settlement entities.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions"
             }
           ]
         }
@@ -3329,9 +3519,9 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 1,
-      "articles": 1,
-      "impact": null
+      "outlets": 3,
+      "articles": 4,
+      "impact": 2
     },
     {
       "key": "red_sea",
@@ -3353,8 +3543,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 4,
-      "articles": 5,
+      "outlets": 3,
+      "articles": 4,
       "impact": 2
     },
     {
@@ -3377,9 +3567,9 @@
       "lon": 127.2,
       "moves": "chips and won",
       "side": "left",
-      "outlets": 1,
-      "articles": 1,
-      "impact": null
+      "outlets": 2,
+      "articles": 2,
+      "impact": 1
     },
     {
       "key": "gaza",
@@ -3463,5 +3653,5 @@
     "is_question_day": false
   },
   "concept_count": 12,
-  "built_line": "Built from 258 articles published Wed 7:00 a.m. to Thu 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (37,134 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 313 articles published Wed 1:57 p.m. to Thu 1:57 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (38,238 tokens) from those sources only; code rejects any number they don't contain."
 }
