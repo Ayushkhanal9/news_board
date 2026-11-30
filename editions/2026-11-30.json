@@ -1,0 +1,4011 @@
+{
+  "date": "2026-11-30",
+  "date_long": "Monday, November 30, 2026",
+  "number": 19,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Mon 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1047,
+  "five": [
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "short": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Kim Jong Un to visit China, says state media",
+          "text": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Seoul monitoring signs of Kim Jong Un visit to China",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "text": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting"
+        },
+        {
+          "source": "NPR",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "text": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china/articleshow/136237319.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china"
+        }
+      ],
+      "published": "Nov 30",
+      "score": 21.824,
+      "regions": [
+        "china",
+        "korea_taiwan",
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China",
+      "situation": "Kim will visit China at Xi\u2019s invitation, both governments said Monday, to expand cooperation; Seoul is monitoring and he could travel by train Monday."
+    },
+    {
+      "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
+      "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918",
+      "summary": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.",
+      "short": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "text": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+        },
+        {
+          "source": "CBC News",
+          "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
+          "text": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Duterte faces ICC trial over drug war killings",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Rodrigo Duterte trial begins over killings during Philippine \u2018war on drugs\u2019",
+          "text": "Former leader, 81, faces charges of crimes against humanity at international criminal court"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/rodrigo-duterte-trial-former-philippine-president-faces-icc-charges-over-drug-war-killings-could-face-life-imprisonment/articleshow/136259506.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 19.847,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Duterte\u2019s ICC trial opens Monday on charges of crimes against humanity over killings in his anti-drug campaign; prosecutors say he oversaw the extrajudicial killings."
+    },
+    {
+      "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+      "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027",
+      "summary": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions.",
+      "short": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+          "text": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Spain PM Sanchez quits party chief after loss",
+          "text": "Spanish Prime Minister Pedro Sanchez on Monday resigned as leader of the Socialist Party after losing the national election. He said he won't continue as a member of Parliament and signaled he will step back from the front line of politics.\"Yesterday, unfortunately, the parties of\u2026"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Spain\u2019s Conservatives Defeat S\u00e1nchez, Giving Far Right Route to Power",
+          "text": "The loss by Prime Minister Pedro S\u00e1nchez on Sunday may let far-right politicians into the Spanish government for the first time in decades."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Spain\u2019s PM Sanchez makes final bid to head off conservatives and far-right",
+          "text": "Socialist Prime Minister Pedro Sanchez urged voters on Friday to prevent Spain from moving \u201cbackwards\u201d as campaigning ended for an election expected to deliver a victory for conservatives and the far-right. The outcome of Sunday\u2019s vote will be closely watched as Europe opens an electoral\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "et",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/spanish-prime-minister-sanchez-resigns-as-leader-of-the-socialist-party-after-election-loss/articleshow/136293298.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 18.443,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "S\u00e1nchez lost Sunday\u2019s election to conservative and far-right parties; he resigned as Socialist leader, will not stay in Parliament and signaled a step back."
+    },
+    {
+      "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+      "summary": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence cooperation arrangements.",
+      "short": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Saudi Arabia gets a Pakistani shield as Houthis strike",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "text": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "text": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "text": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence cooperation arrangements."
+        }
+      ],
+      "outlets": [
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/pakistan-prepares-troop-deployment-to-saudi-arabia-as-houthi-attacks-intensify/articleshow/136261919.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 16.002,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Pakistan\u2019s military said Sunday it will send troops to Saudi Arabia under existing defense arrangements to bolster Saudi defenses against Houthi attacks."
+    },
+    {
+      "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+      "short": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu",
+          "text": "Gadi Eisenkot, the leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "text": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival"
+        },
+        {
+          "source": "NPR",
+          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+          "text": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement."
+        },
+        {
+          "source": "The New York Times",
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "text": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 15.895,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Netanyahu and Eisenkot met two hours Sunday after Netanyahu offered a power-sharing rotation, but talks ended without agreement and no further talks were announced."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+        "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+        "short": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+            "text": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate"
+          }
+        ],
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+          }
+        ],
+        "published": "Nov 30",
+        "score": 8.476,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+          "summary": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+          "short": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
+              "text": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.339,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Challenge to Trump\u2019s R.N.C. Pick Tests His Hold on the G.O.P.",
+          "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+          "summary": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
+          "short": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Challenge to Trump\u2019s R.N.C. Pick Tests His Hold on the G.O.P.",
+              "text": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.339,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "What Taiwan Can Teach America About Building a Chip Industry",
+          "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
+          "summary": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can \u2014 and cannot \u2014 accomplish.",
+          "short": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can \u2014 and cannot \u2014 accomplish.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "What Taiwan Can Teach America About Building a Chip Industry",
+              "text": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can \u2014 and cannot \u2014 accomplish."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.334,
+          "regions": [
+            "us",
+            "korea_taiwan"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "korea_taiwan",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "Nvidia CEO Jensen Huang faces House and Senate questioning, a policy risk for NVDA and the chip supply chain."
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+        "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics",
+        "short": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics",
+        "reports": [
+          {
+            "source": "BBC News",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "text": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+          },
+          {
+            "source": "The Guardian",
+            "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+            "text": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics"
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "White House downplays security risk of Nvidia CEO Jensen Huang\u2019s affair",
+            "text": "US President Donald Trump\u2019s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced US computing chips getting into the wrong hands but stopped short of confirming that China now has access to the\u2026"
+          }
+        ],
+        "outlets": [
+          "bbc",
+          "guardian",
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair"
+          }
+        ],
+        "published": "Nov 30",
+        "score": 14.417,
+        "regions": [
+          "china",
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Chinese diplomats step up peace efforts in Middle East and Horn of Africa",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376240/chinese-diplomats-step-peace-efforts-middle-east-and-horn-africa",
+          "summary": "China\u2019s Middle East envoy Zhai Jun has reaffirmed Beijing\u2019s support for \u201ca new regional security architecture\u201d, calling reconciliation and peace the cornerstone of China\u2019s policy. Writing in People\u2019s Daily last Monday after visiting Iran, Oman and Saudi Arabia \u2013 his third visit to the region\u2026",
+          "short": "China\u2019s Middle East envoy Zhai Jun has reaffirmed Beijing\u2019s support for \u201ca new regional security architecture\u201d, calling reconciliation and peace the cornerstone of China\u2019s policy.\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Chinese diplomats step up peace efforts in Middle East and Horn of Africa",
+              "text": "China\u2019s Middle East envoy Zhai Jun has reaffirmed Beijing\u2019s support for \u201ca new regional security architecture\u201d, calling reconciliation and peace the cornerstone of China\u2019s policy. Writing in People\u2019s Daily last Monday after visiting Iran, Oman and Saudi Arabia \u2013 his third visit to the region\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3376240/chinese-diplomats-step-peace-efforts-middle-east-and-horn-africa"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.5,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+          "summary": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan",
+          "short": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda.\u2026",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+              "text": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.457,
+          "regions": [
+            "china",
+            "us",
+            "japan"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "\u2018Cars Are Cheaper Now\u2019: How Chinese Brands Are Shaking Up Argentina",
+          "url": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
+          "summary": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
+          "short": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "\u2018Cars Are Cheaper Now\u2019: How Chinese Brands Are Shaking Up Argentina",
+              "text": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.335,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ],
+      "why": "Nvidia CEO faces House panels over alleged chip smuggling to China, raising export-control risk for NVDA and its China business."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+        "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+        "short": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+        "reports": [
+          {
+            "source": "BBC News",
+            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+            "text": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+          },
+          {
+            "source": "The Guardian",
+            "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+            "text": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees"
+          }
+        ],
+        "outlets": [
+          "bbc",
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+          }
+        ],
+        "published": "Nov 28",
+        "score": 8.5,
+        "regions": [],
+        "topics": [
+          "ai_tech",
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "ai_tech",
+          "markets"
+        ],
+        "where": null,
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+          "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+          "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics",
+          "short": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics",
+          "reports": [
+            {
+              "source": "BBC News",
+              "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "text": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+            },
+            {
+              "source": "The Guardian",
+              "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+              "text": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topics"
+            },
+            {
+              "source": "South China Morning Post",
+              "title": "White House downplays security risk of Nvidia CEO Jensen Huang\u2019s affair",
+              "text": "US President Donald Trump\u2019s top economic adviser downplayed the risk that potential security lapses at the chipmaking giant Nvidia have led to the most advanced US computing chips getting into the wrong hands but stopped short of confirming that China now has access to the\u2026"
+            }
+          ],
+          "outlets": [
+            "bbc",
+            "guardian",
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3376215/white-house-downplays-security-risk-nvidia-ceo-jensen-huangs-affair"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 14.417,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+          "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+          "short": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+              "text": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and Senate"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.476,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+          "summary": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan",
+          "short": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda.\u2026",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
+              "text": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda. Plus, why even religious sites are not immune from a wave of thefts in Japan"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair"
+            }
+          ],
+          "published": "Nov 30",
+          "score": 8.457,
+          "regions": [
+            "china",
+            "us",
+            "japan"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "OpenAI\u2019s counter-suit against Apple over alleged trade secrets is a legal risk for Apple, a major company."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "short": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Kim Jong Un to visit China, says state media",
+          "text": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Seoul monitoring signs of Kim Jong Un visit to China",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+          "text": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting"
+        },
+        {
+          "source": "NPR",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "text": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/seoul-monitoring-signs-of-possible-kim-jong-un-visit-to-china/articleshow/136237319.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376218/north-korean-leader-kim-jong-un-visit-china"
+        }
+      ],
+      "published": "Nov 30",
+      "score": 21.824,
+      "regions": [
+        "china",
+        "korea_taiwan",
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    },
+    {
+      "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
+      "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918",
+      "summary": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity.",
+      "short": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "text": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
+        },
+        {
+          "source": "CBC News",
+          "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
+          "text": "Former Philippine president Rodrigo Duterte goes on trial Monday at the International Criminal Court on charges of overseeing a campaign of extrajudicial killings in his anti-drug crackdowns that prosecutors say amount to crimes against humanity."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Duterte faces ICC trial over drug war killings",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Rodrigo Duterte trial begins over killings during Philippine \u2018war on drugs\u2019",
+          "text": "Former leader, 81, faces charges of crimes against humanity at international criminal court"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/rodrigo-duterte-trial-former-philippine-president-faces-icc-charges-over-drug-war-killings-could-face-life-imprisonment/articleshow/136259506.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3376171/whats-stake-philippines-duterte-goes-drug-war-trial-icc"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 19.847,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+      "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027",
+      "summary": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions.",
+      "short": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+          "text": "Conservative and far-right parties defeated Spain's long-standing prime minister, Pedro S\u00e1nchez, in Sunday's election, with results that reflect a wider European demand for tighter immigration restrictions."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Spain PM Sanchez quits party chief after loss",
+          "text": "Spanish Prime Minister Pedro Sanchez on Monday resigned as leader of the Socialist Party after losing the national election. He said he won't continue as a member of Parliament and signaled he will step back from the front line of politics.\"Yesterday, unfortunately, the parties of\u2026"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Spain\u2019s Conservatives Defeat S\u00e1nchez, Giving Far Right Route to Power",
+          "text": "The loss by Prime Minister Pedro S\u00e1nchez on Sunday may let far-right politicians into the Spanish government for the first time in decades."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Spain\u2019s PM Sanchez makes final bid to head off conservatives and far-right",
+          "text": "Socialist Prime Minister Pedro Sanchez urged voters on Friday to prevent Spain from moving \u201cbackwards\u201d as campaigning ended for an election expected to deliver a victory for conservatives and the far-right. The outcome of Sunday\u2019s vote will be closely watched as Europe opens an electoral\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "et",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/spanish-prime-minister-sanchez-resigns-as-leader-of-the-socialist-party-after-election-loss/articleshow/136293298.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3376131/spains-pm-sanchez-makes-final-bid-head-conservatives-and-far-right"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 18.443,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+      "summary": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence cooperation arrangements.",
+      "short": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Saudi Arabia gets a Pakistani shield as Houthis strike",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "text": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "text": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+          "text": "Pakistan\u2019s military announced on Sunday that it will send troops to help strengthen Saudi Arabia\u2019s defences following attacks by Yemen\u2019s Iran-backed Houthi rebels. In a statement, it said the troops would carry out their duties within Saudi territory under existing defence cooperation arrangements."
+        }
+      ],
+      "outlets": [
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/pakistan-prepares-troop-deployment-to-saudi-arabia-as-houthi-attacks-intensify/articleshow/136261919.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 16.002,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+      "short": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Israel's Gadi Eisenkot downplays reports of possible unity government after meeting Benjamin Netanyahu",
+          "text": "Gadi Eisenkot, the leader of Israel's centre-right Yashar party, appeared to play down the prospects of forming a unity government with Israeli Prime Minister Benjamin Netanyahu after the two men held two-hour talks on Sunday in Tel Aviv."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+          "text": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival"
+        },
+        {
+          "source": "NPR",
+          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+          "text": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement."
+        },
+        {
+          "source": "The New York Times",
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "text": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israel-eisenkot-netanyahu-9.7440920"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 15.895,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+      "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+      "summary": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot",
+      "short": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "text": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+        },
+        {
+          "source": "CBC News",
+          "title": "Explosion at a middle school in Afghanistan kills at least 10, injures 110",
+          "text": "An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Afghanistan school blast: 7 killed, 99 injured",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+          "text": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/afghanistan-school-blast-several-students-feared-dead-after-explosion-at-middle-school-in-eastern-kunar-province/articleshow/136241854.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured"
+        }
+      ],
+      "published": "Nov 28",
+      "score": 15.5,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Canada\u2019s top court upholds Quebec ban on religious symbols for public servants",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants",
+      "summary": "Canada\u2019s Supreme Court on Friday upheld Quebec\u2019s ban on religious symbols for public servants, prompting rights groups to warn the ruling unfairly targets Muslim women and weakens legal protections for fundamental rights. The decision is a political win for Quebec\u2019s sovereigntist government and could complicate\u2026",
+      "short": "Canada\u2019s Supreme Court on Friday upheld Quebec\u2019s ban on religious symbols for public servants, prompting rights groups to warn the ruling unfairly targets Muslim women\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+          "text": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Canada\u2019s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+          "text": "Closely watched decision exposes tensions between minority rights and the power of government to override those rights"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada\u2019s Top Court Rules",
+          "text": "In a landmark decision, the Supreme Court backed the province\u2019s use of a constitutional override while leaving the door open to future legal scrutiny."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Canada\u2019s top court upholds Quebec ban on religious symbols for public servants",
+          "text": "Canada\u2019s Supreme Court on Friday upheld Quebec\u2019s ban on religious symbols for public servants, prompting rights groups to warn the ruling unfairly targets Muslim women and weakens legal protections for fundamental rights. The decision is a political win for Quebec\u2019s sovereigntist government and could complicate\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376103/canadas-top-court-upholds-quebec-ban-religious-symbols-public-servants"
+        }
+      ],
+      "published": "Nov 27",
+      "score": 15.5,
+      "regions": [
+        "canada",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "canada"
+      ],
+      "where": "canada",
+      "skip": false,
+      "label": "Canada"
+    },
+    {
+      "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+      "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
+      "summary": "Israeli Prime \u200cMinister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former \u200bmilitary chief may be close to forming \u200ban opposition-backed coalition intent on ousting Netanyahu.",
+      "short": "Israeli Prime \u200cMinister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
+          "text": "Israeli Prime \u200cMinister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former \u200bmilitary chief may be close to forming \u200ban opposition-backed coalition intent on ousting Netanyahu."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Netanyahu offers to step aside in Israel power deal",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "text": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
+          "text": "Israeli caretaker prime minister Benjamin Netanyahu and his rival Gadi Eisenkot will meet on Sunday morning for coalition talks, the premier\u2019s party said, after the incumbent suggested a unity government with a rotation deal for the top job. The country held inconclusive elections in late\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "et",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/netanyahu-says-he-is-willing-to-step-aside-as-israeli-pm-and-let-gadi-eisenkot-lead-unity-government-first/articleshow/136257880.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first"
+        }
+      ],
+      "published": "Nov 28",
+      "score": 15.0,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "short": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "text": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+        },
+        {
+          "source": "CBC News",
+          "title": "Israeli strike kills 2 staff outside Gaza medical clinic, MSF says",
+          "text": "Medical charity M\u00e9decins Sans Fronti\u00e8res has voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza \u200clate on Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Two M\u00e9decins Sans Fronti\u00e8res staff killed by Israeli strike in Gaza, charity says",
+          "text": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "text": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israeli-strike-killed-two-msf-staff-9.7440201"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+        }
+      ],
+      "published": "Nov 28",
+      "score": 15.0,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "short": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Why Spain's election is so important",
+          "text": "Millions of Spaniards have voted in an election that could see the far-right return to power."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Pedro S\u00e1nchez resigns as leader of Spain\u2019s Socialist party after election defeat \u2013 Europe live",
+          "text": "S\u00e1nchez lost majority to rightwing parties in snap election after eight years in office"
+        },
+        {
+          "source": "NPR",
+          "title": "Why Spain's upcoming election matters to the world",
+          "text": "Spaniards go to the polls on Sunday in one of most contested \u2013 and polarized \u2013 elections in recent memory."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+        }
+      ],
+      "published": "Nov 29",
+      "score": 14.457,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Fri)",
+        "change_pct": 2.31,
+        "date": "2026-11-27",
+        "date_text": "Fri Nov 27",
+        "close": 24129.5,
+        "close_text": "24,129.50",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": 2.11,
+        "date": "2026-11-27",
+        "date_text": "Fri Nov 27",
+        "close": 58711.11,
+        "close_text": "58,711.11",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Fri)",
+        "change_pct": 1.18,
+        "date": "2026-11-27",
+        "date_text": "Fri Nov 27",
+        "close": 50774.94,
+        "close_text": "50,774.94",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": -0.25,
+        "date": "2026-11-25",
+        "date_text": "Wed Nov 25",
+        "close": 7182.78,
+        "close_text": "7,182.78",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,182.78",
+        "note": "8.1% below 52-week high",
+        "date_text": "Nov 25"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$91.80",
+        "note": "+0.7%",
+        "date_text": "Nov 24"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "158.76",
+        "note": "\u22120.6% (stronger yen)",
+        "date_text": "Nov 20"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.85%",
+        "note": "\u22126 bp",
+        "date_text": "Nov 25"
+      }
+    ],
+    "headline": "Wednesday was red. Friday was green.",
+    "caption": "Latest daily closes: S&P 500 on Wed Nov 25; Nasdaq and Dow and Nikkei on Fri Nov 27. Best: Nasdaq +2.31%. Worst: S&P 500 \u22120.25%.",
+    "as_of": "2026-11-27"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-10-26",
+        "close": 7676.77
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7722.6
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7743.98
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7720.39
+      },
+      {
+        "date": "2026-10-30",
+        "close": 7580.07
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      }
+    ],
+    "change_pct": -6.43,
+    "headline": "S&P 500 down 6.4% in a month",
+    "caption": "Daily closes, Oct 26 to Nov 25. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 29",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 9 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 26",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 9 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Nov 27",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 17 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 18 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +2.31%",
+      "sub": "Nasdaq +2.31% \u00b7 Nov 27",
+      "text": "Nasdaq: 24,129.50, +2.31% vs the previous reading (Fri Nov 27)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.25%",
+      "sub": "S&P 500 \u22120.25% \u00b7 Nov 25",
+      "text": "S&P 500: 7,182.78, \u22120.25% vs the previous reading (Wed Nov 25)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +1.18%",
+      "sub": "Dow +1.18% \u00b7 Nov 27",
+      "text": "Dow: 50,774.94, +1.18% vs the previous reading (Fri Nov 27)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +2.11%",
+      "sub": "Nikkei +2.11% \u00b7 Nov 27",
+      "text": "Nikkei: 58,711.11, +2.11% vs the previous reading (Fri Nov 27)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $91.80",
+      "sub": "Brent $91.80 \u00b7 Nov 24",
+      "text": "Brent oil: $91.80, +0.7% vs the previous reading (Tue Nov 24)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 158.76",
+      "sub": "Yen per $ 158.76 \u00b7 Nov 20",
+      "text": "Yen per dollar: 158.76, \u22120.6% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 4.85%",
+      "sub": "10-yr yield 4.85% \u00b7 Nov 25",
+      "text": "10-yr Treasury: 4.85%, \u22126 bp vs the previous reading (Wed Nov 25)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.61%",
+      "sub": "2-yr yield 4.61% \u00b7 Nov 25",
+      "text": "2-yr Treasury: 4.61%, \u22122 bp vs the previous reading (Wed Nov 25)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.21%",
+      "sub": "30-yr mortgage 7.21% \u00b7 Nov 25",
+      "text": "30-yr US mortgage rate: 7.21%, \u22127 bp vs the previous reading (Wed Nov 25)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 123.60",
+      "sub": "Dollar index 123.60 \u00b7 Nov 20",
+      "text": "Broad US dollar index: 123.60, +0.1% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Nov 20",
+      "text": "Canadian dollars per US dollar: 1.43, +0.1% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.67",
+      "sub": "Rupees per $ 92.67 \u00b7 Nov 20",
+      "text": "Rupees per US dollar: 92.67, \u22120.7% vs the previous reading (Fri Nov 20)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Nov 29); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Nov 26); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Nov 27); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +0.80%",
+      "sub": "NVDA +0.80% \u00b7 Nov 27",
+      "text": "Nvidia (NVDA) stock: $150.49, +0.80% on the day (Nov 27)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL +0.68%",
+      "sub": "GOOGL +0.68% \u00b7 Nov 27",
+      "text": "Alphabet (GOOGL) stock: $274.96, +0.68% on the day (Nov 27)"
+    },
+    {
+      "id": "META",
+      "short": "META +3.13%",
+      "sub": "META +3.13% \u00b7 Nov 27",
+      "text": "Meta (META) stock: $628.96, +3.13% on the day (Nov 27)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +3.96%",
+      "sub": "AMZN +3.96% \u00b7 Nov 27",
+      "text": "Amazon (AMZN) stock: $254.12, +3.96% on the day (Nov 27)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX +8.26%",
+      "sub": "AMPX +8.26% \u00b7 Nov 27",
+      "text": "Amprius (AMPX) stock: $6.16, +8.26% on the day (Nov 27)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 9 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 9 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 10 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 17",
+        "in": "in 17 days",
+        "tag": "Rates",
+        "title": "ECB rate decision",
+        "why": "Two-day meeting, Dec 16\u201317. Sets euro-area rates. Moves the euro and European bond yields.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Dec 18",
+        "in": "in 18 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Dec 17\u201318. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Pakistan to Saudi",
+        "detail": "Troops after Houthi attacks",
+        "tone": "risk",
+        "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+        "outlets": [
+          "The Economic Times",
+          "NPR",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Nvidia hearings",
+        "detail": "Jensen Huang to testify",
+        "tone": "risk",
+        "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Oust US ambassador",
+        "detail": "Parliament receives ouster bid",
+        "tone": "risk",
+        "title": "\u2018Abusive and insulting to Canadians\u2019: campaign to oust US ambassador presented to parliament",
+        "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e4",
+        "label": "Extreme weather",
+        "detail": "Drought and heatwaves",
+        "tone": "bad",
+        "title": "El Ni\u00f1o drives drought in Amazon as parts of Europe brace for -15C cold snap",
+        "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap",
+        "outlets": [
+          "The Guardian"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $91.80 \u00b7 Nov 24"
+      },
+      {
+        "id": "fed-rate-path",
+        "label": "Fed rate path",
+        "fact": "FED",
+        "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9"
+      },
+      {
+        "id": "ai-spending",
+        "label": "AI spending",
+        "fact": "NVDA",
+        "sub": "NVDA +0.80% \u00b7 Nov 27"
+      },
+      {
+        "id": "trade-diplomacy",
+        "label": "Trade diplomacy",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.43 \u00b7 Nov 20"
+      },
+      {
+        "id": "food-supply",
+        "label": "Food supply",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "up",
+        "effect": "neutral"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 3,
+        "why": "Pakistani troops and Houthi attacks raise Middle East supply risk, pushing crude and pump prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "fed-rate-path",
+        "lands": "loans",
+        "weight": 2,
+        "why": "Higher oil prices feed inflation, keeping the Fed from cutting rates and lifting borrowing costs.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ai-spending",
+        "lands": "tech",
+        "weight": 3,
+        "why": "Congressional scrutiny of Nvidia threatens AI chip sales and cloud spending, pressuring the tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ai-spending",
+        "lands": "funds",
+        "weight": 2,
+        "why": "Slower AI spending hits the megacap tech names that dominate index funds, dragging broad portfolios lower.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "trade-diplomacy",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "A push to expel the US ambassador raises trade uncertainty, weakening the Canadian dollar.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "e4",
+        "channel": "food-supply",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Drought in the Amazon and heatwaves cut crop yields, raising food prices and grocery bills.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "Pakistan to Saudi \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Pakistan to Saudi \u2192 Fed rate path \u2192 Borrowing costs (notable)",
+      "Nvidia hearings \u2192 AI spending \u2192 Your tech stocks (major)",
+      "Nvidia hearings \u2192 AI spending \u2192 Your index funds (notable)",
+      "Oust US ambassador \u2192 Trade diplomacy \u2192 Currencies and travel (minor)",
+      "Extreme weather \u2192 Food supply \u2192 Gas and grocery prices (notable)"
+    ],
+    "how": [
+      {
+        "event": "Pakistan to Saudi",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Pakistani troops and Houthi attacks raise Middle East supply risk, pushing crude and pump prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Pakistan to Saudi",
+        "tone": "risk",
+        "channel": "Fed rate path",
+        "lands": "Borrowing costs",
+        "why": "Higher oil prices feed inflation, keeping the Fed from cutting rates and lifting borrowing costs.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Nvidia hearings",
+        "tone": "risk",
+        "channel": "AI spending",
+        "lands": "Your tech stocks",
+        "why": "Congressional scrutiny of Nvidia threatens AI chip sales and cloud spending, pressuring the tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Nvidia hearings",
+        "tone": "risk",
+        "channel": "AI spending",
+        "lands": "Your index funds",
+        "why": "Slower AI spending hits the megacap tech names that dominate index funds, dragging broad portfolios lower.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Oust US ambassador",
+        "tone": "risk",
+        "channel": "Trade diplomacy",
+        "lands": "Currencies and travel",
+        "why": "A push to expel the US ambassador raises trade uncertainty, weakening the Canadian dollar.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "Extreme weather",
+        "tone": "bad",
+        "channel": "Food supply",
+        "lands": "Gas and grocery prices",
+        "why": "Drought in the Amazon and heatwaves cut crop yields, raising food prices and grocery bills.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 3202,
+      "output_tokens": 6595
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "511 articles from 7 outlets, published Fri 7:00 a.m. to Mon 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,202 tokens in, 6,595 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,182.78",
+        "change": "\u22126.4%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 25",
+        "since_text": "Oct 26",
+        "size": 6.434867789447915,
+        "points": [
+          {
+            "date": "2026-10-26",
+            "close": 7676.77
+          },
+          {
+            "date": "2026-10-27",
+            "close": 7722.6
+          },
+          {
+            "date": "2026-10-28",
+            "close": 7743.98
+          },
+          {
+            "date": "2026-10-29",
+            "close": 7720.39
+          },
+          {
+            "date": "2026-10-30",
+            "close": 7580.07
+          },
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,129.50",
+        "change": "\u22128.9%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 27",
+        "since_text": "Oct 27",
+        "size": 8.86897368022507,
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 26477.81
+          },
+          {
+            "date": "2026-10-28",
+            "close": 26549.85
+          },
+          {
+            "date": "2026-10-29",
+            "close": 26184.72
+          },
+          {
+            "date": "2026-10-30",
+            "close": 25437.0
+          },
+          {
+            "date": "2026-11-02",
+            "close": 25164.36
+          },
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          },
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$91.80",
+        "change": "\u221228.3%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 24",
+        "since_text": "Oct 26",
+        "size": 28.348423353106465,
+        "points": [
+          {
+            "date": "2026-10-26",
+            "close": 128.12
+          },
+          {
+            "date": "2026-10-27",
+            "close": 123.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 119.2
+          },
+          {
+            "date": "2026-10-29",
+            "close": 115.28
+          },
+          {
+            "date": "2026-10-30",
+            "close": 120.15
+          },
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.42
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "158.76",
+        "change": "+0.4%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 20",
+        "since_text": "Oct 20",
+        "size": 0.35398230088495725,
+        "points": [
+          {
+            "date": "2026-10-20",
+            "close": 158.2
+          },
+          {
+            "date": "2026-10-21",
+            "close": 158.13
+          },
+          {
+            "date": "2026-10-22",
+            "close": 157.11
+          },
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 159.65
+          },
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "4.85%",
+        "change": "\u221215 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Nov 25",
+        "since_text": "Oct 26",
+        "size": 1.5,
+        "points": [
+          {
+            "date": "2026-10-26",
+            "close": 5.0
+          },
+          {
+            "date": "2026-10-27",
+            "close": 4.99
+          },
+          {
+            "date": "2026-10-28",
+            "close": 5.05
+          },
+          {
+            "date": "2026-10-29",
+            "close": 4.98
+          },
+          {
+            "date": "2026-10-30",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 28.3%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-11-30",
+    "today": "2026-11-30",
+    "end": "2027-02-13",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-11-30",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-30",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-11-30",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.61,
+      "label": "2-yr yield 4.61%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Nov 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.61% on Nov 25) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$150.49",
+        "change": "+0.80%",
+        "dir": "up",
+        "date_text": "Nov 27",
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 217.94
+          },
+          {
+            "date": "2026-10-28",
+            "close": 215.38
+          },
+          {
+            "date": "2026-10-29",
+            "close": 213.66
+          },
+          {
+            "date": "2026-10-30",
+            "close": 204.64
+          },
+          {
+            "date": "2026-11-02",
+            "close": 202.06
+          },
+          {
+            "date": "2026-11-03",
+            "close": 206.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 200.13
+          },
+          {
+            "date": "2026-11-05",
+            "close": 181.6
+          },
+          {
+            "date": "2026-11-06",
+            "close": 186.64
+          },
+          {
+            "date": "2026-11-09",
+            "close": 178.67
+          },
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          }
+        ],
+        "month": "\u221230.9%",
+        "stories": [
+          {
+            "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+            "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+          },
+          {
+            "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+            "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
+          }
+        ],
+        "more": 11
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$274.96",
+        "change": "+0.68%",
+        "dir": "up",
+        "date_text": "Nov 27",
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 320.58
+          },
+          {
+            "date": "2026-10-28",
+            "close": 324.89
+          },
+          {
+            "date": "2026-10-29",
+            "close": 283.82
+          },
+          {
+            "date": "2026-10-30",
+            "close": 279.84
+          },
+          {
+            "date": "2026-11-02",
+            "close": 278.99
+          },
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          }
+        ],
+        "month": "\u221214.2%",
+        "stories": [
+          {
+            "title": "Why A.I. Is Pitting Schools Against Google",
+            "url": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$628.96",
+        "change": "+3.13%",
+        "dir": "up",
+        "date_text": "Nov 27",
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 620.19
+          },
+          {
+            "date": "2026-10-28",
+            "close": 612.49
+          },
+          {
+            "date": "2026-10-29",
+            "close": 624.52
+          },
+          {
+            "date": "2026-10-30",
+            "close": 614.99
+          },
+          {
+            "date": "2026-11-02",
+            "close": 606.73
+          },
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          }
+        ],
+        "month": "+1.4%",
+        "stories": [
+          {
+            "title": "Indian police disperse protest outside Meta offices amid concern the company is censoring political opposition",
+            "url": "https://www.cbc.ca/news/world/india-modi-meta-protest-9.7440253"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$254.12",
+        "change": "+3.96%",
+        "dir": "up",
+        "date_text": "Nov 27",
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 253.1
+          },
+          {
+            "date": "2026-10-28",
+            "close": 254.6
+          },
+          {
+            "date": "2026-10-29",
+            "close": 243.79
+          },
+          {
+            "date": "2026-10-30",
+            "close": 240.35
+          },
+          {
+            "date": "2026-11-02",
+            "close": 245.63
+          },
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          }
+        ],
+        "month": "+0.4%",
+        "stories": [
+          {
+            "title": "El Ni\u00f1o drives drought in Amazon as parts of Europe brace for -15C cold snap",
+            "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
+          },
+          {
+            "title": "El Ni\u00f1o drives drought in Amazon as parts of Europe brace for -15C cold snap",
+            "url": "https://www.theguardian.com/environment/2026/nov/30/el-nino-drought-amazon-europe-brace-minus-15-cold-snap"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$6.16",
+        "change": "+8.26%",
+        "dir": "up",
+        "date_text": "Nov 27",
+        "points": [
+          {
+            "date": "2026-10-27",
+            "close": 8.88
+          },
+          {
+            "date": "2026-10-28",
+            "close": 9.16
+          },
+          {
+            "date": "2026-10-29",
+            "close": 9.14
+          },
+          {
+            "date": "2026-10-30",
+            "close": 8.59
+          },
+          {
+            "date": "2026-11-02",
+            "close": 8.38
+          },
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          }
+        ],
+        "month": "\u221230.6%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why attacks raise oil prices before barrels are lost",
+    "steps": [
+      {
+        "label": "Attack threat",
+        "detail": "A Houthi attack raises the perceived chance of future Saudi supply disruption."
+      },
+      {
+        "label": "Buyers insure",
+        "detail": "Oil buyers pay higher prices now to secure supply before disruption happens."
+      },
+      {
+        "label": "Risk premium",
+        "detail": "Market prices rise even if today's oil output is untouched."
+      }
+    ],
+    "explain": "Oil prices include expectations, not just current supply and demand. When an attack raises the chance of future Saudi supply disruption, buyers bid up today's barrels and sellers demand more, so prices can rise before any actual shortage. That extra is a risk premium.",
+    "today": "Pakistan's announcement that it will send troops after Houthi attacks adds to the oil market's risk premium.",
+    "remember": "Oil prices move on the threat of shortage, not just shortage itself.",
+    "story": {
+      "title": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+      "outlets": [
+        "The Economic Times",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    },
+    "number": 15
+  },
+  "lead": {
+    "question": "Will conflict-of-interest concerns dent Nvidia's stock?",
+    "bull": {
+      "headline": "AI demand outlasts political noise",
+      "points": [
+        "If conflict-of-interest questions remain public criticism, Nvidia's existing partnerships can continue.",
+        "If data center customers keep prioritizing Nvidia's performance, sales may hold.",
+        "If regulators find no improper action, the shares could recover quickly."
+      ]
+    },
+    "bear": {
+      "headline": "Ties invite tighter oversight",
+      "points": [
+        "If the Trump family ties trigger further inquiries, Nvidia may face new compliance conditions.",
+        "If enterprise customers fear conflicts, they hedge toward rival chip suppliers.",
+        "If Washington cites these ties to restrict exports, revenue growth could slow."
+      ]
+    },
+    "watch": "Watch whether a formal investigation into the Trump family's Nvidia ties opens or the matter stays as criticism.",
+    "story": {
+      "title": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+      "outlets": [
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 5,
+  "ai": {
+    "buckets": [
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+            "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+            "outlets": [
+              "The Guardian",
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Trump says Nvidia will make Blackwell obsolete",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/trump-says-nvidia-ceo-jensen-huang-to-launch-2-new-chips-that-will-make-advanced-blackwell-obsolete-2-days-after-chinese-data-centre-was-found-using-the-banned-chips/articleshow/136281184.cms",
+            "outlets": [
+              "The Economic Times"
+            ]
+          },
+          {
+            "title": "Australia pauses Anthropic AI data centre application, firm\u2019s first in country",
+            "url": "https://www.scmp.com/news/asia/australasia/article/3376312/australia-pauses-anthropic-ai-data-centre-application-firms-first-country",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+            "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+            "outlets": [
+              "BBC News",
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Blanchett, Winslet and McKellen call for action against \u2018malicious\u2019 AI deepfakes",
+            "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+            "outlets": [
+              "The Guardian"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "146 of 376 posts in Hacker News's November \"Who is hiring?\" thread mention AI (39%), about the same as 39% in October.",
+      "dir": "flat",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Nov 30",
+      "status": "Gaza ceasefire stalled; Trump presses Netanyahu, Israel approves multinational force under narrow mandate, unity talks unresolved, Israeli strike kills MSF staff.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Secure a Gaza truce and stabilization force; target Hamas operatives in airstrikes.",
+          "leverage": "Airstrikes on Gaza and approval of multinational force deployment under narrow mandate.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Not in recent coverage",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Advance Trump peace plan and truce; press Netanyahu to move ahead.",
+          "leverage": "Aides voice frustration and press Netanyahu; Trump convenes Board of Peace.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-30"
+    },
+    {
+      "key": "taiwan",
+      "conflict": "Taiwan Strait",
+      "label": "Taiwan Strait",
+      "moves": "chips",
+      "fresh": true,
+      "updated_text": "Nov 30",
+      "status": "Taiwan local elections give DPP best result in decade; KMT holds Taipei, New Taipei; Beijing says reunification unchanged; Taipei plans Shanghai dialogue.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "China",
+          "wants": "Reunification; says Taiwan local election results won't alter cross-strait course.",
+          "leverage": "Diplomatic pressure on countries sending lawmakers to Taiwan.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/china-taiwan-reunification-cannot-be-stopped-after-election-beijing-warns/articleshow/136258372.cms"
+            }
+          ]
+        },
+        {
+          "name": "Taiwan",
+          "wants": "Hold cross-strait dialogue with Shanghai; local election results saw DPP gains.",
+          "leverage": "Local election results and planned Taipei-Shanghai dialogue provide political momentum.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/politics/article/3376316/taipei-plans-key-dialogue-shanghai-uncertainties-remain-both-sides"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Not in recent coverage",
+          "leverage": "US arms sales to Taiwan are a point of discussion with China.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3375260/xi-presses-trump-do-right-thing-taiwan-where-does-leave-us-arms-sales"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-30"
+    },
+    {
+      "key": "red_sea",
+      "conflict": "Red Sea shipping",
+      "label": "Red Sea",
+      "moves": "shipping",
+      "fresh": true,
+      "updated_text": "Nov 30",
+      "status": "Houthis target Saudi gas facilities and Jeddah, advance on Aden; Pakistan sends troops to Saudi Arabia; coalition strikes Ras Isa.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Houthi militia",
+          "wants": "Advance toward Aden; strike Saudi gas facilities, Jeddah port, Riyadh skyscraper and wealth fund.",
+          "leverage": "Missile and drone attacks on Saudi infrastructure; ground advances toward Aden.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/25/yemen-houthis-advance-aden"
+            }
+          ]
+        },
+        {
+          "name": "Saudi Arabia",
+          "wants": "Defend Riyadh, Saudi infrastructure; support Yemeni government; bolster defenses with Pakistani troops.",
+          "leverage": "Saudi-led coalition operations; strikes on Ras Isa; Pakistani troops to bolster defenses.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+            }
+          ]
+        },
+        {
+          "name": "Yemeni government",
+          "wants": "Defend Aden and Taiz from Houthi forces.",
+          "leverage": "Saudi-backed forces, though losses mount as Houthis advance.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/nov/25/yemen-houthis-advance-aden"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-11-30"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 2,
+      "articles": 4,
+      "impact": 1
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 5,
+      "articles": 5,
+      "impact": 2
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 5,
+      "articles": 10,
+      "impact": 1
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 6,
+      "articles": 20,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 4,
+      "articles": 6,
+      "impact": 1
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 7,
+      "articles": 16,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 7,
+        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 5,
+        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
+        "asked": "Nov 20",
+        "settles": "Fri Nov 27",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Closed at 24,129.50 on Nov 27, against 23,879.20 on Nov 19.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": "yes",
+        "detail": "Closed at 92.76 on Nov 20, against 92.14 on Nov 11.",
+        "correct": false,
+        "locked": true
+      },
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": "no",
+        "detail": "Closed at 6,910.39 on Nov 20, against 7,592.40 on Nov 12.",
+        "correct": false,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 1,
+      "answered": 3,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 15,
+  "built_line": "Built from 573 articles published Fri 7:00 a.m. to Mon 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (47,440 tokens) from those sources only; code rejects any number they don't contain."
+}
