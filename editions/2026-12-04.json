@@ -2,22 +2,22 @@
   "date": "2026-12-04",
   "date_long": "Friday, December 4, 2026",
   "number": 23,
-  "compiled": "7:00 a.m.",
+  "compiled": "12:53 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Thu 7:00 a.m. to Fri 7:00 a.m. ET",
-  "read_minutes": 5,
-  "words": 1100,
+  "window": "Thu 12:53 p.m. to Fri 12:53 p.m. ET",
+  "read_minutes": 4,
+  "words": 927,
   "five": [
     {
       "title": "5 dead after fire at Russian nuclear arms research centre",
       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-      "summary": "Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious incident, but radiation levels were normal and \u200cthere was no threat to the public, officials said on Friday. The incident occurred on Thursday evening at the\u2026",
-      "short": "Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious incident, but radiation levels were normal\u2026",
+      "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, officials said on Friday. The incident, which occurred on Thursday evening at the Russian Federal Nuclear Centre in\u2026",
+      "short": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started\u2026",
       "reports": [
         {
           "source": "BBC News",
           "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-          "text": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern."
+          "text": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
         },
         {
           "source": "CBC News",
@@ -65,7 +65,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.988,
+      "score": 20.202,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -80,7 +80,76 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Five staff died in a fire at Russia\u2019s Sarov nuclear weapons research centre; officials say radiation is normal and the situation is under control."
+      "situation": "Five staff died in a fire at Russia's nuclear weapons research centre; officials say radiation is normal and there is no threat to the public."
+    },
+    {
+      "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "summary": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "short": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+          "text": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile after escaping Maduro crackdown",
+          "text": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest"
+        },
+        {
+          "source": "NPR",
+          "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
+          "text": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
+          "text": "His return follows that of his ally, Mar\u00eda Corina Machado, the country\u2019s most popular opposition leader."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 17.196,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "Edmundo Gonz\u00e1lez, recognised as the winner of the 2024 election Nicol\u00e1s Maduro claimed, returned from exile in Spain; ally Mar\u00eda Corina Machado returned earlier."
     },
     {
       "title": "Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder",
@@ -134,7 +203,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 15.335,
+      "score": 14.844,
       "regions": [
         "china"
       ],
@@ -146,66 +215,67 @@
       "where": "china",
       "skip": false,
       "label": "China",
-      "situation": "Hong Kong court convicted Abby Choi\u2019s ex-husband and two in-laws of murder; they got life, nearly four years after body parts were found."
+      "situation": "Abby Choi's ex-husband and two former in-laws were convicted of murder and jailed for life, nearly four years after parts of the body were found."
     },
     {
-      "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-      "summary": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-      "short": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left\u2026",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026",
+      "short": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
-          "text": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro."
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "text": "Economists had expected the economy to add 90,000 in the month."
         },
         {
-          "source": "NPR",
-          "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
-          "text": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+          "source": "The Guardian",
+          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
+          "text": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs"
         },
         {
-          "source": "The New York Times",
-          "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
-          "text": "His return follows that of his ally, Mar\u00eda Corina Machado, the country\u2019s most popular opposition leader."
+          "source": "South China Morning Post",
+          "title": "US economy sheds 6,000 jobs in November, missing expectations",
+          "text": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026"
         }
       ],
       "outlets": [
         "bbc",
-        "npr",
-        "nyt"
+        "guardian",
+        "scmp"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
         }
       ],
       "published": "Dec 4",
-      "score": 14.044,
+      "score": 14.258,
       "regions": [
-        "eu"
+        "us"
       ],
       "topics": [
+        "markets",
         "geopolitics"
       ],
       "places": [],
       "in_title": [
-        "eu",
-        "geopolitics"
+        "us",
+        "markets"
       ],
-      "where": "eu",
+      "where": "us",
       "skip": false,
-      "label": "Europe",
-      "situation": "Venezuelan opposition leader Edmundo Gonz\u00e1lez, widely recognized as the 2024 election winner, returned from exile; his ally Mar\u00eda Corina Machado had already returned."
+      "label": "US",
+      "situation": "US employers cut 6,000 jobs in November, versus a forecast 90,000 gain; unemployment was 4.0% and the Fed decides rates next week."
     },
     {
       "title": "Jensen Huang\u2019s New Jackets",
@@ -214,9 +284,9 @@
       "short": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
-          "text": ""
+          "source": "BBC News",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
         },
         {
           "source": "The New York Times",
@@ -225,13 +295,13 @@
         }
       ],
       "outlets": [
-        "cbc",
+        "bbc",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
         },
         {
           "name": "The New York Times",
@@ -239,7 +309,7 @@
         }
       ],
       "published": "Dec 3",
-      "score": 13.417,
+      "score": 12.855,
       "regions": [
         "us"
       ],
@@ -251,59 +321,7 @@
       "where": "us",
       "skip": false,
       "label": "Tech",
-      "situation": "Nvidia CEO Jensen Huang was grilled by US senators for three hours; he wore a suit instead of his usual leather jacket at the hearing."
-    },
-    {
-      "title": "Russia\u2019s claims over \u2018fake\u2019 Burnham-Macron call are \u2018ridiculous nonsense\u2019, says UK foreign minister \u2013 Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine",
-      "short": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "text": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Russia\u2019s claims over \u2018fake\u2019 Burnham-Macron call are \u2018ridiculous nonsense\u2019, says UK foreign minister \u2013 Europe live",
-          "text": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 11.988,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "eu",
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe",
-      "situation": "UK and France dismissed a purported Burnham-Macron transcript on Ukraine aid as fake; the UK foreign minister called Russia\u2019s claims \u2018ridiculous nonsense\u2019."
+      "situation": "After Nvidia CEO Jensen Huang's Senate grilling, Trump defended him, calling chips \"the most powerful weapon in the world\" and saying Huang must be protected."
     }
   ],
   "regions": [
@@ -311,38 +329,40 @@
       "key": "us",
       "label": "United States",
       "story": {
-        "title": "Nvidia\u2019s Huang warned \u2018further investigation is warranted\u2019 at Senate grilling \u2013 US politics live",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-        "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
-        "short": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "short": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
         "reports": [
           {
-            "source": "The Guardian",
-            "title": "Nvidia\u2019s Huang warned \u2018further investigation is warranted\u2019 at Senate grilling \u2013 US politics live",
-            "text": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issues"
+            "source": "BBC News",
+            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+            "text": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
           }
         ],
         "outlets": [
-          "guardian"
+          "bbc"
         ],
         "links": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
           }
         ],
         "published": "Dec 4",
-        "score": 8.48,
+        "score": 8.427,
         "regions": [
           "us"
         ],
         "topics": [
-          "ai_tech"
+          "ai_tech",
+          "markets"
         ],
         "places": [],
         "in_title": [
           "us",
-          "ai_tech"
+          "ai_tech",
+          "markets"
         ],
         "where": "us",
         "skip": false,
@@ -350,15 +370,15 @@
       },
       "more": [
         {
-          "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-          "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-          "summary": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
-          "short": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+          "title": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+          "summary": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world\u2019s leading producer of advanced chips, on Friday.",
+          "short": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world\u2019s leading producer of advanced chips, on Friday.",
           "reports": [
             {
               "source": "The New York Times",
-              "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-              "text": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week."
+              "title": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+              "text": "President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world\u2019s leading producer of advanced chips, on Friday."
             }
           ],
           "outlets": [
@@ -367,58 +387,23 @@
           "links": [
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html"
+              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
             }
           ],
           "published": "Dec 4",
-          "score": 8.393,
+          "score": 8.27,
           "regions": [
-            "us"
+            "us",
+            "korea_taiwan"
           ],
           "topics": [
-            "markets"
+            "ai_tech",
+            "geopolitics"
           ],
           "places": [],
           "in_title": [
             "us",
-            "markets"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Who Is Using \u2018Super Intelligence,\u2019 Trump\u2019s Preferred A.I. Term?",
-          "url": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
-          "summary": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.",
-          "short": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Who Is Using \u2018Super Intelligence,\u2019 Trump\u2019s Preferred A.I. Term?",
-              "text": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html"
-            }
-          ],
-          "published": "Dec 4",
-          "score": 8.336,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
+            "korea_taiwan",
             "ai_tech"
           ],
           "where": "us",
@@ -426,15 +411,15 @@
           "label": "Tech"
         },
         {
-          "title": "Why Trump\u2019s tariff \u2018pressure tactic\u2019 offers India slim gains at steep political cost",
-          "url": "https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost",
-          "summary": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more concessions to secure lower tariffs could be politically and economically costly. US Trade Representative Jamieson Greer announced proposed tariffs on imports from 14 major\u2026",
-          "short": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more concessions to secure lower\u2026",
+          "title": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+          "url": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+          "summary": "Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses\u2019 on-the-ground experiences, according to experts. Their comments came after a recent US government advisory warned\u2026",
+          "short": "Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Why Trump\u2019s tariff \u2018pressure tactic\u2019 offers India slim gains at steep political cost",
-              "text": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more concessions to secure lower tariffs could be politically and economically costly. US Trade Representative Jamieson Greer announced proposed tariffs on imports from 14 major\u2026"
+              "title": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+              "text": "Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses\u2019 on-the-ground experiences, according to experts. Their comments came after a recent US government advisory warned\u2026"
             }
           ],
           "outlets": [
@@ -443,33 +428,66 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost"
+              "url": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality"
             }
           ],
           "published": "Dec 4",
-          "score": 8.314,
+          "score": 8.259,
           "regions": [
             "us",
-            "india",
-            "eu",
             "china"
           ],
           "topics": [
-            "markets",
             "geopolitics"
           ],
           "places": [],
           "in_title": [
             "us",
-            "india",
-            "markets"
+            "china"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Eric Trump Creates New Venture Fund, Promising Special Access to Deals",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+          "summary": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+          "short": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Eric Trump Creates New Venture Fund, Promising Special Access to Deals",
+              "text": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html"
+            }
+          ],
+          "published": "Dec 4",
+          "score": 8.247,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
           ],
           "where": "us",
           "skip": false,
           "label": "US"
         }
       ],
-      "why": "Senate scrutiny of Nvidia over chip smuggling raises regulatory and export-control risk for the stock and AI-chip supply chains."
+      "why": "Nvidia is a heavily weighted index stock, so a renewed AI selloff hits broad markets and your index funds."
     },
     {
       "key": "canada",
@@ -506,7 +524,7 @@
           }
         ],
         "published": "Dec 4",
-        "score": 10.95,
+        "score": 10.459,
         "regions": [
           "canada"
         ],
@@ -522,181 +540,177 @@
         "label": "Canada"
       },
       "more": [],
-      "why": "Canada dropping its 2030 emissions target and fast-tracking infrastructure changes energy and project permitting risks."
+      "why": "Dropping the emissions target and fast-tracking project approvals shifts energy and infrastructure investment risk in Canada."
     },
     {
-      "key": "india",
-      "label": "India",
+      "key": "china",
+      "label": "China",
       "story": {
-        "title": "Lower oil, US trade deal may ease India's CAD: RBI",
-        "url": "https://economictimes.indiatimes.com/news/economy/finance/india-current-account-deficit-crude-oil-prices-india-us-trade-deal-rbi/articleshow/136445143.cms",
+        "title": "Nvidia ignored warning signs of smuggling to China.",
+        "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china",
         "summary": "",
         "short": "",
         "reports": [
           {
-            "source": "The Economic Times",
-            "title": "Lower oil, US trade deal may ease India's CAD: RBI",
+            "source": "The New York Times",
+            "title": "Nvidia ignored warning signs of smuggling to China.",
             "text": ""
           }
         ],
         "outlets": [
-          "et"
+          "nyt"
         ],
         "links": [
           {
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/economy/finance/india-current-account-deficit-crude-oil-prices-india-us-trade-deal-rbi/articleshow/136445143.cms"
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china"
           }
         ],
         "published": "Dec 4",
-        "score": 8.166,
+        "score": 8.289,
         "regions": [
-          "india",
-          "us"
+          "china"
         ],
         "topics": [
-          "markets"
+          "ai_tech"
         ],
         "places": [],
         "in_title": [
-          "us",
-          "india",
-          "markets"
+          "china",
+          "ai_tech"
         ],
-        "where": "india",
+        "where": "china",
         "skip": false,
-        "label": "India"
+        "label": "Tech"
       },
       "more": [
         {
-          "title": "Inside India's classrooms for a green economy",
-          "url": "https://economictimes.indiatimes.com/industry/services/education/inside-climate-degrees-indias-universities-are-gearing-up-for-a-green-economy/articleshow/136433495.cms",
-          "summary": "",
-          "short": "",
+          "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system",
+          "summary": "Hong Kong\u2019s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record system, after a series of data breaches involving the sector. The Privacy Commissioner for Personal Data (PCPD) also said on\u2026",
+          "short": "Hong Kong\u2019s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record\u2026",
           "reports": [
             {
-              "source": "The Economic Times",
-              "title": "Inside India's classrooms for a green economy",
-              "text": ""
+              "source": "South China Morning Post",
+              "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
+              "text": "Hong Kong\u2019s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record system, after a series of data breaches involving the sector. The Privacy Commissioner for Personal Data (PCPD) also said on\u2026"
             }
           ],
           "outlets": [
-            "et"
+            "scmp"
           ],
           "links": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/industry/services/education/inside-climate-degrees-indias-universities-are-gearing-up-for-a-green-economy/articleshow/136433495.cms"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system"
             }
           ],
           "published": "Dec 4",
-          "score": 7.952,
+          "score": 8.278,
           "regions": [
-            "india"
+            "china"
           ],
           "topics": [
-            "markets"
+            "ai_tech"
           ],
           "places": [],
           "in_title": [
-            "india",
-            "markets"
+            "china"
           ],
-          "where": "india",
+          "where": "china",
           "skip": false,
-          "label": "India"
+          "label": "Tech"
         },
         {
-          "title": "Sensex climbs 430 points as bank stocks rally",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms",
-          "summary": "",
-          "short": "",
+          "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+          "summary": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of its AI models in research. BermudaScope, built on Alibaba\u2019s flagship Qwen AI models, was designed to move away from\u2026",
+          "short": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption\u2026",
           "reports": [
             {
-              "source": "The Economic Times",
-              "title": "Sensex climbs 430 points as bank stocks rally",
-              "text": ""
+              "source": "South China Morning Post",
+              "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+              "text": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of its AI models in research. BermudaScope, built on Alibaba\u2019s flagship Qwen AI models, was designed to move away from\u2026"
             }
           ],
           "outlets": [
-            "et"
+            "scmp"
           ],
           "links": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-mpc-rate-hike-impact-sensex-jumps-1000-pts-from-days-low-nifty-above-25700-bank-stocks-rally/articleshow/136440769.cms"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push"
             }
           ],
           "published": "Dec 4",
-          "score": 7.933,
+          "score": 8.134,
           "regions": [
-            "india"
+            "china"
           ],
           "topics": [
-            "markets"
+            "ai_tech"
           ],
           "places": [],
           "in_title": [
-            "india",
-            "markets"
+            "china",
+            "ai_tech"
           ],
-          "where": "india",
+          "where": "china",
           "skip": false,
-          "label": "India"
+          "label": "Tech"
         },
         {
-          "title": "RBI allows banks to issue general purpose bonds",
-          "url": "https://economictimes.indiatimes.com/wealth/invest/soon-bond-investors-can-invest-in-general-purpose-bonds-issued-by-banks-in-india-rbi-mpc-proposal/articleshow/136441106.cms",
-          "summary": "",
-          "short": "",
+          "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
+          "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties",
+          "summary": "The South China Morning Post on Friday renewed an agreement with the Indonesian Chamber of Commerce and Industry (Kadin Indonesia) to establish a platform to drive conversations between business leaders of Indonesia and China. Both parties aim to advance connectivity and information sharing by leveraging\u2026",
+          "short": "The South China Morning Post on Friday renewed an agreement with the Indonesian Chamber of Commerce and Industry (Kadin Indonesia) to establish a platform to\u2026",
           "reports": [
             {
-              "source": "The Economic Times",
-              "title": "RBI allows banks to issue general purpose bonds",
-              "text": ""
+              "source": "South China Morning Post",
+              "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
+              "text": "The South China Morning Post on Friday renewed an agreement with the Indonesian Chamber of Commerce and Industry (Kadin Indonesia) to establish a platform to drive conversations between business leaders of Indonesia and China. Both parties aim to advance connectivity and information sharing by leveraging\u2026"
             }
           ],
           "outlets": [
-            "et"
+            "scmp"
           ],
           "links": [
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/wealth/invest/soon-bond-investors-can-invest-in-general-purpose-bonds-issued-by-banks-in-india-rbi-mpc-proposal/articleshow/136441106.cms"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties"
             }
           ],
           "published": "Dec 4",
-          "score": 7.931,
+          "score": 8.124,
           "regions": [
-            "india"
+            "china"
           ],
           "topics": [
             "markets"
           ],
           "places": [],
           "in_title": [
-            "india",
-            "markets"
+            "china"
           ],
-          "where": "india",
+          "where": "china",
           "skip": false,
-          "label": "India"
+          "label": "China"
         }
       ],
-      "why": "Lower oil prices and a US trade deal could narrow India's current-account deficit, supporting the rupee and Indian assets."
+      "why": "Reported smuggling warnings raise the odds of tighter export enforcement, which would hit Nvidia's China revenue."
     }
   ],
   "stories": [
     {
       "title": "5 dead after fire at Russian nuclear arms research centre",
       "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-      "summary": "Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious incident, but radiation levels were normal and \u200cthere was no threat to the public, officials said on Friday. The incident occurred on Thursday evening at the\u2026",
-      "short": "Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious incident, but radiation levels were normal\u2026",
+      "summary": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, officials said on Friday. The incident, which occurred on Thursday evening at the Russian Federal Nuclear Centre in\u2026",
+      "short": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started\u2026",
       "reports": [
         {
           "source": "BBC News",
           "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-          "text": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern."
+          "text": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
         },
         {
           "source": "CBC News",
@@ -744,7 +758,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.988,
+      "score": 20.202,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -759,6 +773,74 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine"
+    },
+    {
+      "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "summary": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "short": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+          "text": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Venezuela opposition figure Edmundo Gonz\u00e1lez returns from exile after escaping Maduro crackdown",
+          "text": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest"
+        },
+        {
+          "source": "NPR",
+          "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
+          "text": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
+          "text": "His return follows that of his ally, Mar\u00eda Corina Machado, the country\u2019s most popular opposition leader."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 17.196,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
     },
     {
       "title": "Ex-husband and former in-laws of Hong Kong influencer Abby Choi found guilty of murder",
@@ -812,7 +894,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 15.335,
+      "score": 14.844,
       "regions": [
         "china"
       ],
@@ -826,62 +908,63 @@
       "label": "China"
     },
     {
-      "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-      "summary": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-      "short": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left\u2026",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026",
+      "short": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
-          "text": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro."
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "text": "Economists had expected the economy to add 90,000 in the month."
         },
         {
-          "source": "NPR",
-          "title": "Edmundo Gonz\u00e1lez, Venezuela's election winner, returns from exile in Spain",
-          "text": "Gonz\u00e1lez, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest."
+          "source": "The Guardian",
+          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
+          "text": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs"
         },
         {
-          "source": "The New York Times",
-          "title": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
-          "text": "His return follows that of his ally, Mar\u00eda Corina Machado, the country\u2019s most popular opposition leader."
+          "source": "South China Morning Post",
+          "title": "US economy sheds 6,000 jobs in November, missing expectations",
+          "text": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026"
         }
       ],
       "outlets": [
         "bbc",
-        "npr",
-        "nyt"
+        "guardian",
+        "scmp"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
         }
       ],
       "published": "Dec 4",
-      "score": 14.044,
+      "score": 14.258,
       "regions": [
-        "eu"
+        "us"
       ],
       "topics": [
+        "markets",
         "geopolitics"
       ],
       "places": [],
       "in_title": [
-        "eu",
-        "geopolitics"
+        "us",
+        "markets"
       ],
-      "where": "eu",
+      "where": "us",
       "skip": false,
-      "label": "Europe"
+      "label": "US"
     },
     {
       "title": "Jensen Huang\u2019s New Jackets",
@@ -890,9 +973,9 @@
       "short": "The chief executive of Nvidia ditched the leather at his congressional hearing. Why?",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "Nvidia CEO Jensen Huang was grilled by U.S. senators for 3 hours. Here's what we learned",
-          "text": ""
+          "source": "BBC News",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
         },
         {
           "source": "The New York Times",
@@ -901,13 +984,13 @@
         }
       ],
       "outlets": [
-        "cbc",
+        "bbc",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/livestory/nvidia-jensen-huang-us-senate-committee-testimony-alice-spy-9.7444733"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
         },
         {
           "name": "The New York Times",
@@ -915,7 +998,7 @@
         }
       ],
       "published": "Dec 3",
-      "score": 13.417,
+      "score": 12.855,
       "regions": [
         "us"
       ],
@@ -929,6 +1012,150 @@
       "label": "Tech"
     },
     {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "short": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "text": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia\u2019s claims over \u2018fake\u2019 Burnham-Macron call are \u2018ridiculous nonsense\u2019, says UK foreign minister \u2013 Europe live",
+          "text": "This blog is now closed"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 12.468,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "russia_ukraine"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+      "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+      "short": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "text": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 11.474,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "\u2018A dark chapter in our history\u2019: France returns remains of six Indigenous people kept in \u2018human zoo\u2019",
+      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+      "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019",
+      "short": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "\u2018A dark chapter in our history\u2019: France returns remains of six Indigenous people kept in \u2018human zoo\u2019",
+          "text": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "After 134 years, France returns remains of people kept like animals in Paris \u2018human zoo\u2019",
+          "text": "Promises of money and a better life in France lured the men, women and children from their villages and roots in the Amazon. But once in Paris, they were exhibited semi-naked like animals in so-called \u201chuman zoos\u201d, made to play-act as savages for fee-paying crowds\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3376812/after-134-years-france-returns-remains-people-kept-animals-paris-human-zoo"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 11.169,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
       "title": "The 5 Most Revealing Moments From Jensen Huang\u2019s Senate Hearing",
       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
       "summary": "For about three hours, the questioning of the Nvidia chief executive was fierce. \u201cYou don\u2019t have credibility here,\u201d one senator told him.",
@@ -936,8 +1163,8 @@
       "reports": [
         {
           "source": "BBC News",
-          "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
-          "text": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "text": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
         },
         {
           "source": "The New York Times",
@@ -952,7 +1179,7 @@
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o"
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
         },
         {
           "name": "The New York Times",
@@ -960,7 +1187,7 @@
         }
       ],
       "published": "Dec 3",
-      "score": 12.105,
+      "score": 11.115,
       "regions": [
         "us",
         "china"
@@ -975,57 +1202,6 @@
       "where": "us",
       "skip": false,
       "label": "Tech"
-    },
-    {
-      "title": "Russia\u2019s claims over \u2018fake\u2019 Burnham-Macron call are \u2018ridiculous nonsense\u2019, says UK foreign minister \u2013 Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-      "summary": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine",
-      "short": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "text": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Russia\u2019s claims over \u2018fake\u2019 Burnham-Macron call are \u2018ridiculous nonsense\u2019, says UK foreign minister \u2013 Europe live",
-          "text": "UK and France have dismissed as fake a transcript purporting to show the country\u2019s leaders discussing plans to aid Ukraine"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 11.988,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "eu",
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
     },
     {
       "title": "Prepping goes mainstream in Britain as government promotes \u2018Be Ready\u2019 campaign",
@@ -1059,7 +1235,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 11.005,
+      "score": 10.515,
       "regions": [
         "eu"
       ],
@@ -1075,150 +1251,10 @@
       "where": "eu",
       "skip": false,
       "label": "Europe"
-    },
-    {
-      "title": "Carney ditches Canada\u2019s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-      "summary": "Prime minister says the certainties around previous climate plan are now \u2018long gone\u2019 as he outlines strategy favouring investments over regulations",
-      "short": "Prime minister says the certainties around previous climate plan are now \u2018long gone\u2019 as he outlines strategy favouring investments over regulations",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Carney abandons 2030 climate target as his major projects bill advances",
-          "text": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Carney ditches Canada\u2019s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-          "text": "Prime minister says the certainties around previous climate plan are now \u2018long gone\u2019 as he outlines strategy favouring investments over regulations"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 10.95,
-      "regions": [
-        "canada"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "canada"
-      ],
-      "where": "canada",
-      "skip": false,
-      "label": "Canada"
-    },
-    {
-      "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript",
-      "summary": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain\u2019s ambassador in Moscow saying it was a \u201cfake\u201d, while France summoned a senior Russian diplomat in Paris to protest against Moscow\u2019s complaints. Russia says it is convinced that the transcript of\u2026",
-      "short": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain\u2019s ambassador in Moscow saying it was a \u201cfake\u201d, while France summoned\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Russia, UK and France trade barbs, summons over alleged call transcript",
-          "text": "A diplomatic dispute with Russia over a call transcript escalated on Friday, with Britain\u2019s ambassador in Moscow saying it was a \u201cfake\u201d, while France summoned a senior Russian diplomat in Paris to protest against Moscow\u2019s complaints. Russia says it is convinced that the transcript of\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376905/russia-uk-and-france-trade-barbs-summons-over-alleged-call-transcript"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 8.958,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics",
-        "markets"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "eu",
-        "markets",
-        "russia_ukraine"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "What Kim\u2019s trip to a Chinese dairy factory reveals about his economic priorities",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities",
-      "summary": "During his first state visit to China, North Korean leader Kim Jong-un has placed an emphasis on industry and technology with stops at a dairy factory and a modern port in Tianjin, echoing Pyongyang\u2019s plans to upgrade its economy. Kim returned to North Korean territory\u2026",
-      "short": "During his first state visit to China, North Korean leader Kim Jong-un has placed an emphasis on industry and technology with stops at a dairy\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "What Kim\u2019s trip to a Chinese dairy factory reveals about his economic priorities",
-          "text": "During his first state visit to China, North Korean leader Kim Jong-un has placed an emphasis on industry and technology with stops at a dairy factory and a modern port in Tianjin, echoing Pyongyang\u2019s plans to upgrade its economy. Kim returned to North Korean territory\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 8.5,
-      "regions": [
-        "china",
-        "korea_taiwan"
-      ],
-      "topics": [
-        "markets",
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "china",
-        "markets"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "Tech"
     }
   ],
   "markets": {
     "bars": [
-      {
-        "symbol": "N225",
-        "name": "Nikkei",
-        "label": "Nikkei (Thu)",
-        "change_pct": 1.61,
-        "date": "2026-12-03",
-        "date_text": "Thu Dec 3",
-        "close": 61609.9,
-        "close_text": "61,609.90",
-        "source_id": "fred"
-      },
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
@@ -1233,12 +1269,12 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500 (Wed)",
-        "change_pct": -0.04,
-        "date": "2026-12-02",
-        "date_text": "Wed Dec 2",
-        "close": 7401.26,
-        "close_text": "7,401.26",
+        "label": "S&P 500 (Thu)",
+        "change_pct": 0.06,
+        "date": "2026-12-03",
+        "date_text": "Thu Dec 3",
+        "close": 7405.98,
+        "close_text": "7,405.98",
         "source_id": "fred"
       },
       {
@@ -1251,14 +1287,25 @@
         "close": 51156.87,
         "close_text": "51,156.87",
         "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": -2.7,
+        "date": "2026-12-04",
+        "date_text": "Fri Dec 4",
+        "close": 59944.73,
+        "close_text": "59,944.73",
+        "source_id": "fred"
       }
     ],
     "tiles": [
       {
         "label": "S&P 500",
-        "value": "7,401.26",
+        "value": "7,405.98",
         "note": "5.3% below 52-week high",
-        "date_text": "Dec 2"
+        "date_text": "Dec 3"
       },
       {
         "label": "Brent oil",
@@ -1279,9 +1326,9 @@
         "date_text": "Dec 2"
       }
     ],
-    "headline": "Wednesday was red. Thursday was mixed.",
-    "caption": "Latest daily closes: S&P 500 on Wed Dec 2; Nasdaq and Dow and Nikkei on Thu Dec 3. Best: Nikkei +1.61%. Worst: Dow \u22120.20%.",
-    "as_of": "2026-12-03"
+    "headline": "Thursday was mixed. Friday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Thu Dec 3; Nikkei on Fri Dec 4. Best: Nasdaq +0.34%. Worst: Nikkei \u22122.70%.",
+    "as_of": "2026-12-04"
   },
   "trend": {
     "symbol": "SPX",
@@ -1374,11 +1421,15 @@
       {
         "date": "2026-12-02",
         "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
       }
     ],
-    "change_pct": -1.86,
-    "headline": "S&P 500 down 1.9% in a month",
-    "caption": "Daily closes, Nov 2 to Dec 2. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "change_pct": -1.8,
+    "headline": "S&P 500 down 1.8% in a month",
+    "caption": "Daily closes, Nov 2 to Dec 3. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
     "source": {
       "name": "FRED",
       "url": "https://fred.stlouisfed.org/series/SP500"
@@ -1394,7 +1445,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 3",
+      "as_of": "Dec 4",
       "next": {
         "date": "Dec 9",
         "in": "in 5 days"
@@ -1413,7 +1464,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 2",
+      "as_of": "Dec 3",
       "next": {
         "date": "Dec 9",
         "in": "in 5 days"
@@ -1432,7 +1483,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 3",
+      "as_of": "Dec 4",
       "next": {
         "date": "Dec 17",
         "in": "in 13 days"
@@ -1464,9 +1515,9 @@
     },
     {
       "id": "SPX",
-      "short": "S&P 500 \u22120.04%",
-      "sub": "S&P 500 \u22120.04% \u00b7 Dec 2",
-      "text": "S&P 500: 7,401.26, \u22120.04% vs the previous reading (Wed Dec 2)"
+      "short": "S&P 500 +0.06%",
+      "sub": "S&P 500 +0.06% \u00b7 Dec 3",
+      "text": "S&P 500: 7,405.98, +0.06% vs the previous reading (Thu Dec 3)"
     },
     {
       "id": "DJI",
@@ -1476,9 +1527,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei +1.61%",
-      "sub": "Nikkei +1.61% \u00b7 Dec 3",
-      "text": "Nikkei: 61,609.90, +1.61% vs the previous reading (Thu Dec 3)"
+      "short": "Nikkei \u22122.70%",
+      "sub": "Nikkei \u22122.70% \u00b7 Dec 4",
+      "text": "Nikkei: 59,944.73, \u22122.70% vs the previous reading (Fri Dec 4)"
     },
     {
       "id": "BRENT",
@@ -1532,19 +1583,19 @@
       "id": "FED",
       "short": "Fed 3.75\u20134.00%",
       "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
-      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 3); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 4); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
     },
     {
       "id": "BOC",
       "short": "BoC 2.50%",
       "sub": "BoC 2.50% \u00b7 next Dec 9",
-      "text": "Bank of Canada policy rate 2.50% (as of Dec 2); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+      "text": "Bank of Canada policy rate 2.50% (as of Dec 3); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50% \u00b7 next Dec 17",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 3); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 4); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
     },
     {
       "id": "NVDA",
@@ -1656,33 +1707,221 @@
       "US inflation for January (Feb 11, 2027)"
     ]
   },
-  "flow": null,
-  "flow_note": "Big picture failed its checks: use at most 5 destinations",
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "US jobs miss",
+        "detail": "Payrolls unexpectedly fall",
+        "tone": "risk",
+        "title": "US economy sheds 6,000 jobs in November, missing expectations",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+        "outlets": [
+          "BBC News",
+          "The Guardian",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "AI selloff",
+        "detail": "Nvidia shares drop",
+        "tone": "bad",
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
+        "outlets": [
+          "BBC News"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "TSMC Arizona visit",
+        "detail": "Trump visits chip plant",
+        "tone": "progress",
+        "title": "Taiwan Chip Giant\u2019s U.S. Factory In Spotlight Amid Global A.I. Contest",
+        "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "fed-rate-path",
+        "label": "Fed rate path",
+        "fact": "FED",
+        "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9"
+      },
+      {
+        "id": "us-hiring",
+        "label": "US hiring",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ai-spending",
+        "label": "AI spending",
+        "fact": "NVDA",
+        "sub": "NVDA \u22120.76% \u00b7 Dec 3"
+      },
+      {
+        "id": "chip-supply",
+        "label": "Chip supply",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "fed-rate-path",
+        "lands": "loans",
+        "weight": 3,
+        "why": "Softer hiring raises the chance the Fed holds or cuts, easing mortgage and card rates.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "us-hiring",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "A monthly payroll decline signals cooling labor demand, which weakens wage growth.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ai-spending",
+        "lands": "tech",
+        "weight": 3,
+        "why": "AI investment worries hit Nvidia shares, reducing the value of tech-heavy holdings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "chip-supply",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Onshoring advanced chips reduces tariff and supply-chain risk, easing imported electronics costs.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "US jobs miss \u2192 Fed rate path \u2192 Borrowing costs (major)",
+      "US jobs miss \u2192 US hiring \u2192 Jobs and wages (notable)",
+      "AI selloff \u2192 AI spending \u2192 Your tech stocks (major)",
+      "TSMC Arizona visit \u2192 Chip supply \u2192 Prices of imported goods (notable)"
+    ],
+    "how": [
+      {
+        "event": "US jobs miss",
+        "tone": "risk",
+        "channel": "Fed rate path",
+        "lands": "Borrowing costs",
+        "why": "Softer hiring raises the chance the Fed holds or cuts, easing mortgage and card rates.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "US jobs miss",
+        "tone": "risk",
+        "channel": "US hiring",
+        "lands": "Jobs and wages",
+        "why": "A monthly payroll decline signals cooling labor demand, which weakens wage growth.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "AI selloff",
+        "tone": "bad",
+        "channel": "AI spending",
+        "lands": "Your tech stocks",
+        "why": "AI investment worries hit Nvidia shares, reducing the value of tech-heavy holdings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "TSMC Arizona visit",
+        "tone": "progress",
+        "channel": "Chip supply",
+        "lands": "Prices of imported goods",
+        "why": "Onshoring advanced chips reduces tariff and supply-chain risk, easing imported electronics costs.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 6586,
+      "output_tokens": 10977
+    }
+  },
+  "flow_note": null,
   "disclosure": null,
   "notes": [
-    "231 articles from 7 outlets, published Thu 7:00 a.m. to Fri 7:00 a.m. ET.",
+    "279 articles from 7 outlets, published Thu 12:53 p.m. to Fri 12:53 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (6,586 tokens in, 10,977 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
-  "warnings": [
-    "Big picture failed its checks: use at most 5 destinations"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
       {
         "symbol": "SPX",
         "label": "S&P 500",
-        "value": "7,401.26",
-        "change": "\u22121.9%",
+        "value": "7,405.98",
+        "change": "\u22121.8%",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 2",
+        "date_text": "Dec 3",
         "since_text": "Nov 2",
-        "size": 1.8582756517357444,
+        "size": 1.7956878033256434,
         "points": [
           {
             "date": "2026-11-02",
@@ -1771,6 +2010,10 @@
           {
             "date": "2026-12-02",
             "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
           }
         ]
       },
@@ -2408,15 +2651,15 @@
         "month": "\u221225.5%",
         "stories": [
           {
-            "title": "Nvidia\u2019s Huang warned \u2018further investigation is warranted\u2019 at Senate grilling \u2013 US politics live",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+            "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+            "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
           },
           {
-            "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
-            "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+            "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
           }
         ],
-        "more": 8
+        "more": 12
       },
       {
         "ticker": "GOOGL",
@@ -2730,16 +2973,7 @@
           }
         ],
         "month": "+5.4%",
-        "stories": [
-          {
-            "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
-            "url": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html"
-          },
-          {
-            "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-            "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-          }
-        ],
+        "stories": [],
         "more": 0
       },
       {
@@ -2852,62 +3086,63 @@
     "note": null
   },
   "concept": {
-    "title": "Why strong jobs data can hurt stocks",
+    "title": "Why AI worries hit AI stocks first",
     "steps": [
       {
-        "label": "Strong hiring persists",
-        "detail": "Firms keep adding workers, which supports consumer spending and wage growth."
+        "label": "AI confidence dips",
+        "detail": "Investors question future AI spending, the story says, weighing on tech and AI shares."
       },
       {
-        "label": "Inflation pressure builds",
-        "detail": "Tight labor markets can push prices higher, keeping the Fed focused on inflation."
+        "label": "Growth expectations fall",
+        "detail": "AI shares are priced on future earnings, so lower expectations reduce their value."
       },
       {
-        "label": "Fed raises rates",
-        "detail": "With jobs solid, the Fed can raise its policy rate without risking employment."
+        "label": "Valuations compress",
+        "detail": "Investors pay less for each expected dollar of future profit."
       },
       {
-        "label": "Stock multiples fall",
-        "detail": "Higher rates make future corporate earnings worth less in today's dollars."
+        "label": "Indexes fall",
+        "detail": "Large AI companies drag down broader US stock indexes."
       }
     ],
-    "explain": "When hiring is strong, workers can demand higher pay. Those pay gains can feed inflation. A central bank that worries about inflation will raise its policy rate. Higher rates reduce the current value of future company profits, so share prices can fall even if the economy looks strong.",
-    "today": "The Fed is expected to raise rates next week after a solid labor market gave it room to focus on inflation.",
-    "remember": "Good jobs news can be bad stock news when inflation is high.",
+    "explain": "AI companies often trade at high prices because investors expect strong future earnings. When confidence in those earnings slips, the price falls even if current profits are unchanged. Because big AI stocks carry heavy weight in broad indexes, their decline pulls the whole market lower.",
+    "today": "Ongoing AI concerns drove down Nvidia and other key AI shares, and broader US markets slid.",
+    "remember": "Uncertainty about future AI earnings lowers what investors will pay today.",
     "story": {
-      "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
       "outlets": [
-        "The New York Times"
+        "BBC News"
       ]
     },
     "number": 19
   },
   "lead": {
-    "question": "Will Nvidia's style shift lower Washington risk?",
+    "question": "Will weak jobs bring Fed support or signal a slowdown?",
     "bull": {
-      "headline": "Image shift calms Washington",
+      "headline": "Soft jobs ease Fed pressure",
       "points": [
-        "If the new look signals a less confrontational tone, senators may ease pressure on Nvidia.",
-        "If media attention stays on the jacket, harder semiconductor questions get less airtime.",
-        "If investors read the change as disciplined, Nvidia's stock avoids a political discount."
+        "If the Fed sees the jobs miss as reason to avoid further hikes, equities can gain.",
+        "If rate expectations fall, growth and tech stocks may benefit from lower discount rates.",
+        "If the unemployment dip reflects people leaving the labor force, wage pressure could ease."
       ]
     },
     "bear": {
-      "headline": "Image shift lacks substance",
+      "headline": "Job losses signal wider slowdown",
       "points": [
-        "If lawmakers see the wardrobe change as costume, they may press harder on semiconductor practices.",
-        "If the style story dominates coverage, Nvidia's policy problems remain unresolved and resurface later.",
-        "If shareholders view the focus on clothing as distraction, Nvidia's credibility with Washington erodes."
+        "If employers pull back hiring, consumer spending and corporate earnings may weaken.",
+        "If the labor market softens further, recession risk rises and stocks fall.",
+        "If the Fed is slow to respond, tighter financial conditions could deepen the damage."
       ]
     },
-    "watch": "Watch whether the congressional hearing moves from style to substantive semiconductor oversight questions.",
+    "watch": "Watch whether next week's Fed statement signals rates staying put or further hikes.",
     "story": {
-      "title": "Jensen Huang\u2019s New Jackets",
-      "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
       "outlets": [
-        "CBC News",
-        "The New York Times"
+        "BBC News",
+        "The Guardian",
+        "South China Morning Post"
       ]
     }
   },
@@ -2919,15 +3154,8 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
-            "outlets": [
-              "South China Morning Post"
-            ]
-          },
-          {
-            "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
-            "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+            "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
             "outlets": [
               "South China Morning Post"
             ]
@@ -2939,17 +3167,27 @@
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "CLP Power vows to provide enough electricity to fuel AI development, Northern Metropolis",
-            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376872/clp-power-vows-provide-enough-electricity-fuel-ai-development-northern-metropolis",
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
             "outlets": [
-              "South China Morning Post"
+              "BBC News",
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch"
             ]
           },
           {
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+            "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+            "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
             "outlets": [
               "BBC News"
+            ]
+          },
+          {
+            "title": "Vance faces scrutiny over role in Huang\u2019s return as Nvidia CEO",
+            "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
+            "outlets": [
+              "The Guardian"
             ]
           }
         ]
@@ -2959,8 +3197,8 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "Nvidia\u2019s Huang warned \u2018further investigation is warranted\u2019 at Senate grilling \u2013 US politics live",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+            "title": "US states fight for AI safety as Trump\u2019s government refuses: \u2018When things go wrong, it\u2019s already too late\u2019",
+            "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
             "outlets": [
               "The Guardian"
             ]
@@ -2976,7 +3214,7 @@
       }
     ],
     "hiring": {
-      "text": "107 of 254 posts in Hacker News's December \"Who is hiring?\" thread mention AI (42%), up from 38% in November.",
+      "text": "109 of 259 posts in Hacker News's December \"Who is hiring?\" thread mention AI (42%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -2992,7 +3230,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 4",
-      "status": "Eisenkot coalition bid faces Bennett ultimatum; US plans 500 troops for Gaza; boy drowns in flooding; Lebanon-Hezbollah clashes.",
+      "status": "Eisenkot coalition faces deadline; US plans Gaza troops; West Bank settlers attack; boy drowns; Lebanon-Hezbollah clash.",
       "market_impact": 1,
       "actors": [
         {
@@ -3002,16 +3240,16 @@
           "red_line": "Bennett says he will not join a government that relies on an Arab party's support.",
           "links": [
             {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            },
+            {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
             },
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376635/eisenkots-path-ousting-israel-pm-netanyahu-narrows-after-key-allys-new-demand"
             }
           ]
         },
@@ -3055,99 +3293,6 @@
       "updated": "2026-12-04"
     },
     {
-      "key": "red_sea",
-      "conflict": "Red Sea shipping",
-      "label": "Red Sea",
-      "moves": "shipping",
-      "fresh": true,
-      "updated_text": "Dec 4",
-      "status": "Houthis attack Riyadh and Saudi oil/financial targets, kill Yemeni soldiers and advance on Aden; Pakistan sends troops to Saudi Arabia.",
-      "market_impact": 3,
-      "actors": [
-        {
-          "name": "Houthi militia",
-          "wants": "Advance toward Aden; strike Saudi oil, gas, financial targets and Riyadh.",
-          "leverage": "Missile and drone attacks on Saudi infrastructure; ground advances toward Aden.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
-            }
-          ]
-        },
-        {
-          "name": "Saudi Arabia",
-          "wants": "Defend Saudi territory, economy and infrastructure from Houthi attacks.",
-          "leverage": "Saudi-led coalition strikes on Ras Isa; Pakistani troops to bolster defenses.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
-            }
-          ]
-        },
-        {
-          "name": "Yemeni government",
-          "wants": "Defend Aden and other territory from Houthi advance.",
-          "leverage": "Saudi-backed forces, though losses mount as Houthis advance.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/25/yemen-houthis-advance-aden"
-            }
-          ]
-        },
-        {
-          "name": "Pakistan",
-          "wants": "Support Saudi Arabia's defenses against Houthi attacks.",
-          "leverage": "Deployment of Pakistani troops to Saudi Arabia.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
-            },
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks"
-            }
-          ]
-        }
-      ],
-      "updated": "2026-12-04"
-    },
-    {
       "key": "korea",
       "conflict": "Korean Peninsula",
       "label": "Korean Peninsula",
@@ -3172,8 +3317,8 @@
               "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3376735/kim-state-visit-underscores-rebound-china-north-korea-ties"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3376552/kim-jong-uns-beijing-entourage-signals-economy-and-geopolitics-top-pyongyangs-agenda"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
             }
           ]
         },
@@ -3234,8 +3379,8 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 1,
-      "articles": 1,
+      "outlets": 0,
+      "articles": 0,
       "impact": null
     },
     {
@@ -3246,9 +3391,9 @@
       "lon": 42.5,
       "moves": "shipping",
       "side": null,
-      "outlets": 2,
-      "articles": 2,
-      "impact": 3
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
     },
     {
       "key": "donbas",
@@ -3270,8 +3415,8 @@
       "lon": 119.6,
       "moves": "chips",
       "side": null,
-      "outlets": 0,
-      "articles": 0,
+      "outlets": 1,
+      "articles": 1,
       "impact": null
     },
     {
@@ -3294,8 +3439,8 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 3,
-      "articles": 5,
+      "outlets": 4,
+      "articles": 7,
       "impact": 1
     }
   ],
@@ -3412,5 +3557,5 @@
     "is_question_day": true
   },
   "concept_count": 19,
-  "built_line": "Built from 295 articles published Thu 7:00 a.m. to Fri 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (38,975 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 337 articles published Thu 12:53 p.m. to Fri 12:53 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (48,095 tokens) from those sources only; code rejects any number they don't contain."
 }
