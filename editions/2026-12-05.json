@@ -2,11 +2,11 @@
   "date": "2026-12-05",
   "date_long": "Saturday, December 5, 2026",
   "number": 24,
-  "compiled": "12:54 p.m.",
+  "compiled": "1:11 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 12:54 p.m. to Sat 12:54 p.m. ET",
+  "window": "Fri 1:11 p.m. to Sat 1:11 p.m. ET",
   "read_minutes": 5,
-  "words": 1045,
+  "words": 1107,
   "five": [
     {
       "title": "Supreme Court Allows Execution of Fort Hood Shooter",
@@ -65,7 +65,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 21.424,
+      "score": 21.402,
       "regions": [
         "us"
       ],
@@ -77,7 +77,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The Supreme Court denied a pause; Nidal Hasan, convicted of killing 13 at Fort Hood in 2009, is scheduled for a firing squad Saturday."
+      "situation": "The Supreme Court refused to pause it. Nidal Hasan, convicted of the 2009 Fort Hood killings, faces a firing squad Saturday; a last-ditch bid continues."
     },
     {
       "title": "Trump picks Mike Waltz as next White House press secretary",
@@ -141,7 +141,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 21.082,
+      "score": 21.059,
       "regions": [
         "us"
       ],
@@ -153,7 +153,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Trump named UN Ambassador Mike Waltz as press secretary; he starts in January, filling a role vacant after Katie Zacharia's five-day tenure."
+      "situation": "Waltz, currently UN ambassador, becomes press secretary in January, filling a job left vacant after Katie Zacharia's five-day tenure in October."
     },
     {
       "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
@@ -212,7 +212,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.324,
+      "score": 19.301,
       "regions": [
         "us"
       ],
@@ -226,7 +226,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Ex-Trump adviser John Bolton was sentenced to six months in federal prison and fined $2.25 mn for retaining classified information for a memoir."
+      "situation": "John Bolton, Trump's former national security adviser, was sentenced to six months in prison and a $2.25 million fine for retaining classified information for a memoir."
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -285,7 +285,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 18.453,
+      "score": 18.43,
       "regions": [
         "us"
       ],
@@ -300,7 +300,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "F-16 crashed near Strait of Hormuz; pilot ejected near Oman and was rescued by US drone boat in under an hour; cause unclear."
+      "situation": "An F-16 crashed in the Strait of Hormuz; a drone boat rescued the pilot. It is unclear whether an Iranian missile hit the jet."
     },
     {
       "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
@@ -344,7 +344,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 11.957,
+      "score": 11.935,
       "regions": [
         "china"
       ],
@@ -356,7 +356,7 @@
       "where": "china",
       "skip": false,
       "label": "China",
-      "situation": "A truck fire in a Fujian expressway tunnel around midnight killed 26; the victims were passengers on a coach behind the burning vehicle."
+      "situation": "A truck's tyre caught fire and ignited cargo in a Fujian tunnel around midnight, killing 26 people, passengers on a coach behind it, CCTV said."
     }
   ],
   "regions": [
@@ -385,7 +385,7 @@
           }
         ],
         "published": "Dec 5",
-        "score": 7.844,
+        "score": 7.822,
         "regions": [
           "japan",
           "eu"
@@ -403,7 +403,7 @@
         "label": "Japan"
       },
       "more": [],
-      "why": "Japan's use of foreign defence firms expands arms supply chains and can move defence stocks and regional security ties."
+      "why": "Japanese orders from foreign defence firms tie suppliers into a build-up that is hard to reverse, a demand signal for defence stocks."
     }
   ],
   "stories": [
@@ -464,7 +464,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 21.424,
+      "score": 21.402,
       "regions": [
         "us"
       ],
@@ -539,7 +539,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 21.082,
+      "score": 21.059,
       "regions": [
         "us"
       ],
@@ -609,7 +609,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.324,
+      "score": 19.301,
       "regions": [
         "us"
       ],
@@ -681,7 +681,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 18.453,
+      "score": 18.43,
       "regions": [
         "us"
       ],
@@ -739,7 +739,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 11.957,
+      "score": 11.935,
       "regions": [
         "china"
       ],
@@ -784,7 +784,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 11.205,
+      "score": 11.183,
       "regions": [
         "china"
       ],
@@ -806,7 +806,7 @@
         {
           "source": "The New York Times",
           "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-          "text": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held."
+          "text": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company, authorities said. Three foreigners were among those killed, in a rare attack on Western interests."
         },
         {
           "source": "South China Morning Post",
@@ -829,7 +829,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 10.983,
+      "score": 10.961,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -872,7 +872,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 10.022,
+      "score": 10.0,
       "regions": [
         "india"
       ],
@@ -915,7 +915,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 9.577,
+      "score": 9.555,
       "regions": [
         "eu"
       ],
@@ -962,7 +962,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 9.423,
+      "score": 9.401,
       "regions": [
         "us"
       ],
@@ -1434,19 +1434,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "AI claims checked",
-        "detail": "AI advantage overstated",
-        "tone": "risk",
-        "title": "Fact-Checking Trump\u2019s Statements on A.I.",
-        "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-        "outlets": [
-          "The New York Times"
-        ]
-      },
-      {
-        "key": "e2",
-        "label": "Iran escalation",
-        "detail": "Full-scale war hinted",
+        "label": "Iran war escalation",
+        "detail": "Full-scale war hints",
         "tone": "risk",
         "title": "Trump Calls Iran War\u2019s Political Toll a \u2018Small Price to Pay\u2019 and Hints at Full-Scale War",
         "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
@@ -1455,62 +1444,70 @@
         ]
       },
       {
-        "key": "e3",
-        "label": "Canada tariff push",
+        "key": "e2",
+        "label": "Canada tariff lobbying",
         "detail": "Disneyland diplomacy",
-        "tone": "progress",
+        "tone": "neutral",
         "title": "Canada woos state politicians with Disneyland diplomacy",
         "url": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371",
         "outlets": [
           "CBC News"
         ]
+      },
+      {
+        "key": "e3",
+        "label": "AI regulation protests",
+        "detail": "London datacentre moratorium",
+        "tone": "risk",
+        "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "outlets": [
+          "The Guardian"
+        ]
       }
     ],
     "channels": [
       {
-        "id": "ai-spending",
-        "label": "AI spending",
-        "fact": "NVDA",
-        "sub": "NVDA \u22127.81% \u00b7 Dec 4"
-      },
-      {
-        "id": "oil-prices",
-        "label": "Oil prices",
+        "id": "oil-supply-risk",
+        "label": "Oil supply risk",
         "fact": "BRENT",
         "sub": "Brent $98.28 \u00b7 Dec 1"
       },
       {
-        "id": "us-canada-trade",
-        "label": "US-Canada trade",
+        "id": "canadian-dollar",
+        "label": "Canadian dollar",
         "fact": "USDCAD",
         "sub": "C$ per US$ 1.44 \u00b7 Nov 23"
+      },
+      {
+        "id": "tariff-risk",
+        "label": "Tariff risk",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ai-regulation-risk",
+        "label": "AI regulation risk",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
-      {
-        "id": "funds",
-        "label": "Your index funds",
-        "sub": "S&P 500, Nasdaq, retirement",
-        "measure": "the value of index funds",
-        "good": "up",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "id": "tech",
-        "label": "Your tech stocks",
-        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
-        "measure": "the value of these stocks",
-        "good": "up",
-        "direction": "down",
-        "effect": "bad"
-      },
       {
         "id": "prices",
         "label": "Gas and grocery prices",
         "sub": "fuel and food costs",
         "measure": "fuel and food prices",
         "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
         "direction": "unclear",
         "effect": "mixed"
       },
@@ -1520,140 +1517,119 @@
         "sub": "tariffs, supply chains",
         "measure": "prices of imported goods",
         "good": "down",
-        "direction": "down",
-        "effect": "good"
+        "direction": "unclear",
+        "effect": "mixed"
       },
       {
-        "id": "currencies",
-        "label": "Currencies and travel",
-        "sub": "CAD, INR, JPY vs USD",
-        "measure": "the US dollar against those currencies",
-        "good": "none",
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
         "direction": "down",
-        "effect": "neutral"
+        "effect": "bad"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "ai-spending",
-        "lands": "tech",
+        "channel": "oil-supply-risk",
+        "lands": "prices",
         "weight": 3,
-        "why": "Doubts about the White House's AI claims lower growth assumptions for data-center demand, hitting chip and cloud shares.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "e1",
-        "channel": "ai-spending",
-        "lands": "funds",
-        "weight": 2,
-        "why": "AI tech selloff drags broad equity index funds lower.",
-        "direction": "down",
+        "why": "A wider US-Iran conflict could disrupt oil shipments through the Strait of Hormuz, lifting crude prices and pushing pump prices higher.",
+        "direction": "up",
         "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "oil-prices",
-        "lands": "prices",
-        "weight": 3,
-        "why": "Iran escalation hints raise supply-risk fears for Hormuz shipments, yet oil prices recently fell on demand concerns.",
+        "channel": "canadian-dollar",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "Ottawa's appeal to state politicians aims to soften tariffs, which could strengthen the Canadian dollar and reduce travel costs for Americans, but it's unresolved.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "e2",
+        "channel": "tariff-risk",
+        "lands": "goods",
+        "weight": 2,
+        "why": "If diplomacy fails, tariffs on Canadian goods stay, making imports pricier; if it works, those price pressures ease.",
         "direction": "unclear",
         "effect": "mixed"
       },
       {
         "event": "e3",
-        "channel": "us-canada-trade",
-        "lands": "goods",
+        "channel": "ai-regulation-risk",
+        "lands": "tech",
         "weight": 2,
-        "why": "Canadian diplomatic push to prevent tariffs lowers the likely future cost of imported goods.",
+        "why": "Protesters seek a halt to new datacentres, raising the risk of slower AI expansion and hitting profits at major tech companies.",
         "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "e3",
-        "channel": "us-canada-trade",
-        "lands": "currencies",
-        "weight": 1,
-        "why": "Reduced US-Canada trade friction supports the Canadian dollar, pushing the US dollar lower.",
-        "direction": "down",
-        "effect": "neutral"
+        "effect": "bad"
       }
     ],
     "rows": [
-      "AI claims checked \u2192 AI spending \u2192 Your tech stocks (major)",
-      "AI claims checked \u2192 AI spending \u2192 Your index funds (notable)",
-      "Iran escalation \u2192 Oil prices \u2192 Gas and grocery prices (major)",
-      "Canada tariff push \u2192 US-Canada trade \u2192 Prices of imported goods (notable)",
-      "Canada tariff push \u2192 US-Canada trade \u2192 Currencies and travel (minor)"
+      "Iran war escalation \u2192 Oil supply risk \u2192 Gas and grocery prices (major)",
+      "Canada tariff lobbying \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Canada tariff lobbying \u2192 Tariff risk \u2192 Prices of imported goods (notable)",
+      "AI regulation protests \u2192 AI regulation risk \u2192 Your tech stocks (notable)"
     ],
     "how": [
       {
-        "event": "AI claims checked",
+        "event": "Iran war escalation",
         "tone": "risk",
-        "channel": "AI spending",
-        "lands": "Your tech stocks",
-        "why": "Doubts about the White House's AI claims lower growth assumptions for data-center demand, hitting chip and cloud shares.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "AI claims checked",
-        "tone": "risk",
-        "channel": "AI spending",
-        "lands": "Your index funds",
-        "why": "AI tech selloff drags broad equity index funds lower.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "Iran escalation",
-        "tone": "risk",
-        "channel": "Oil prices",
+        "channel": "Oil supply risk",
         "lands": "Gas and grocery prices",
-        "why": "Iran escalation hints raise supply-risk fears for Hormuz shipments, yet oil prices recently fell on demand concerns.",
+        "why": "A wider US-Iran conflict could disrupt oil shipments through the Strait of Hormuz, lifting crude prices and pushing pump prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Canada tariff lobbying",
+        "tone": "neutral",
+        "channel": "Canadian dollar",
+        "lands": "Currencies and travel",
+        "why": "Ottawa's appeal to state politicians aims to soften tariffs, which could strengthen the Canadian dollar and reduce travel costs for Americans, but it's unresolved.",
         "direction": "unclear",
         "effect": "mixed"
       },
       {
-        "event": "Canada tariff push",
-        "tone": "progress",
-        "channel": "US-Canada trade",
+        "event": "Canada tariff lobbying",
+        "tone": "neutral",
+        "channel": "Tariff risk",
         "lands": "Prices of imported goods",
-        "why": "Canadian diplomatic push to prevent tariffs lowers the likely future cost of imported goods.",
-        "direction": "down",
-        "effect": "good"
+        "why": "If diplomacy fails, tariffs on Canadian goods stay, making imports pricier; if it works, those price pressures ease.",
+        "direction": "unclear",
+        "effect": "mixed"
       },
       {
-        "event": "Canada tariff push",
-        "tone": "progress",
-        "channel": "US-Canada trade",
-        "lands": "Currencies and travel",
-        "why": "Reduced US-Canada trade friction supports the Canadian dollar, pushing the US dollar lower.",
+        "event": "AI regulation protests",
+        "tone": "risk",
+        "channel": "AI regulation risk",
+        "lands": "Your tech stocks",
+        "why": "Protesters seek a halt to new datacentres, raising the risk of slower AI expansion and hitting profits at major tech companies.",
         "direction": "down",
-        "effect": "neutral"
+        "effect": "bad"
       }
     ],
     "model": "deepseek-v4-pro",
     "usage": {
       "input_tokens": 3114,
-      "output_tokens": 6413
+      "output_tokens": 5815
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "213 articles from 7 outlets, published Fri 12:54 p.m. to Sat 12:54 p.m. ET.",
+    "218 articles from 7 outlets, published Fri 1:11 p.m. to Sat 1:11 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,114 tokens in, 6,413 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,114 tokens in, 5,815 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
-  "warnings": [
-    "NYT Top Stories failed: TypeError"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -2835,56 +2811,58 @@
     "note": null
   },
   "concept": {
-    "title": "Why fact-checks can deflate AI stock premiums",
+    "title": "How chokepoints turn small fires systemic",
     "steps": [
       {
-        "label": "Official claims shape expectations",
-        "detail": "Investors read a leader's AI statements as a signal of future tech demand."
+        "label": "One route closes",
+        "detail": "A truck fire in an expressway tunnel blocks the entire route."
       },
       {
-        "label": "Expectations lift AI valuations",
-        "detail": "Chip and platform stocks rise as the implied AI buildout gets priced in."
+        "label": "Traffic backs up",
+        "detail": "Delays spread from the tunnel to connected roads and nearby cities."
       },
       {
-        "label": "Fact-check challenges premise",
-        "detail": "A report that contradicts the official claim removes support for that expected demand."
+        "label": "Cargo is stranded",
+        "detail": "Goods cannot move, so deliveries miss deadlines and costs rise."
       },
       {
-        "label": "Prices re-rate lower",
-        "detail": "Stocks fall without new sales data because the forecast, not the reported number, changed."
+        "label": "Network has no spare",
+        "detail": "With few alternate routes, one blocked tunnel stops the surrounding freight system."
       }
     ],
-    "explain": "Stocks price expected earnings. When a widely repeated official claim inflates those expectations, a credible fact-check can remove the support. The re-rating happens before any revenue miss because the market is trading the forecast, not the reported numbers.",
-    "today": "Story 6 fact-checks Trump's AI claims on the same day Nvidia's stock fell sharply.",
-    "remember": "Prices trade on expected facts, not only confirmed ones.",
+    "explain": "A chokepoint is one narrow path many routes must share. When it fails, the whole network around it stops even if the fire is small. The economic harm comes from lost time and forced detours, not just the accident itself. Networks without spare routes amplify one local failure into many missed deliveries.",
+    "today": "A truck fire in a Fujian expressway tunnel killed 26 and showed how one blocked tunnel can sever a freight route.",
+    "remember": "A network is only as strong as its narrowest chokepoint.",
     "story": {
-      "title": "Fact-Checking Trump\u2019s Statements on A.I.",
-      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
       "outlets": [
-        "The New York Times"
+        "The Economic Times",
+        "The Guardian",
+        "South China Morning Post"
       ]
     },
     "number": 20
   },
   "lead": {
-    "question": "Does the downed jet become an oil supply shock?",
+    "question": "Will the Strait of Hormuz jet loss lift oil prices?",
     "bull": {
-      "headline": "De-escalation keeps oil routes open",
+      "headline": "War risk lifts Brent higher",
       "points": [
-        "If the pilot rescue is treated as an accident, markets may not price any disruption.",
-        "If Washington avoids blaming Iran outright, no immediate retaliation is expected.",
-        "If the Strait remains calm afterward, oil risk premium stays low."
+        "If the US blames Iran, retaliation threats could disrupt tanker traffic near the Strait.",
+        "If escalation fears grow, buyers may pay a premium for secure oil supply.",
+        "If supply interruptions seem possible, oil prices can move before barrels are lost."
       ]
     },
     "bear": {
-      "headline": "Downed jet sparks wider Iran war",
+      "headline": "Incident contained, oil stays soft",
       "points": [
-        "If investigators find the jet was attacked, pressure for a military response could rise.",
-        "If fighting spreads across the Strait, oil tanker routes and energy prices face disruption risk.",
-        "If rhetoric hardens, markets could price a sustained risk premium into indexes."
+        "If investigators call the loss mechanical, no retaliation follows.",
+        "If Trump calls the pilot safe and cause unknown, markets may treat this as one-off.",
+        "If Brent's earlier decline resumes, markets may see no supply threat."
       ]
     },
-    "watch": "Watch whether US officials identify a cause or announce any military response in the Strait.",
+    "watch": "Watch whether the US and Iran describe the jet loss as an accident or an attack.",
     "story": {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
@@ -2901,6 +2879,19 @@
   "ai": {
     "buckets": [
       {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+            "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
@@ -2909,6 +2900,13 @@
             "url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
             "outlets": [
               "South China Morning Post"
+            ]
+          },
+          {
+            "title": "U.S.-China A.I. Race Creates a World of Nervous Spectators",
+            "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+            "outlets": [
+              "The New York Times"
             ]
           },
           {
@@ -2925,15 +2923,6 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "Jensen Huang does not recall",
-            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-            "outlets": [
-              "The New York Times",
-              "TechCrunch",
-              "The Verge"
-            ]
-          },
-          {
             "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
             "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
             "outlets": [
@@ -2945,6 +2934,13 @@
             "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
             "outlets": [
               "The Guardian"
+            ]
+          },
+          {
+            "title": "In Interview With Lawmakers, Nvidia\u2019s C.E.O. Said \u2018I Do Not Recall\u2019 138 Times",
+            "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+            "outlets": [
+              "The New York Times"
             ]
           }
         ]
@@ -2967,7 +2963,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 5",
-      "status": "US F-16 crashes into Strait and pilot rescued; Trump hints at full-scale war; Pakistan offers talks; Iran vows to break naval blockade.",
+      "status": "US F-16 crashed and pilot rescued; Trump hints at full-scale war; Pakistan offers talks; Iran vows to break naval blockade.",
       "market_impact": 2,
       "actors": [
         {
@@ -3001,10 +2997,6 @@
               "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"
-            },
-            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html"
             }
@@ -3026,18 +3018,91 @@
       "updated": "2026-12-05"
     },
     {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 5",
+      "status": "Eisenkot races to form government before deadline; US plans Gaza troops; boy drowns; Lebanon-Hezbollah clash.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Form a new government under Eisenkot before Sunday deadline; secure ultra-Orthodox party backing.",
+          "leverage": "Negotiations with Bennett, ultra-Orthodox parties and Arab parties to build coalition.",
+          "red_line": "Bennett says he will not join a government that relies on an Arab party's support.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Send 500 international troops to Gaza to establish security, control and facilitate demilitarisation.",
+          "leverage": "Deployment of 500 international troops; mission described as vague.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+            }
+          ]
+        },
+        {
+          "name": "United Nations",
+          "wants": "Protect Gaza staff from Israeli targeting and reduce danger to others.",
+          "leverage": "Dismissing 70 Gaza staff whose presence could endanger others.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
+            }
+          ]
+        },
+        {
+          "name": "Lebanon",
+          "wants": "Restore government monopoly on violence after seizing explosives destined for Hezbollah.",
+          "leverage": "Seizure of explosives; first test of government resolve.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-05"
+    },
+    {
       "key": "donbas",
       "conflict": "Russia and Ukraine",
       "label": "Donbas",
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 5",
-      "status": "Russian strikes kill in Kyiv and damage German Embassy; UK says over 600,000 Russian troops killed; Putin to skip G20.",
+      "status": "Russian strikes kill 4 in Kyiv shopping centre; UK says 600,000 Russian troops killed; Putin to skip G20.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
-          "wants": "Conduct missile and drone attacks on Ukrainian cities; block Europe from Ukraine talks using bogus transcript.",
+          "wants": "Conduct missile and drone attacks on Ukrainian cities; block Europe from talks using bogus transcript.",
           "leverage": "Ballistic missiles, cruise missiles, drones; bogus transcript to block Europe from Ukraine talks.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3046,12 +3111,12 @@
               "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
             },
             {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
-            },
-            {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
             }
           ]
         },
@@ -3082,8 +3147,8 @@
               "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
             }
           ]
         },
@@ -3104,79 +3169,6 @@
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-            }
-          ]
-        }
-      ],
-      "updated": "2026-12-05"
-    },
-    {
-      "key": "taiwan",
-      "conflict": "Taiwan Strait",
-      "label": "Taiwan Strait",
-      "moves": "chips",
-      "fresh": true,
-      "updated_text": "Dec 5",
-      "status": "Taiwan DPP wins best local result; KMT holds Taipei; Beijing reaffirms reunification; TSMC pledges additional US$100 billion in US; Trump visits factory.",
-      "market_impact": 2,
-      "actors": [
-        {
-          "name": "China",
-          "wants": "Reunification; Taiwan local election results won't alter cross-strait course.",
-          "leverage": "Meetings with local Taiwanese leaders; slams Japan's military expansion near Taiwan.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/military/article/3376324/pla-daily-slams-japans-push-accelerate-military-expansion-near-taiwan"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
-            }
-          ]
-        },
-        {
-          "name": "Taiwan",
-          "wants": "Hold cross-strait dialogue with Shanghai; build on DPP gains in local elections.",
-          "leverage": "Local election results and planned Taipei-Shanghai dialogue provide political momentum.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3376316/taipei-plans-key-dialogue-shanghai-uncertainties-remain-both-sides"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "wants": "Onshore chipmaking and lead AI race with China.",
-          "leverage": "TSMC additional US$100 billion investment and Arizona factory.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"
             }
           ]
         }
@@ -3231,7 +3223,7 @@
       "side": null,
       "outlets": 1,
       "articles": 2,
-      "impact": 2
+      "impact": 1
     },
     {
       "key": "korea",
@@ -3253,9 +3245,9 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 1,
-      "articles": 1,
-      "impact": null
+      "outlets": 2,
+      "articles": 2,
+      "impact": 1
     }
   ],
   "weekly": null,
@@ -3371,5 +3363,5 @@
     "is_question_day": false
   },
   "concept_count": 20,
-  "built_line": "Built from 244 articles published Fri 12:54 p.m. to Sat 12:54 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (44,828 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 249 articles published Fri 1:11 p.m. to Sat 1:11 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (39,600 tokens) from those sources only; code rejects any number they don't contain."
 }
