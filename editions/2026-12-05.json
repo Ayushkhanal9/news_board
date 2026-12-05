@@ -2,11 +2,11 @@
   "date": "2026-12-05",
   "date_long": "Saturday, December 5, 2026",
   "number": 24,
-  "compiled": "7:00 a.m.",
+  "compiled": "12:54 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 7:00 a.m. to Sat 7:00 a.m. ET",
+  "window": "Fri 12:54 p.m. to Sat 12:54 p.m. ET",
   "read_minutes": 5,
-  "words": 1058,
+  "words": 1045,
   "five": [
     {
       "title": "Supreme Court Allows Execution of Fort Hood Shooter",
@@ -17,7 +17,7 @@
         {
           "source": "BBC News",
           "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+          "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
         },
         {
           "source": "CBC News",
@@ -65,7 +65,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 21.916,
+      "score": 21.424,
       "regions": [
         "us"
       ],
@@ -77,7 +77,83 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Supreme Court denied a stay; Nidal Hasan, convicted in the 2009 Fort Hood killings, is set for firing-squad execution Saturday after a last-ditch bid."
+      "situation": "The Supreme Court denied a pause; Nidal Hasan, convicted of killing 13 at Fort Hood in 2009, is scheduled for a firing squad Saturday."
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+          "text": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Trump has a new man to face the White House press",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 21.082,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Trump named UN Ambassador Mike Waltz as press secretary; he starts in January, filling a role vacant after Katie Zacharia's five-day tenure."
     },
     {
       "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
@@ -136,7 +212,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.816,
+      "score": 19.324,
       "regions": [
         "us"
       ],
@@ -150,7 +226,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "John Bolton, Trump\u2019s former national security adviser, was sentenced to six months in prison and fined $2.25 million for retaining classified information for a memoir."
+      "situation": "Ex-Trump adviser John Bolton was sentenced to six months in federal prison and fined $2.25 mn for retaining classified information for a memoir."
     },
     {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
@@ -209,7 +285,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 18.945,
+      "score": 18.453,
       "regions": [
         "us"
       ],
@@ -224,397 +300,66 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "An F-16 crashed near the Strait of Hormuz; whether an Iranian missile hit it is unclear. The pilot was rescued by a US drone boat."
+      "situation": "F-16 crashed near Strait of Hormuz; pilot ejected near Oman and was rescued by US drone boat in under an hour; cause unclear."
     },
     {
-      "title": "Trump picks Mike Waltz as next White House press secretary",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
-      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports",
+      "short": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
-        },
-        {
           "source": "The Economic Times",
-          "title": "Trump has a new man to face the White House press",
+          "title": "26 dead as truck fire traps vehicles in China tunnel",
           "text": ""
         },
         {
           "source": "The Guardian",
-          "title": "Trump picks Mike Waltz as next White House press secretary",
-          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "text": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports"
         },
         {
-          "source": "The New York Times",
-          "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-          "text": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump\u2019s national security adviser."
+          "source": "South China Morning Post",
+          "title": "26 killed in smoke-filled tunnel after truck catches fire in China\u2019s Fujian province",
+          "text": "Twenty-six people were killed after a truck caught fire inside a tunnel in China\u2019s southeastern Fujian province around midnight, state broadcaster CCTV reported on Saturday. Those trapped and killed were passengers on a coach travelling behind the burning vehicle, according to CCTV."
         }
       ],
       "outlets": [
-        "bbc",
         "et",
         "guardian",
-        "nyt",
         "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
-        },
-        {
           "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/china-tunnel-fire-kills-22-after-truck-blaze-traps-vehicles/articleshow/136468851.cms"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
+          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
         }
       ],
       "published": "Dec 5",
-      "score": 18.338,
+      "score": 11.957,
       "regions": [
-        "us"
+        "china"
       ],
       "topics": [],
       "places": [],
       "in_title": [
-        "us"
+        "china"
       ],
-      "where": "us",
+      "where": "china",
       "skip": false,
-      "label": "US",
-      "situation": "Trump picked Michael Waltz, the US ambassador to the UN and former national security adviser, as press secretary; he starts in January."
-    },
-    {
-      "title": "US economy sheds 6,000 jobs in November, missing expectations",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
-      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026",
-      "short": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "text": "Economists had expected the economy to add 90,000 in the month."
-        },
-        {
-          "source": "The Guardian",
-          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
-          "text": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US economy sheds 6,000 jobs in November, missing expectations",
-          "text": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 12.749,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "markets",
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "markets"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US",
-      "situation": "The US lost 6,000 jobs in November; unemployment fell to 4.0% and prior months were revised down by 78,000, ahead of next week\u2019s Fed decision."
+      "label": "China",
+      "situation": "A truck fire in a Fujian expressway tunnel around midnight killed 26; the victims were passengers on a coach behind the burning vehicle."
     }
   ],
   "regions": [
-    {
-      "key": "us",
-      "label": "United States",
-      "story": {
-        "title": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
-        "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-        "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-        "short": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-        "reports": [
-          {
-            "source": "BBC News",
-            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-            "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-          },
-          {
-            "source": "The New York Times",
-            "title": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
-            "text": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports."
-          }
-        ],
-        "outlets": [
-          "bbc",
-          "nyt"
-        ],
-        "links": [
-          {
-            "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
-          },
-          {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
-          }
-        ],
-        "published": "Dec 5",
-        "score": 10.95,
-        "regions": [
-          "us",
-          "china"
-        ],
-        "topics": [
-          "ai_tech",
-          "markets"
-        ],
-        "places": [],
-        "in_title": [
-          "us",
-          "china"
-        ],
-        "where": "us",
-        "skip": false,
-        "label": "Tech"
-      },
-      "more": [
-        {
-          "title": "Fact-Checking Trump\u2019s Statements on A.I.",
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
-          "summary": "The president has overstated the United States\u2019 lead on artificial intelligence globally and enthusiasm for data centers at home.",
-          "short": "The president has overstated the United States\u2019 lead on artificial intelligence globally and enthusiasm for data centers at home.",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Fact-Checking Trump\u2019s Statements on A.I.",
-              "text": "The president has overstated the United States\u2019 lead on artificial intelligence globally and enthusiasm for data centers at home."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html"
-            }
-          ],
-          "published": "Dec 5",
-          "score": 8.336,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech",
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "G.O.P. Leadership Fight Reveals the Party\u2019s Trump Conundrum",
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-          "summary": "The president\u2019s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party\u2019s divide over how to move forward after brutal midterm defeats.",
-          "short": "The president\u2019s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party\u2019s divide over how to move forward after\u2026",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "G.O.P. Leadership Fight Reveals the Party\u2019s Trump Conundrum",
-              "text": "The president\u2019s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party\u2019s divide over how to move forward after brutal midterm defeats."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html"
-            }
-          ],
-          "published": "Dec 5",
-          "score": 8.335,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Trump Calls Iran War\u2019s Political Toll a \u2018Small Price to Pay\u2019 and Hints at Full-Scale War",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-          "summary": "Speaking to a hawkish audience a month after his party\u2019s midterm elections losses, the president said that in the Iran war, the United States could \u201cfinish them off whenever we want.\u201d",
-          "short": "Speaking to a hawkish audience a month after his party\u2019s midterm elections losses, the president said that in the Iran war, the United States could\u2026",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Trump Calls Iran War\u2019s Political Toll a \u2018Small Price to Pay\u2019 and Hints at Full-Scale War",
-              "text": "Speaking to a hawkish audience a month after his party\u2019s midterm elections losses, the president said that in the Iran war, the United States could \u201cfinish them off whenever we want.\u201d"
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
-            }
-          ],
-          "published": "Dec 4",
-          "score": 8.266,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [
-            "middle_east"
-          ],
-          "in_title": [
-            "us",
-            "middle_east"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        }
-      ],
-      "why": "Bipartisan support for tighter advanced-chip export controls could affect Nvidia\u2019s China sales and semiconductor supply chains."
-    },
-    {
-      "key": "eu",
-      "label": "Europe",
-      "story": {
-        "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
-        "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-        "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs",
-        "short": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs",
-        "reports": [
-          {
-            "source": "The Guardian",
-            "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
-            "text": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs"
-          }
-        ],
-        "outlets": [
-          "guardian"
-        ],
-        "links": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says"
-          }
-        ],
-        "published": "Dec 5",
-        "score": 8.416,
-        "regions": [
-          "eu",
-          "china"
-        ],
-        "topics": [
-          "markets"
-        ],
-        "places": [],
-        "in_title": [
-          "eu",
-          "china"
-        ],
-        "where": "eu",
-        "skip": false,
-        "label": "Europe"
-      },
-      "more": [
-        {
-          "title": "\u2018A dark chapter in our history\u2019: France returns remains of six Indigenous people kept in \u2018human zoo\u2019",
-          "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-          "summary": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019",
-          "short": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019",
-          "reports": [
-            {
-              "source": "The Guardian",
-              "title": "\u2018A dark chapter in our history\u2019: France returns remains of six Indigenous people kept in \u2018human zoo\u2019",
-              "text": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an \u2018act of truth\u2019"
-            }
-          ],
-          "outlets": [
-            "guardian"
-          ],
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
-            }
-          ],
-          "published": "Dec 4",
-          "score": 6.659,
-          "regions": [
-            "eu"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "eu"
-          ],
-          "where": "eu",
-          "skip": false,
-          "label": "Europe"
-        }
-      ],
-      "why": "Chinese EV exports could pressure UK car prices and margins for incumbent automakers."
-    },
     {
       "key": "japan",
       "label": "Japan",
@@ -640,7 +385,7 @@
           }
         ],
         "published": "Dec 5",
-        "score": 8.336,
+        "score": 7.844,
         "regions": [
           "japan",
           "eu"
@@ -658,7 +403,7 @@
         "label": "Japan"
       },
       "more": [],
-      "why": "Foreign defence deals and Japanese arms production could lift defence suppliers and shape regional security spending."
+      "why": "Japan's use of foreign defence firms expands arms supply chains and can move defence stocks and regional security ties."
     }
   ],
   "stories": [
@@ -671,7 +416,7 @@
         {
           "source": "BBC News",
           "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+          "text": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
         },
         {
           "source": "CBC News",
@@ -719,7 +464,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 21.916,
+      "score": 21.424,
       "regions": [
         "us"
       ],
@@ -728,6 +473,81 @@
       ],
       "places": [],
       "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+          "text": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Trump has a new man to face the White House press",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 21.082,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
       "where": "us",
       "skip": false,
       "label": "US"
@@ -789,7 +609,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 19.816,
+      "score": 19.324,
       "regions": [
         "us"
       ],
@@ -861,7 +681,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 18.945,
+      "score": 18.453,
       "regions": [
         "us"
       ],
@@ -872,135 +692,6 @@
       "in_title": [
         "us",
         "middle_east"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Trump picks Mike Waltz as next White House press secretary",
-      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
-      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
-        },
-        {
-          "source": "The Economic Times",
-          "title": "Trump has a new man to face the White House press",
-          "text": ""
-        },
-        {
-          "source": "The Guardian",
-          "title": "Trump picks Mike Waltz as next White House press secretary",
-          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-          "text": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump\u2019s national security adviser."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "et",
-        "guardian",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
-        }
-      ],
-      "published": "Dec 5",
-      "score": 18.338,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "US economy sheds 6,000 jobs in November, missing expectations",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
-      "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026",
-      "short": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "text": "Economists had expected the economy to add 90,000 in the month."
-        },
-        {
-          "source": "The Guardian",
-          "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists\u2019 predictions",
-          "text": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US economy sheds 6,000 jobs in November, missing expectations",
-          "text": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations"
-        }
-      ],
-      "published": "Dec 4",
-      "score": 12.749,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "markets",
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "markets"
       ],
       "where": "us",
       "skip": false,
@@ -1025,7 +716,7 @@
         {
           "source": "South China Morning Post",
           "title": "26 killed in smoke-filled tunnel after truck catches fire in China\u2019s Fujian province",
-          "text": "Twenty-six people were killed after a truck caught fire inside a tunnel in China\u2019s southeastern Fujian province, according to state broadcaster CCTV. Most of those trapped and killed were passengers on a coach travelling behind the burning vehicle, according to local media reports."
+          "text": "Twenty-six people were killed after a truck caught fire inside a tunnel in China\u2019s southeastern Fujian province around midnight, state broadcaster CCTV reported on Saturday. Those trapped and killed were passengers on a coach travelling behind the burning vehicle, according to CCTV."
         }
       ],
       "outlets": [
@@ -1048,7 +739,7 @@
         }
       ],
       "published": "Dec 5",
-      "score": 12.449,
+      "score": 11.957,
       "regions": [
         "china"
       ],
@@ -1093,9 +784,8 @@
         }
       ],
       "published": "Dec 4",
-      "score": 12.197,
+      "score": 11.205,
       "regions": [
-        "us",
         "china"
       ],
       "topics": [
@@ -1103,59 +793,95 @@
       ],
       "places": [],
       "in_title": [],
-      "where": "us",
+      "where": "china",
       "skip": false,
       "label": "Tech"
     },
     {
-      "title": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
-      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-      "summary": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-      "short": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+      "summary": "Pakistan says all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan\u2019s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two\u2026",
+      "short": "Pakistan says all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "text": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+          "source": "The New York Times",
+          "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
+          "text": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held."
         },
         {
-          "source": "The New York Times",
-          "title": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
-          "text": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports."
+          "source": "South China Morning Post",
+          "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+          "text": "Pakistan says all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan\u2019s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two\u2026"
         }
       ],
       "outlets": [
-        "bbc",
-        "nyt"
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack"
         }
       ],
       "published": "Dec 5",
-      "score": 10.95,
-      "regions": [
-        "us",
-        "china"
-      ],
+      "score": 10.983,
+      "regions": [],
       "topics": [
-        "ai_tech",
-        "markets"
+        "geopolitics"
       ],
       "places": [],
-      "in_title": [
-        "us",
-        "china"
-      ],
-      "where": "us",
+      "in_title": [],
+      "where": null,
       "skip": false,
-      "label": "Tech"
+      "label": "World"
+    },
+    {
+      "title": "5 killed in Balochistan mine camp attack: Pak official",
+      "url": "https://economictimes.indiatimes.com/news/defence/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage/articleshow/136478606.cms",
+      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "short": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "5 killed in Balochistan mine camp attack: Pak official",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "text": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage."
+        }
+      ],
+      "outlets": [
+        "et",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage/articleshow/136478606.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 10.022,
+      "regions": [
+        "india"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
     },
     {
       "title": "Christine Lagarde elected as next World Economic Forum chair",
@@ -1189,7 +915,7 @@
         }
       ],
       "published": "Dec 4",
-      "score": 10.069,
+      "score": 9.577,
       "regions": [
         "eu"
       ],
@@ -1205,52 +931,49 @@
       "label": "Europe"
     },
     {
-      "title": "Planes drop leaflets over Cuba\u2019s Havana calling for free elections",
-      "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-      "summary": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the \u201cindependence\u201d of Cubans over the capital Havana on Friday. A State Department official said that \u201cthere was no US government\u2026",
-      "short": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the\u2026",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "short": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
       "reports": [
         {
-          "source": "NPR",
-          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "text": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel D\u00edaz-Canel as an anti-government provocation."
+          "source": "BBC News",
+          "title": "Trump renames California forest after film star John Wayne",
+          "text": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
         },
         {
           "source": "South China Morning Post",
-          "title": "Planes drop leaflets over Cuba\u2019s Havana calling for free elections",
-          "text": "A small plane with a heart and a peace symbol painted on its wings dropped packets of instant mashed potatoes and leaflets calling for the \u201cindependence\u201d of Cubans over the capital Havana on Friday. A State Department official said that \u201cthere was no US government\u2026"
+          "title": "Trump renames California forest after John Wayne following airport removal",
+          "text": "President Donald Trump signed an executive order on Friday renaming a national forest in Southern California to honour John Wayne, days after the late actor\u2019s name was removed from an airport in the state. Southern California\u2019s Orange county voted on Tuesday to drop the movie\u2026"
         }
       ],
       "outlets": [
-        "npr",
+        "bbc",
         "scmp"
       ],
       "links": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376952/trump-renames-california-forest-after-john-wayne-following-airport-removal"
         }
       ],
-      "published": "Dec 4",
-      "score": 9.98,
+      "published": "Dec 5",
+      "score": 9.423,
       "regions": [
-        "eu",
         "us"
       ],
-      "topics": [
-        "geopolitics"
-      ],
+      "topics": [],
       "places": [],
       "in_title": [
-        "geopolitics"
+        "us"
       ],
-      "where": "eu",
+      "where": "us",
       "skip": false,
-      "label": "Europe"
+      "label": "US"
     }
   ],
   "markets": {
@@ -1445,7 +1168,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 4",
+      "as_of": "Dec 5",
       "next": {
         "date": "Dec 9",
         "in": "in 4 days"
@@ -1583,7 +1306,7 @@
       "id": "FED",
       "short": "Fed 3.75\u20134.00%",
       "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
-      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 4); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 5); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
     },
     {
       "id": "BOC",
@@ -1599,33 +1322,33 @@
     },
     {
       "id": "NVDA",
-      "short": "NVDA \u22120.76%",
-      "sub": "NVDA \u22120.76% \u00b7 Dec 3",
-      "text": "Nvidia (NVDA) stock: $150.57, \u22120.76% on the day (Dec 3)"
+      "short": "NVDA \u22127.81%",
+      "sub": "NVDA \u22127.81% \u00b7 Dec 4",
+      "text": "Nvidia (NVDA) stock: $138.81, \u22127.81% on the day (Dec 4)"
     },
     {
       "id": "GOOGL",
-      "short": "GOOGL +0.03%",
-      "sub": "GOOGL +0.03% \u00b7 Dec 3",
-      "text": "Alphabet (GOOGL) stock: $291.71, +0.03% on the day (Dec 3)"
+      "short": "GOOGL \u22122.17%",
+      "sub": "GOOGL \u22122.17% \u00b7 Dec 4",
+      "text": "Alphabet (GOOGL) stock: $285.39, \u22122.17% on the day (Dec 4)"
     },
     {
       "id": "META",
-      "short": "META \u22122.91%",
-      "sub": "META \u22122.91% \u00b7 Dec 3",
-      "text": "Meta (META) stock: $627.51, \u22122.91% on the day (Dec 3)"
+      "short": "META \u22120.29%",
+      "sub": "META \u22120.29% \u00b7 Dec 4",
+      "text": "Meta (META) stock: $625.70, \u22120.29% on the day (Dec 4)"
     },
     {
       "id": "AMZN",
-      "short": "AMZN \u22121.41%",
-      "sub": "AMZN \u22121.41% \u00b7 Dec 3",
-      "text": "Amazon (AMZN) stock: $258.78, \u22121.41% on the day (Dec 3)"
+      "short": "AMZN \u22121.65%",
+      "sub": "AMZN \u22121.65% \u00b7 Dec 4",
+      "text": "Amazon (AMZN) stock: $254.52, \u22121.65% on the day (Dec 4)"
     },
     {
       "id": "AMPX",
-      "short": "AMPX +2.40%",
-      "sub": "AMPX +2.40% \u00b7 Dec 3",
-      "text": "Amprius (AMPX) stock: $7.68, +2.40% on the day (Dec 3)"
+      "short": "AMPX \u22124.56%",
+      "sub": "AMPX \u22124.56% \u00b7 Dec 4",
+      "text": "Amprius (AMPX) stock: $7.33, \u22124.56% on the day (Dec 4)"
     }
   ],
   "agenda": {
@@ -1711,21 +1434,19 @@
     "events": [
       {
         "key": "e1",
-        "label": "Payrolls miss",
-        "detail": "Economy sheds jobs",
+        "label": "AI claims checked",
+        "detail": "AI advantage overstated",
         "tone": "risk",
-        "title": "US economy sheds 6,000 jobs in November, missing expectations",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+        "title": "Fact-Checking Trump\u2019s Statements on A.I.",
+        "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
         "outlets": [
-          "BBC News",
-          "The Guardian",
-          "South China Morning Post"
+          "The New York Times"
         ]
       },
       {
         "key": "e2",
-        "label": "Iran war threat",
-        "detail": "Trump hints escalation",
+        "label": "Iran escalation",
+        "detail": "Full-scale war hinted",
         "tone": "risk",
         "title": "Trump Calls Iran War\u2019s Political Toll a \u2018Small Price to Pay\u2019 and Hints at Full-Scale War",
         "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
@@ -1735,74 +1456,44 @@
       },
       {
         "key": "e3",
-        "label": "AI sell-off",
-        "detail": "Tech shares slide",
-        "tone": "risk",
-        "title": "How US and China tech sell-offs are different and the same",
-        "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
+        "label": "Canada tariff push",
+        "detail": "Disneyland diplomacy",
+        "tone": "progress",
+        "title": "Canada woos state politicians with Disneyland diplomacy",
+        "url": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371",
         "outlets": [
-          "South China Morning Post"
+          "CBC News"
         ]
       }
     ],
     "channels": [
       {
-        "id": "labor_demand",
-        "label": "Labor demand",
-        "fact": null,
-        "sub": null
+        "id": "ai-spending",
+        "label": "AI spending",
+        "fact": "NVDA",
+        "sub": "NVDA \u22127.81% \u00b7 Dec 4"
       },
       {
-        "id": "fed_rate_path",
-        "label": "Fed rate path",
-        "fact": "FED",
-        "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9"
-      },
-      {
-        "id": "oil_prices",
+        "id": "oil-prices",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $98.28 \u00b7 Dec 1"
       },
       {
-        "id": "ai_spending",
-        "label": "AI spending",
-        "fact": "NVDA",
-        "sub": "NVDA \u22120.76% \u00b7 Dec 3"
-      },
-      {
-        "id": "risk_appetite",
-        "label": "Risk appetite",
-        "fact": "IXIC",
-        "sub": "Nasdaq \u22122.37% \u00b7 Dec 4"
+        "id": "us-canada-trade",
+        "label": "US-Canada trade",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.44 \u00b7 Nov 23"
       }
     ],
     "destinations": [
       {
-        "id": "jobs",
-        "label": "Jobs and wages",
-        "sub": "hiring and pay",
-        "measure": "hiring and pay",
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
         "good": "up",
         "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "id": "loans",
-        "label": "Borrowing costs",
-        "sub": "mortgages, cards, auto loans",
-        "measure": "interest rates on loans",
-        "good": "down",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "id": "prices",
-        "label": "Gas and grocery prices",
-        "sub": "fuel and food costs",
-        "measure": "fuel and food prices",
-        "good": "down",
-        "direction": "up",
         "effect": "bad"
       },
       {
@@ -1815,135 +1506,153 @@
         "effect": "bad"
       },
       {
-        "id": "funds",
-        "label": "Your index funds",
-        "sub": "S&P 500, Nasdaq, retirement",
-        "measure": "the value of index funds",
-        "good": "up",
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
         "direction": "down",
-        "effect": "bad"
+        "effect": "good"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "down",
+        "effect": "neutral"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "labor_demand",
-        "lands": "jobs",
+        "channel": "ai-spending",
+        "lands": "tech",
         "weight": 3,
-        "why": "A surprise drop in payrolls signals cooling demand for workers, which weakens hiring and pay across the economy.",
+        "why": "Doubts about the White House's AI claims lower growth assumptions for data-center demand, hitting chip and cloud shares.",
         "direction": "down",
         "effect": "bad"
       },
       {
         "event": "e1",
-        "channel": "fed_rate_path",
-        "lands": "loans",
+        "channel": "ai-spending",
+        "lands": "funds",
         "weight": 2,
-        "why": "A payroll miss gives the Fed cover to hold or cut rates, pulling mortgage and card borrowing costs lower.",
+        "why": "AI tech selloff drags broad equity index funds lower.",
         "direction": "down",
-        "effect": "good"
+        "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "oil_prices",
+        "channel": "oil-prices",
         "lands": "prices",
-        "weight": 2,
-        "why": "A threat of wider Iran conflict raises the risk of supply disruption from the Gulf, pushing fuel costs higher.",
-        "direction": "up",
-        "effect": "bad"
+        "weight": 3,
+        "why": "Iran escalation hints raise supply-risk fears for Hormuz shipments, yet oil prices recently fell on demand concerns.",
+        "direction": "unclear",
+        "effect": "mixed"
       },
       {
         "event": "e3",
-        "channel": "ai_spending",
-        "lands": "tech",
+        "channel": "us-canada-trade",
+        "lands": "goods",
         "weight": 2,
-        "why": "Nerves about the pace of AI investment hit the stocks most exposed to AI data-center buildouts, such as Nvidia.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "e3",
-        "channel": "risk_appetite",
-        "lands": "funds",
-        "weight": 2,
-        "why": "The tech-led sell-off drags broad index funds lower as investors reduce exposure to expensive AI-driven equities.",
-        "direction": "down",
-        "effect": "bad"
-      }
-    ],
-    "rows": [
-      "Payrolls miss \u2192 Labor demand \u2192 Jobs and wages (major)",
-      "Payrolls miss \u2192 Fed rate path \u2192 Borrowing costs (notable)",
-      "Iran war threat \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
-      "AI sell-off \u2192 AI spending \u2192 Your tech stocks (notable)",
-      "AI sell-off \u2192 Risk appetite \u2192 Your index funds (notable)"
-    ],
-    "how": [
-      {
-        "event": "Payrolls miss",
-        "tone": "risk",
-        "channel": "Labor demand",
-        "lands": "Jobs and wages",
-        "why": "A surprise drop in payrolls signals cooling demand for workers, which weakens hiring and pay across the economy.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "Payrolls miss",
-        "tone": "risk",
-        "channel": "Fed rate path",
-        "lands": "Borrowing costs",
-        "why": "A payroll miss gives the Fed cover to hold or cut rates, pulling mortgage and card borrowing costs lower.",
+        "why": "Canadian diplomatic push to prevent tariffs lowers the likely future cost of imported goods.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "Iran war threat",
-        "tone": "risk",
-        "channel": "Oil prices",
-        "lands": "Gas and grocery prices",
-        "why": "A threat of wider Iran conflict raises the risk of supply disruption from the Gulf, pushing fuel costs higher.",
-        "direction": "up",
-        "effect": "bad"
-      },
+        "event": "e3",
+        "channel": "us-canada-trade",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "Reduced US-Canada trade friction supports the Canadian dollar, pushing the US dollar lower.",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "rows": [
+      "AI claims checked \u2192 AI spending \u2192 Your tech stocks (major)",
+      "AI claims checked \u2192 AI spending \u2192 Your index funds (notable)",
+      "Iran escalation \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Canada tariff push \u2192 US-Canada trade \u2192 Prices of imported goods (notable)",
+      "Canada tariff push \u2192 US-Canada trade \u2192 Currencies and travel (minor)"
+    ],
+    "how": [
       {
-        "event": "AI sell-off",
+        "event": "AI claims checked",
         "tone": "risk",
         "channel": "AI spending",
         "lands": "Your tech stocks",
-        "why": "Nerves about the pace of AI investment hit the stocks most exposed to AI data-center buildouts, such as Nvidia.",
+        "why": "Doubts about the White House's AI claims lower growth assumptions for data-center demand, hitting chip and cloud shares.",
         "direction": "down",
         "effect": "bad"
       },
       {
-        "event": "AI sell-off",
+        "event": "AI claims checked",
         "tone": "risk",
-        "channel": "Risk appetite",
+        "channel": "AI spending",
         "lands": "Your index funds",
-        "why": "The tech-led sell-off drags broad index funds lower as investors reduce exposure to expensive AI-driven equities.",
+        "why": "AI tech selloff drags broad equity index funds lower.",
         "direction": "down",
         "effect": "bad"
+      },
+      {
+        "event": "Iran escalation",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Iran escalation hints raise supply-risk fears for Hormuz shipments, yet oil prices recently fell on demand concerns.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "Canada tariff push",
+        "tone": "progress",
+        "channel": "US-Canada trade",
+        "lands": "Prices of imported goods",
+        "why": "Canadian diplomatic push to prevent tariffs lowers the likely future cost of imported goods.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Canada tariff push",
+        "tone": "progress",
+        "channel": "US-Canada trade",
+        "lands": "Currencies and travel",
+        "why": "Reduced US-Canada trade friction supports the Canadian dollar, pushing the US dollar lower.",
+        "direction": "down",
+        "effect": "neutral"
       }
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 3264,
-      "output_tokens": 6855
+      "input_tokens": 3114,
+      "output_tokens": 6413
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "243 articles from 7 outlets, published Fri 7:00 a.m. to Sat 7:00 a.m. ET.",
+    "213 articles from 7 outlets, published Fri 12:54 p.m. to Sat 12:54 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,264 tokens in, 6,855 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,114 tokens in, 6,413 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
   "warnings": [
-    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price"
+    "NYT Top Stories failed: TypeError"
   ],
   "mode": "daily",
   "sparks": {
@@ -2590,15 +2299,11 @@
       {
         "ticker": "NVDA",
         "name": "Nvidia",
-        "price": "$150.57",
-        "change": "\u22120.76%",
+        "price": "$138.81",
+        "change": "\u22127.81%",
         "dir": "down",
-        "date_text": "Dec 3",
+        "date_text": "Dec 4",
         "points": [
-          {
-            "date": "2026-11-02",
-            "close": 202.06
-          },
           {
             "date": "2026-11-03",
             "close": 206.69
@@ -2686,33 +2391,33 @@
           {
             "date": "2026-12-03",
             "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
           }
         ],
-        "month": "\u221225.5%",
+        "month": "\u221232.8%",
         "stories": [
           {
             "title": "In Interview With Lawmakers, Nvidia\u2019s C.E.O. Said \u2018I Do Not Recall\u2019 138 Times",
             "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
           },
           {
-            "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-            "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo"
+            "title": "In Interview With Lawmakers, Nvidia\u2019s C.E.O. Said \u2018I Do Not Recall\u2019 138 Times",
+            "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
           }
         ],
-        "more": 12
+        "more": 4
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "price": "$291.71",
-        "change": "+0.03%",
-        "dir": "up",
-        "date_text": "Dec 3",
+        "price": "$285.39",
+        "change": "\u22122.17%",
+        "dir": "down",
+        "date_text": "Dec 4",
         "points": [
-          {
-            "date": "2026-11-02",
-            "close": 278.99
-          },
           {
             "date": "2026-11-03",
             "close": 280.03
@@ -2800,24 +2505,24 @@
           {
             "date": "2026-12-03",
             "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
           }
         ],
-        "month": "+4.6%",
+        "month": "+1.9%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "META",
         "name": "Meta",
-        "price": "$627.51",
-        "change": "\u22122.91%",
+        "price": "$625.70",
+        "change": "\u22120.29%",
         "dir": "down",
-        "date_text": "Dec 3",
+        "date_text": "Dec 4",
         "points": [
-          {
-            "date": "2026-11-02",
-            "close": 606.73
-          },
           {
             "date": "2026-11-03",
             "close": 621.03
@@ -2905,24 +2610,24 @@
           {
             "date": "2026-12-03",
             "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
           }
         ],
-        "month": "+3.4%",
+        "month": "+0.8%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
-        "price": "$258.78",
-        "change": "\u22121.41%",
+        "price": "$254.52",
+        "change": "\u22121.65%",
         "dir": "down",
-        "date_text": "Dec 3",
+        "date_text": "Dec 4",
         "points": [
-          {
-            "date": "2026-11-02",
-            "close": 245.63
-          },
           {
             "date": "2026-11-03",
             "close": 250.69
@@ -3010,24 +2715,24 @@
           {
             "date": "2026-12-03",
             "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
           }
         ],
-        "month": "+5.4%",
+        "month": "+1.5%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "AMPX",
         "name": "Amprius",
-        "price": "$7.68",
-        "change": "+2.40%",
-        "dir": "up",
-        "date_text": "Dec 3",
+        "price": "$7.33",
+        "change": "\u22124.56%",
+        "dir": "down",
+        "date_text": "Dec 4",
         "points": [
-          {
-            "date": "2026-11-02",
-            "close": 8.38
-          },
           {
             "date": "2026-11-03",
             "close": 8.83
@@ -3115,9 +2820,13 @@
           {
             "date": "2026-12-03",
             "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
           }
         ],
-        "month": "\u22128.4%",
+        "month": "\u221217.0%",
         "stories": [],
         "more": 0
       }
@@ -3126,83 +2835,75 @@
     "note": null
   },
   "concept": {
-    "title": "How a home price war spills abroad",
+    "title": "Why fact-checks can deflate AI stock premiums",
     "steps": [
       {
-        "label": "Home price war",
-        "detail": "Chinese electric-vehicle makers cut prices in a crowded home market."
+        "label": "Official claims shape expectations",
+        "detail": "Investors read a leader's AI statements as a signal of future tech demand."
       },
       {
-        "label": "Exporters seek relief",
-        "detail": "Firms look for wealthy markets without steep tariffs to restore margins."
+        "label": "Expectations lift AI valuations",
+        "detail": "Chip and platform stocks rise as the implied AI buildout gets priced in."
       },
       {
-        "label": "Britain stays open",
-        "detail": "Britain has not imposed steep tariffs and is a wealthy car market."
+        "label": "Fact-check challenges premise",
+        "detail": "A report that contradicts the official claim removes support for that expected demand."
       },
       {
-        "label": "Discounts reach Britain",
-        "detail": "Chinese price competition arrives as lower-priced electric vehicles for British buyers."
+        "label": "Prices re-rate lower",
+        "detail": "Stocks fall without new sales data because the forecast, not the reported number, changed."
       }
     ],
-    "explain": "When a market has too many producers, price competition squeezes profits at home. Firms then look for export markets without big tariffs, because tariffs would erase their price advantage. Britain's open, wealthy car market becomes an outlet for discounted supply. The home price war shows up abroad as lower import prices.",
-    "today": "Geely's boss says China's electric-vehicle price war is coming to Britain because it is wealthy and has not imposed steep tariffs.",
-    "remember": "Home oversupply plus open borders equals lower import prices.",
+    "explain": "Stocks price expected earnings. When a widely repeated official claim inflates those expectations, a credible fact-check can remove the support. The re-rating happens before any revenue miss because the market is trading the forecast, not the reported numbers.",
+    "today": "Story 6 fact-checks Trump's AI claims on the same day Nvidia's stock fell sharply.",
+    "remember": "Prices trade on expected facts, not only confirmed ones.",
     "story": {
-      "title": "China\u2019s electric vehicle price war is coming to Britain, Geely boss says",
-      "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "title": "Fact-Checking Trump\u2019s Statements on A.I.",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
       "outlets": [
-        "The Guardian"
+        "The New York Times"
       ]
     },
     "number": 20
   },
   "lead": {
-    "question": "Will weak job growth slow Fed rate hikes?",
+    "question": "Does the downed jet become an oil supply shock?",
     "bull": {
-      "headline": "Fed pause lifts stocks",
+      "headline": "De-escalation keeps oil routes open",
       "points": [
-        "If the Fed sees the job loss as cooling, it may hold rates at its next meeting.",
-        "If rate expectations fall, index funds and tech stocks get valuation support.",
-        "If unemployment remains low, the Fed can pause without signaling deep recession."
+        "If the pilot rescue is treated as an accident, markets may not price any disruption.",
+        "If Washington avoids blaming Iran outright, no immediate retaliation is expected.",
+        "If the Strait remains calm afterward, oil risk premium stays low."
       ]
     },
     "bear": {
-      "headline": "Growth fear hits stocks",
+      "headline": "Downed jet sparks wider Iran war",
       "points": [
-        "If job losses signal broader weakness, company earnings expectations may fall.",
-        "If the Fed hikes anyway, higher borrowing costs pressure risk assets.",
-        "If investors sell index funds on slowdown fear, tech stocks fall alongside."
+        "If investigators find the jet was attacked, pressure for a military response could rise.",
+        "If fighting spreads across the Strait, oil tanker routes and energy prices face disruption risk.",
+        "If rhetoric hardens, markets could price a sustained risk premium into indexes."
       ]
     },
-    "watch": "Watch whether next week's Fed decision signals fewer hikes after this jobs miss.",
+    "watch": "Watch whether US officials identify a cause or announce any military response in the Strait.",
     "story": {
-      "title": "US economy sheds 6,000 jobs in November, missing expectations",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
       "outlets": [
         "BBC News",
+        "The Economic Times",
         "The Guardian",
+        "The New York Times",
         "South China Morning Post"
       ]
     }
   },
-  "regions_held": 3,
+  "regions_held": 6,
   "ai": {
     "buckets": [
       {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
-          {
-            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-            "outlets": [
-              "BBC News",
-              "The Guardian",
-              "The New York Times",
-              "The Verge"
-            ]
-          },
           {
             "title": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
             "url": "https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite",
@@ -3211,10 +2912,10 @@
             ]
           },
           {
-            "title": "In Interview With Lawmakers, Nvidia\u2019s C.E.O. Said \u2018I Do Not Recall\u2019 138 Times",
-            "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
             "outlets": [
-              "The New York Times"
+              "TechCrunch"
             ]
           }
         ]
@@ -3224,31 +2925,33 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
-            "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+            "title": "Jensen Huang does not recall",
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+            "outlets": [
+              "The New York Times",
+              "TechCrunch",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "\u2018Unified across the political spectrum\u2019: protesters march in London to demand AI regulation",
+            "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
             "outlets": [
               "The Guardian"
             ]
           },
           {
-            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-            "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+            "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive warfare",
+            "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
             "outlets": [
-              "BBC News"
-            ]
-          },
-          {
-            "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
-            "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-            "outlets": [
-              "The New York Times"
+              "The Guardian"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "121 of 276 posts in Hacker News's December \"Who is hiring?\" thread mention AI (44%), up from 38% in November.",
+      "text": "121 of 279 posts in Hacker News's December \"Who is hiring?\" thread mention AI (43%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -3264,7 +2967,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 5",
-      "status": "Iran vows to break naval blockade and keeps hitting ships; US pilot rescued after F-16 crash; Pakistan offers talks.",
+      "status": "US F-16 crashes into Strait and pilot rescued; Trump hints at full-scale war; Pakistan offers talks; Iran vows to break naval blockade.",
       "market_impact": 2,
       "actors": [
         {
@@ -3294,12 +2997,12 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
-            },
-            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"
             },
             {
               "name": "The New York Times",
@@ -3323,68 +3026,84 @@
       "updated": "2026-12-05"
     },
     {
-      "key": "gaza",
-      "conflict": "Israel and Gaza",
-      "label": "Gaza",
-      "moves": "regional risk",
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 5",
-      "status": "Eisenkot races to form Israeli government before Sunday deadline; US plans Gaza troops; boy drowns in flooding; Lebanon-Hezbollah clash.",
-      "market_impact": 1,
+      "status": "Russian strikes kill in Kyiv and damage German Embassy; UK says over 600,000 Russian troops killed; Putin to skip G20.",
+      "market_impact": 2,
       "actors": [
         {
-          "name": "Israel",
-          "wants": "Form a new government under Eisenkot before Sunday deadline; secure ultra-Orthodox party backing.",
-          "leverage": "Negotiations with Bennett, ultra-Orthodox parties and Arab parties to build coalition.",
-          "red_line": "Bennett says he will not join a government that relies on an Arab party's support.",
+          "name": "Russia",
+          "wants": "Conduct missile and drone attacks on Ukrainian cities; block Europe from Ukraine talks using bogus transcript.",
+          "leverage": "Ballistic missiles, cruise missiles, drones; bogus transcript to block Europe from Ukraine talks.",
+          "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Break deadlock at front using plan to advance through drone-infested battlefield.",
+          "leverage": "Formula to advance through drone-infested battlefield while minimizing losses.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html"
+            }
+          ]
+        },
+        {
+          "name": "European Union",
+          "wants": "Address risk of war spreading; respond to embassy damage; condemn drone strikes.",
+          "leverage": "Ministerial meetings; Germany summons Russian ambassador; public condemnation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
             },
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+              "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
             }
           ]
         },
         {
           "name": "United States",
-          "wants": "Send 500 international troops to Gaza to establish security, control and facilitate demilitarisation.",
-          "leverage": "Deployment of 500 international troops; mission described as vague.",
+          "wants": "Warn against war spreading.",
+          "leverage": "Rubio public warning at NATO summit.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
-            }
-          ]
-        },
-        {
-          "name": "United Nations",
-          "wants": "Protect Gaza staff from Israeli targeting and reduce danger to others.",
-          "leverage": "Dismissing 70 Gaza staff whose presence could endanger others.",
-          "red_line": "Not in recent coverage",
-          "links": [
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+            },
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
-            }
-          ]
-        },
-        {
-          "name": "Lebanon",
-          "wants": "Restore government monopoly on violence after seizing explosives destined for Hezbollah.",
-          "leverage": "Seizure of explosives; first test of government resolve.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+              "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
             }
           ]
         }
@@ -3398,12 +3117,12 @@
       "moves": "chips",
       "fresh": true,
       "updated_text": "Dec 5",
-      "status": "Taiwan local elections give DPP best result; KMT holds Taipei; Beijing reaffirms reunification; TSMC pledges another US$100 billion in US.",
+      "status": "Taiwan DPP wins best local result; KMT holds Taipei; Beijing reaffirms reunification; TSMC pledges additional US$100 billion in US; Trump visits factory.",
       "market_impact": 2,
       "actors": [
         {
           "name": "China",
-          "wants": "Reunification; says Taiwan local election results won't alter cross-strait course.",
+          "wants": "Reunification; Taiwan local election results won't alter cross-strait course.",
           "leverage": "Meetings with local Taiwanese leaders; slams Japan's military expansion near Taiwan.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3429,15 +3148,15 @@
           "links": [
             {
               "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/politics/article/3376909/new-chief-outlying-taiwanese-island-quemoy-wastes-no-time-reaching-out-beijing"
+            },
+            {
+              "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/china/politics/article/3376316/taipei-plans-key-dialogue-shanghai-uncertainties-remain-both-sides"
             },
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
             }
           ]
         },
@@ -3454,6 +3173,10 @@
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html"
             }
           ]
         }
@@ -3495,8 +3218,8 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 1,
-      "articles": 1,
-      "impact": null
+      "articles": 2,
+      "impact": 2
     },
     {
       "key": "taiwan",
@@ -3506,8 +3229,8 @@
       "lon": 119.6,
       "moves": "chips",
       "side": null,
-      "outlets": 2,
-      "articles": 3,
+      "outlets": 1,
+      "articles": 2,
       "impact": 2
     },
     {
@@ -3530,9 +3253,9 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 3,
-      "articles": 5,
-      "impact": 1
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
     }
   ],
   "weekly": null,
@@ -3648,5 +3371,5 @@
     "is_question_day": false
   },
   "concept_count": 20,
-  "built_line": "Built from 290 articles published Fri 7:00 a.m. to Sat 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (44,519 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 244 articles published Fri 12:54 p.m. to Sat 12:54 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (44,828 tokens) from those sources only; code rejects any number they don't contain."
 }
