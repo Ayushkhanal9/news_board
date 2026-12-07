@@ -1,0 +1,3871 @@
+{
+  "date": "2026-12-07",
+  "date_long": "Monday, December 7, 2026",
+  "number": 26,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Mon 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1159,
+  "five": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "short": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
+          "text": "A U.S. fighter pilot is in good condition after an F-16 jet went down over the Iran-controlled Strait. The pilot was rescued by a U.S. drone boat shortly after."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "US F-16 fighter jet crashes over Strait of Hormuz",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+          "text": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7449498"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-f-16-fighter-jet-crashes-over-strait-of-hormuz/articleshow/136468658.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 25.971,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "US F-16 went down over the Iran-controlled Strait of Hormuz; pilot ejected near Oman and was rescued by a US drone boat. Cause unknown."
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "short": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+        },
+        {
+          "source": "CBC News",
+          "title": "Militants kill 5 and take hostages at Canadian company Barrick's Pakistan gold mine, officials say",
+          "text": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Barrick's Pakistan gold mine hit by attack, many killed",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "text": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/barrick-minings-gold-and-copper-project-in-pakistan-hit-by-attack-foreign-nationals-among-those-targeted-balochistan-liberation-army-balochistan-liberation-front-bla-blf-killed/articleshow/136468846.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 22.932,
+      "regions": [
+        "india",
+        "canada"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India",
+      "situation": "Militants attacked Barrick\u2019s Reko Diq mine in Balochistan; hostages include foreigners, operations are suspended and Pakistan accuses India\u2019s spy agency. Reports differ on deaths."
+    },
+    {
+      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+      "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414",
+      "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+      "short": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "text": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+        },
+        {
+          "source": "CBC News",
+          "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+          "text": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "26 dead as truck fire traps vehicles in China tunnel",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "text": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/china-tunnel-fire-kills-22-after-truck-blaze-traps-vehicles/articleshow/136468851.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 19.5,
+      "regions": [
+        "china"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China",
+      "situation": "A truck tyre fire in a Fujian expressway tunnel trapped vehicles and killed 26 people, state media report. The fire ignited the truck\u2019s cargo."
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+          "text": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Trump has a new man to face the White House press",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 19.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Trump picked UN Ambassador Mike Waltz as press secretary; starts January. Waltz left a national security post after adding a journalist to a Signal chat."
+    },
+    {
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "short": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "text": "After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel\u2019s Eisenkot races to form government before Sunday deadline",
+          "text": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu"
+        },
+        {
+          "source": "NPR",
+          "title": "Israel's Gadi Eisenkot announces formation of government",
+          "text": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "text": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+        }
+      ],
+      "published": "Dec 6",
+      "score": 18.988,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Eisenkot says he formed a coalition and will seek Knesset approval, which could replace Netanyahu. He made deals with Arab and ultra-Orthodox parties before Sunday."
+    }
+  ],
+  "regions": [
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "As Japan\u2019s military build-up gains steam, analysts say it may be hard to reverse",
+        "url": "https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse",
+        "summary": "From a European submarine-hunting drone to American missiles slated for Japanese assembly lines, Tokyo is turning to foreign defence firms to overhaul its arms industry \u2013 forging industrial and commercial ties that could accelerate its military build-up and make it increasingly difficult to reverse. Rather\u2026",
+        "short": "From a European submarine-hunting drone to American missiles slated for Japanese assembly lines, Tokyo is turning to foreign defence firms to overhaul its arms industry\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "As Japan\u2019s military build-up gains steam, analysts say it may be hard to reverse",
+            "text": "From a European submarine-hunting drone to American missiles slated for Japanese assembly lines, Tokyo is turning to foreign defence firms to overhaul its arms industry \u2013 forging industrial and commercial ties that could accelerate its military build-up and make it increasingly difficult to reverse. Rather\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse"
+          }
+        ],
+        "published": "Dec 5",
+        "score": 6.5,
+        "regions": [
+          "japan",
+          "eu"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "japan",
+          "geopolitics"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Japan"
+      },
+      "more": [],
+      "why": "Foreign defence contracts and Japan\u2019s military build-up could move defence suppliers and regional security risk."
+    },
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "Home loan rate hike after RBI raises repo rate",
+        "url": "https://economictimes.indiatimes.com/wealth/borrow/home-loan-interest-rates-rise-after-rbi-repo-rate-hike-hdfc-bank-pnb-canara-bank-and-3-other-banks-revise-lending-rates/articleshow/136519855.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "Home loan rate hike after RBI raises repo rate",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/wealth/borrow/home-loan-interest-rates-rise-after-rbi-repo-rate-hike-hdfc-bank-pnb-canara-bank-and-3-other-banks-revise-lending-rates/articleshow/136519855.cms"
+          }
+        ],
+        "published": "Dec 7",
+        "score": 8.684,
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": [
+        {
+          "title": "India coffee export grow 22% in Jan-Nov period",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms",
+          "summary": "India's coffee exports rose 22 per cent to 4.28 lakh tonnes in January-November of the current calendar year, mainly driven by higher shipments of robusta and instant coffee, government data showed.The country had exported 3.51 lakh tonnes of coffee in the year-ago period. In value\u2026",
+          "short": "India's coffee exports rose 22 per cent to 4.28 lakh tonnes in January-November of the current calendar year, mainly driven by higher shipments of robusta\u2026",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India coffee export grow 22% in Jan-Nov period",
+              "text": "India's coffee exports rose 22 per cent to 4.28 lakh tonnes in January-November of the current calendar year, mainly driven by higher shipments of robusta and instant coffee, government data showed.The country had exported 3.51 lakh tonnes of coffee in the year-ago period. In value\u2026"
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms"
+            }
+          ],
+          "published": "Dec 7",
+          "score": 8.391,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "india"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
+        {
+          "title": "Centre alerts AI threat for India's banking sector",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Centre alerts AI threat for India's banking sector",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms"
+            }
+          ],
+          "published": "Dec 7",
+          "score": 8.257,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "ai_tech"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "India and Russia are cooking up a nuclear surprise",
+          "url": "https://economictimes.indiatimes.com/news/defence/india-russia-in-talks-for-developing-fourth-generation-nuclear-reactors/articleshow/136511974.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India and Russia are cooking up a nuclear surprise",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/defence/india-russia-in-talks-for-developing-fourth-generation-nuclear-reactors/articleshow/136511974.cms"
+            }
+          ],
+          "published": "Dec 6",
+          "score": 8.119,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "india",
+            "geopolitics",
+            "russia_ukraine"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        }
+      ],
+      "why": "India\u2019s key interest-rate rise lifts home-loan costs, affecting banks, borrowers and rate-sensitive sectors."
+    },
+    {
+      "key": "korea_taiwan",
+      "label": "Korea & Taiwan",
+      "story": {
+        "title": "KMT lawmaker sparks row with plans to cut Taiwan\u2019s defence funding",
+        "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
+        "summary": "Proposals from a Taiwanese opposition lawmaker to cut or freeze more than NT$50 billion (US$1.5 billion) in defence spending have sparked a row over the military\u2019s modernisation and combat readiness. The ruling Democratic Progressive Party (DPP) has accused Ma Wen-chun, a legislator from the main\u2026",
+        "short": "Proposals from a Taiwanese opposition lawmaker to cut or freeze more than NT$50 billion (US$1.5 billion) in defence spending have sparked a row over the\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "KMT lawmaker sparks row with plans to cut Taiwan\u2019s defence funding",
+            "text": "Proposals from a Taiwanese opposition lawmaker to cut or freeze more than NT$50 billion (US$1.5 billion) in defence spending have sparked a row over the military\u2019s modernisation and combat readiness. The ruling Democratic Progressive Party (DPP) has accused Ma Wen-chun, a legislator from the main\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding"
+          }
+        ],
+        "published": "Dec 7",
+        "score": 8.416,
+        "regions": [
+          "korea_taiwan",
+          "us",
+          "china"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "korea_taiwan"
+        ],
+        "where": "korea_taiwan",
+        "skip": false,
+        "label": "Korea/Taiwan"
+      },
+      "more": [
+        {
+          "title": "South Korean call centre workers face demanding new customers: AI assistants",
+          "url": "https://www.scmp.com/week-asia/economics/article/3377134/south-korean-call-centre-workers-face-demanding-new-customers-ai-assistants",
+          "summary": "When Cho Mi-sun applied for a low-paying job as a customer service representative at South Korea\u2019s Labour Ministry in 2013, she knew that she would be fielding calls from human customers. But last month, for the first time, she received a call from an AI\u2026",
+          "short": "When Cho Mi-sun applied for a low-paying job as a customer service representative at South Korea\u2019s Labour Ministry in 2013, she knew that she would\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "South Korean call centre workers face demanding new customers: AI assistants",
+              "text": "When Cho Mi-sun applied for a low-paying job as a customer service representative at South Korea\u2019s Labour Ministry in 2013, she knew that she would be fielding calls from human customers. But last month, for the first time, she received a call from an AI\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3377134/south-korean-call-centre-workers-face-demanding-new-customers-ai-assistants"
+            }
+          ],
+          "published": "Dec 7",
+          "score": 8.251,
+          "regions": [
+            "korea_taiwan"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "korea_taiwan",
+            "ai_tech"
+          ],
+          "where": "korea_taiwan",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "South Korean minister nominee apologises over \u2018dirtiest\u2019 Singaporeans comment",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment",
+          "summary": "South Korea\u2019s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the world\u2019s \u201cdirtiest races\u201d. Lawmaker Han Jun-ho, a former television anchor, was nominated by President Lee Jae Myung to lead the ministry responsible for public safety and policies\u2026",
+          "short": "South Korea\u2019s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the world\u2019s \u201cdirtiest races\u201d. Lawmaker Han Jun-ho, a\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "South Korean minister nominee apologises over \u2018dirtiest\u2019 Singaporeans comment",
+              "text": "South Korea\u2019s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the world\u2019s \u201cdirtiest races\u201d. Lawmaker Han Jun-ho, a former television anchor, was nominated by President Lee Jae Myung to lead the ministry responsible for public safety and policies\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment"
+            }
+          ],
+          "published": "Dec 5",
+          "score": 7.0,
+          "regions": [
+            "korea_taiwan"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "korea_taiwan",
+            "geopolitics"
+          ],
+          "where": "korea_taiwan",
+          "skip": false,
+          "label": "Korea/Taiwan"
+        }
+      ],
+      "why": "A push to freeze Taiwan defence funds could affect defence suppliers and cross-strait risk sentiment."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "short": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
+          "text": "A U.S. fighter pilot is in good condition after an F-16 jet went down over the Iran-controlled Strait. The pilot was rescued by a U.S. drone boat shortly after."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "US F-16 fighter jet crashes over Strait of Hormuz",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+          "text": "Cause of crash unknown, with pilot rescued by US drone boat after flying near the waterway and ejecting near the coast of Oman"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7449498"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-f-16-fighter-jet-crashes-over-strait-of-hormuz/articleshow/136468658.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 25.971,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "short": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+        },
+        {
+          "source": "CBC News",
+          "title": "Militants kill 5 and take hostages at Canadian company Barrick's Pakistan gold mine, officials say",
+          "text": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Barrick's Pakistan gold mine hit by attack, many killed",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "text": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/barrick-minings-gold-and-copper-project-in-pakistan-hit-by-attack-foreign-nationals-among-those-targeted-balochistan-liberation-army-balochistan-liberation-front-bla-blf-killed/articleshow/136468846.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 22.932,
+      "regions": [
+        "india",
+        "canada"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Fort Hood Shooter Is Executed by Army Firing Squad",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+      "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "short": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        },
+        {
+          "source": "CBC News",
+          "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+          "text": "Former U.S. army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan."
+        },
+        {
+          "source": "The Guardian",
+          "title": "US to execute Fort Hood shooter by military firing squad",
+          "text": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Fort Hood Shooter Is Executed by Army Firing Squad",
+          "text": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 20.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "short": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
+          "text": "Israel's military said on Sunday it had killed the head of Hamas's armed wing in an overnight strike on Gaza that local residents and medics said had \u200ckilled six people in total, including two children."
+        },
+        {
+          "source": "The Guardian",
+          "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "text": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025"
+        },
+        {
+          "source": "NPR",
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "text": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/hamas-leader-killed-gaza-strike-israeli-military-9.7449984"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html"
+        }
+      ],
+      "published": "Dec 6",
+      "score": 19.951,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+      "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414",
+      "summary": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+      "short": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "text": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media."
+        },
+        {
+          "source": "CBC News",
+          "title": "Fire from truck tires in Chinese traffic tunnel kills 26",
+          "text": "A truck caught fire in a tunnel in southeastern China, trapping vehicles and causing a blaze that killed 26 people, state media reported Saturday."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "26 dead as truck fire traps vehicles in China tunnel",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "text": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/chinese-traffic-tunnel-fire-9.7449414"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/china-tunnel-fire-kills-22-after-truck-blaze-traps-vehicles/articleshow/136468851.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 19.5,
+      "regions": [
+        "china"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    },
+    {
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "short": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+          "text": "U.S. President Donald Trump said United Nations Ambassador Mike Waltz, who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Trump has a new man to face the White House press",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump picks Mike Waltz as next White House press secretary",
+          "text": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new role"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/mike-waltz-press-secretary-9.7449386"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-names-michael-waltz-as-white-house-press-secretary-from-january-1/articleshow/136470779.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376961/trump-picks-un-envoy-mike-waltz-his-new-white-house-press-secretary"
+        }
+      ],
+      "published": "Dec 5",
+      "score": 19.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "summary": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "short": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Eisenkot says he has formed a government that, pending approval, would oust Israel's Netanyahu",
+          "text": "After weeks of trying to form a coalition to oust Israeli Prime Minister Benjamin Netanyahu, opposition leader Gadi Eisenkot says he has formed a new government for parliament's approval."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel\u2019s Eisenkot races to form government before Sunday deadline",
+          "text": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu"
+        },
+        {
+          "source": "NPR",
+          "title": "Israel's Gadi Eisenkot announces formation of government",
+          "text": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "text": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+        }
+      ],
+      "published": "Dec 6",
+      "score": 18.988,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
+      "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727",
+      "summary": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir.",
+      "short": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "text": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
+          "text": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Trump's ex-aide Bolton jailed for 6 mths, fined $2.25 mn",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+          "text": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trumps-ex-aide-john-bolton-jailed-for-6-months-fined-2-25-million-for-illegally-retaining-classified-information-trump-calls-him-sleazebag/articleshow/136469220.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison"
+        }
+      ],
+      "published": "Dec 4",
+      "score": 18.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "short": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "text": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+          "text": "New York Sen. Chuck Schumer, after fending off a bid to oust him as the Democratic leader, said Sunday that he will not seek reelection in 2028, making way for generational change after his decades-long run as a dominant force in the party."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+          "text": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Senator Chuck Schumer Will Retire After 2028. Here\u2019s What to Know.",
+          "text": "Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
+        }
+      ],
+      "published": "Dec 6",
+      "score": 16.819,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "short": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+          "text": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
+        },
+        {
+          "source": "NPR",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "text": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister."
+        },
+        {
+          "source": "The New York Times",
+          "title": "5 Things to Know About Gadi Eisenkot, Israel\u2019s Likely Next Leader",
+          "text": "The center-right former military chief of staff differs sharply from Prime Minister Benjamin Netanyahu, whom he is striving to replace."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
+        }
+      ],
+      "published": "Dec 6",
+      "score": 13.405,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Thu)",
+        "change_pct": 0.06,
+        "date": "2026-12-03",
+        "date_text": "Thu Dec 3",
+        "close": 7405.98,
+        "close_text": "7,405.98",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Fri)",
+        "change_pct": -0.77,
+        "date": "2026-12-04",
+        "date_text": "Fri Dec 4",
+        "close": 50760.79,
+        "close_text": "50,760.79",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Fri)",
+        "change_pct": -2.37,
+        "date": "2026-12-04",
+        "date_text": "Fri Dec 4",
+        "close": 24186.78,
+        "close_text": "24,186.78",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": -2.7,
+        "date": "2026-12-04",
+        "date_text": "Fri Dec 4",
+        "close": 59944.73,
+        "close_text": "59,944.73",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,405.98",
+        "note": "5.3% below 52-week high",
+        "date_text": "Dec 3"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$98.28",
+        "note": "\u22120.9%",
+        "date_text": "Dec 1"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "159.28",
+        "note": "+0.3% (weaker yen)",
+        "date_text": "Nov 23"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.08%",
+        "note": "+1 bp",
+        "date_text": "Dec 3"
+      }
+    ],
+    "headline": "Thursday was green. Friday was red.",
+    "caption": "Latest daily closes: S&P 500 on Thu Dec 3; Nasdaq and Dow and Nikkei on Fri Dec 4. Best: S&P 500 +0.06%. Worst: Nikkei \u22122.70%.",
+    "as_of": "2026-12-04"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-02",
+        "close": 7541.4
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7568.92
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7688.62
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7353.73
+      },
+      {
+        "date": "2026-11-06",
+        "close": 7376.86
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7549.94
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      }
+    ],
+    "change_pct": -1.8,
+    "headline": "S&P 500 down 1.8% in a month",
+    "caption": "Daily closes, Nov 2 to Dec 3. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "3.75\u20134.00%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 17",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 6",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 2 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Oct 29",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 3",
+      "next": {
+        "date": "Dec 9",
+        "in": "in 2 days"
+      },
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 4",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 10 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 11 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22122.37%",
+      "sub": "Nasdaq \u22122.37% \u00b7 Dec 4",
+      "text": "Nasdaq: 24,186.78, \u22122.37% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +0.06%",
+      "sub": "S&P 500 +0.06% \u00b7 Dec 3",
+      "text": "S&P 500: 7,405.98, +0.06% vs the previous reading (Thu Dec 3)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.77%",
+      "sub": "Dow \u22120.77% \u00b7 Dec 4",
+      "text": "Dow: 50,760.79, \u22120.77% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22122.70%",
+      "sub": "Nikkei \u22122.70% \u00b7 Dec 4",
+      "text": "Nikkei: 59,944.73, \u22122.70% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $98.28",
+      "sub": "Brent $98.28 \u00b7 Dec 1",
+      "text": "Brent oil: $98.28, \u22120.9% vs the previous reading (Tue Dec 1)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 159.28",
+      "sub": "Yen per $ 159.28 \u00b7 Nov 23",
+      "text": "Yen per dollar: 159.28, +0.3% vs the previous reading (Mon Nov 23)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.08%",
+      "sub": "10-yr yield 5.08% \u00b7 Dec 3",
+      "text": "10-yr Treasury: 5.08%, +1 bp vs the previous reading (Thu Dec 3)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.86%",
+      "sub": "2-yr yield 4.86% \u00b7 Dec 3",
+      "text": "2-yr Treasury: 4.86%, 0 bp vs the previous reading (Thu Dec 3)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.21%",
+      "sub": "30-yr mortgage 7.21% \u00b7 Dec 3",
+      "text": "30-yr US mortgage rate: 7.21%, 0 bp vs the previous reading (Thu Dec 3)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 123.99",
+      "sub": "Dollar index 123.99 \u00b7 Nov 27",
+      "text": "Broad US dollar index: 123.99, \u22120.1% vs the previous reading (Fri Nov 27)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Nov 23",
+      "text": "Canadian dollars per US dollar: 1.44, +0.3% vs the previous reading (Mon Nov 23)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.91",
+      "sub": "Rupees per $ 92.91 \u00b7 Nov 23",
+      "text": "Rupees per US dollar: 92.91, +0.3% vs the previous reading (Mon Nov 23)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 3.75\u20134.00%",
+      "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 6); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.50%",
+      "sub": "BoC 2.50% \u00b7 next Dec 9",
+      "text": "Bank of Canada policy rate 2.50% (as of Dec 3); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 4); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22127.81%",
+      "sub": "NVDA \u22127.81% \u00b7 Dec 4",
+      "text": "Nvidia (NVDA) stock: $138.81, \u22127.81% on the day (Dec 4)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22122.17%",
+      "sub": "GOOGL \u22122.17% \u00b7 Dec 4",
+      "text": "Alphabet (GOOGL) stock: $285.39, \u22122.17% on the day (Dec 4)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22120.29%",
+      "sub": "META \u22120.29% \u00b7 Dec 4",
+      "text": "Meta (META) stock: $625.70, \u22120.29% on the day (Dec 4)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22121.65%",
+      "sub": "AMZN \u22121.65% \u00b7 Dec 4",
+      "text": "Amazon (AMZN) stock: $254.52, \u22121.65% on the day (Dec 4)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22124.56%",
+      "sub": "AMPX \u22124.56% \u00b7 Dec 4",
+      "text": "Amprius (AMPX) stock: $7.33, \u22124.56% on the day (Dec 4)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 2 days",
+        "tag": "Rates",
+        "title": "Fed rate decision",
+        "why": "Two-day meeting, Dec 8\u20139. Sets US borrowing costs. Mortgages, car loans and credit cards follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Dec 9",
+        "in": "in 2 days",
+        "tag": "Rates",
+        "title": "Bank of Canada rate decision",
+        "why": "Announcement 9:45 a.m. ET. Sets Canada's policy rate. Variable-rate mortgages and the loonie follow it.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/press/upcoming-events/"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 10",
+        "in": "in 3 days",
+        "tag": "Data",
+        "title": "US inflation for November",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Thu",
+        "day": "Dec 17",
+        "in": "in 10 days",
+        "tag": "Rates",
+        "title": "ECB rate decision",
+        "why": "Two-day meeting, Dec 16\u201317. Sets euro-area rates. Moves the euro and European bond yields.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Dec 18",
+        "in": "in 11 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Dec 17\u201318. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "US jobs miss",
+        "detail": "Jobs drop unexpectedly",
+        "tone": "bad",
+        "title": "US economy sheds 6,000 jobs in November, missing expectations",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+        "outlets": [
+          "BBC News",
+          "The Guardian",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Canada tariff push",
+        "detail": "Disneyland diplomacy",
+        "tone": "risk",
+        "title": "Canada woos state politicians with Disneyland diplomacy",
+        "url": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371",
+        "outlets": [
+          "CBC News"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Strait jet downed",
+        "detail": "Pilot rescued",
+        "tone": "risk",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Economic Times",
+          "The Guardian",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "labor-market",
+        "label": "Labor market",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "fed-rate-path",
+        "label": "Fed rate path",
+        "fact": "FED",
+        "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9"
+      },
+      {
+        "id": "tariffs",
+        "label": "Tariffs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $98.28 \u00b7 Dec 1"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "savings",
+        "label": "Savings and bonds",
+        "sub": "deposit rates, bond yields",
+        "measure": "interest earned on savings and bonds",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "labor-market",
+        "lands": "jobs",
+        "weight": 3,
+        "why": "A surprise payroll drop signals cooling demand for workers, which weakens hiring and wage growth.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "fed-rate-path",
+        "lands": "loans",
+        "weight": 2,
+        "why": "A weak jobs report raises odds the Fed cuts on Tuesday, lowering benchmark rates that steer loans.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "fed-rate-path",
+        "lands": "savings",
+        "weight": 2,
+        "why": "A weak jobs report raises odds of a Fed cut, which reduces yields on deposits and short-term bonds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "tariffs",
+        "lands": "goods",
+        "weight": 1,
+        "why": "Canada lobbies US politicians to avoid tariffs, but without a policy change the import-price effect is uncertain.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "e3",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "A downed jet near the Strait of Hormuz raises the risk of shipping disruption, which pushes oil and gasoline prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "US jobs miss \u2192 Labor market \u2192 Jobs and wages (major)",
+      "US jobs miss \u2192 Fed rate path \u2192 Borrowing costs (notable)",
+      "US jobs miss \u2192 Fed rate path \u2192 Savings and bonds (notable)",
+      "Canada tariff push \u2192 Tariffs \u2192 Prices of imported goods (minor)",
+      "Strait jet downed \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
+    ],
+    "how": [
+      {
+        "event": "US jobs miss",
+        "tone": "bad",
+        "channel": "Labor market",
+        "lands": "Jobs and wages",
+        "why": "A surprise payroll drop signals cooling demand for workers, which weakens hiring and wage growth.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "US jobs miss",
+        "tone": "bad",
+        "channel": "Fed rate path",
+        "lands": "Borrowing costs",
+        "why": "A weak jobs report raises odds the Fed cuts on Tuesday, lowering benchmark rates that steer loans.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "US jobs miss",
+        "tone": "bad",
+        "channel": "Fed rate path",
+        "lands": "Savings and bonds",
+        "why": "A weak jobs report raises odds of a Fed cut, which reduces yields on deposits and short-term bonds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Canada tariff push",
+        "tone": "risk",
+        "channel": "Tariffs",
+        "lands": "Prices of imported goods",
+        "why": "Canada lobbies US politicians to avoid tariffs, but without a policy change the import-price effect is uncertain.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "Strait jet downed",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "A downed jet near the Strait of Hormuz raises the risk of shipping disruption, which pushes oil and gasoline prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 3166,
+      "output_tokens": 6114
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "634 articles from 7 outlets, published Fri 7:00 a.m. to Mon 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,166 tokens in, 6,114 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,405.98",
+        "change": "\u22121.8%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 3",
+        "since_text": "Nov 2",
+        "size": 1.7956878033256434,
+        "points": [
+          {
+            "date": "2026-11-02",
+            "close": 7541.4
+          },
+          {
+            "date": "2026-11-03",
+            "close": 7568.92
+          },
+          {
+            "date": "2026-11-04",
+            "close": 7688.62
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7353.73
+          },
+          {
+            "date": "2026-11-06",
+            "close": 7376.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 7549.94
+          },
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,186.78",
+        "change": "\u22124.7%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 4",
+        "since_text": "Nov 3",
+        "size": 4.671407586549113,
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 25372.01
+          },
+          {
+            "date": "2026-11-04",
+            "close": 25736.51
+          },
+          {
+            "date": "2026-11-05",
+            "close": 24315.0
+          },
+          {
+            "date": "2026-11-06",
+            "close": 24579.42
+          },
+          {
+            "date": "2026-11-09",
+            "close": 25253.14
+          },
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          },
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$98.28",
+        "change": "\u22128.5%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 1",
+        "since_text": "Nov 2",
+        "size": 8.483098985007913,
+        "points": [
+          {
+            "date": "2026-11-02",
+            "close": 107.39
+          },
+          {
+            "date": "2026-11-03",
+            "close": 107.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 91.84
+          },
+          {
+            "date": "2026-11-05",
+            "close": 97.96
+          },
+          {
+            "date": "2026-11-06",
+            "close": 97.83
+          },
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.42
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "159.28",
+        "change": "+1.5%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Nov 23",
+        "since_text": "Oct 23",
+        "size": 1.5363039459424979,
+        "points": [
+          {
+            "date": "2026-10-23",
+            "close": 156.87
+          },
+          {
+            "date": "2026-10-26",
+            "close": 157.58
+          },
+          {
+            "date": "2026-10-27",
+            "close": 157.86
+          },
+          {
+            "date": "2026-10-28",
+            "close": 158.24
+          },
+          {
+            "date": "2026-10-29",
+            "close": 157.83
+          },
+          {
+            "date": "2026-10-30",
+            "close": 157.47
+          },
+          {
+            "date": "2026-11-02",
+            "close": 157.81
+          },
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 159.65
+          },
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.08%",
+        "change": "+17 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 3",
+        "since_text": "Nov 2",
+        "size": 1.7,
+        "points": [
+          {
+            "date": "2026-11-02",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-03",
+            "close": 4.95
+          },
+          {
+            "date": "2026-11-04",
+            "close": 4.9
+          },
+          {
+            "date": "2026-11-05",
+            "close": 4.84
+          },
+          {
+            "date": "2026-11-06",
+            "close": 4.86
+          },
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 8.5%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-07",
+    "today": "2026-12-07",
+    "end": "2027-02-20",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 3.75\u20134.00%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-07",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-07",
+            3.75
+          ],
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-07",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": {
+      "date": "2026-12-09",
+      "label": "Fed decides Dec 9"
+    },
+    "two_year": {
+      "value": 4.86,
+      "label": "2-yr yield 4.86%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.86% on Dec 3) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$138.81",
+        "change": "\u22127.81%",
+        "dir": "down",
+        "date_text": "Dec 4",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 206.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 200.13
+          },
+          {
+            "date": "2026-11-05",
+            "close": 181.6
+          },
+          {
+            "date": "2026-11-06",
+            "close": 186.64
+          },
+          {
+            "date": "2026-11-09",
+            "close": 178.67
+          },
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          }
+        ],
+        "month": "\u221232.8%",
+        "stories": [
+          {
+            "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+            "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+          },
+          {
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+          }
+        ],
+        "more": 2
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$285.39",
+        "change": "\u22122.17%",
+        "dir": "down",
+        "date_text": "Dec 4",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 280.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 288.93
+          },
+          {
+            "date": "2026-11-05",
+            "close": 282.57
+          },
+          {
+            "date": "2026-11-06",
+            "close": 284.78
+          },
+          {
+            "date": "2026-11-09",
+            "close": 288.15
+          },
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          }
+        ],
+        "month": "+1.9%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$625.70",
+        "change": "\u22120.29%",
+        "dir": "down",
+        "date_text": "Dec 4",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 621.03
+          },
+          {
+            "date": "2026-11-04",
+            "close": 630.0
+          },
+          {
+            "date": "2026-11-05",
+            "close": 605.08
+          },
+          {
+            "date": "2026-11-06",
+            "close": 610.15
+          },
+          {
+            "date": "2026-11-09",
+            "close": 641.37
+          },
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          }
+        ],
+        "month": "+0.8%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$254.52",
+        "change": "\u22121.65%",
+        "dir": "down",
+        "date_text": "Dec 4",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 250.69
+          },
+          {
+            "date": "2026-11-04",
+            "close": 266.03
+          },
+          {
+            "date": "2026-11-05",
+            "close": 260.21
+          },
+          {
+            "date": "2026-11-06",
+            "close": 259.3
+          },
+          {
+            "date": "2026-11-09",
+            "close": 266.93
+          },
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          }
+        ],
+        "month": "+1.5%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$7.33",
+        "change": "\u22124.56%",
+        "dir": "down",
+        "date_text": "Dec 4",
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 8.83
+          },
+          {
+            "date": "2026-11-04",
+            "close": 8.47
+          },
+          {
+            "date": "2026-11-05",
+            "close": 7.52
+          },
+          {
+            "date": "2026-11-06",
+            "close": 8.72
+          },
+          {
+            "date": "2026-11-09",
+            "close": 9.52
+          },
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          }
+        ],
+        "month": "\u221217.0%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why Job Losses Can Lower Unemployment",
+    "steps": [
+      {
+        "label": "Payrolls shrink",
+        "detail": "US payrolls fell by six thousand jobs in November."
+      },
+      {
+        "label": "Rate counts seekers",
+        "detail": "Unemployment rate divides active seekers by the labor force."
+      },
+      {
+        "label": "Fewer seekers lower rate",
+        "detail": "If people stop looking for work, they leave the counted labor force."
+      },
+      {
+        "label": "Headline can mislead",
+        "detail": "A dipping jobless rate can mask a falling number of employed people."
+      }
+    ],
+    "explain": "The unemployment rate is the share of people actively looking for work who cannot find it. A falling rate usually suggests job growth, but if enough people stop searching, the rate can fall even when payrolls shrink. The US jobs report combined a small payroll drop with a lower jobless rate.",
+    "today": "The jobs report (story 8) combined a six-thousand payroll drop with a dip in unemployment.",
+    "remember": "The unemployment rate can fall when people leave the workforce, not just when jobs grow.",
+    "story": {
+      "title": "US economy sheds 6,000 jobs in November, missing expectations",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "outlets": [
+        "BBC News",
+        "The Guardian",
+        "South China Morning Post"
+      ]
+    },
+    "number": 21
+  },
+  "lead": {
+    "question": "Will Hormuz tension lift oil prices?",
+    "bull": {
+      "headline": "Risk premium returns to crude",
+      "points": [
+        "If the jet loss points to hostile action, oil markets may add a security premium.",
+        "If tanker operators avoid the Strait, buyers could bid up alternative crude barrels.",
+        "If insurers raise war-risk rates, shipping costs feed into oil prices."
+      ]
+    },
+    "bear": {
+      "headline": "Incident fades without oil fallout",
+      "points": [
+        "If the aircraft failed mechanically, oil markets see no supply threat.",
+        "With the pilot rescued, military escalation may remain limited.",
+        "Brent has already fallen slightly, suggesting no lasting fear premium yet."
+      ]
+    },
+    "watch": "Watch whether Brent oil starts rising on Strait of Hormuz supply fears rather than continuing its recent decline.",
+    "story": {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Economic Times",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 5,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "outlets": [
+              "TechCrunch",
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+            "outlets": [
+              "BBC News",
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+            "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "India wants to be a chip powerhouse. What's standing in its way?",
+            "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+            "outlets": [
+              "BBC News"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+            "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+            "outlets": [
+              "BBC News"
+            ]
+          },
+          {
+            "title": "AI\u2019s cybersecurity concerns just keep on growing",
+            "url": "https://www.scmp.com/plus/business/article/3377136/ais-cybersecurity-concerns-just-keep-growing",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Centre alerts AI threat for India's banking sector",
+            "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/centre-alerts-to-threat-from-ai-agents-for-indias-banking-financial-sector/articleshow/136521457.cms",
+            "outlets": [
+              "The Economic Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "South Korean call centre workers face demanding new customers: AI assistants",
+            "url": "https://www.scmp.com/week-asia/economics/article/3377134/south-korean-call-centre-workers-face-demanding-new-customers-ai-assistants",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "126 of 290 posts in Hacker News's December \"Who is hiring?\" thread mention AI (43%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 7",
+      "status": "US F-16 downed by another US aircraft; Iran says 5 tankers exploded; Iran offers 48-hour Hormuz deal.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Break US naval blockade; reopen Strait if US accepts nuclear rights; 48-hour offer with 7 demands.",
+          "leverage": "Ability to hit oil tankers and drones; make strait reopening conditional on US accepting nuclear rights.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/defence/hormuz-reopening-in-two-days-iran-lays-out-seven-conditions-for-us/articleshow/136518286.cms"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-claims-5-oil-tankers-exploded-trying-to-transit-strait-of-hormuz/articleshow/136491837.cms"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Keep Strait open; keep Iran nuclear-free; avoid congressional limits on war funding; retain escalation option.",
+          "leverage": "US military strikes; ability to keep Iran nuclear-free; pressure on Democrats not to oppose Iran war.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/pete-hegseth-says-us-operations-will-ensure-iran-never-gets-nuclear-weapons-warns-of-further-military-action/articleshow/136493494.cms"
+            }
+          ]
+        },
+        {
+          "name": "Pakistan",
+          "wants": "Host US-Iran peace talks.",
+          "leverage": "Offer to host US-Iran peace talks.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-offers-to-host-us-iran-peace-talks-in-islamabad-report/articleshow/136469620.cms"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-07"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 7",
+      "status": "Eisenkot announces coalition to replace Netanyahu pending Knesset vote; Israeli strike kills Hamas military chief in Gaza.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Win Knesset confidence vote for new government under Eisenkot; broaden coalition with former Netanyahu partners.",
+          "leverage": "Negotiations with former Netanyahu coalition partners; announcement of formed government to force Knesset vote.",
+          "red_line": "Bennett says he will not join a government that relies on an Arab party's support.",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Send 500 international troops to Gaza to establish security, control and facilitate demilitarisation.",
+          "leverage": "Deployment of 500 international troops; mission described as vague.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+            }
+          ]
+        },
+        {
+          "name": "United Nations",
+          "wants": "Protect Gaza staff from Israeli targeting and reduce danger to others.",
+          "leverage": "Dismissing 70 Gaza staff whose presence could endanger others.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
+            }
+          ]
+        },
+        {
+          "name": "Lebanon",
+          "wants": "Disarm Hezbollah and restore government monopoly on violence.",
+          "leverage": "Seizure of explosives; government efforts to disarm Hezbollah.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-07"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 7",
+      "status": "Russia continues strikes on Kyiv; CIA director says Putin unlikely to seek peace before winter ends; Ukraine sees no point in negotiating.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Attack Ukrainian cities with missiles and drones; target financial markets; block Europe from talks.",
+          "leverage": "Ballistic missiles, cruise missiles, drones; hybrid attacks on financial markets; bogus transcript to block Europe.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Break deadlock at front with plan to advance through drone-infested battlefield; reject negotiations with Russia.",
+          "leverage": "Formula to advance through drone-infested battlefield while minimizing losses.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html"
+            }
+          ]
+        },
+        {
+          "name": "European Union",
+          "wants": "Address risk of war spreading; respond to embassy damage; condemn drone strikes.",
+          "leverage": "Germany summons Russian ambassador; ministerial meetings; public condemnation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Warn against war spreading.",
+          "leverage": "Rubio public warning.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-07"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 7,
+      "articles": 21,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 3,
+      "articles": 3,
+      "impact": 1
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 5,
+      "articles": 8,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 2,
+      "articles": 4,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 6,
+      "articles": 25,
+      "impact": 2
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 7,
+        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 5,
+        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
+        "asked": "Nov 20",
+        "settles": "Fri Nov 27",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Closed at 24,129.50 on Nov 27, against 23,879.20 on Nov 19.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 3,
+        "question": "Will Brent oil close higher on Fri Nov 20 than its last close (92.14 on Nov 11)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "no",
+        "outcome": "yes",
+        "detail": "Closed at 92.76 on Nov 20, against 92.14 on Nov 11.",
+        "correct": false,
+        "locked": true
+      },
+      {
+        "id": 2,
+        "question": "Will the S&P 500 close higher on Fri Nov 20 than its last close (7,592.40 on Nov 12)?",
+        "asked": "Nov 13",
+        "settles": "Fri Nov 20",
+        "call": "yes",
+        "outcome": "no",
+        "detail": "Closed at 6,910.39 on Nov 20, against 7,592.40 on Nov 12.",
+        "correct": false,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 1,
+      "answered": 3,
+      "missed": 0
+    },
+    "is_question_day": false
+  },
+  "concept_count": 21,
+  "built_line": "Built from 732 articles published Fri 7:00 a.m. to Mon 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (51,295 tokens) from those sources only; code rejects any number they don't contain."
+}
