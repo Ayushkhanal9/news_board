@@ -2,171 +2,46 @@
   "date": "2026-12-08",
   "date_long": "Tuesday, December 8, 2026",
   "number": 27,
-  "compiled": "7:00 a.m.",
+  "compiled": "4:18 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 7:00 a.m. to Tue 7:00 a.m. ET",
-  "read_minutes": 4,
-  "words": 857,
+  "window": "Mon 4:18 p.m. to Tue 4:18 p.m. ET",
+  "read_minutes": 5,
+  "words": 1046,
   "five": [
     {
-      "title": "Palestinians in Gaza wary of new Israeli government",
-      "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082",
-      "summary": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news.",
-      "short": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Israel is on the verge of a new government. What next?",
-          "text": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
-        },
-        {
-          "source": "CBC News",
-          "title": "Palestinians in Gaza wary of new Israeli government",
-          "text": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-          "text": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas"
-        },
-        {
-          "source": "The New York Times",
-          "title": "A New Israeli Government?",
-          "text": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 15.729,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East",
-      "situation": "Gadi Eisenkot says he formed a coalition to replace Benjamin Netanyahu; ultra-Orthodox and Arab parties complicate the math, while Gaza's displaced face severe weather."
-    },
-    {
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday",
-      "short": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "text": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
-        },
-        {
-          "source": "CBC News",
-          "title": "Search underway for killer who switched places with teenage daughter to escape Belgian prison",
-          "text": "Belgian police said a search was underway Monday for a convicted murderer who escaped from a prison just outside of Brussels over the weekend by swapping places with her daughter."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-          "text": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
-          "text": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/belgian-woman-prison-escape-swap-daughter-9.7451336"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 14.264,
-      "regions": [
-        "eu"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe",
-      "situation": "Jessica Lancini, 44, escaped Haren prison near Brussels Sunday by swapping clothes with her teenage daughter, who stayed; police are searching and an inquiry opened."
-    },
-    {
-      "title": "The Far Right Could Take Power in a German State Today: What to Know",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-      "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
-      "short": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block\u2026",
+      "title": "Far-Right Party Takes Power in a German State, a First Since World War II",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+      "short": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and\u2026",
       "reports": [
         {
           "source": "BBC News",
           "title": "Far right takes power in German state for first time since World War Two",
-          "text": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+          "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+        },
+        {
+          "source": "CBC News",
+          "title": "Germany's far-right AfD party to govern for first time, in Saxony-Anhalt state",
+          "text": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party's candidate, to be the governor of Saxony-Anhalt, which will make him the first far-right leader of a German state since the Second World War."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "text": "Chancellor Friedrich Merz calls election of AfD\u2019s Ulrich Siegmund in Saxony-Anhalt a \u2018profound turning point\u2019"
         },
         {
           "source": "NPR",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "text": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition."
-        },
-        {
-          "source": "The New York Times",
-          "title": "The Far Right Could Take Power in a German State Today: What to Know",
-          "text": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him."
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "text": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt."
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
+        "guardian",
         "npr",
-        "nyt"
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
@@ -174,20 +49,34 @@
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
         },
         {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/germany-saxony-anhalt-afd-siegmund-9.7452177"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state"
         }
       ],
       "published": "Dec 8",
-      "score": 12.49,
+      "score": 25.093,
       "regions": [
         "eu"
       ],
-      "topics": [],
+      "topics": [
+        "geopolitics"
+      ],
       "places": [],
       "in_title": [
         "eu"
@@ -195,13 +84,216 @@
       "where": "eu",
       "skip": false,
       "label": "Europe",
-      "situation": "Lawmakers in Saxony-Anhalt are expected to pick Ulrich Siegmund of the Alternative for Germany as state premier unless mainstream parties block him; opponents are mobilizing."
+      "situation": "Regional lawmakers elected AfD's Ulrich Siegmund governor of Saxony-Anhalt, the first far-right state premier since World War II; Chancellor Merz called it a turning point."
+    },
+    {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+      "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593",
+      "summary": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China, the U.S. Justice Department alleged in an indictment unsealed on Tuesday.",
+      "short": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "text": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+        },
+        {
+          "source": "CBC News",
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+          "text": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China, the U.S. Justice Department alleged in an indictment unsealed on Tuesday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "text": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China",
+          "text": "An executive was accused of working on Megaspeed\u2019s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia\u2019s chief executive\u2019s affair with a suspected Chinese intelligence asset."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 20.399,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech",
+      "situation": "US Justice Department unsealed an indictment Tuesday charging three people, including a Chinese executive, with diverting Nvidia AI chip servers to China via Singapore's Megaspeed."
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
+      "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271",
+      "summary": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S.",
+      "short": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "text": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+        },
+        {
+          "source": "CBC News",
+          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
+          "text": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S."
+        },
+        {
+          "source": "The New York Times",
+          "title": "With Ocasio-Cortez in the Mix, New York Could Be Set for a Pricey Senate Race",
+          "text": "Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats \u2014 or Republicans \u2014 go all-out to challenge her?"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "AOC making 2028 US Senate run to replace Chuck Schumer, skipping presidential election",
+          "text": "New York Congresswoman Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the US Senate in 2028, announcing in an email to supporters on Tuesday that she would seek to succeed retiring Senate Democratic leader Chuck Schumer. \u201cToday I am declaring my intention to\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 17.851,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Alexandria Ocasio-Cortez announced Tuesday she will run for Senate in 2028, not president, seeking retiring Chuck Schumer's New York seat; she holds over $16 million."
+    },
+    {
+      "title": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+      "summary": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "short": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Steven Cheung stepping down as Trump\u2019s White House communications director",
+          "text": "Cheung, who was also communications director for Trump\u2019s 2024 campaign, says he\u2019ll focus on \u2018private sector and outside projects\u2019"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+          "text": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Trump\u2019s sharp-tongued Chinese-American spokesman Steven Cheung to exit White House",
+          "text": "Steven Cheung, one of Donald Trump\u2019s closest and most fiercely loyal allies, will leave the White House in early 2027, marking another significant departure from the president\u2019s inner circle in the aftermath of the Republican Party\u2019s midterm setbacks. Cheung, who serves as White House communications\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/politics/article/3377353/trumps-sharp-tongued-chinese-american-spokesman-steven-cheung-exit-white-house"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 14.497,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Steven Cheung, Trump's communications director, will leave the White House in early 2027 to focus on private-sector projects, after Republican midterm setbacks."
     },
     {
       "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
       "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-      "summary": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
-      "short": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
+      "summary": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
+      "short": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
       "reports": [
         {
           "source": "The Guardian",
@@ -211,7 +303,7 @@
         {
           "source": "The New York Times",
           "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
-          "text": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election."
+          "text": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election."
         }
       ],
       "outlets": [
@@ -229,7 +321,7 @@
         }
       ],
       "published": "Dec 8",
-      "score": 11.986,
+      "score": 11.211,
       "regions": [
         "us"
       ],
@@ -241,155 +333,66 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The Supreme Court will hear whether federal law bars Arizona's voter ID rules and pre-election purges; the case could let other states purge suspected non-citizens."
-    },
-    {
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "short": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
-          "text": "President Trump issued his threat on social media just days before funding is set to expire."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
-        }
-      ],
-      "published": "Dec 8",
-      "score": 11.863,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [
-        "geopolitics",
-        "markets"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "eu",
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US",
-      "situation": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if government shuts down; Trump threatens foreign aid before the 11 December deadline."
+      "situation": "Justices will hear a challenge to Arizona's voter registration rules, weighing whether federal law bars state voter ID rules and pre-election purges of suspected non-citizens."
     }
   ],
   "regions": [
     {
-      "key": "china",
-      "label": "China",
+      "key": "us",
+      "label": "United States",
       "story": {
-        "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record \u2013 business live",
-        "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-        "summary": "Rolling coverage of the latest economic and financial news",
-        "short": "Rolling coverage of the latest economic and financial news",
-        "reports": [
-          {
-            "source": "The Guardian",
-            "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record \u2013 business live",
-            "text": "Rolling coverage of the latest economic and financial news"
-          }
-        ],
-        "outlets": [
-          "guardian"
-        ],
-        "links": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
-          }
-        ],
-        "published": "Dec 8",
-        "score": 8.474,
-        "regions": [
-          "china"
-        ],
-        "topics": [
-          "markets",
-          "ai_tech"
-        ],
-        "places": [],
-        "in_title": [
-          "china",
-          "ai_tech",
-          "markets"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "Tech"
-      },
-      "more": [],
-      "why": "AI demand is helping push China's trade surplus to a record, a signal for export supply chains and AI-related holdings."
-    },
-    {
-      "key": "ai_tech",
-      "label": "Tech & AI",
-      "story": {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
-        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-        "short": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+        "short": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
         "reports": [
           {
             "source": "BBC News",
-            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-            "text": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+            "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+            "text": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+          },
+          {
+            "source": "The New York Times",
+            "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+            "text": "President Trump issued his threat on social media just days before funding is set to expire."
           }
         ],
         "outlets": [
-          "bbc"
+          "bbc",
+          "nyt"
         ],
         "links": [
           {
             "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+            "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
           }
         ],
         "published": "Dec 8",
-        "score": 8.857,
+        "score": 11.088,
         "regions": [
           "us",
-          "china"
+          "eu"
         ],
         "topics": [
-          "ai_tech"
+          "geopolitics",
+          "markets"
         ],
         "places": [
-          "middle_east"
+          "russia_ukraine"
         ],
         "in_title": [
           "us",
-          "china",
-          "ai_tech"
+          "eu",
+          "geopolitics",
+          "russia_ukraine"
         ],
         "where": "us",
         "skip": false,
-        "label": "Tech"
+        "label": "US"
       },
       "more": [
         {
@@ -424,7 +427,7 @@
             }
           ],
           "published": "Dec 8",
-          "score": 11.418,
+          "score": 10.643,
           "regions": [
             "us"
           ],
@@ -441,15 +444,62 @@
           "label": "Tech"
         },
         {
-          "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record \u2013 business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-          "summary": "Rolling coverage of the latest economic and financial news",
-          "short": "Rolling coverage of the latest economic and financial news",
+          "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html",
+          "summary": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
+          "short": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
+          "reports": [
+            {
+              "source": "CBC News",
+              "title": "Vance says TikTok settlement to be leveraged for Trump's Washington construction projects",
+              "text": "The Trump administration plans to tap $300 million US from a TikTok legal settlement with the U.S. Justice Department to pay for U.S."
+            },
+            {
+              "source": "The New York Times",
+              "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
+              "text": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough."
+            }
+          ],
+          "outlets": [
+            "cbc",
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/trump-construction-tiktok-funds-vance-9.7451484"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html"
+            }
+          ],
+          "published": "Dec 7",
+          "score": 9.743,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia",
+          "summary": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out",
+          "short": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out",
           "reports": [
             {
               "source": "The Guardian",
-              "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record \u2013 business live",
-              "text": "Rolling coverage of the latest economic and financial news"
+              "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+              "text": "Ukrainian president says US forces in Europe deter Russian aggression as Trump threatens to end foreign aid and pull forces out"
             }
           ],
           "outlets": [
@@ -458,28 +508,334 @@
           "links": [
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates"
+              "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
             }
           ],
           "published": "Dec 8",
-          "score": 8.474,
+          "score": 8.925,
           "regions": [
-            "china"
+            "us",
+            "eu"
           ],
           "topics": [
-            "markets",
-            "ai_tech"
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us",
+            "eu",
+            "geopolitics"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ],
+      "why": "Budget standoff before the 11 December deadline now risks halting Ukraine aid and pulling troops from Europe, a defense and geopolitical risk."
+    },
+    {
+      "key": "canada",
+      "label": "Canada",
+      "story": {
+        "title": "India-Canada CEPA to target $50 bn trade by 2030",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "India-Canada CEPA to target $50 bn trade by 2030",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-cepa-to-target-50-billion-trade-by-2030-mea-says-new-delhi-eyes-long-term-lng-lpg-supply-deals/articleshow/136565642.cms"
+          }
+        ],
+        "published": "Dec 8",
+        "score": 8.511,
+        "regions": [
+          "canada",
+          "india",
+          "us",
+          "eu"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "canada",
+          "india",
+          "markets"
+        ],
+        "where": "canada",
+        "skip": false,
+        "label": "Canada"
+      },
+      "more": [
+        {
+          "title": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
+          "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939",
+          "summary": "Cuba's foreign ministry is calling on the Canadian government to address an incident where a Canadian pilot reportedly flew over Havana dropping leaflets last Friday.",
+          "short": "Cuba's foreign ministry is calling on the Canadian government to address an incident where a Canadian pilot reportedly flew over Havana dropping leaflets last Friday.",
+          "reports": [
+            {
+              "source": "CBC News",
+              "title": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
+              "text": "Cuba's foreign ministry is calling on the Canadian government to address an incident where a Canadian pilot reportedly flew over Havana dropping leaflets last Friday."
+            }
+          ],
+          "outlets": [
+            "cbc"
+          ],
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 8.326,
+          "regions": [
+            "canada"
+          ],
+          "topics": [
+            "geopolitics"
           ],
           "places": [],
           "in_title": [
-            "china",
-            "ai_tech",
+            "canada",
+            "geopolitics"
+          ],
+          "where": "canada",
+          "skip": false,
+          "label": "Canada"
+        },
+        {
+          "title": "Canada\u2019s special elections give Carney a boost \u2013 and a warning",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377347/canadas-special-elections-give-carney-boost-and-warning",
+          "summary": "Canadian Prime Minister Mark Carney\u2019s Liberals picked \u2060up a seat from \u2060their closest rivals in special elections \u2060on Monday, strengthening his slim majority in parliament as he seeks to unite the country to fight US tariffs. Provisional results on Tuesday showed the Liberals had taken\u2026",
+          "short": "Canadian Prime Minister Mark Carney\u2019s Liberals picked \u2060up a seat from \u2060their closest rivals in special elections \u2060on Monday, strengthening his slim majority in parliament\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Canada\u2019s special elections give Carney a boost \u2013 and a warning",
+              "text": "Canadian Prime Minister Mark Carney\u2019s Liberals picked \u2060up a seat from \u2060their closest rivals in special elections \u2060on Monday, strengthening his slim majority in parliament as he seeks to unite the country to fight US tariffs. Provisional results on Tuesday showed the Liberals had taken\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3377347/canadas-special-elections-give-carney-boost-and-warning"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 8.172,
+          "regions": [
+            "canada",
+            "us"
+          ],
+          "topics": [
+            "geopolitics",
             "markets"
           ],
-          "where": "china",
+          "places": [],
+          "in_title": [
+            "canada",
+            "geopolitics"
+          ],
+          "where": "canada",
           "skip": false,
-          "label": "Tech"
+          "label": "Canada"
         },
+        {
+          "title": "Carney\u2019s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+          "summary": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal",
+          "short": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Carney\u2019s Liberals lose seat over climate crisis amid Canadian byelection gains",
+              "text": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 7.592,
+          "regions": [
+            "canada"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "canada"
+          ],
+          "where": "canada",
+          "skip": false,
+          "label": "Canada"
+        }
+      ],
+      "why": "A Canada-India trade deal aimed at $50 bn in trade by 2030 puts tariff and market-access terms in play for both economies."
+    },
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "Japan's chip giants get India's big ask",
+        "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "Japan's chip giants get India's big ask",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms"
+          }
+        ],
+        "published": "Dec 8",
+        "score": 8.094,
+        "regions": [
+          "japan",
+          "india"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "japan",
+          "india",
+          "ai_tech"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "The Women Who Built Japan\u2019s Economy Now Struggle to Get By",
+          "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+          "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
+          "short": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "The Women Who Built Japan\u2019s Economy Now Struggle to Get By",
+              "text": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 7.141,
+          "regions": [
+            "japan"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "japan",
+            "markets"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        }
+      ],
+      "why": "Japanese chipmakers weighing an Indian request points to investment and supply-chain decisions that could shift semiconductor capacity and orders."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
+        "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+        "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot \u2018recites Times content verbatim\u2019",
+        "short": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot \u2018recites Times content verbatim\u2019",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
+            "text": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot \u2018recites Times content verbatim\u2019"
+          },
+          {
+            "source": "The New York Times",
+            "title": "The New York Times Sues SpaceX\u2019s A.I. Unit for Copyright Infringement",
+            "text": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I."
+          }
+        ],
+        "outlets": [
+          "guardian",
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+          },
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+          }
+        ],
+        "published": "Dec 8",
+        "score": 10.643,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
         {
           "title": "Nvidia\u2019s Top Lawyer Says He Wonders if Affair Colored Jensen Huang\u2019s Decisions",
           "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
@@ -502,8 +858,9 @@
             }
           ],
           "published": "Dec 7",
-          "score": 7.571,
+          "score": 8.825,
           "regions": [
+            "us",
             "china"
           ],
           "topics": [
@@ -513,172 +870,131 @@
           "in_title": [
             "ai_tech"
           ],
-          "where": "china",
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Japan's chip giants get India's big ask",
+          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Japan's chip giants get India's big ask",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 8.094,
+          "regions": [
+            "japan",
+            "india"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "japan",
+            "india",
+            "ai_tech"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "short": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "reports": [
+            {
+              "source": "BBC News",
+              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+              "text": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+            }
+          ],
+          "outlets": [
+            "bbc"
+          ],
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+            }
+          ],
+          "published": "Dec 8",
+          "score": 8.082,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "us",
           "skip": false,
           "label": "Tech"
         }
       ],
-      "why": "Congress is questioning Nvidia's undisclosed China terms, adding regulatory and export-control risk for a stock you own."
+      "why": "A multi-billion-dollar copyright suit against Grok's maker tests whether AI firms must license news content, a cost question for model builders."
     }
   ],
   "stories": [
     {
-      "title": "Palestinians in Gaza wary of new Israeli government",
-      "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082",
-      "summary": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news.",
-      "short": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Israel is on the verge of a new government. What next?",
-          "text": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
-        },
-        {
-          "source": "CBC News",
-          "title": "Palestinians in Gaza wary of new Israeli government",
-          "text": "One day after Gadi Eisenkot moved a step closer to unseating Israeli Prime Minister Benjamin Netanyahu, Palestinians in Gaza expressed little hope about the news."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-          "text": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas"
-        },
-        {
-          "source": "The New York Times",
-          "title": "A New Israeli Government?",
-          "text": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 15.729,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday",
-      "short": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "text": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
-        },
-        {
-          "source": "CBC News",
-          "title": "Search underway for killer who switched places with teenage daughter to escape Belgian prison",
-          "text": "Belgian police said a search was underway Monday for a convicted murderer who escaped from a prison just outside of Brussels over the weekend by swapping places with her daughter."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-          "text": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
-          "text": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/belgian-woman-prison-escape-swap-daughter-9.7451336"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 14.264,
-      "regions": [
-        "eu"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "The Far Right Could Take Power in a German State Today: What to Know",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-      "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
-      "short": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block\u2026",
+      "title": "Far-Right Party Takes Power in a German State, a First Since World War II",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+      "short": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and\u2026",
       "reports": [
         {
           "source": "BBC News",
           "title": "Far right takes power in German state for first time since World War Two",
-          "text": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+          "text": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt."
+        },
+        {
+          "source": "CBC News",
+          "title": "Germany's far-right AfD party to govern for first time, in Saxony-Anhalt state",
+          "text": "Regional lawmakers voted Tuesday for Ulrich Siegmund, the Alternative for Germany party's candidate, to be the governor of Saxony-Anhalt, which will make him the first far-right leader of a German state since the Second World War."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "text": "Chancellor Friedrich Merz calls election of AfD\u2019s Ulrich Siegmund in Saxony-Anhalt a \u2018profound turning point\u2019"
         },
         {
           "source": "NPR",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "text": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition."
-        },
-        {
-          "source": "The New York Times",
-          "title": "The Far Right Could Take Power in a German State Today: What to Know",
-          "text": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him."
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "text": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt."
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
+        "guardian",
         "npr",
-        "nyt"
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
@@ -686,20 +1002,34 @@
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
         },
         {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/germany-saxony-anhalt-afd-siegmund-9.7452177"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        },
+        {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+          "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377311/far-right-afd-loses-first-round-vote-premier-east-german-state"
         }
       ],
       "published": "Dec 8",
-      "score": 12.49,
+      "score": 25.093,
       "regions": [
         "eu"
       ],
-      "topics": [],
+      "topics": [
+        "geopolitics"
+      ],
       "places": [],
       "in_title": [
         "eu"
@@ -709,10 +1039,210 @@
       "label": "Europe"
     },
     {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+      "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593",
+      "summary": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China, the U.S. Justice Department alleged in an indictment unsealed on Tuesday.",
+      "short": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "text": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+        },
+        {
+          "source": "CBC News",
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+          "text": "A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers containing Nvidia's high-powered artificial intelligence chips to China, the U.S. Justice Department alleged in an indictment unsealed on Tuesday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "text": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia\u2019s technology to China"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China",
+          "text": "An executive was accused of working on Megaspeed\u2019s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia\u2019s chief executive\u2019s affair with a suspected Chinese intelligence asset."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 20.399,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
+      "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271",
+      "summary": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S.",
+      "short": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "text": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+        },
+        {
+          "source": "CBC News",
+          "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on presidential run",
+          "text": "New York Rep. Alexandria Ocasio-Cortez has launched a Democratic bid for the U.S."
+        },
+        {
+          "source": "The New York Times",
+          "title": "With Ocasio-Cortez in the Mix, New York Could Be Set for a Pricey Senate Race",
+          "text": "Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats \u2014 or Republicans \u2014 go all-out to challenge her?"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "AOC making 2028 US Senate run to replace Chuck Schumer, skipping presidential election",
+          "text": "New York Congresswoman Alexandria Ocasio-Cortez will forgo a presidential campaign to run for the US Senate in 2028, announcing in an email to supporters on Tuesday that she would seek to succeed retiring Senate Democratic leader Chuck Schumer. \u201cToday I am declaring my intention to\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/aoc-senate-run-bid-2028-9.7452271"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377337/ocasio-cortez-announces-2028-senate-run-replace-schumer-skips-white-house"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 17.851,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+      "summary": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "short": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Steven Cheung stepping down as Trump\u2019s White House communications director",
+          "text": "Cheung, who was also communications director for Trump\u2019s 2024 campaign, says he\u2019ll focus on \u2018private sector and outside projects\u2019"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Steven Cheung, Trump\u2019s Communications Director, Will Leave the White House",
+          "text": "Mr. Cheung\u2019s departure will leave the press office with even fewer people who have long tenures with President Trump."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Trump\u2019s sharp-tongued Chinese-American spokesman Steven Cheung to exit White House",
+          "text": "Steven Cheung, one of Donald Trump\u2019s closest and most fiercely loyal allies, will leave the White House in early 2027, marking another significant departure from the president\u2019s inner circle in the aftermath of the Republican Party\u2019s midterm setbacks. Cheung, who serves as White House communications\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/politics/article/3377353/trumps-sharp-tongued-chinese-american-spokesman-steven-cheung-exit-white-house"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 14.497,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
       "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
       "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-      "summary": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
-      "short": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
+      "summary": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
+      "short": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
       "reports": [
         {
           "source": "The Guardian",
@@ -722,7 +1252,7 @@
         {
           "source": "The New York Times",
           "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
-          "text": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election."
+          "text": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election."
         }
       ],
       "outlets": [
@@ -740,7 +1270,7 @@
         }
       ],
       "published": "Dec 8",
-      "score": 11.986,
+      "score": 11.211,
       "regions": [
         "us"
       ],
@@ -785,7 +1315,7 @@
         }
       ],
       "published": "Dec 8",
-      "score": 11.863,
+      "score": 11.088,
       "regions": [
         "us",
         "eu"
@@ -806,6 +1336,149 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "New Images of Attack Satellite Highlight China\u2019s Rapid Space Advances",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+      "summary": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.",
+      "short": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "The U.S. says China's putting weapons in space | About That",
+          "text": "The Pentagon says China has tested a space weapon capable of targeting satellites from orbit. Andrew Chang breaks down how disabling U.S. satellites could effectively 'blind' the American military, and what we're learning about how advanced the arms race in space already is."
+        },
+        {
+          "source": "The New York Times",
+          "title": "New Images of Attack Satellite Highlight China\u2019s Rapid Space Advances",
+          "text": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7451609"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 10.973,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    },
+    {
+      "title": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row",
+      "summary": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh\u2019s airspace, calling the accusation \u201cerroneous\u201d and saying the objects were more likely migratory birds. Relations between the two countries have soured since Bangladesh\u2019s former leader Sheikh Hasina, 79, fled to India\u2026",
+      "short": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh\u2019s airspace, calling the accusation \u201cerroneous\u201d and saying the objects were more\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Bangladesh sees drones, India says birds of a feather",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "India says birds, not drones, flew into Bangladesh airspace amid border row",
+          "text": "India denied on Tuesday that it sent a fleet of nine drones into Bangladesh\u2019s airspace, calling the accusation \u201cerroneous\u201d and saying the objects were more likely migratory birds. Relations between the two countries have soured since Bangladesh\u2019s former leader Sheikh Hasina, 79, fled to India\u2026"
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/bangladesh-mistook-migratory-birds-for-indian-military-drones-near-the-border-says-mea/articleshow/136561392.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3377334/india-says-birds-not-drones-flew-bangladesh-airspace-amid-border-row"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 10.866,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "india"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for \u2018Jewish majority\u2019 in Israeli parliament",
+      "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+      "summary": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power",
+      "short": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Eisenkot drafts deal with ultra-orthodox party in bid for \u2018Jewish majority\u2019 in Israeli parliament",
+          "text": "Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Eisenkot Said to Reach Coalition Deal With Key Ultra-Orthodox Party",
+          "text": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+        }
+      ],
+      "published": "Dec 8",
+      "score": 10.713,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
     },
     {
       "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
@@ -839,7 +1512,7 @@
         }
       ],
       "published": "Dec 8",
-      "score": 11.418,
+      "score": 10.643,
       "regions": [
         "us"
       ],
@@ -854,188 +1527,6 @@
       "where": "us",
       "skip": false,
       "label": "Tech"
-    },
-    {
-      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city\u2019s tallest skyscraper",
-      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-      "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs",
-      "short": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round\u2026",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city\u2019s tallest skyscraper",
-          "text": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-          "text": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course."
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 10.61,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html",
-      "summary": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
-      "short": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Vance says TikTok settlement to be leveraged for Trump's Washington construction projects",
-          "text": "The Trump administration plans to tap $300 million US from a TikTok legal settlement with the U.S. Justice Department to pay for U.S."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
-          "text": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough."
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/trump-construction-tiktok-funds-vance-9.7451484"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 10.518,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
-      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan",
-      "summary": "Win for candidate Ulrich Siegmund means country now has its first far-right state government since the end of the second world war",
-      "short": "Win for candidate Ulrich Siegmund means country now has its first far-right state government since the end of the second world war",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Germany\u2019s far-right AfD candidate elected state premier of Saxony-Anhalt \u2013 Europe live",
-          "text": "Win for candidate Ulrich Siegmund means country now has its first far-right state government since the end of the second world war"
-        },
-        {
-          "source": "The New York Times",
-          "title": "The far right could soon take power in Saxony-Anhalt. This is its plan.",
-          "text": ""
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/the-far-right-could-soon-take-power-in-saxony-anhalt-this-is-its-plan"
-        }
-      ],
-      "published": "Dec 8",
-      "score": 9.486,
-      "regions": [
-        "eu"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "Tesla and SpaceX Abandon Merger Talks",
-      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-      "summary": "The deal would have consolidated Elon Musk\u2019s business empire, but the companies could not agree on terms, according to filings.",
-      "short": "The deal would have consolidated Elon Musk\u2019s business empire, but the companies could not agree on terms, according to filings.",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Tesla, SpaceX call off possible merger after talks fail",
-          "text": "The two companies owned by Elon Musk failed to agree on merger terms, including how much the firms were worth. The deal would have been a massive melding of the world's biggest provider of rocket launches and satellite internet service with the second-largest electric vehicle\u2026"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Tesla and SpaceX Abandon Merger Talks",
-          "text": "The deal would have consolidated Elon Musk\u2019s business empire, but the companies could not agree on terms, according to filings."
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
-        }
-      ],
-      "published": "Dec 7",
-      "score": 9.422,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "geopolitics"
-      ],
-      "where": null,
-      "skip": false,
-      "label": "World"
     }
   ],
   "markets": {
@@ -1043,18 +1534,18 @@
       {
         "symbol": "N225",
         "name": "Nikkei",
-        "label": "Nikkei",
-        "change_pct": -0.54,
-        "date": "2026-12-07",
-        "date_text": "Mon Dec 7",
-        "close": 59623.36,
-        "close_text": "59,623.36",
+        "label": "Nikkei (Tue)",
+        "change_pct": 0.65,
+        "date": "2026-12-08",
+        "date_text": "Tue Dec 8",
+        "close": 60012.33,
+        "close_text": "60,012.33",
         "source_id": "fred"
       },
       {
         "symbol": "DJI",
         "name": "Dow",
-        "label": "Dow",
+        "label": "Dow (Mon)",
         "change_pct": -0.67,
         "date": "2026-12-07",
         "date_text": "Mon Dec 7",
@@ -1065,7 +1556,7 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500",
+        "label": "S&P 500 (Mon)",
         "change_pct": -1.02,
         "date": "2026-12-07",
         "date_text": "Mon Dec 7",
@@ -1076,7 +1567,7 @@
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
-        "label": "Nasdaq",
+        "label": "Nasdaq (Mon)",
         "change_pct": -1.49,
         "date": "2026-12-07",
         "date_text": "Mon Dec 7",
@@ -1100,20 +1591,20 @@
       },
       {
         "label": "Yen per dollar",
-        "value": "159.28",
-        "note": "+0.3% (weaker yen)",
-        "date_text": "Nov 23"
+        "value": "160.55",
+        "note": "\u22120.2% (stronger yen)",
+        "date_text": "Dec 4"
       },
       {
         "label": "10-yr Treasury",
         "value": "5.01%",
-        "note": "\u22127 bp",
-        "date_text": "Dec 4"
+        "note": "0 bp",
+        "date_text": "Dec 7"
       }
     ],
-    "headline": "Monday was red.",
-    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Mon Dec 7. Best: Nikkei \u22120.54%. Worst: Nasdaq \u22121.49%.",
-    "as_of": "2026-12-07"
+    "headline": "Monday was red. Tuesday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Mon Dec 7; Nikkei on Tue Dec 8. Best: Nikkei +0.65%. Worst: Nasdaq \u22121.49%.",
+    "as_of": "2026-12-08"
   },
   "trend": {
     "symbol": "SPX",
@@ -1222,7 +1713,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 7",
+      "as_of": "Dec 8",
       "next": {
         "date": "Dec 9",
         "in": "tomorrow"
@@ -1241,7 +1732,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 4",
+      "as_of": "Dec 7",
       "next": {
         "date": "Dec 9",
         "in": "tomorrow"
@@ -1260,7 +1751,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 7",
+      "as_of": "Dec 8",
       "next": {
         "date": "Dec 17",
         "in": "in 9 days"
@@ -1304,9 +1795,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei \u22120.54%",
-      "sub": "Nikkei \u22120.54% \u00b7 Dec 7",
-      "text": "Nikkei: 59,623.36, \u22120.54% vs the previous reading (Mon Dec 7)"
+      "short": "Nikkei +0.65%",
+      "sub": "Nikkei +0.65% \u00b7 Dec 8",
+      "text": "Nikkei: 60,012.33, +0.65% vs the previous reading (Tue Dec 8)"
     },
     {
       "id": "BRENT",
@@ -1316,21 +1807,21 @@
     },
     {
       "id": "USDJPY",
-      "short": "Yen per $ 159.28",
-      "sub": "Yen per $ 159.28 \u00b7 Nov 23",
-      "text": "Yen per dollar: 159.28, +0.3% vs the previous reading (Mon Nov 23)"
+      "short": "Yen per $ 160.55",
+      "sub": "Yen per $ 160.55 \u00b7 Dec 4",
+      "text": "Yen per dollar: 160.55, \u22120.2% vs the previous reading (Fri Dec 4)"
     },
     {
       "id": "UST10Y",
       "short": "10-yr yield 5.01%",
-      "sub": "10-yr yield 5.01% \u00b7 Dec 4",
-      "text": "10-yr Treasury: 5.01%, \u22127 bp vs the previous reading (Fri Dec 4)"
+      "sub": "10-yr yield 5.01% \u00b7 Dec 7",
+      "text": "10-yr Treasury: 5.01%, 0 bp vs the previous reading (Mon Dec 7)"
     },
     {
       "id": "UST2Y",
       "short": "2-yr yield 4.79%",
-      "sub": "2-yr yield 4.79% \u00b7 Dec 4",
-      "text": "2-yr Treasury: 4.79%, \u22127 bp vs the previous reading (Fri Dec 4)"
+      "sub": "2-yr yield 4.79% \u00b7 Dec 7",
+      "text": "2-yr Treasury: 4.79%, 0 bp vs the previous reading (Mon Dec 7)"
     },
     {
       "id": "MORT30",
@@ -1346,63 +1837,63 @@
     },
     {
       "id": "USDCAD",
-      "short": "C$ per US$ 1.44",
-      "sub": "C$ per US$ 1.44 \u00b7 Nov 23",
-      "text": "Canadian dollars per US dollar: 1.44, +0.3% vs the previous reading (Mon Nov 23)"
+      "short": "C$ per US$ 1.42",
+      "sub": "C$ per US$ 1.42 \u00b7 Dec 4",
+      "text": "Canadian dollars per US dollar: 1.42, \u22120.4% vs the previous reading (Fri Dec 4)"
     },
     {
       "id": "USDINR",
-      "short": "Rupees per $ 92.91",
-      "sub": "Rupees per $ 92.91 \u00b7 Nov 23",
-      "text": "Rupees per US dollar: 92.91, +0.3% vs the previous reading (Mon Nov 23)"
+      "short": "Rupees per $ 92.97",
+      "sub": "Rupees per $ 92.97 \u00b7 Dec 4",
+      "text": "Rupees per US dollar: 92.97, +0.1% vs the previous reading (Fri Dec 4)"
     },
     {
       "id": "FED",
       "short": "Fed 3.75\u20134.00%",
       "sub": "Fed 3.75\u20134.00% \u00b7 next Dec 9",
-      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 7); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
+      "text": "US Fed policy rate 3.75\u20134.00% (as of Dec 8); last move: hike 0.25 pt effective Sep 17; next decision Dec 9"
     },
     {
       "id": "BOC",
       "short": "BoC 2.50%",
       "sub": "BoC 2.50% \u00b7 next Dec 9",
-      "text": "Bank of Canada policy rate 2.50% (as of Dec 4); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
+      "text": "Bank of Canada policy rate 2.50% (as of Dec 7); last move: hike 0.25 pt effective Oct 29; next decision Dec 9"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50% \u00b7 next Dec 17",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 7); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 8); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
     },
     {
       "id": "NVDA",
-      "short": "NVDA \u22127.81%",
-      "sub": "NVDA \u22127.81% \u00b7 Dec 4",
-      "text": "Nvidia (NVDA) stock: $138.81, \u22127.81% on the day (Dec 4)"
+      "short": "NVDA \u22120.77%",
+      "sub": "NVDA \u22120.77% \u00b7 Dec 8",
+      "text": "Nvidia (NVDA) stock: $129.86, \u22120.77% on the day (Dec 8)"
     },
     {
       "id": "GOOGL",
-      "short": "GOOGL \u22122.17%",
-      "sub": "GOOGL \u22122.17% \u00b7 Dec 4",
-      "text": "Alphabet (GOOGL) stock: $285.39, \u22122.17% on the day (Dec 4)"
+      "short": "GOOGL \u22121.11%",
+      "sub": "GOOGL \u22121.11% \u00b7 Dec 8",
+      "text": "Alphabet (GOOGL) stock: $284.55, \u22121.11% on the day (Dec 8)"
     },
     {
       "id": "META",
-      "short": "META \u22120.29%",
-      "sub": "META \u22120.29% \u00b7 Dec 4",
-      "text": "Meta (META) stock: $625.70, \u22120.29% on the day (Dec 4)"
+      "short": "META +1.54%",
+      "sub": "META +1.54% \u00b7 Dec 8",
+      "text": "Meta (META) stock: $660.62, +1.54% on the day (Dec 8)"
     },
     {
       "id": "AMZN",
-      "short": "AMZN \u22121.65%",
-      "sub": "AMZN \u22121.65% \u00b7 Dec 4",
-      "text": "Amazon (AMZN) stock: $254.52, \u22121.65% on the day (Dec 4)"
+      "short": "AMZN +1.63%",
+      "sub": "AMZN +1.63% \u00b7 Dec 8",
+      "text": "Amazon (AMZN) stock: $259.43, +1.63% on the day (Dec 8)"
     },
     {
       "id": "AMPX",
-      "short": "AMPX \u22124.56%",
-      "sub": "AMPX \u22124.56% \u00b7 Dec 4",
-      "text": "Amprius (AMPX) stock: $7.33, \u22124.56% on the day (Dec 4)"
+      "short": "AMPX +5.57%",
+      "sub": "AMPX +5.57% \u00b7 Dec 8",
+      "text": "Amprius (AMPX) stock: $7.01, +5.57% on the day (Dec 8)"
     }
   ],
   "agenda": {
@@ -1488,8 +1979,23 @@
     "events": [
       {
         "key": "e1",
-        "label": "Shutdown deadline",
-        "detail": "Troop halt threat",
+        "label": "Nvidia chip diversion",
+        "detail": "Chinese CEO charged",
+        "tone": "risk",
+        "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+        "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Guardian",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Pentagon shutdown warning",
+        "detail": "Troops out, aid halt",
         "tone": "risk",
         "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
         "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
@@ -1499,64 +2005,76 @@
         ]
       },
       {
-        "key": "e2",
-        "label": "Hanoi Trump Tower",
-        "detail": "Vietnam tariff talks",
-        "tone": "progress",
-        "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city\u2019s tallest skyscraper",
-        "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-        "outlets": [
-          "The Guardian",
-          "The New York Times"
-        ]
-      },
-      {
         "key": "e3",
-        "label": "Nvidia China deal",
-        "detail": "Congress questions lawyer",
-        "tone": "risk",
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+        "label": "Carney byelection boost",
+        "detail": "Liberals gain seats",
+        "tone": "progress",
+        "title": "Canada\u2019s special elections give Carney a boost \u2013 and a warning",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3377347/canadas-special-elections-give-carney-boost-and-warning",
         "outlets": [
-          "BBC News"
+          "South China Morning Post"
         ]
       }
     ],
     "channels": [
       {
-        "id": "treasury-yields",
-        "label": "Treasury yields",
-        "fact": "UST10Y",
-        "sub": "10-yr yield 5.01% \u00b7 Dec 4"
-      },
-      {
-        "id": "federal-spending",
-        "label": "Federal spending",
+        "id": "chip_exports",
+        "label": "AI chip export controls",
         "fact": null,
         "sub": null
       },
       {
-        "id": "vietnam-tariffs",
-        "label": "US-Vietnam tariffs",
+        "id": "oil_prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $98.28 \u00b7 Dec 1"
+      },
+      {
+        "id": "gov_shutdown",
+        "label": "US government shutdown",
         "fact": null,
         "sub": null
       },
       {
-        "id": "chip-exports",
-        "label": "Chip exports",
+        "id": "cad",
+        "label": "Canadian dollar",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.42 \u00b7 Dec 4"
+      },
+      {
+        "id": "us_canada_tariffs",
+        "label": "US-Canada tariffs",
         "fact": null,
         "sub": null
       }
     ],
     "destinations": [
       {
-        "id": "savings",
-        "label": "Savings and bonds",
-        "sub": "deposit rates, bond yields",
-        "measure": "interest earned on savings and bonds",
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
         "good": "up",
         "direction": "down",
         "effect": "bad"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
       },
       {
         "id": "jobs",
@@ -1568,127 +2086,153 @@
         "effect": "bad"
       },
       {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains",
-        "measure": "prices of imported goods",
-        "good": "down",
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
         "direction": "down",
-        "effect": "good"
-      },
-      {
-        "id": "tech",
-        "label": "Your tech stocks",
-        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
-        "measure": "the value of these stocks",
-        "good": "up",
-        "direction": "down",
-        "effect": "bad"
+        "effect": "neutral"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "treasury-yields",
-        "lands": "savings",
+        "channel": "chip_exports",
+        "lands": "tech",
         "weight": 2,
-        "why": "Shutdown delays federal spending and data, pushing Treasury yields lower, so new bond and deposit rates pay less.",
+        "why": "Indictment tightens AI chip export enforcement, raising compliance risk for Nvidia and peers.",
         "direction": "down",
         "effect": "bad"
       },
       {
         "event": "e1",
-        "channel": "federal-spending",
-        "lands": "jobs",
+        "channel": "chip_exports",
+        "lands": "goods",
         "weight": 1,
-        "why": "A shutdown would furlough civilian federal workers and halt contractor orders, cutting hours and pay across the economy.",
-        "direction": "down",
+        "why": "Diversion enforcement constrains chip supply, raising prices of imported electronics.",
+        "direction": "up",
         "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "vietnam-tariffs",
-        "lands": "goods",
+        "channel": "oil_prices",
+        "lands": "prices",
         "weight": 2,
-        "why": "If Hanoi's Trump Tower plan helps secure a trade deal, Vietnam avoids new tariffs, keeping imported goods cheaper.",
+        "why": "US troop withdrawal threat and Ukraine aid halt add geopolitical risk premium to oil.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "gov_shutdown",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "A government shutdown would furlough federal workers and delay contracts, cutting income and hiring.",
         "direction": "down",
-        "effect": "good"
+        "effect": "bad"
       },
       {
         "event": "e3",
-        "channel": "chip-exports",
-        "lands": "tech",
+        "channel": "cad",
+        "lands": "currencies",
         "weight": 2,
-        "why": "Congressional scrutiny of a non-public China agreement raises the risk of tighter AI chip export limits, cutting Nvidia's sales.",
+        "why": "Carney's stronger majority lowers Canadian political risk, supporting the Canadian dollar.",
         "direction": "down",
-        "effect": "bad"
+        "effect": "neutral"
+      },
+      {
+        "event": "e3",
+        "channel": "us_canada_tariffs",
+        "lands": "goods",
+        "weight": 1,
+        "why": "A stable Canadian government can negotiate tariff relief, lowering imported goods prices.",
+        "direction": "down",
+        "effect": "good"
       }
     ],
     "rows": [
-      "Shutdown deadline \u2192 Treasury yields \u2192 Savings and bonds (notable)",
-      "Shutdown deadline \u2192 Federal spending \u2192 Jobs and wages (minor)",
-      "Hanoi Trump Tower \u2192 US-Vietnam tariffs \u2192 Prices of imported goods (notable)",
-      "Nvidia China deal \u2192 Chip exports \u2192 Your tech stocks (notable)"
+      "Nvidia chip diversion \u2192 AI chip export controls \u2192 Your tech stocks (notable)",
+      "Nvidia chip diversion \u2192 AI chip export controls \u2192 Prices of imported goods (minor)",
+      "Pentagon shutdown warning \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Pentagon shutdown warning \u2192 US government shutdown \u2192 Jobs and wages (minor)",
+      "Carney byelection boost \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Carney byelection boost \u2192 US-Canada tariffs \u2192 Prices of imported goods (minor)"
     ],
     "how": [
       {
-        "event": "Shutdown deadline",
+        "event": "Nvidia chip diversion",
         "tone": "risk",
-        "channel": "Treasury yields",
-        "lands": "Savings and bonds",
-        "why": "Shutdown delays federal spending and data, pushing Treasury yields lower, so new bond and deposit rates pay less.",
+        "channel": "AI chip export controls",
+        "lands": "Your tech stocks",
+        "why": "Indictment tightens AI chip export enforcement, raising compliance risk for Nvidia and peers.",
         "direction": "down",
         "effect": "bad"
       },
       {
-        "event": "Shutdown deadline",
+        "event": "Nvidia chip diversion",
         "tone": "risk",
-        "channel": "Federal spending",
-        "lands": "Jobs and wages",
-        "why": "A shutdown would furlough civilian federal workers and halt contractor orders, cutting hours and pay across the economy.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "Hanoi Trump Tower",
-        "tone": "progress",
-        "channel": "US-Vietnam tariffs",
+        "channel": "AI chip export controls",
         "lands": "Prices of imported goods",
-        "why": "If Hanoi's Trump Tower plan helps secure a trade deal, Vietnam avoids new tariffs, keeping imported goods cheaper.",
+        "why": "Diversion enforcement constrains chip supply, raising prices of imported electronics.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Pentagon shutdown warning",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "US troop withdrawal threat and Ukraine aid halt add geopolitical risk premium to oil.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Pentagon shutdown warning",
+        "tone": "risk",
+        "channel": "US government shutdown",
+        "lands": "Jobs and wages",
+        "why": "A government shutdown would furlough federal workers and delay contracts, cutting income and hiring.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Carney byelection boost",
+        "tone": "progress",
+        "channel": "Canadian dollar",
+        "lands": "Currencies and travel",
+        "why": "Carney's stronger majority lowers Canadian political risk, supporting the Canadian dollar.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "Carney byelection boost",
+        "tone": "progress",
+        "channel": "US-Canada tariffs",
+        "lands": "Prices of imported goods",
+        "why": "A stable Canadian government can negotiate tariff relief, lowering imported goods prices.",
         "direction": "down",
         "effect": "good"
-      },
-      {
-        "event": "Nvidia China deal",
-        "tone": "risk",
-        "channel": "Chip exports",
-        "lands": "Your tech stocks",
-        "why": "Congressional scrutiny of a non-public China agreement raises the risk of tighter AI chip export limits, cutting Nvidia's sales.",
-        "direction": "down",
-        "effect": "bad"
       }
     ],
     "model": "deepseek-v4-pro",
     "usage": {
-      "input_tokens": 3060,
-      "output_tokens": 7279
+      "input_tokens": 3136,
+      "output_tokens": 7751
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "160 articles from 6 outlets, published Mon 7:00 a.m. to Tue 7:00 a.m. ET.",
+    "283 articles from 7 outlets, published Mon 4:18 p.m. to Tue 4:18 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,060 tokens in, 7,279 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,136 tokens in, 7,751 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
-  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
-  "warnings": [
-    "South China Morning Post feed failed: HTTPStatusError",
-    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price"
-  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Canada, Bank of Japan, European Central Bank, Federal Reserve, US Bureau of Labor Statistics",
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -1990,42 +2534,14 @@
       {
         "symbol": "USDJPY",
         "label": "Yen per dollar",
-        "value": "159.28",
-        "change": "+1.5%",
+        "value": "160.55",
+        "change": "+1.3%",
         "dir": "up",
         "note": "weaker yen",
-        "date_text": "Nov 23",
-        "since_text": "Oct 23",
-        "size": 1.5363039459424979,
+        "date_text": "Dec 4",
+        "since_text": "Nov 3",
+        "size": 1.2933753943217738,
         "points": [
-          {
-            "date": "2026-10-23",
-            "close": 156.87
-          },
-          {
-            "date": "2026-10-26",
-            "close": 157.58
-          },
-          {
-            "date": "2026-10-27",
-            "close": 157.86
-          },
-          {
-            "date": "2026-10-28",
-            "close": 158.24
-          },
-          {
-            "date": "2026-10-29",
-            "close": 157.83
-          },
-          {
-            "date": "2026-10-30",
-            "close": 157.47
-          },
-          {
-            "date": "2026-11-02",
-            "close": 157.81
-          },
           {
             "date": "2026-11-03",
             "close": 158.5
@@ -2081,6 +2597,38 @@
           {
             "date": "2026-11-23",
             "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
           }
         ]
       },
@@ -2088,25 +2636,13 @@
         "symbol": "UST10Y",
         "label": "10-yr Treasury yield",
         "value": "5.01%",
-        "change": "+6 bp",
+        "change": "+15 bp",
         "dir": "up",
         "note": null,
-        "date_text": "Dec 4",
-        "since_text": "Nov 3",
-        "size": 0.6,
+        "date_text": "Dec 7",
+        "since_text": "Nov 6",
+        "size": 1.5,
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 4.95
-          },
-          {
-            "date": "2026-11-04",
-            "close": 4.9
-          },
-          {
-            "date": "2026-11-05",
-            "close": 4.84
-          },
           {
             "date": "2026-11-06",
             "close": 4.86
@@ -2181,6 +2717,10 @@
           },
           {
             "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
             "close": 5.01
           }
         ]
@@ -2309,7 +2849,7 @@
       "label": "2-yr yield 4.79%"
     },
     "headline": "The Fed is raising rates, and markets expect more",
-    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.79% on Dec 4) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 1 time; its last move was a hike on Sep 17. The 2-year Treasury yield (4.79% on Dec 7) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
     "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
     "decisions": "Next decisions: US Fed Dec 9 \u00b7 Bank of Canada Dec 9 \u00b7 ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
   },
@@ -2318,27 +2858,11 @@
       {
         "ticker": "NVDA",
         "name": "Nvidia",
-        "price": "$138.81",
-        "change": "\u22127.81%",
+        "price": "$129.86",
+        "change": "\u22120.77%",
         "dir": "down",
-        "date_text": "Dec 4",
+        "date_text": "Dec 8",
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 206.69
-          },
-          {
-            "date": "2026-11-04",
-            "close": 200.13
-          },
-          {
-            "date": "2026-11-05",
-            "close": 181.6
-          },
-          {
-            "date": "2026-11-06",
-            "close": 186.64
-          },
           {
             "date": "2026-11-09",
             "close": 178.67
@@ -2414,45 +2938,37 @@
           {
             "date": "2026-12-04",
             "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
           }
         ],
-        "month": "\u221232.8%",
+        "month": "\u221227.3%",
         "stories": [
           {
-            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo"
+            "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+            "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593"
           },
           {
             "title": "Nvidia\u2019s Top Lawyer Says He Wonders if Affair Colored Jensen Huang\u2019s Decisions",
             "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
           }
         ],
-        "more": 4
+        "more": 8
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "price": "$285.39",
-        "change": "\u22122.17%",
+        "price": "$284.55",
+        "change": "\u22121.11%",
         "dir": "down",
-        "date_text": "Dec 4",
+        "date_text": "Dec 8",
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 280.03
-          },
-          {
-            "date": "2026-11-04",
-            "close": 288.93
-          },
-          {
-            "date": "2026-11-05",
-            "close": 282.57
-          },
-          {
-            "date": "2026-11-06",
-            "close": 284.78
-          },
           {
             "date": "2026-11-09",
             "close": 288.15
@@ -2528,36 +3044,33 @@
           {
             "date": "2026-12-04",
             "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
           }
         ],
-        "month": "+1.9%",
-        "stories": [],
+        "month": "\u22121.2%",
+        "stories": [
+          {
+            "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+            "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+          }
+        ],
         "more": 0
       },
       {
         "ticker": "META",
         "name": "Meta",
-        "price": "$625.70",
-        "change": "\u22120.29%",
-        "dir": "down",
-        "date_text": "Dec 4",
+        "price": "$660.62",
+        "change": "+1.54%",
+        "dir": "up",
+        "date_text": "Dec 8",
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 621.03
-          },
-          {
-            "date": "2026-11-04",
-            "close": 630.0
-          },
-          {
-            "date": "2026-11-05",
-            "close": 605.08
-          },
-          {
-            "date": "2026-11-06",
-            "close": 610.15
-          },
           {
             "date": "2026-11-09",
             "close": 641.37
@@ -2633,45 +3146,28 @@
           {
             "date": "2026-12-04",
             "close": 625.7
-          }
-        ],
-        "month": "+0.8%",
-        "stories": [
-          {
-            "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-            "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
           },
           {
-            "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-            "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
           }
         ],
+        "month": "+3.0%",
+        "stories": [],
         "more": 0
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
-        "price": "$254.52",
-        "change": "\u22121.65%",
-        "dir": "down",
-        "date_text": "Dec 4",
+        "price": "$259.43",
+        "change": "+1.63%",
+        "dir": "up",
+        "date_text": "Dec 8",
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 250.69
-          },
-          {
-            "date": "2026-11-04",
-            "close": 266.03
-          },
-          {
-            "date": "2026-11-05",
-            "close": 260.21
-          },
-          {
-            "date": "2026-11-06",
-            "close": 259.3
-          },
           {
             "date": "2026-11-09",
             "close": 266.93
@@ -2747,36 +3243,28 @@
           {
             "date": "2026-12-04",
             "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
           }
         ],
-        "month": "+1.5%",
+        "month": "\u22122.8%",
         "stories": [],
         "more": 0
       },
       {
         "ticker": "AMPX",
         "name": "Amprius",
-        "price": "$7.33",
-        "change": "\u22124.56%",
-        "dir": "down",
-        "date_text": "Dec 4",
+        "price": "$7.01",
+        "change": "+5.57%",
+        "dir": "up",
+        "date_text": "Dec 8",
         "points": [
-          {
-            "date": "2026-11-03",
-            "close": 8.83
-          },
-          {
-            "date": "2026-11-04",
-            "close": 8.47
-          },
-          {
-            "date": "2026-11-05",
-            "close": 7.52
-          },
-          {
-            "date": "2026-11-06",
-            "close": 8.72
-          },
           {
             "date": "2026-11-09",
             "close": 9.52
@@ -2852,9 +3340,17 @@
           {
             "date": "2026-12-04",
             "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
           }
         ],
-        "month": "\u221217.0%",
+        "month": "\u221226.4%",
         "stories": [],
         "more": 0
       }
@@ -2863,52 +3359,28 @@
     "note": null
   },
   "concept": {
-    "title": "Why AI demand widens a trade surplus",
+    "title": "Why verbatim output signals copied training data",
     "steps": [
       {
-        "label": "AI investment rises abroad",
-        "detail": "Foreign buyers order more chips, servers, and related equipment from Chinese exporters."
+        "label": "Model trains on copyrighted text",
+        "detail": "AI systems learn by ingesting articles without a license."
       },
       {
-        "label": "Exports grow faster",
-        "detail": "Chinese sellers ship more goods abroad, lifting the value of exported products."
+        "label": "Weights store recognizable patterns",
+        "detail": "Training can memorize rare or repeated passages, not just general style."
       },
       {
-        "label": "Imports lag behind",
-        "detail": "Domestic spending and imports rise more slowly, so the export-import gap widens."
+        "label": "User prompt retrieves stored text",
+        "detail": "A query can make the model emit near-identical sentences from training."
+      },
+      {
+        "label": "Verbatim output evidences copying",
+        "detail": "Exact matches support infringement claims against the model's developer."
       }
     ],
-    "explain": "A trade surplus is the gap between what a country sells abroad and what it buys. When foreign buyers demand more, exports rise. If imports do not rise just as fast, the gap widens. AI investment acts as a foreign demand shock: foreign customers buy more Chinese-made hardware, so China's surplus grows even if domestic spending is unchanged.",
-    "today": "Story 13 shows AI demand driving China's trade surplus to a record, which is this mechanism in action.",
-    "remember": "When foreign buyers spend more on your goods than you spend on theirs, surplus widens.",
-    "story": {
-      "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record \u2013 business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-      "outlets": [
-        "The Guardian"
-      ]
-    },
-    "number": 22
-  },
-  "lead": {
-    "question": "Will AI copyright suits raise costs for model developers?",
-    "bull": {
-      "headline": "Clear copyright rules help AI leaders",
-      "points": [
-        "If courts require licenses, large AI developers can pay and keep training legally.",
-        "Established firms with data partnerships avoid disruption while smaller rivals struggle.",
-        "Legal clarity reduces tail risks for AI stocks over the medium term."
-      ]
-    },
-    "bear": {
-      "headline": "Training costs rise and models slow",
-      "points": [
-        "If damages are large, AI research budgets could shift from innovation to legal settlements.",
-        "Content owners may demand high license fees or refuse data access entirely.",
-        "Courts may restrict training data, weakening model quality and product competitiveness."
-      ]
-    },
-    "watch": "Watch whether other publishers file similar lawsuits or a court decides that training on news text is fair use.",
+    "explain": "Under copyright law, direct copying can be shown by output that matches the original. If a chatbot recites article text word for word, the likely source is its training data, meaning the developer reproduced protected work without permission. That raises legal and licensing costs for AI firms.",
+    "today": "The New York Times lawsuit claims Grok recites Times content verbatim, testing whether AI training alone is infringement.",
+    "remember": "Verbatim output is strong evidence the model copied.",
     "story": {
       "title": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
       "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
@@ -2916,9 +3388,41 @@
         "The Guardian",
         "The New York Times"
       ]
+    },
+    "number": 22
+  },
+  "lead": {
+    "question": "Will chip diversion case tighten Nvidia's China restrictions?",
+    "bull": {
+      "headline": "Enforcement backs Nvidia's legal sales",
+      "points": [
+        "If the case shows diversion is prosecuted, regulators may allow compliant chip sales to continue.",
+        "If demand remains strong, Nvidia's approved products still serve most non-China AI buildouts.",
+        "If customers see stable supply rules, they may keep buying Nvidia rather than switch."
+      ]
+    },
+    "bear": {
+      "headline": "Tighter curbs shrink Nvidia's China trade",
+      "points": [
+        "If the case spurs stricter export rules, Nvidia could lose more China revenue.",
+        "If Chinese buyers fear legal risk, they may shift orders to domestic or non-US chipmakers.",
+        "If rivals offer chips outside US jurisdiction, enterprise customers may hedge away from Nvidia."
+      ]
+    },
+    "watch": "Watch whether the US issues new chip export rules or Nvidia says China sales will fall.",
+    "story": {
+      "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+      "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
     }
   },
-  "regions_held": 5,
+  "regions_held": 4,
   "ai": {
     "buckets": [
       {
@@ -2926,24 +3430,25 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "OpenAI claims breakthrough on century-old mathematics question",
-            "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+            "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+            "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
             "outlets": [
-              "The Guardian"
+              "TechCrunch",
+              "The Verge"
             ]
           },
           {
-            "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-            "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+            "title": "Roblox brings its AI game creation tool Build to the US",
+            "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
             "outlets": [
               "TechCrunch"
             ]
           },
           {
-            "title": "Inside OpenAI\u2019s Scramble to Stop A.I. Agents From Going Rogue",
-            "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+            "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
             "outlets": [
-              "The New York Times"
+              "South China Morning Post"
             ]
           }
         ]
@@ -2953,24 +3458,29 @@
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+            "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+            "url": "https://www.cbc.ca/news/world/nvidia-ai-chips-megaspeed-china-justice-department-9.7452593",
             "outlets": [
-              "BBC News"
-            ]
-          },
-          {
-            "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-            "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-            "outlets": [
+              "BBC News",
+              "CBC News",
+              "The Guardian",
+              "The New York Times",
+              "South China Morning Post",
               "TechCrunch"
             ]
           },
           {
-            "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
-            "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+            "title": "Japan's chip giants get India's big ask",
+            "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/engineering/ashwini-vaishnaw-has-a-big-ask-for-japans-chip-giants-make-semiconductor-equipment-in-india-train-local-engineers-help-power-countrys-first-chip-factory/articleshow/136567473.cms",
             "outlets": [
-              "The New York Times"
+              "The Economic Times"
+            ]
+          },
+          {
+            "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+            "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+            "outlets": [
+              "BBC News"
             ]
           }
         ]
@@ -2985,28 +3495,29 @@
             "outlets": [
               "The Guardian",
               "The New York Times",
+              "TechCrunch",
               "The Verge"
             ]
           },
           {
-            "title": "From healthcare to AI: Schumer outlines Democrats\u2019 priorities for next Congress",
-            "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+            "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
             "outlets": [
-              "The Guardian"
+              "The Verge"
             ]
           },
           {
-            "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-            "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+            "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+            "url": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
             "outlets": [
-              "The New York Times"
+              "The Guardian"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "133 of 304 posts in Hacker News's December \"Who is hiring?\" thread mention AI (44%), up from 38% in November.",
+      "text": "135 of 311 posts in Hacker News's December \"Who is hiring?\" thread mention AI (43%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -3022,7 +3533,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 8",
-      "status": "Eisenkot announces coalition to replace Netanyahu with Knesset vote pending; severe weather damages Gaza camps, over 220,000 affected.",
+      "status": "Eisenkot claims coalition to replace Netanyahu with Knesset vote pending; severe weather damages Gaza camps; Indonesia hesitates on troop deployment.",
       "market_impact": 1,
       "actors": [
         {
@@ -3032,56 +3543,133 @@
           "red_line": "Bennett says he will not join a government that relies on an Arab party's support.",
           "links": [
             {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+            },
+            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
             },
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o"
+            }
+          ]
+        },
+        {
+          "name": "Indonesia",
+          "wants": "Deploy 20,000 troops to Gaza to support Palestinian independence within US-led peace initiative.",
+          "leverage": "Pledged 20,000 troops; can choose whether and when to deploy.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet"
+            }
+          ]
+        },
+        {
+          "name": "Palestinians in Gaza",
+          "wants": "Receive relief from severe weather damage to tents; change from new Israeli government.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/gaza-eisenkot-israeli-government-9.7451082"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/gaza-flooding-rains-tents-9.7450869"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-08"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 8",
+      "status": "Russia strikes Kyiv; CIA head says Putin unlikely to seek peace before winter ends; Ukraine sees no sense negotiating; US shutdown threatens aid.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Attack Ukrainian cities; target financial markets; block Europe from talks; break Kyiv this winter.",
+          "leverage": "Missiles, drones; hybrid attacks on financial markets; bogus transcript to block Europe.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/ukraine-war-school-9.7450286"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Break deadlock at front; reject negotiations with Russia; warn allies of hybrid attacks.",
+          "leverage": "Formula to advance through drone-infested battlefield while minimizing losses.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html"
+            }
+          ]
+        },
+        {
+          "name": "European Union",
+          "wants": "Address risk of war spreading; respond to embassy damage; condemn drone strikes.",
+          "leverage": "Germany summons Russian ambassador; ministerial meetings; public condemnation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
             }
           ]
         },
         {
           "name": "United States",
-          "wants": "Send 500 international troops to Gaza to establish security, control and facilitate demilitarisation.",
-          "leverage": "Deployment of 500 international troops; mission described as vague.",
+          "wants": "Warn against war spreading; pressure Congress to reach budget agreement to avoid halting Ukraine aid.",
+          "leverage": "Halt Ukraine intelligence support and move troops from Europe if shutdown occurs; public warnings.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
-            }
-          ]
-        },
-        {
-          "name": "United Nations",
-          "wants": "Protect Gaza staff from Israeli targeting and reduce danger to others.",
-          "leverage": "Dismissing 70 Gaza staff whose presence could endanger others.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears"
-            }
-          ]
-        },
-        {
-          "name": "Lebanon",
-          "wants": "Disarm Hezbollah and restore government monopoly on violence.",
-          "leverage": "Seizure of explosives; government efforts to disarm Hezbollah.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
             }
           ]
         }
@@ -3098,8 +3686,8 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 0,
-      "articles": 0,
+      "outlets": 1,
+      "articles": 1,
       "impact": null
     },
     {
@@ -3122,9 +3710,9 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 1,
-      "articles": 1,
-      "impact": null
+      "outlets": 2,
+      "articles": 2,
+      "impact": 2
     },
     {
       "key": "taiwan",
@@ -3134,8 +3722,8 @@
       "lon": 119.6,
       "moves": "chips",
       "side": null,
-      "outlets": 0,
-      "articles": 0,
+      "outlets": 1,
+      "articles": 1,
       "impact": null
     },
     {
@@ -3158,8 +3746,8 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 5,
-      "articles": 8,
+      "outlets": 4,
+      "articles": 4,
       "impact": 1
     }
   ],
@@ -3276,5 +3864,5 @@
     "is_question_day": false
   },
   "concept_count": 22,
-  "built_line": "Built from 188 articles published Mon 7:00 a.m. to Tue 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (38,011 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 342 articles published Mon 4:18 p.m. to Tue 4:18 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (39,892 tokens) from those sources only; code rejects any number they don't contain."
 }
