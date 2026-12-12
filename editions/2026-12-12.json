@@ -1,0 +1,3459 @@
+{
+  "date": "2026-12-12",
+  "date_long": "Saturday, December 12, 2026",
+  "number": 31,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Sat 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 911,
+  "five": [
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "short": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "text": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "US Senate backs funding deal to avert a shutdown",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "text": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Senate Clears Spending Bill, Averting a Shutdown",
+          "text": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-passes-stopgap-bill-to-avert-weekend-government-shutdown/articleshow/136670712.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 19.825,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Senate passed the spending bill 82-14, sending it to Trump; it funds government until March and puts no limits on the Iran war."
+    },
+    {
+      "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+      "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+      "summary": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown number of dead. The blasts occurred shortly after 3am local time at the Prva Iskra factory in Baric, a town\u2026",
+      "short": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "text": "A number of people are dead and hundreds injured, local officials say."
+        },
+        {
+          "source": "CBC News",
+          "title": "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
+          "text": "A huge blast early Saturday at an explosives factory in Baric, about 29 kilometres from the Serbian capital, Belgrade, caused fatalities, injured hundreds, damaged houses and forced evacuations, officials said."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+          "text": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade"
+        },
+        {
+          "source": "NPR",
+          "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "text": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 14.974,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Blast at factory in Baric, near Belgrade, killed at least one person, injured hundreds, damaged houses and forced evacuations; officials say fatalities, toll unclear."
+    },
+    {
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal",
+      "short": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "text": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "text": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 10.768,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech",
+      "situation": "Maryland's governor declared an emergency and shut its unemployment insurance portal; at least 25 states are affected, with some attributing the attacks to artificial intelligence."
+    },
+    {
+      "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "summary": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "short": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
+          "text": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+          "text": "Israel\u2019s new Prime Minister Gadi Eisenkot got to work on Friday with calls to ease divisions and repair strained relations with the world, but his enraged predecessor Benjamin Netanyahu immediately urged protests to oust him. Eisenkot, a former military chief who won parliament\u2019s approval late\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 10.418,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Gadi Eisenkot, a former military chief, won parliament's approval as prime minister; Benjamin Netanyahu urged protests to oust him and vowed to fight the government."
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "short": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "text": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
+        },
+        {
+          "source": "CBC News",
+          "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+          "text": "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 9.393,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "A car bomb in central Kyiv killed a decorated Ukrainian commander and three others; Russia called it a response to assassinations of its senior figures."
+    }
+  ],
+  "regions": [
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "A flurry of deals is changing India's trade pitch",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "A flurry of deals is changing India's trade pitch",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms"
+          }
+        ],
+        "published": "Dec 12",
+        "score": 8.27,
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": [
+        {
+          "title": "India\u2019s Prime Minister Visits Canada and, Soon, the U.S.",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+          "summary": "Prime Minister Narendra Modi aims to try to calm India\u2019s sometimes turbulent relationships with two big Western allies.",
+          "short": "Prime Minister Narendra Modi aims to try to calm India\u2019s sometimes turbulent relationships with two big Western allies.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "India\u2019s Prime Minister Visits Canada and, Soon, the U.S.",
+              "text": "Prime Minister Narendra Modi aims to try to calm India\u2019s sometimes turbulent relationships with two big Western allies."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+            }
+          ],
+          "published": "Dec 11",
+          "score": 6.988,
+          "regions": [
+            "india",
+            "us",
+            "canada"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "canada",
+            "india",
+            "geopolitics"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        }
+      ],
+      "why": "Deals reshaping India's trade terms can shift tariffs and market access for exporters and for supply chains tied to India."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+        "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+        "summary": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+        "short": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+            "text": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html"
+          }
+        ],
+        "published": "Dec 12",
+        "score": 8.335,
+        "regions": [
+          "us",
+          "china"
+        ],
+        "topics": [
+          "ai_tech",
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech",
+          "markets"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Removal of pro-Israel military tech clauses in US bill signals midterms\u2019 impact",
+          "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact",
+          "summary": "The outgoing Republican-majority Congress has dropped controversial budget proposals that would have given Israel unprecedented influence over the development and production of cutting-edge US military technology. Previously expected to pass by Republicans before the new Democrat-controlled Congress takes office early next month, the provisions to\u2026",
+          "short": "The outgoing Republican-majority Congress has dropped controversial budget proposals that would have given Israel unprecedented influence over the development and production of cutting-edge US military\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Removal of pro-Israel military tech clauses in US bill signals midterms\u2019 impact",
+              "text": "The outgoing Republican-majority Congress has dropped controversial budget proposals that would have given Israel unprecedented influence over the development and production of cutting-edge US military technology. Previously expected to pass by Republicans before the new Democrat-controlled Congress takes office early next month, the provisions to\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact"
+            }
+          ],
+          "published": "Dec 11",
+          "score": 8.398,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics",
+            "markets"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "us",
+            "ai_tech",
+            "geopolitics",
+            "middle_east"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
+          "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy",
+          "summary": "Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city\u2019s highest office vacancy rate.\u2026",
+          "short": "Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Tech firm snaps up Hong Kong offices at discount amid high Kowloon Bay vacancy",
+              "text": "Hong Kong-founded manufacturing-technology firm Laservall bought three grade-A office units in Kowloon Bay for HK$35.56 million (US$4.5 million), acquiring the space at a discount from a descendant of the founder of Liu Chong Hing Bank as the district suffers the city\u2019s highest office vacancy rate.\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/article/3377744/tech-firm-snaps-hong-kong-offices-discount-amid-high-kowloon-bay-vacancy"
+            }
+          ],
+          "published": "Dec 11",
+          "score": 7.749,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+          "summary": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+          "short": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+              "text": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html"
+            }
+          ],
+          "published": "Dec 11",
+          "score": 7.692,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "New US chip restrictions and tariffs are steering tech supply chains toward Mexico, which can change costs and siting for chip-linked firms."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "short": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "text": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "US Senate backs funding deal to avert a shutdown",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US Senate passes short-term measure to avoid government shutdown",
+          "text": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Senate Clears Spending Bill, Averting a Shutdown",
+          "text": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-passes-stopgap-bill-to-avert-weekend-government-shutdown/articleshow/136670712.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 19.825,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Blast at Serbia explosives factory leaves fatalities, hundreds injured",
+      "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+      "summary": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown number of dead. The blasts occurred shortly after 3am local time at the Prva Iskra factory in Baric, a town\u2026",
+      "short": "Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, injuring at least 700 people and leaving an unknown\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "text": "A number of people are dead and hundreds injured, local officials say."
+        },
+        {
+          "source": "CBC News",
+          "title": "Massive blast at Serbian explosives factory leaves at least 1 dead, hundreds injured and town evacuated",
+          "text": "A huge blast early Saturday at an explosives factory in Baric, about 29 kilometres from the Serbian capital, Belgrade, caused fatalities, injured hundreds, damaged houses and forced evacuations, officials said."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+          "text": "Unknown number of people dead after explosion rips through homes in industrial area near Belgrade"
+        },
+        {
+          "source": "NPR",
+          "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+          "text": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 14.974,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal",
+      "short": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "text": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+          "text": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 10.768,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "summary": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "short": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
+          "text": "Former Prime Minister Benjamin Netanyahu has been Israel\u2019s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
+          "text": "Israel\u2019s new Prime Minister Gadi Eisenkot got to work on Friday with calls to ease divisions and repair strained relations with the world, but his enraged predecessor Benjamin Netanyahu immediately urged protests to oust him. Eisenkot, a former military chief who won parliament\u2019s approval late\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 10.418,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "short": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "text": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
+        },
+        {
+          "source": "CBC News",
+          "title": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+          "text": "A car bomb killed a decorated Ukrainian commander and three other people in central Kyiv on Friday, in an attack lauded in Russia as an overdue response to the assassinations of senior figures in that country since the start of the war."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 9.393,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "summary": "Ms. Caterham was the first British person to reach 117 years old.",
+      "short": "Ms. Caterham was the first British person to reach 117 years old.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Ethel Caterham, World\u2019s Oldest Person, Dies at 117",
+          "text": "Ms. Caterham was the first British person to reach 117 years old."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "World\u2019s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+          "text": "A British great-grandmother who held the record as the world\u2019s oldest person has died aged 117. Ethel Caterham died in her sleep at a care home in Surrey on Thursday morning, according to LongeviQuest, an organisation which tracks the world\u2019s oldest people."
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 9.335,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Trump says Putin agreed to 2 holiday ceasefires",
+      "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms",
+      "summary": "US President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week. Putin separately said their phone conversation resulted in a commitment from\u2026",
+      "short": "US President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Trump says Putin agreed to 2 holiday ceasefires",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+          "text": "US President Donald Trump said Russian President Vladimir Putin agreed Friday to a pair of holiday ceasefires in Ukraine and completed arrangements for an exchange of thousands of Russian and Ukrainian prisoners next week. Putin separately said their phone conversation resulted in a commitment from\u2026"
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine"
+        }
+      ],
+      "published": "Dec 11",
+      "score": 9.144,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Marriott invests Rs 50 crore in Oyo parent PRISM\u2019s IPO: Sources",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms",
+      "summary": "US hospitality giant Marriott International has invested Rs 50 crore in the initial public offering (IPO) of Oyo parent PRISM, according to people familiar with the transaction.In India, Marriott had announced a minority equity investment in Concept Hospitality, the operator of The Fern group of\u2026",
+      "short": "US hospitality giant Marriott International has invested Rs 50 crore in the initial public offering (IPO) of Oyo parent PRISM, according to people familiar with\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Marriott invests Rs 50 crore in Oyo parent PRISM\u2019s IPO: Sources",
+          "text": "US hospitality giant Marriott International has invested Rs 50 crore in the initial public offering (IPO) of Oyo parent PRISM, according to people familiar with the transaction.In India, Marriott had announced a minority equity investment in Concept Hospitality, the operator of The Fern group of\u2026"
+        }
+      ],
+      "outlets": [
+        "et"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/marriott-invests-rs-50-crore-in-oyo-parent-prisms-ipo-sources/articleshow/136678565.cms"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 8.909,
+      "regions": [
+        "us",
+        "india"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+      "summary": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week\u2019s Group of 20 summit to a business-first focus on deregulation, energy supply chains and emerging technologies. For European leaders\u2026",
+      "short": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+          "text": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week\u2019s Group of 20 summit to a business-first focus on deregulation, energy supply chains and emerging technologies. For European leaders\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 8.833,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "short": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "text": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+        }
+      ],
+      "outlets": [
+        "bbc"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+        }
+      ],
+      "published": "Dec 12",
+      "score": 8.502,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq",
+        "change_pct": 1.09,
+        "date": "2026-12-11",
+        "date_text": "Fri Dec 11",
+        "close": 23587.96,
+        "close_text": "23,587.96",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500",
+        "change_pct": 0.28,
+        "date": "2026-12-11",
+        "date_text": "Fri Dec 11",
+        "close": 7066.17,
+        "close_text": "7,066.17",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow",
+        "change_pct": -0.31,
+        "date": "2026-12-11",
+        "date_text": "Fri Dec 11",
+        "close": 48993.88,
+        "close_text": "48,993.88",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei",
+        "change_pct": -3.76,
+        "date": "2026-12-11",
+        "date_text": "Fri Dec 11",
+        "close": 57564.61,
+        "close_text": "57,564.61",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,066.17",
+        "note": "9.6% below 52-week high",
+        "date_text": "Dec 11"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$101.36",
+        "note": "+6.5%",
+        "date_text": "Dec 8"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "160.55",
+        "note": "\u22120.2% (stronger yen)",
+        "date_text": "Dec 4"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.93%",
+        "note": "+1 bp",
+        "date_text": "Dec 10"
+      }
+    ],
+    "headline": "Friday was mixed.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Fri Dec 11. Best: Nasdaq +1.09%. Worst: Nikkei \u22123.76%.",
+    "as_of": "2026-12-11"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-10",
+        "close": 7520.93
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7619.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7592.4
+      },
+      {
+        "date": "2026-11-13",
+        "close": 7561.67
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      }
+    ],
+    "change_pct": -6.05,
+    "headline": "S&P 500 down 6.0% in a month",
+    "caption": "Daily closes, Nov 10 to Dec 11. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 11",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 10",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 11",
+      "next": {
+        "date": "Dec 17",
+        "in": "in 5 days"
+      },
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "in 6 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +1.09%",
+      "sub": "Nasdaq +1.09% \u00b7 Dec 11",
+      "text": "Nasdaq: 23,587.96, +1.09% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +0.28%",
+      "sub": "S&P 500 +0.28% \u00b7 Dec 11",
+      "text": "S&P 500: 7,066.17, +0.28% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.31%",
+      "sub": "Dow \u22120.31% \u00b7 Dec 11",
+      "text": "Dow: 48,993.88, \u22120.31% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22123.76%",
+      "sub": "Nikkei \u22123.76% \u00b7 Dec 11",
+      "text": "Nikkei: 57,564.61, \u22123.76% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $101.36",
+      "sub": "Brent $101.36 \u00b7 Dec 8",
+      "text": "Brent oil: $101.36, +6.5% vs the previous reading (Tue Dec 8)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 160.55",
+      "sub": "Yen per $ 160.55 \u00b7 Dec 4",
+      "text": "Yen per dollar: 160.55, \u22120.2% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 4.93%",
+      "sub": "10-yr yield 4.93% \u00b7 Dec 10",
+      "text": "10-yr Treasury: 4.93%, +1 bp vs the previous reading (Thu Dec 10)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.78%",
+      "sub": "2-yr yield 4.78% \u00b7 Dec 10",
+      "text": "2-yr Treasury: 4.78%, 0 bp vs the previous reading (Thu Dec 10)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.23%",
+      "sub": "30-yr mortgage 7.23% \u00b7 Dec 10",
+      "text": "30-yr US mortgage rate: 7.23%, +2 bp vs the previous reading (Thu Dec 10)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 124.59",
+      "sub": "Dollar index 124.59 \u00b7 Dec 4",
+      "text": "Broad US dollar index: 124.59, 0.0% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.42",
+      "sub": "C$ per US$ 1.42 \u00b7 Dec 4",
+      "text": "Canadian dollars per US dollar: 1.42, \u22120.4% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.97",
+      "sub": "Rupees per $ 92.97 \u00b7 Dec 4",
+      "text": "Rupees per US dollar: 92.97, +0.1% vs the previous reading (Fri Dec 4)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 11); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 10); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50% \u00b7 next Dec 17",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 11); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +1.56%",
+      "sub": "NVDA +1.56% \u00b7 Dec 11",
+      "text": "Nvidia (NVDA) stock: $127.53, +1.56% on the day (Dec 11)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22121.15%",
+      "sub": "GOOGL \u22121.15% \u00b7 Dec 11",
+      "text": "Alphabet (GOOGL) stock: $268.85, \u22121.15% on the day (Dec 11)"
+    },
+    {
+      "id": "META",
+      "short": "META +5.85%",
+      "sub": "META +5.85% \u00b7 Dec 11",
+      "text": "Meta (META) stock: $687.34, +5.85% on the day (Dec 11)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +1.00%",
+      "sub": "AMZN +1.00% \u00b7 Dec 11",
+      "text": "Amazon (AMZN) stock: $252.39, +1.00% on the day (Dec 11)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22122.81%",
+      "sub": "AMPX \u22122.81% \u00b7 Dec 11",
+      "text": "Amprius (AMPX) stock: $7.27, \u22122.81% on the day (Dec 11)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Thu",
+        "day": "Dec 17",
+        "in": "in 5 days",
+        "tag": "Rates",
+        "title": "ECB rate decision",
+        "why": "Two-day meeting, Dec 16\u201317. Sets euro-area rates. Moves the euro and European bond yields.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "European Central Bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Dec 18",
+        "in": "in 6 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Dec 17\u201318. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for December (Jan 13, 2027)",
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Senate passes funding bill",
+        "detail": "Shutdown averted",
+        "tone": "progress",
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+        "outlets": [
+          "BBC News",
+          "The Economic Times",
+          "The Guardian",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "US chip restrictions",
+        "detail": "Asia pressure, Mexico opening",
+        "tone": "risk",
+        "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+        "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Canada-India trade visit",
+        "detail": "Modi seeks trade deal",
+        "tone": "progress",
+        "title": "Modi Rallies Supporters in Toronto to Kick Off Two-Day Visit to Canada",
+        "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e4",
+        "label": "G20 energy focus",
+        "detail": "Leaders talk supply chains",
+        "tone": "risk",
+        "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "federal_spending",
+        "label": "Federal spending",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "chip_supply",
+        "label": "Chip supply",
+        "fact": "NVDA",
+        "sub": "NVDA +1.56% \u00b7 Dec 11"
+      },
+      {
+        "id": "tariff_costs",
+        "label": "Tariff costs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "cad_inr_usd",
+        "label": "Canadian and Indian fx",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.42 \u00b7 Dec 4"
+      },
+      {
+        "id": "energy_supply",
+        "label": "Energy supply",
+        "fact": "BRENT",
+        "sub": "Brent $101.36 \u00b7 Dec 8"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "federal_spending",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "Averted shutdown keeps federal paychecks and contracts flowing, supporting jobs and consumer demand.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "chip_supply",
+        "lands": "tech",
+        "weight": 2,
+        "why": "New chip restrictions on Asia raise costs for suppliers, squeezing Nvidia and other tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "tariff_costs",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Tariffs and rerouted chip supply raise the cost of imported electronics and other goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "cad_inr_usd",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "A Canada-India trade deal strengthens the Canadian and Indian currencies, lowering the US dollar.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "e4",
+        "channel": "energy_supply",
+        "lands": "prices",
+        "weight": 2,
+        "why": "G20 energy-supply focus keeps oil supply tight and pump prices elevated.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "Senate passes funding bill \u2192 Federal spending \u2192 Jobs and wages (notable)",
+      "US chip restrictions \u2192 Chip supply \u2192 Your tech stocks (notable)",
+      "US chip restrictions \u2192 Tariff costs \u2192 Prices of imported goods (notable)",
+      "Canada-India trade visit \u2192 Canadian and Indian fx \u2192 Currencies and travel (notable)",
+      "G20 energy focus \u2192 Energy supply \u2192 Gas and grocery prices (notable)"
+    ],
+    "how": [
+      {
+        "event": "Senate passes funding bill",
+        "tone": "progress",
+        "channel": "Federal spending",
+        "lands": "Jobs and wages",
+        "why": "Averted shutdown keeps federal paychecks and contracts flowing, supporting jobs and consumer demand.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "US chip restrictions",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Your tech stocks",
+        "why": "New chip restrictions on Asia raise costs for suppliers, squeezing Nvidia and other tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "US chip restrictions",
+        "tone": "risk",
+        "channel": "Tariff costs",
+        "lands": "Prices of imported goods",
+        "why": "Tariffs and rerouted chip supply raise the cost of imported electronics and other goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Canada-India trade visit",
+        "tone": "progress",
+        "channel": "Canadian and Indian fx",
+        "lands": "Currencies and travel",
+        "why": "A Canada-India trade deal strengthens the Canadian and Indian currencies, lowering the US dollar.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "G20 energy focus",
+        "tone": "risk",
+        "channel": "Energy supply",
+        "lands": "Gas and grocery prices",
+        "why": "G20 energy-supply focus keeps oil supply tight and pump prices elevated.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "usage": {
+      "input_tokens": 3192,
+      "output_tokens": 8020
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "192 articles from 7 outlets, published Fri 7:00 a.m. to Sat 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-v4-pro chose the stories, channels, destinations and weights (3,192 tokens in, 8,020 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, European Central Bank",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,066.17",
+        "change": "\u22126.0%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 11",
+        "since_text": "Nov 10",
+        "size": 6.046592642133356,
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 7520.93
+          },
+          {
+            "date": "2026-11-11",
+            "close": 7619.38
+          },
+          {
+            "date": "2026-11-12",
+            "close": 7592.4
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7561.67
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "23,587.96",
+        "change": "\u22125.9%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 11",
+        "since_text": "Nov 10",
+        "size": 5.896104942696981,
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 25065.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 25466.19
+          },
+          {
+            "date": "2026-11-12",
+            "close": 25366.09
+          },
+          {
+            "date": "2026-11-13",
+            "close": 25136.27
+          },
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          },
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$101.36",
+        "change": "+11.3%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 8",
+        "since_text": "Nov 9",
+        "size": 11.34790728331319,
+        "points": [
+          {
+            "date": "2026-11-09",
+            "close": 91.03
+          },
+          {
+            "date": "2026-11-10",
+            "close": 90.16
+          },
+          {
+            "date": "2026-11-11",
+            "close": 92.14
+          },
+          {
+            "date": "2026-11-12",
+            "close": 95.42
+          },
+          {
+            "date": "2026-11-13",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "160.55",
+        "change": "+1.3%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 4",
+        "since_text": "Nov 3",
+        "size": 1.2933753943217738,
+        "points": [
+          {
+            "date": "2026-11-03",
+            "close": 158.5
+          },
+          {
+            "date": "2026-11-04",
+            "close": 158.44
+          },
+          {
+            "date": "2026-11-05",
+            "close": 157.76
+          },
+          {
+            "date": "2026-11-06",
+            "close": 158.23
+          },
+          {
+            "date": "2026-11-09",
+            "close": 157.99
+          },
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 159.65
+          },
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "4.93%",
+        "change": "+5 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 10",
+        "since_text": "Nov 9",
+        "size": 0.5,
+        "points": [
+          {
+            "date": "2026-11-09",
+            "close": 4.88
+          },
+          {
+            "date": "2026-11-10",
+            "close": 4.98
+          },
+          {
+            "date": "2026-11-12",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-13",
+            "close": 5.15
+          },
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, up 11.3%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-12",
+    "today": "2026-12-12",
+    "end": "2027-02-25",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-12",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-12",
+            3.25
+          ],
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.78,
+      "label": "2-yr yield 4.78%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.78% on Dec 10) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$127.53",
+        "change": "+1.56%",
+        "dir": "up",
+        "date_text": "Dec 11",
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 168.89
+          },
+          {
+            "date": "2026-11-11",
+            "close": 173.73
+          },
+          {
+            "date": "2026-11-12",
+            "close": 166.19
+          },
+          {
+            "date": "2026-11-13",
+            "close": 162.85
+          },
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          }
+        ],
+        "month": "\u221224.5%",
+        "stories": [
+          {
+            "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+            "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+          },
+          {
+            "title": "Nvidia\u2019s Bid to Allay Security Fears May Hit Its Customers",
+            "url": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$268.85",
+        "change": "\u22121.15%",
+        "dir": "down",
+        "date_text": "Dec 11",
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 287.38
+          },
+          {
+            "date": "2026-11-11",
+            "close": 293.45
+          },
+          {
+            "date": "2026-11-12",
+            "close": 298.7
+          },
+          {
+            "date": "2026-11-13",
+            "close": 295.77
+          },
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          }
+        ],
+        "month": "\u22126.4%",
+        "stories": [
+          {
+            "title": "Blumenthal Urges Inquiry of Google for Potential School Tech \u2018Monopoly\u2019",
+            "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html"
+          },
+          {
+            "title": "Blumenthal Urges Inquiry of Google for Potential School Tech \u2018Monopoly\u2019",
+            "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html"
+          }
+        ],
+        "more": 1
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$687.34",
+        "change": "+5.85%",
+        "dir": "up",
+        "date_text": "Dec 11",
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 641.39
+          },
+          {
+            "date": "2026-11-11",
+            "close": 628.77
+          },
+          {
+            "date": "2026-11-12",
+            "close": 623.61
+          },
+          {
+            "date": "2026-11-13",
+            "close": 641.69
+          },
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          }
+        ],
+        "month": "+7.2%",
+        "stories": [
+          {
+            "title": "Meta\u2019s Muse Charm is a little too cute",
+            "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$252.39",
+        "change": "+1.00%",
+        "dir": "up",
+        "date_text": "Dec 11",
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 270.87
+          },
+          {
+            "date": "2026-11-11",
+            "close": 266.17
+          },
+          {
+            "date": "2026-11-12",
+            "close": 267.44
+          },
+          {
+            "date": "2026-11-13",
+            "close": 266.66
+          },
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          }
+        ],
+        "month": "\u22126.8%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$7.27",
+        "change": "\u22122.81%",
+        "dir": "down",
+        "date_text": "Dec 11",
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 9.17
+          },
+          {
+            "date": "2026-11-11",
+            "close": 8.55
+          },
+          {
+            "date": "2026-11-12",
+            "close": 8.35
+          },
+          {
+            "date": "2026-11-13",
+            "close": 7.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          }
+        ],
+        "month": "\u221220.7%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why a lame-duck majority drops doomed clauses",
+    "steps": [
+      {
+        "label": "Election changes control",
+        "detail": "An incoming majority will control committees and floor votes next session."
+      },
+      {
+        "label": "Outgoing majority loses leverage",
+        "detail": "It cannot guarantee that proposals passed now will survive."
+      },
+      {
+        "label": "Controversial clauses get dropped",
+        "detail": "Lame-duck lawmakers avoid spending capital on fights they may lose."
+      },
+      {
+        "label": "Policy waits for new Congress",
+        "detail": "Affected industries face more uncertainty until leadership sets priorities."
+      }
+    ],
+    "explain": "A lame-duck majority can still vote, but it cannot bind the next Congress. So it often drops divisive provisions rather than pass bills that the incoming majority would rewrite. That removes near-term policy risk but pushes decisions into the next term.",
+    "today": "The outgoing Congress dropped pro-Israel military tech clauses before the new Democrat-controlled Congress takes over.",
+    "remember": "No majority wants to win a vote it can\u2019t keep.",
+    "story": {
+      "title": "Removal of pro-Israel military tech clauses in US bill signals midterms\u2019 impact",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377820/removal-pro-israel-military-tech-clauses-us-bill-signals-midterms-impact",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 26
+  },
+  "lead": {
+    "question": "Will funding passage keep markets smooth into year-end?",
+    "bull": {
+      "headline": "Shutdown risk fades, markets stay calm",
+      "points": [
+        "If the president signs quickly, federal agencies keep spending without interruption.",
+        "Contractors and employees receive scheduled payments, supporting consumer-facing demand.",
+        "Equity investors face one less fiscal tail risk in an already volatile week."
+      ]
+    },
+    "bear": {
+      "headline": "Funding only delays a bigger fight",
+      "points": [
+        "If the president objects or demands changes, confidence in the deal could weaken.",
+        "Hard-won passage may be priced in already after House and Senate votes.",
+        "Attention could shift to unresolved policy fights that still threaten government operations."
+      ]
+    },
+    "watch": "Watch whether the president signs promptly or signals new conditions after the Senate vote.",
+    "story": {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "outlets": [
+        "BBC News",
+        "The Economic Times",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 4,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Police Want More Tools to Help Solve Gun Crime. Some Are Turning to A.I.",
+            "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico\u2019s Opening",
+            "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+            "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Blumenthal Urges Inquiry of Google for Potential School Tech \u2018Monopoly\u2019",
+            "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "153 of 359 posts in Hacker News's December \"Who is hiring?\" thread mention AI (43%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 12",
+      "status": "Trump-backed holiday ceasefires and prisoner swap announced; Kyiv car bomb kills four; Putin vows to capture Donetsk parts before agreements.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Conquer east Ukraine and capture parts of Donetsk before considering any agreements.",
+          "leverage": "Battlefield nuclear weapons and claimed gains in Ukraine.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/putin-yearend-news-conference-ukraine-nato-9.7455493"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Wants US support to win war; now signals support for holiday ceasefires.",
+          "leverage": "Public statements from former army chief that the West is unready for peril from Russia.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Broker Trump-backed holiday ceasefires and prisoner swap between Russia and Ukraine.",
+          "leverage": "Direct calls with Putin and Zelensky; public announcements of agreements.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-12"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 12",
+      "status": "New Israeli PM Eisenkot takes office planning course change on Palestinians, but Israeli strikes kill 10 in Gaza and shatter cautious optimism.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Change policy toward Palestinians, repair Israel's image, heal national division.",
+          "leverage": "Prime minister office, diverse coalition, and US White House invitation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Reassert rule in Gaza; collect funds through heavy-handed tactics.",
+          "leverage": "Heavy-handed tactics and threats to obtain funds.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html"
+            }
+          ]
+        },
+        {
+          "name": "Palestinians in Gaza",
+          "wants": "Hoped new Israeli government would improve their dire circumstances; optimism shattered by strikes.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Congratulate new Israeli PM and express measured hope for change.",
+          "leverage": "White House invitation and congressional response.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-12"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 12",
+      "status": "IAEA calls war waste of time; US House limits war power; US offers $300mn aid Iran calls insult; UK blames Iran cyberattacks.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Cope with fuel and energy shortages and flu outbreak; continue clandestine operations.",
+          "leverage": "Cyber-attacks, espionage, terror plots in Europe.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Limit presidential power to continue Iran war; demand accountability; offered $300mn aid to Iran.",
+          "leverage": "Congressional votes limiting war; economic sanctions causing medical care crisis; aid offer.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-rejects-300-million-us-humanitarian-aid-offer-despite-growing-health-crisis/articleshow/136670221.cms"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "wants": "Protect UK from Iranian cyber-attacks and espionage.",
+          "leverage": "Charges against suspected spies and summoning Iranian ambassador.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3377450/uk-charges-man-spying-iran-summons-iranian-ambassador"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-12"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 2,
+      "articles": 2,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 5,
+      "articles": 6,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 5,
+      "articles": 7,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 7,
+        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,297.07 on Dec 4, against 7,201.09 on Nov 24.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 5,
+        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
+        "asked": "Nov 20",
+        "settles": "Fri Nov 27",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Closed at 24,129.50 on Nov 27, against 23,879.20 on Nov 19.",
+        "correct": true,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 3
+    },
+    "is_question_day": false
+  },
+  "concept_count": 26,
+  "built_line": "Built from 219 articles published Fri 7:00 a.m. to Sat 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash and deepseek-v4-pro (42,642 tokens) from those sources only; code rejects any number they don't contain."
+}
