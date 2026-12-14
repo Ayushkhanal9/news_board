@@ -93,10 +93,12 @@ sources:
 # publishes, with the section marked "not drawn" and the reason.
 llm:
   backend: deepseek     # deepseek (default) | cli: `claude -p` on a Claude subscription | api: Anthropic API key
-  env_file: ~/Documents/Repos/.env   # where DEEPSEEK_API_KEY lives (shared across projects)
+  env_file: ~/Data/Repos/.env   # where DEEPSEEK_API_KEY lives for local runs (GitHub uses its own secret)
   # DeepSeek API ids: deepseek-v4-pro = DeepSeek-V4-Pro-0813 (higher intelligence),
   # deepseek-flash = DeepSeek-V4.1-Flash-1017 (lighter tasks). The longer names are rejected by the API.
-  deepseek_model: deepseek-v4-pro
+  # Every section runs on Flash to keep costs down (Dec 14). For sharper writing in the
+  # big picture, concept, grids and week in review, set this back to deepseek-v4-pro.
+  deepseek_model: deepseek-flash
   deepseek_flash_model: deepseek-flash   # sorting and labelling tasks
   max_tokens: 16000     # both DeepSeek models reason before answering; keep this generous
   timeout_seconds: 300

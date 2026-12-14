@@ -39,7 +39,7 @@ fact-checking, real futures pricing for the rate path, a Bank of Japan rate sour
 
 `app/pipeline/flow.py` asks a model once per edition for a structured plan. By
 default that's **DeepSeek V4 Pro** (`deepseek-v4-pro`, JSON mode), with the key
-read from `DEEPSEEK_API_KEY` in `~/Documents/Repos/.env` (`llm:` in
+read from `DEEPSEEK_API_KEY` in `~/Data/Repos/.env` (`llm:` in
 `config.yaml`). Use `deepseek_model: deepseek-flash` for a cheaper, lighter run.
 Two Claude backends remain as options: `backend: cli` runs `claude -p` on a
 Claude subscription, `backend: api` uses an Anthropic API key.
@@ -72,7 +72,7 @@ Needs [uv](https://docs.astral.sh/uv/) (it fetches Python 3.12 itself). If `uv`
 isn't on your PATH, the Makefile falls back to `~/Library/Python/3.9/bin/uv`.
 
 Keys go in `.env`. `NYT_API_KEY` (developer.nytimes.com) adds NYT Top Stories; `MARKET_DATA_API_KEY` (free at alphavantage.co) adds watchlist prices;
-the big picture reads `DEEPSEEK_API_KEY` from `~/Documents/Repos/.env`; `ANTHROPIC_API_KEY` is only for `llm.backend: api`. Without
+the big picture reads `DEEPSEEK_API_KEY` from `~/Data/Repos/.env`; `ANTHROPIC_API_KEY` is only for `llm.backend: api`. Without
 them the edition still publishes from RSS, with a "Partial edition" banner
 naming what's missing. Market and rate data need no key.
 

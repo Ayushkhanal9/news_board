@@ -152,7 +152,7 @@ CLI_CFG = {**CFG, "llm": {**CFG["llm"], "backend": "cli"}}
 
 def test_without_a_deepseek_key_it_says_where_to_put_it():
     flow, note = write_flow(DATA, CFG)
-    assert flow is None and "DEEPSEEK_API_KEY" in note and "~/Documents/Repos/.env" in note
+    assert flow is None and "DEEPSEEK_API_KEY" in note and "~/Data/Repos/.env" in note
 
 
 def test_without_claude_code_it_says_how_to_switch_on():
@@ -276,13 +276,13 @@ def ds_ok(content, finish="stop"):
 def test_deepseek_is_the_default_and_uses_pro_with_json_mode(deepseek):
     http = deepseek_http(ds_ok(json.dumps(plan().model_dump())))
     flow, note = write_flow(DATA, CFG, http=http)
-    assert note is None and flow["model"] == "deepseek-v4-pro"
+    assert note is None and flow["model"] == "deepseek-v4-pro"  # the mock reply's model
     assert flow["usage"] == {"input_tokens": 1500, "output_tokens": 800}
     req = http.seen[0]
     assert str(req.url) == "https://api.deepseek.com/chat/completions"
     assert req.headers["authorization"] == "Bearer sk-test-deepseek"
     body = json.loads(req.content)
-    assert body["model"] == "deepseek-v4-pro" and body["response_format"] == {"type": "json_object"}
+    assert body["model"] == "deepseek-flash" and body["response_format"] == {"type": "json_object"}
     assert body["max_tokens"] >= 8000                       # room for reasoning before the JSON
     assert body["messages"][0]["content"].startswith(SYSTEM) and "JSON Schema" in body["messages"][0]["content"]
     assert "<stories>" in body["messages"][1]["content"]

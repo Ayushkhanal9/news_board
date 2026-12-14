@@ -128,7 +128,7 @@ def teach_answer(**over):
 def test_teach_resolves_stories_and_uses_pro(key):
     http = deepseek(teach_answer())
     out, meta = editorial.teach(DATA, [], LLM, http)
-    assert meta["note"] is None and http.seen[0]["model"] == "deepseek-v4-pro"
+    assert meta["note"] is None and http.seen[0]["model"] == "deepseek-flash"
     assert out["concept"]["story"]["title"] == "Dollar hits a high as yen slides"
     assert out["lead"]["story"]["url"] == "https://x/1" and len(out["lead"]["bull"]["points"]) == 3
 

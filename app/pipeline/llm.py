@@ -90,7 +90,7 @@ def ask(name: str, system: str, prompt: str, schema: type[pydantic.BaseModel], l
     meta = {"name": name, "model": None, "tokens_in": 0, "tokens_out": 0, "note": None}
     key = flow.deepseek_key(llm)
     if not key:
-        meta["note"] = f"add DEEPSEEK_API_KEY to {llm.get('env_file', '~/Documents/Repos/.env')}"
+        meta["note"] = f"add DEEPSEEK_API_KEY to {llm.get('env_file', '~/Data/Repos/.env')}"
         return None, meta
     model = llm.get("deepseek_flash_model", "deepseek-flash") if tier == "flash" else llm.get("deepseek_model", "deepseek-v4-pro")
     rule = ("\n\nAnswer with one JSON object and nothing else. It must match this JSON Schema exactly:\n"

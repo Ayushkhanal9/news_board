@@ -346,7 +346,7 @@ def deepseek_key(llm: dict) -> str | None:
     """DEEPSEEK_API_KEY from the environment, else from the shared env file."""
     if key := env("DEEPSEEK_API_KEY"):
         return key
-    path = Path(llm.get("env_file", "~/Documents/Repos/.env")).expanduser()
+    path = Path(llm.get("env_file", "~/Data/Repos/.env")).expanduser()
     return (dotenv_values(path).get("DEEPSEEK_API_KEY") or "").strip() or None if path.is_file() else None
 
 
@@ -536,7 +536,7 @@ def write_flow(data: dict, cfg: dict, client=None, runner=None,
     if backend == "deepseek":
         key = deepseek_key(llm)
         if not key:
-            return None, f"Big picture off: add DEEPSEEK_API_KEY to {llm.get('env_file', '~/Documents/Repos/.env')}"
+            return None, f"Big picture off: add DEEPSEEK_API_KEY to {llm.get('env_file', '~/Data/Repos/.env')}"
         ask = lambda prompt: ask_deepseek(prompt, llm, key, http)  # noqa: E731
     elif backend == "api":
         if client is None:
