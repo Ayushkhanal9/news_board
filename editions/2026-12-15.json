@@ -2,12 +2,82 @@
   "date": "2026-12-15",
   "date_long": "Tuesday, December 15, 2026",
   "number": 34,
-  "compiled": "5:04 a.m.",
+  "compiled": "7:00 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 5:04 a.m. to Tue 5:04 a.m. ET",
+  "window": "Mon 7:00 a.m. to Tue 7:00 a.m. ET",
   "read_minutes": 3,
-  "words": 793,
+  "words": 659,
   "five": [
+    {
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "short": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        },
+        {
+          "source": "CBC News",
+          "title": "Putin tells G20 his war against Ukraine is not an invasion",
+          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
+        },
+        {
+          "source": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "text": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Is at the G20. Ukraine Wasn\u2019t Invited.",
+          "text": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 17.855,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
     {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
@@ -60,7 +130,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 16.014,
+      "score": 15.853,
       "regions": [],
       "topics": [
         "ai_tech"
@@ -72,135 +142,6 @@
       "where": null,
       "skip": false,
       "label": "Tech"
-    },
-    {
-      "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "short": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-          "text": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny"
-        },
-        {
-          "source": "NPR",
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "text": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks",
-          "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu\u2019s actions in office."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 15.338,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "short": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-        },
-        {
-          "source": "CBC News",
-          "title": "Putin tells G20 his war against Ukraine is not an invasion",
-          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Putin to address G20 by video link but will not speak about Ukraine \u2013 latest updates",
-          "text": "This blog is now closed. See our latest full report: European leaders at G20 summit confront Vladimir Putin over Ukraine"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 14.839,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "US signs trade deals with Vietnam and India at G20",
@@ -244,7 +185,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 14.228,
+      "score": 14.067,
       "regions": [
         "us",
         "india"
@@ -294,7 +235,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 10.836,
+      "score": 10.675,
       "regions": [
         "us"
       ],
@@ -306,6 +247,51 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "short": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'Some of them I do not like', Trump on G20 leaders",
+          "text": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
+          "text": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 9.467,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     }
   ],
   "regions": [
@@ -313,45 +299,124 @@
       "key": "us",
       "label": "United States",
       "story": {
-        "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
-        "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
-        "summary": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026",
-        "short": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable\u2026",
+        "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+        "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+        "summary": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+        "short": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to\u2026",
         "reports": [
           {
-            "source": "South China Morning Post",
-            "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
-            "text": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026"
+            "source": "The New York Times",
+            "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+            "text": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale."
           }
         ],
         "outlets": [
-          "scmp"
+          "nyt"
         ],
         "links": [
           {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch"
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
           }
         ],
         "published": "Dec 15",
-        "score": 8.452,
+        "score": 8.335,
         "regions": [
           "us"
         ],
         "topics": [
-          "markets",
-          "geopolitics"
+          "geopolitics",
+          "markets"
         ],
         "places": [],
         "in_title": [
           "us",
-          "markets"
+          "geopolitics"
         ],
         "where": "us",
         "skip": false,
         "label": "US"
       },
       "more": [
+        {
+          "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
+          "summary": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026",
+          "short": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
+              "text": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 8.291,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "India-US ambition may reshape fortunes of 50 stocks",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India-US ambition may reshape fortunes of 50 stocks",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms"
+            }
+          ],
+          "published": "Dec 14",
+          "score": 7.766,
+          "regions": [
+            "us",
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "india",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
         {
           "title": "\u2018No compromise\u2019: Goyal talks fine print of US deal",
           "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/a-strong-message-to-140-crore-indians-piyush-goyal-on-modis-india-us-trade-breakthrough/articleshow/136744461.cms",
@@ -374,7 +439,7 @@
             }
           ],
           "published": "Dec 14",
-          "score": 7.849,
+          "score": 7.688,
           "regions": [
             "us"
           ],
@@ -389,81 +454,6 @@
           "where": "us",
           "skip": false,
           "label": "US"
-        },
-        {
-          "title": "US Congress passes bill to lift ban on supersonic air travel",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes",
-          "summary": "US lawmakers on Monday \u2060gave final approval to legislation requiring the government to lift the more than 50-year ban on supersonic air travel over land. The legislation requires the Federal Aviation Administration to write rules ending the ban within two years, provided \u200cno sonic boom\u2026",
-          "short": "US lawmakers on Monday \u2060gave final approval to legislation requiring the government to lift the more than 50-year ban on supersonic air travel over land.\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "US Congress passes bill to lift ban on supersonic air travel",
-              "text": "US lawmakers on Monday \u2060gave final approval to legislation requiring the government to lift the more than 50-year ban on supersonic air travel over land. The legislation requires the Federal Aviation Administration to write rules ending the ban within two years, provided \u200cno sonic boom\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378073/congress-approves-legislation-lift-us-ban-supersonic-aeroplanes"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.639,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "How the White House Persuaded Nvidia to Bring Back Jensen Huang",
-          "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-          "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance\u2019s national security adviser, spoke with a lawyer who was advising Nvidia\u2019s board, people with knowledge of the conversations said.",
-          "short": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance\u2019s national security adviser, spoke with a lawyer who was advising Nvidia\u2019s board, people\u2026",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "How the White House Persuaded Nvidia to Bring Back Jensen Huang",
-              "text": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance\u2019s national security adviser, spoke with a lawyer who was advising Nvidia\u2019s board, people with knowledge of the conversations said."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.592,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
         }
       ]
     },
@@ -492,7 +482,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.889,
+        "score": 8.729,
         "regions": [
           "china",
           "japan",
@@ -513,15 +503,15 @@
       },
       "more": [
         {
-          "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
-          "summary": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026",
-          "short": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology\u2026",
+          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+          "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026",
+          "short": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-              "text": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026"
+              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+              "text": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026"
             }
           ],
           "outlets": [
@@ -530,19 +520,21 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
+              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
             }
           ],
           "published": "Dec 15",
-          "score": 8.494,
+          "score": 8.416,
           "regions": [
-            "china"
+            "china",
+            "us"
           ],
           "topics": [
             "ai_tech"
           ],
           "places": [],
           "in_title": [
+            "us",
             "china",
             "ai_tech"
           ],
@@ -551,15 +543,15 @@
           "label": "Tech"
         },
         {
-          "title": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways",
-          "summary": "Hosted by US President Donald Trump, the Group of 20 (G20) summit in Miami wrapped its first day on Monday with major divisions on show over Russia\u2019s war with Ukraine, world leaders warning of the risks of artificial intelligence and President Xi Jinping presenting China\u2026",
-          "short": "Hosted by US President Donald Trump, the Group of 20 (G20) summit in Miami wrapped its first day on Monday with major divisions on show\u2026",
+          "title": "Ethiopia emerges as first known overseas operator of China\u2019s Wing Loong-3 drone",
+          "url": "https://www.scmp.com/news/china/military/article/3378148/ethiopia-emerges-first-known-overseas-operator-chinas-wing-loong-3-drone",
+          "summary": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking a milestone for the Chinese military drone industry and underscoring Africa\u2019s importance as an arms market. In an analysis published\u2026",
+          "short": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Trump gives Xi VIP treatment on opening day of divided G20: our takeaways",
-              "text": "Hosted by US President Donald Trump, the Group of 20 (G20) summit in Miami wrapped its first day on Monday with major divisions on show over Russia\u2019s war with Ukraine, world leaders warning of the risks of artificial intelligence and President Xi Jinping presenting China\u2026"
+              "title": "Ethiopia emerges as first known overseas operator of China\u2019s Wing Loong-3 drone",
+              "text": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking a milestone for the Chinese military drone industry and underscoring Africa\u2019s importance as an arms market. In an analysis published\u2026"
             }
           ],
           "outlets": [
@@ -568,66 +560,61 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/us/diplomacy/article/3378089/trump-gives-xi-vip-treatment-opening-day-divided-g20-our-takeaways"
+              "url": "https://www.scmp.com/news/china/military/article/3378148/ethiopia-emerges-first-known-overseas-operator-chinas-wing-loong-3-drone"
             }
           ],
-          "published": "Dec 14",
-          "score": 8.422,
+          "published": "Dec 15",
+          "score": 8.416,
+          "regions": [
+            "china",
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Is Brazil\u2019s proposed digital services tax making China\u2019s e-commerce giants nervous?",
+          "url": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous",
+          "summary": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s rapidly growing e-commerce market. The bill \u2013 passed by Brazil\u2019s Congress last week and sent to President Luiz Inacio Lula\u2026",
+          "short": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Is Brazil\u2019s proposed digital services tax making China\u2019s e-commerce giants nervous?",
+              "text": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s rapidly growing e-commerce market. The bill \u2013 passed by Brazil\u2019s Congress last week and sent to President Luiz Inacio Lula\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 8.374,
           "regions": [
             "china",
             "us"
           ],
           "topics": [
-            "geopolitics",
             "ai_tech",
-            "markets"
-          ],
-          "places": [
-            "russia_ukraine"
-          ],
-          "in_title": [
-            "us",
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-          "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture\u2026",
-          "short": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-              "text": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.34,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
+            "markets",
+            "geopolitics"
           ],
           "places": [],
           "in_title": [
-            "us",
-            "china",
-            "ai_tech"
+            "china"
           ],
           "where": "china",
           "skip": false,
@@ -660,7 +647,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.431,
+        "score": 8.27,
         "regions": [
           "india"
         ],
@@ -677,6 +664,44 @@
         "label": "India"
       },
       "more": [
+        {
+          "title": "Stock exchange beats stock market: How BSE's 56% rally left every Nifty heavyweight behind in 2026",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-exchange-beats-stock-market-how-bses-56-rally-left-every-nifty-heavyweight-behind-in-2026/articleshow/136752234.cms",
+          "summary": "In a year when India's largest companies struggled to make money for investors, a stock exchange operator delivered returns more commonly associated with midcap and smallcap stocks. BSE shares rallied around 56% in 2026, making the country's oldest stock exchange the best-performing stock among current\u2026",
+          "short": "In a year when India's largest companies struggled to make money for investors, a stock exchange operator delivered returns more commonly associated with midcap and\u2026",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Stock exchange beats stock market: How BSE's 56% rally left every Nifty heavyweight behind in 2026",
+              "text": "In a year when India's largest companies struggled to make money for investors, a stock exchange operator delivered returns more commonly associated with midcap and smallcap stocks. BSE shares rallied around 56% in 2026, making the country's oldest stock exchange the best-performing stock among current\u2026"
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-exchange-beats-stock-market-how-bses-56-rally-left-every-nifty-heavyweight-behind-in-2026/articleshow/136752234.cms"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 8.243,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
         {
           "title": "India's edible oil stocks overwhelm ports",
           "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-rush-to-avert-edible-oil-shortage-leaves-ships-stranded/articleshow/136748844.cms",
@@ -699,7 +724,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.216,
+          "score": 8.055,
           "regions": [
             "india"
           ],
@@ -716,54 +741,15 @@
           "label": "India"
         },
         {
-          "title": "How India became the world's 'protest capital'",
-          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo",
-          "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-          "short": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-          "reports": [
-            {
-              "source": "BBC News",
-              "title": "How India became the world's 'protest capital'",
-              "text": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists."
-            }
-          ],
-          "outlets": [
-            "bbc"
-          ],
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.704,
-          "regions": [
-            "india"
-          ],
-          "topics": [
-            "geopolitics",
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "india",
-            "geopolitics"
-          ],
-          "where": "india",
-          "skip": false,
-          "label": "India"
-        },
-        {
-          "title": "Indian stock markets get ready for a \u20b95.5 tn party",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-inc-eyes-rs-5-5-lakh-crore-ipo-qip-fundraising-in-2027/articleshow/136743054.cms",
-          "summary": "",
-          "short": "",
+          "title": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms",
+          "summary": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy Services (TCS) and Hindustan Unilever to Asian Paints, companies long regarded as dependable wealth creators feature among the biggest destroyers\u2026",
+          "short": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy\u2026",
           "reports": [
             {
               "source": "The Economic Times",
-              "title": "Indian stock markets get ready for a \u20b95.5 tn party",
-              "text": ""
+              "title": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
+              "text": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy Services (TCS) and Hindustan Unilever to Asian Paints, companies long regarded as dependable wealth creators feature among the biggest destroyers\u2026"
             }
           ],
           "outlets": [
@@ -772,16 +758,17 @@
           "links": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-inc-eyes-rs-5-5-lakh-crore-ipo-qip-fundraising-in-2027/articleshow/136743054.cms"
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
             }
           ],
           "published": "Dec 14",
-          "score": 7.688,
+          "score": 7.826,
           "regions": [
             "india"
           ],
           "topics": [
-            "markets"
+            "markets",
+            "ai_tech"
           ],
           "places": [],
           "in_title": [
@@ -790,7 +777,7 @@
           ],
           "where": "india",
           "skip": false,
-          "label": "India"
+          "label": "Tech"
         }
       ]
     },
@@ -819,7 +806,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.417,
+        "score": 8.256,
         "regions": [
           "korea_taiwan",
           "us",
@@ -860,7 +847,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.251,
+          "score": 8.09,
           "regions": [
             "korea_taiwan",
             "us",
@@ -900,7 +887,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.077,
+          "score": 7.916,
           "regions": [
             "korea_taiwan"
           ],
@@ -937,7 +924,7 @@
             }
           ],
           "published": "Dec 14",
-          "score": 7.744,
+          "score": 7.583,
           "regions": [
             "korea_taiwan",
             "us",
@@ -960,94 +947,91 @@
       "key": "ai_tech",
       "label": "Tech & AI",
       "story": {
-        "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-        "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
-        "summary": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026",
-        "short": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology\u2026",
+        "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+        "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons",
+        "short": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons",
         "reports": [
           {
-            "source": "South China Morning Post",
-            "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-            "text": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026"
+            "source": "The Guardian",
+            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+            "text": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons"
           }
         ],
         "outlets": [
-          "scmp"
+          "guardian"
         ],
         "links": [
           {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
           }
         ],
         "published": "Dec 15",
-        "score": 8.494,
+        "score": 8.432,
         "regions": [
-          "china"
+          "eu"
         ],
         "topics": [
           "ai_tech"
         ],
         "places": [],
         "in_title": [
-          "china",
+          "eu",
           "ai_tech"
         ],
-        "where": "china",
+        "where": "eu",
         "skip": false,
         "label": "Tech"
       },
       "more": [
         {
-          "title": "South Korea\u2019s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
-          "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-          "summary": "Locally developed A.I. agents are the latest in South Korea\u2019s yearslong push to compete with industry leaders like the United States and China.",
-          "short": "Locally developed A.I. agents are the latest in South Korea\u2019s yearslong push to compete with industry leaders like the United States and China.",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+          "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+          "short": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms\u2026",
           "reports": [
             {
-              "source": "The New York Times",
-              "title": "South Korea\u2019s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
-              "text": "Locally developed A.I. agents are the latest in South Korea\u2019s yearslong push to compete with industry leaders like the United States and China."
+              "source": "NPR",
+              "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+              "text": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
             }
           ],
           "outlets": [
-            "nyt"
+            "npr"
           ],
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
             }
           ],
           "published": "Dec 15",
-          "score": 8.417,
+          "score": 8.431,
           "regions": [
-            "korea_taiwan",
-            "us",
-            "china"
+            "us"
           ],
           "topics": [
             "ai_tech"
           ],
           "places": [],
           "in_title": [
-            "korea_taiwan",
             "ai_tech"
           ],
-          "where": "korea_taiwan",
+          "where": "us",
           "skip": false,
           "label": "Tech"
         },
         {
-          "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-          "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture\u2026",
-          "short": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign\u2026",
+          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+          "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026",
+          "short": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-              "text": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China\u2019s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation computing cluster architecture\u2026"
+              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+              "text": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026"
             }
           ],
           "outlets": [
@@ -1056,11 +1040,11 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
+              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
             }
           ],
           "published": "Dec 15",
-          "score": 8.34,
+          "score": 8.416,
           "regions": [
             "china",
             "us"
@@ -1079,15 +1063,15 @@
           "label": "Tech"
         },
         {
-          "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
-          "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
-          "summary": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as Oracle\u2019s quarterly results underscored concerns about the durability of artificial-intelligence infrastructure investments and the latest data from China showed growth remained sluggish. The Hang Seng Index fell 0.9 per\u2026",
-          "short": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as Oracle\u2019s quarterly results underscored concerns about the durability of\u2026",
+          "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
+          "summary": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily reported on Monday. The newspaper affiliated with China\u2019s Ministry of Science and Technology quoted Shanghai Brain Intelli Technology as\u2026",
+          "short": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
-              "text": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as Oracle\u2019s quarterly results underscored concerns about the durability of artificial-intelligence infrastructure investments and the latest data from China showed growth remained sluggish. The Hang Seng Index fell 0.9 per\u2026"
+              "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
+              "text": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily reported on Monday. The newspaper affiliated with China\u2019s Ministry of Science and Technology quoted Shanghai Brain Intelli Technology as\u2026"
             }
           ],
           "outlets": [
@@ -1096,23 +1080,21 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
+              "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
             }
           ],
-          "published": "Dec 14",
-          "score": 7.951,
+          "published": "Dec 15",
+          "score": 8.333,
           "regions": [
             "china"
           ],
           "topics": [
-            "markets",
             "ai_tech"
           ],
           "places": [],
           "in_title": [
             "china",
-            "ai_tech",
-            "markets"
+            "ai_tech"
           ],
           "where": "china",
           "skip": false,
@@ -1122,6 +1104,76 @@
     }
   ],
   "stories": [
+    {
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "short": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+        },
+        {
+          "source": "CBC News",
+          "title": "Putin tells G20 his war against Ukraine is not an invasion",
+          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
+        },
+        {
+          "source": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "text": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Is at the G20. Ukraine Wasn\u2019t Invited.",
+          "text": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 17.855,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
     {
       "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
       "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
@@ -1174,7 +1226,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 16.014,
+      "score": 15.853,
       "regions": [],
       "topics": [
         "ai_tech"
@@ -1186,135 +1238,6 @@
       "where": null,
       "skip": false,
       "label": "Tech"
-    },
-    {
-      "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "short": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "text": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-          "text": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny"
-        },
-        {
-          "source": "NPR",
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "text": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Israel Launches Long-Anticipated Inquiry Into Oct. 7 Attacks",
-          "text": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu\u2019s actions in office."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 15.338,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "short": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-        },
-        {
-          "source": "CBC News",
-          "title": "Putin tells G20 his war against Ukraine is not an invasion",
-          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Putin to address G20 by video link but will not speak about Ukraine \u2013 latest updates",
-          "text": "This blog is now closed. See our latest full report: European leaders at G20 summit confront Vladimir Putin over Ukraine"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 14.839,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "US signs trade deals with Vietnam and India at G20",
@@ -1358,7 +1281,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 14.228,
+      "score": 14.067,
       "regions": [
         "us",
         "india"
@@ -1408,7 +1331,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.41,
+      "score": 12.249,
       "regions": [
         "india",
         "canada",
@@ -1459,7 +1382,7 @@
         }
       ],
       "published": "Dec 14",
-      "score": 10.836,
+      "score": 10.675,
       "regions": [
         "us"
       ],
@@ -1471,6 +1394,187 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "short": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'Some of them I do not like', Trump on G20 leaders",
+          "text": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
+          "text": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 9.467,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "short": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "text": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "5 personnel hurt amid search in Bengal mine",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/india/five-rescue-personnel-hurt-as-teams-search-for-workers-trapped-in-bengal-mine/articleshow/136747844.cms"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 9.437,
+      "regions": [
+        "india"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "short": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US star Dionne Warwick, 86, announces retirement from performing",
+          "text": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Dionne Warwick, 86, announces retirement from performing: \u2018My feet are getting a little tired\u2019",
+          "text": "Singer behind hits including Walk on By and I Say a Little Prayer bids farewell to fans after more than six decades on stage"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 9.427,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
+      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
+      "short": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
+          "text": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny"
+        },
+        {
+          "source": "NPR",
+          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+          "text": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+        }
+      ],
+      "published": "Dec 14",
+      "score": 9.177,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
     },
     {
       "title": "Saxony-Anhalt\u2019s far-right government moves to exit German public broadcaster",
@@ -1494,7 +1598,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 8.983,
+      "score": 8.822,
       "regions": [
         "eu"
       ],
@@ -1509,124 +1613,6 @@
       "where": "eu",
       "skip": false,
       "label": "Europe"
-    },
-    {
-      "title": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more",
-      "summary": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing.",
-      "short": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
-          "text": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing."
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 8.889,
-      "regions": [
-        "china",
-        "japan",
-        "us"
-      ],
-      "topics": [
-        "geopolitics",
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "china",
-        "geopolitics"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "Tech"
-    },
-    {
-      "title": "'India-US pact to boost Make in India'",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-to-boost-make-in-india-and-unlock-export-opportunities-for-indian-businesses/articleshow/136748352.cms",
-      "summary": "",
-      "short": "",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "'India-US pact to boost Make in India'",
-          "text": ""
-        }
-      ],
-      "outlets": [
-        "et"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-to-boost-make-in-india-and-unlock-export-opportunities-for-indian-businesses/articleshow/136748352.cms"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 8.685,
-      "regions": [
-        "india",
-        "us"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "india"
-      ],
-      "where": "india",
-      "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-      "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
-      "summary": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026",
-      "short": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-          "text": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily \u2013 a newspaper affiliated with China\u2019s Ministry of Science and Technology \u2013 reported on Monday. Shanghai Brain Intelli Technology\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 8.494,
-      "regions": [
-        "china"
-      ],
-      "topics": [
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "china",
-        "ai_tech"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "Tech"
     }
   ],
   "markets": {
@@ -2039,7 +2025,7 @@
   "flow_note": "Big picture off: the DeepSeek account balance is empty",
   "disclosure": null,
   "notes": [
-    "221 articles from 7 outlets, published Mon 5:04 a.m. to Tue 5:04 a.m. ET.",
+    "237 articles from 7 outlets, published Mon 7:00 a.m. to Tue 7:00 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2785,15 +2771,15 @@
         "month": "\u221224.1%",
         "stories": [
           {
-            "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-            "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia"
+            "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+            "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
           },
           {
-            "title": "How the White House Persuaded Nvidia to Bring Back Jensen Huang",
-            "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+            "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
           }
         ],
-        "more": 6
+        "more": 5
       },
       {
         "ticker": "GOOGL",
@@ -2891,11 +2877,15 @@
         "month": "\u22129.9%",
         "stories": [
           {
-            "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
-            "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+          },
+          {
+            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
           }
         ],
-        "more": 0
+        "more": 1
       },
       {
         "ticker": "META",
@@ -3207,39 +3197,26 @@
   "ai": {
     "buckets": [
       {
-        "key": "models",
-        "label": "Model releases",
-        "items": [
-          {
-            "title": "Even AI agents get distracted by video games, study finds",
-            "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
-            "outlets": [
-              "The Guardian"
-            ]
-          }
-        ]
-      },
-      {
         "key": "chips",
         "label": "Chips and export controls",
         "items": [
           {
+            "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+            "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+            "outlets": [
+              "NPR"
+            ]
+          },
+          {
             "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
             "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-            "outlets": [
-              "South China Morning Post"
-            ]
-          },
-          {
-            "title": "Nvidia CEO Jensen Huang skips Trump\u2019s Mar-a-Lago G20 dinner amid China export scrutiny",
-            "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny",
-            "outlets": [
-              "South China Morning Post"
-            ]
-          },
-          {
-            "title": "Huawei\u2019s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura",
-            "url": "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura",
             "outlets": [
               "South China Morning Post"
             ]
@@ -3419,83 +3396,6 @@
         }
       ],
       "updated": "2026-12-14"
-    },
-    {
-      "key": "hormuz",
-      "conflict": "Iran and the Gulf",
-      "label": "Strait of Hormuz",
-      "moves": "oil",
-      "fresh": false,
-      "updated_text": "Dec 14",
-      "status": "Kuwait condemns Iranian drones targeting US base; tanker hit in Hormuz; US House limits war power; UK blames Iran cyberattacks.",
-      "market_impact": 3,
-      "actors": [
-        {
-          "name": "Iran",
-          "wants": "Continue clandestine operations and drone attacks; avoid all-out war while unable to stop oil",
-          "leverage": "Drone attacks on US bases; cyberattacks, espionage, terror plots in Europe",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us"
-            },
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/defence/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612192.cms"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "wants": "Limit presidential power to continue Iran war; demand accountability; offered $300mn aid to Iran",
-          "leverage": "Congressional votes limiting war; economic sanctions causing medical care crisis; aid offer",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/iran-rejects-300-million-us-humanitarian-aid-offer-despite-growing-health-crisis/articleshow/136670221.cms"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html"
-            }
-          ]
-        },
-        {
-          "name": "United Kingdom",
-          "wants": "Protect UK from Iranian cyber-attacks and espionage",
-          "leverage": "Charges against suspected spies for spying on Foreign Office staff",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
-            }
-          ]
-        },
-        {
-          "name": "Kuwait",
-          "wants": "Condemn dangerous escalation and defend against Iranian drones",
-          "leverage": "Air defences scrambled to intercept Iranian drones",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us"
-            }
-          ]
-        }
-      ],
-      "updated": "2026-12-14"
     }
   ],
   "hotspots": [
@@ -3507,9 +3407,9 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 2,
-      "articles": 2,
-      "impact": 3
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
     },
     {
       "key": "red_sea",
@@ -3531,7 +3431,7 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 5,
+      "outlets": 4,
       "articles": 8,
       "impact": 2
     },
@@ -3567,8 +3467,8 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 4,
-      "articles": 9,
+      "outlets": 3,
+      "articles": 6,
       "impact": 1
     }
   ],
@@ -3685,5 +3585,5 @@
     "is_question_day": false
   },
   "concept_count": 27,
-  "built_line": "Built from 269 articles published Mon 5:04 a.m. to Tue 5:04 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+  "built_line": "Built from 288 articles published Mon 7:00 a.m. to Tue 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
 }
