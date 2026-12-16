@@ -2,148 +2,23 @@
   "date": "2026-12-16",
   "date_long": "Wednesday, December 16, 2026",
   "number": 35,
-  "compiled": "7:00 a.m.",
+  "compiled": "2:25 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Tue 7:00 a.m. to Wed 7:00 a.m. ET",
-  "read_minutes": 3,
-  "words": 771,
+  "window": "Tue 2:25 p.m. to Wed 2:25 p.m. ET",
+  "read_minutes": 5,
+  "words": 1127,
   "five": [
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "short": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "short": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "text": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
         },
-        {
-          "source": "CBC News",
-          "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
-          "text": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
-        },
-        {
-          "source": "NPR",
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-          "text": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Largest Prisoner Exchange of Russia-Ukraine War Begins",
-          "text": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 16.566,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
-    },
-    {
-      "title": "Trump-Xi private dinner at G20",
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20",
-      "summary": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to export more chips to China and reiterated Washington\u2019s position on Taiwan. Below is the official Chinese statement released by Xinhua\u2026",
-      "short": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to\u2026",
-      "reports": [
-        {
-          "source": "NPR",
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "text": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
-        },
-        {
-          "source": "The New York Times",
-          "title": "5 Takeaways From the G20 Summit",
-          "text": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the \u201cundisputed leader of the world.\u201d"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Trump-Xi private dinner at G20",
-          "text": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to export more chips to China and reiterated Washington\u2019s position on Taiwan. Below is the official Chinese statement released by Xinhua\u2026"
-        }
-      ],
-      "outlets": [
-        "npr",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20"
-        }
-      ],
-      "published": "Dec 16",
-      "score": 16.384,
-      "regions": [
-        "china",
-        "us",
-        "japan",
-        "korea_taiwan"
-      ],
-      "topics": [
-        "geopolitics",
-        "ai_tech",
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "china"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "Tech"
-    },
-    {
-      "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
-      "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
-      "summary": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests.",
-      "short": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic\u2026",
-      "reports": [
         {
           "source": "CBC News",
           "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
@@ -155,17 +30,24 @@
           "text": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed"
         },
         {
-          "source": "South China Morning Post",
-          "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
-          "text": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests. Jesus Ochoa, 44, was charged in Hennepin County with second-degree\u2026"
+          "source": "NPR",
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "text": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president."
         }
       ],
       "outlets": [
+        "bbc",
         "cbc",
         "guardian",
+        "npr",
+        "nyt",
         "scmp"
       ],
       "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
+        },
         {
           "name": "CBC News",
           "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754"
@@ -175,12 +57,214 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
         },
         {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
+        },
+        {
           "name": "South China Morning Post",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
         }
       ],
       "published": "Dec 15",
-      "score": 13.358,
+      "score": 24.456,
+      "regions": [
+        "us",
+        "japan",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with murder over the January shooting of Alex Pretti, a US citizen, during the Minneapolis immigration crackdown."
+    },
+    {
+      "title": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site",
+      "short": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights."
+        },
+        {
+          "source": "CBC News",
+          "title": "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
+          "text": "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said. Israel called the strike inadvertent and Syria characterized it as a dangerous escalation."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria",
+          "text": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+          "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel\u2019s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria"
+        }
+      ],
+      "published": "Dec 16",
+      "score": 19.999,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Israel says its artillery inadvertently hit a UN position in southern Syria, killing Nepalese peacekeepers; prime minister Gadi Eisenkot expressed regret and ordered an investigation."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+      "summary": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The latest disclosures are likely to intensify scrutiny of Huang\u2019s \u200csuitability to lead Nvidia, just weeks after the chipmaker reinstated\u2026",
+      "short": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said.\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Nvidia's Jensen Huang revealed more affairs with foreign nationals to U.S. lawmakers, sources say",
+          "text": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+          "text": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "text": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The latest disclosures are likely to intensify scrutiny of Huang\u2019s \u200csuitability to lead Nvidia, just weeks after the chipmaker reinstated\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/nvidia-huang-new-affairs-report-9.7463498"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 14.515,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "ai_tech",
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech",
+      "situation": "Nvidia CEO Jensen Huang admitted more affairs with foreign nationals at a classified congressional hearing last week, sources say, adding to scrutiny of his leadership."
+    },
+    {
+      "title": "Supreme Court to hear Trump\u2019s appeal of US$83 million E. Jean Carroll verdict",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
+      "summary": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of sexually assaulting her decades ago.",
+      "short": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "text": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "text": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Supreme Court to hear Trump\u2019s appeal of US$83 million E. Jean Carroll verdict",
+          "text": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of sexually assaulting her decades ago."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict"
+        }
+      ],
+      "published": "Dec 16",
+      "score": 14.291,
       "regions": [
         "us"
       ],
@@ -193,113 +277,67 @@
       ],
       "where": "us",
       "skip": false,
-      "label": "US"
+      "label": "US",
+      "situation": "The Supreme Court will hear Trump's appeal of the $83 million defamation verdict won by E. Jean Carroll, testing whether presidents are shielded from liability."
     },
     {
-      "title": "U.S. FDA approves first multi-cancer blood test",
-      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
-      "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod.",
-      "short": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri\u2026",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "short": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "U.S. FDA approves first multi-cancer blood test",
-          "text": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod."
+          "source": "BBC News",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "text": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
         },
         {
-          "source": "The Guardian",
-          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-          "text": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings"
+          "source": "CBC News",
+          "title": "White House envoys Kushner, Witkoff greet Ukrainian prisoners of war after swap with Russia",
+          "text": "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, \u200cunder the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy."
         },
         {
           "source": "The New York Times",
-          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-          "text": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients."
+          "title": "Watching Russia-Ukraine P.O.W. Swap, Witkoff and Kushner Find Some Good News",
+          "text": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia."
         }
       ],
       "outlets": [
+        "bbc",
         "cbc",
-        "guardian",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda"
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
         }
       ],
-      "published": "Dec 15",
-      "score": 11.42,
+      "published": "Dec 16",
+      "score": 13.08,
       "regions": [
         "us"
       ],
       "topics": [],
-      "places": [],
+      "places": [
+        "russia_ukraine"
+      ],
       "in_title": [
-        "us"
+        "us",
+        "russia_ukraine"
       ],
-      "where": "us",
+      "where": "russia_ukraine",
       "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "India, EU disagree on one key pact before trade deal",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms",
-      "summary": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026",
-      "short": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "India, EU disagree on one key pact before trade deal",
-          "text": ""
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Why India\u2019s new US trade deal is sparking warnings of a \u2018one-sided\u2019 bargain",
-          "text": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026"
-        }
-      ],
-      "outlets": [
-        "et",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 10.499,
-      "regions": [
-        "india",
-        "eu",
-        "us"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "eu",
-        "india",
-        "markets"
-      ],
-      "where": "india",
-      "skip": false,
-      "label": "India"
+      "label": "Ukraine",
+      "situation": "Ukraine and Russia swapped over 2,000 prisoners of war in Belarus, the war's largest exchange, watched by US envoys Jared Kushner and Steve Witkoff."
     }
   ],
   "regions": [
@@ -307,39 +345,52 @@
       "key": "us",
       "label": "United States",
       "story": {
-        "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
-        "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-        "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters\u2019 growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year",
-        "short": "At least 130 new gas-fired power plants are planned to meet AI datacenters\u2019 growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a\u2026",
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing",
+        "short": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing",
         "reports": [
           {
             "source": "The Guardian",
-            "title": "New-gas powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
-            "text": "At least 130 new gas-fired power plants are planned to meet AI datacenters\u2019 growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year"
+            "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+            "text": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing"
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "Trump tariffs merely rerouted US dependence on China",
+            "text": "US President Donald Trump\u2019s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China\u2019s grip on the US economy. The latest figures tell a more complicated story."
           }
         ],
         "outlets": [
-          "guardian"
+          "guardian",
+          "scmp"
         ],
         "links": [
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
+            "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
           }
         ],
         "published": "Dec 16",
-        "score": 8.418,
+        "score": 10.307,
         "regions": [
           "us",
-          "eu"
+          "china"
         ],
         "topics": [
-          "ai_tech"
+          "ai_tech",
+          "markets",
+          "geopolitics"
         ],
         "places": [],
         "in_title": [
           "us",
-          "eu"
+          "china",
+          "ai_tech"
         ],
         "where": "us",
         "skip": false,
@@ -347,31 +398,68 @@
       },
       "more": [
         {
-          "title": "Indonesia\u2019s US trade fix buys relief, yet a bigger China-linked test awaits",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378339/indonesias-us-trade-fix-buys-relief-yet-bigger-china-linked-test-awaits",
-          "summary": "Indonesia has signed an amended reciprocal trade pact with Washington to shield its key exports from potential US tariff increases \u2013 though the deal alone is not expected to spare exporters from duties tied to Chinese-backed industrial overcapacity. Earlier this month, the US Trade Representative\u2026",
-          "short": "Indonesia has signed an amended reciprocal trade pact with Washington to shield its key exports from potential US tariff increases \u2013 though the deal alone\u2026",
+          "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+          "summary": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards",
+          "short": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards",
           "reports": [
             {
-              "source": "South China Morning Post",
-              "title": "Indonesia\u2019s US trade fix buys relief, yet a bigger China-linked test awaits",
-              "text": "Indonesia has signed an amended reciprocal trade pact with Washington to shield its key exports from potential US tariff increases \u2013 though the deal alone is not expected to spare exporters from duties tied to Chinese-backed industrial overcapacity. Earlier this month, the US Trade Representative\u2026"
+              "source": "The Guardian",
+              "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+              "text": "Investigators said the allegedly swiped trucks were loaded with merchandise and parked in truck yards"
             }
           ],
           "outlets": [
-            "scmp"
+            "guardian"
           ],
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/week-asia/politics/article/3378339/indonesias-us-trade-fix-buys-relief-yet-bigger-china-linked-test-awaits"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
             }
           ],
           "published": "Dec 16",
-          "score": 8.402,
+          "score": 8.463,
           "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
             "us",
-            "china"
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+          "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+          "summary": "NAHB says confidence is at lowest level since December 2011 due to \u2018high mortgage rates and economic uncertainty\u2019",
+          "short": "NAHB says confidence is at lowest level since December 2011 due to \u2018high mortgage rates and economic uncertainty\u2019",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+              "text": "NAHB says confidence is at lowest level since December 2011 due to \u2018high mortgage rates and economic uncertainty\u2019"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
+            }
+          ],
+          "published": "Dec 16",
+          "score": 8.338,
+          "regions": [
+            "us"
           ],
           "topics": [
             "markets"
@@ -379,7 +467,6 @@
           "places": [],
           "in_title": [
             "us",
-            "china",
             "markets"
           ],
           "where": "us",
@@ -387,15 +474,15 @@
           "label": "US"
         },
         {
-          "title": "The U.S. Takeover of Cuba\u2019s Economy Has Already Begun",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-          "summary": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island\u2019s main supplier of fuel and food for the first time since the revolution.",
-          "short": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island\u2019s main supplier of fuel and food for the\u2026",
+          "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+          "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+          "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+          "short": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
           "reports": [
             {
               "source": "The New York Times",
-              "title": "The U.S. Takeover of Cuba\u2019s Economy Has Already Begun",
-              "text": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island\u2019s main supplier of fuel and food for the first time since the revolution."
+              "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+              "text": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act."
             }
           ],
           "outlets": [
@@ -404,327 +491,92 @@
           "links": [
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html"
+              "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html"
             }
           ],
           "published": "Dec 16",
-          "score": 8.342,
+          "score": 8.323,
           "regions": [
             "us"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "markets"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
-          "url": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312",
-          "summary": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives \u2014 laying charges that could result in years-long prison sentences.",
-          "short": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives\u2026",
-          "reports": [
-            {
-              "source": "CBC News",
-              "title": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
-              "text": "In an unprecedented crackdown on the cross-border pharmacy trade that supplies American consumers with cheaper prescription drugs, U.S. authorities have arrested two Canadian business executives \u2014 laying charges that could result in years-long prison sentences."
-            }
-          ],
-          "outlets": [
-            "cbc"
-          ],
-          "links": [
-            {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312"
-            }
-          ],
-          "published": "Dec 16",
-          "score": 8.249,
-          "regions": [
-            "us",
-            "canada"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "canada"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        }
-      ]
-    },
-    {
-      "key": "canada",
-      "label": "Canada",
-      "story": {
-        "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-        "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546",
-        "summary": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression.",
-        "short": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression.",
-        "reports": [
-          {
-            "source": "CBC News",
-            "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
-            "text": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression."
-          }
-        ],
-        "outlets": [
-          "cbc"
-        ],
-        "links": [
-          {
-            "name": "CBC News",
-            "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546"
-          }
-        ],
-        "published": "Dec 15",
-        "score": 7.132,
-        "regions": [
-          "canada",
-          "us"
-        ],
-        "topics": [
-          "markets",
-          "geopolitics"
-        ],
-        "places": [],
-        "in_title": [
-          "us",
-          "canada",
-          "markets"
-        ],
-        "where": "canada",
-        "skip": false,
-        "label": "Canada"
-      },
-      "more": []
-    },
-    {
-      "key": "china",
-      "label": "China",
-      "story": {
-        "title": "Geopolitics eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey",
-        "url": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
-        "summary": "Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs this year, according to a new survey. A combined 46 per cent of businesses cited geopolitical issues \u2013 including US\u2026",
-        "short": "Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs\u2026",
-        "reports": [
-          {
-            "source": "South China Morning Post",
-            "title": "Geopolitics eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey",
-            "text": "Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs this year, according to a new survey. A combined 46 per cent of businesses cited geopolitical issues \u2013 including US\u2026"
-          }
-        ],
-        "outlets": [
-          "scmp"
-        ],
-        "links": [
-          {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey"
-          }
-        ],
-        "published": "Dec 16",
-        "score": 8.333,
-        "regions": [
-          "china",
-          "us"
-        ],
-        "topics": [
-          "markets"
-        ],
-        "places": [],
-        "in_title": [
-          "china"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "China"
-      },
-      "more": [
-        {
-          "title": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
-          "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill",
-          "summary": "Taipei mayor Wayne Chiang Wan-an has pledged to continue an annual forum between the city and Shanghai, calling for more dialogue and less military confrontation across the Taiwan Strait. The pledge came despite growing political obstacles to the annual Taipei-Shanghai Twin City Forum, including the\u2026",
-          "short": "Taipei mayor Wayne Chiang Wan-an has pledged to continue an annual forum between the city and Shanghai, calling for more dialogue and less military confrontation\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Taipei mayor vows annual Shanghai forum will continue amid cross-strait chill",
-              "text": "Taipei mayor Wayne Chiang Wan-an has pledged to continue an annual forum between the city and Shanghai, calling for more dialogue and less military confrontation across the Taiwan Strait. The pledge came despite growing political obstacles to the annual Taipei-Shanghai Twin City Forum, including the\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3378317/taipei-mayor-vows-annual-shanghai-forum-will-continue-amid-cross-strait-chill"
-            }
-          ],
-          "published": "Dec 16",
-          "score": 8.275,
-          "regions": [
-            "china",
-            "korea_taiwan"
           ],
           "topics": [
             "geopolitics"
           ],
           "places": [],
           "in_title": [
-            "china",
-            "korea_taiwan"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "China\u2019s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
-          "url": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs",
-          "summary": "China\u2019s new energy vehicle (NEV) industry is expected to expand its overseas sales and capture a larger share of the domestic market, but carmakers could face further declines in profits per vehicle and margins, according to a new report by Goldman Sachs. In research led\u2026",
-          "short": "China\u2019s new energy vehicle (NEV) industry is expected to expand its overseas sales and capture a larger share of the domestic market, but carmakers could\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "China\u2019s NEV sector faces profitability squeeze despite booming exports: Goldman Sachs",
-              "text": "China\u2019s new energy vehicle (NEV) industry is expected to expand its overseas sales and capture a larger share of the domestic market, but carmakers could face further declines in profits per vehicle and margins, according to a new report by Goldman Sachs. In research led\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/business/china-evs/article/3378298/chinas-nev-sector-faces-profitability-squeeze-despite-booming-exports-goldman-sachs"
-            }
-          ],
-          "published": "Dec 16",
-          "score": 8.184,
-          "regions": [
-            "china",
             "us"
           ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "markets"
-          ],
-          "where": "china",
+          "where": "us",
           "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "Why China\u2019s 10-year bond yield has fallen to a record low",
-          "url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low",
-          "summary": "Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury yields remains wide. The yield on China\u2019s 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance\u2026",
-          "short": "Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Why China\u2019s 10-year bond yield has fallen to a record low",
-              "text": "Chinese government bond yields have fallen to a record low as investors turn to safer assets amid economic concerns, while the gap with US Treasury yields remains wide. The yield on China\u2019s 10-year government bonds closed at 1.5 per cent on Tuesday, Ministry of Finance\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/business/banking-finance/article/3378286/why-chinas-10-year-bond-yield-has-fallen-record-low"
-            }
-          ],
-          "published": "Dec 16",
-          "score": 8.086,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "markets",
-            "geopolitics",
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "markets"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
+          "label": "US"
         }
-      ]
+      ],
+      "why": "If Washington and Beijing align on light-touch AI rules, that signal shapes regulation for AI companies you own or work for."
     },
     {
-      "key": "ai_tech",
-      "label": "Tech & AI",
+      "key": "india",
+      "label": "India",
       "story": {
-        "title": "Delhi NCR breaks into the world's top 10 AI cities",
-        "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms",
-        "summary": "",
-        "short": "",
+        "title": "India-US trade deal: Motilal Oswal picks 30 stocks",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms",
+        "summary": "India and the European Union have signed a free trade agreement that will lower tariffs on most goods traded between them and expand access to services markets. The pact gives Indian exporters preferential access to the EU for products including textiles, leather, footwear and marine\u2026",
+        "short": "India and the European Union have signed a free trade agreement that will lower tariffs on most goods traded between them and expand access to\u2026",
         "reports": [
           {
             "source": "The Economic Times",
-            "title": "Delhi NCR breaks into the world's top 10 AI cities",
+            "title": "India-US trade deal: Motilal Oswal picks 30 stocks",
             "text": ""
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "Why India\u2019s new US trade deal is sparking warnings of a \u2018one-sided\u2019 bargain",
+            "text": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026"
           }
         ],
         "outlets": [
-          "et"
+          "et",
+          "scmp"
         ],
         "links": [
           {
             "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/delhi-ncr-beats-beijing-mumbai-and-bengaluru-make-global-top-20-ai-cities/articleshow/136782186.cms"
+            "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
           }
         ],
         "published": "Dec 16",
-        "score": 8.16,
+        "score": 12.666,
         "regions": [
-          "india"
+          "india",
+          "us",
+          "eu"
         ],
         "topics": [
-          "ai_tech"
+          "markets"
         ],
         "places": [],
         "in_title": [
+          "us",
           "india",
-          "ai_tech"
+          "markets"
         ],
         "where": "india",
         "skip": false,
-        "label": "Tech"
+        "label": "India"
       },
       "more": [
         {
-          "title": "This US firm has \"more AI agents than employees\"",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/more-ai-agents-than-employees-anthropic-says-artificial-intelligence-is-outnumbering-human-employees-by-81/articleshow/136780801.cms",
+          "title": "Chandrasekaran, Noel Tata and Mistry hold talks",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/n-chandrasekaran-noel-tata-and-shapoor-mistry-meet-amid-tata-group-tensions/articleshow/136799807.cms",
           "summary": "",
           "short": "",
           "reports": [
             {
               "source": "The Economic Times",
-              "title": "This US firm has \"more AI agents than employees\"",
+              "title": "Chandrasekaran, Noel Tata and Mistry hold talks",
               "text": ""
             }
           ],
@@ -734,209 +586,159 @@
           "links": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/more-ai-agents-than-employees-anthropic-says-artificial-intelligence-is-outnumbering-human-employees-by-81/articleshow/136780801.cms"
+              "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/n-chandrasekaran-noel-tata-and-shapoor-mistry-meet-amid-tata-group-tensions/articleshow/136799807.cms"
             }
           ],
           "published": "Dec 16",
-          "score": 8.142,
+          "score": 8.378,
           "regions": [
-            "us"
+            "india"
           ],
           "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "UK\u2019s Burnham warns AI cyberattack could block access to cash savings",
-          "url": "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings",
-          "summary": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by artificial intelligence, UK Prime Minister Andy Burnham has warned. Burnham said at the G20 summit in the United States that a dangerous incident involving AI could be \u201cpotentially\u2026",
-          "short": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by artificial intelligence, UK Prime Minister Andy Burnham has\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "UK\u2019s Burnham warns AI cyberattack could block access to cash savings",
-              "text": "People could soon be blocked from withdrawing cash from the bank because of a cyberattack caused by artificial intelligence, UK Prime Minister Andy Burnham has warned. Burnham said at the G20 summit in the United States that a dangerous incident involving AI could be \u201cpotentially\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings"
-            }
-          ],
-          "published": "Dec 16",
-          "score": 8.138,
-          "regions": [
-            "eu",
-            "us"
-          ],
-          "topics": [
-            "ai_tech",
             "geopolitics"
           ],
           "places": [],
           "in_title": [
-            "eu",
-            "ai_tech"
+            "india",
+            "geopolitics"
           ],
-          "where": "eu",
+          "where": "india",
           "skip": false,
-          "label": "Tech"
+          "label": "India"
         },
         {
-          "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-          "summary": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
-          "short": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences\u2026",
+          "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms",
+          "summary": "Carlsberg India Ltd on Wednesday raised Rs 1,102 crore from anchor investors including BlackRock, Goldman Sachs, Morgan Stanley and Abu Dhabi Investment Authority ahead of its Rs 3,673-crore initial public offering (IPO), which will open for subscription on Thursday.The Danish brewing major's Indian arm allotted\u2026",
+          "short": "Carlsberg India Ltd on Wednesday raised Rs 1,102 crore from anchor investors including BlackRock, Goldman Sachs, Morgan Stanley and Abu Dhabi Investment Authority ahead of\u2026",
           "reports": [
             {
-              "source": "The New York Times",
-              "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
-              "text": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties."
+              "source": "The Economic Times",
+              "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+              "text": "Carlsberg India Ltd on Wednesday raised Rs 1,102 crore from anchor investors including BlackRock, Goldman Sachs, Morgan Stanley and Abu Dhabi Investment Authority ahead of its Rs 3,673-crore initial public offering (IPO), which will open for subscription on Thursday.The Danish brewing major's Indian arm allotted\u2026"
             }
           ],
           "outlets": [
-            "nyt"
+            "et"
           ],
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms"
             }
           ],
-          "published": "Dec 15",
-          "score": 7.762,
+          "published": "Dec 16",
+          "score": 8.353,
           "regions": [
-            "china",
-            "us"
+            "india"
           ],
           "topics": [
-            "ai_tech",
+            "markets",
             "geopolitics"
           ],
           "places": [],
           "in_title": [
-            "us",
-            "china",
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
+        {
+          "title": "Beyond ChatGPT: India's next big tech challenge",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-beyond-chatgpt-union-budget-needs-to-get-indias-gen-z-tech-game-on-ai-adoption-in-india-deep-tech-startups-rd-innovation/articleshow/136784507.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Beyond ChatGPT: India's next big tech challenge",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/policy/india-budget-2027-beyond-chatgpt-union-budget-needs-to-get-indias-gen-z-tech-game-on-ai-adoption-in-india-deep-tech-startups-rd-innovation/articleshow/136784507.cms"
+            }
+          ],
+          "published": "Dec 16",
+          "score": 7.699,
+          "regions": [
+            "india"
+          ],
+          "topics": [
             "ai_tech"
           ],
-          "where": "china",
+          "places": [],
+          "in_title": [
+            "india",
+            "ai_tech"
+          ],
+          "where": "india",
           "skip": false,
           "label": "Tech"
         }
-      ]
+      ],
+      "why": "India and the EU signed a trade pact cutting tariffs on most goods, expanding Indian exporters' access to EU markets."
     }
   ],
   "stories": [
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "short": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "short": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+          "title": "US immigration agent charged with murder over Alex Pretti shooting",
+          "text": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
         },
         {
           "source": "CBC News",
-          "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
-          "text": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
+          "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+          "text": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "text": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed"
         },
         {
           "source": "NPR",
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-          "text": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Largest Prisoner Exchange of Russia-Ukraine War Begins",
-          "text": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "text": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president."
         }
       ],
       "outlets": [
         "bbc",
         "cbc",
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 16.566,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
-    },
-    {
-      "title": "Trump-Xi private dinner at G20",
-      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20",
-      "summary": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to export more chips to China and reiterated Washington\u2019s position on Taiwan. Below is the official Chinese statement released by Xinhua\u2026",
-      "short": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to\u2026",
-      "reports": [
-        {
-          "source": "NPR",
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "text": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
-        },
-        {
-          "source": "The New York Times",
-          "title": "5 Takeaways From the G20 Summit",
-          "text": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the \u201cundisputed leader of the world.\u201d"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Trump-Xi private dinner at G20",
-          "text": "US President Donald Trump hosted his Chinese counterpart Xi Jinping for a private dinner after the G20 summit, during which he expressed a willingness to export more chips to China and reiterated Washington\u2019s position on Taiwan. Below is the official Chinese statement released by Xinhua\u2026"
-        }
-      ],
-      "outlets": [
+        "guardian",
         "npr",
         "nyt",
         "scmp"
       ],
       "links": [
         {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+        },
+        {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
         },
         {
           "name": "The New York Times",
@@ -944,28 +746,156 @@
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378272/trump-xi-private-dinner-g20"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 24.456,
+      "regions": [
+        "us",
+        "japan",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site",
+      "short": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "text": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights."
+        },
+        {
+          "source": "CBC News",
+          "title": "Israeli strike on UN site in Syria kills 2 peacekeepers from Nepal",
+          "text": "Israeli artillery fire hit a United Nations facility in southern Syria on Wednesday, killing two UN peacekeepers from Nepal and injuring 12 other people, UN Secretary-General Antonio Guterres said. Israel called the strike inadvertent and Syria characterized it as a dangerous escalation."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria",
+          "text": "New Israeli PM orders investigation as Syrian government condemns \u2018blatant attack\u2019 on UN site"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+          "text": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel\u2019s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israeli-strike-syria-kills-peacekeepers-9.7463794"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria"
         }
       ],
       "published": "Dec 16",
-      "score": 16.384,
+      "score": 19.999,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+      "summary": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The latest disclosures are likely to intensify scrutiny of Huang\u2019s \u200csuitability to lead Nvidia, just weeks after the chipmaker reinstated\u2026",
+      "short": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said.\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Nvidia's Jensen Huang revealed more affairs with foreign nationals to U.S. lawmakers, sources say",
+          "text": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+          "text": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "text": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The latest disclosures are likely to intensify scrutiny of Huang\u2019s \u200csuitability to lead Nvidia, just weeks after the chipmaker reinstated\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/nvidia-huang-new-affairs-report-9.7463498"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 14.515,
       "regions": [
-        "china",
-        "us",
-        "japan",
-        "korea_taiwan"
+        "us"
       ],
       "topics": [
-        "geopolitics",
         "ai_tech",
-        "markets"
+        "geopolitics"
       ],
       "places": [],
       "in_title": [
         "us",
-        "china"
+        "ai_tech"
       ],
-      "where": "china",
+      "where": "us",
       "skip": false,
       "label": "Tech"
     },
@@ -988,7 +918,7 @@
         {
           "source": "The Guardian",
           "title": "Trump ends G20 saying Putin wants peace deal and that US open to agreeing AI guardrails if China does too \u2013\u00a0US politics live",
-          "text": "Trump accused Zelenskyy of shunning a peace deal and defended his relationship with Putin"
+          "text": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to \u2018lawful beliefs, lawful speech,\u2019 and \u2018lawful associations\u2019"
         }
       ],
       "outlets": [
@@ -1011,7 +941,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 14.967,
+      "score": 14.35,
       "regions": [
         "us",
         "china"
@@ -1033,54 +963,218 @@
       "label": "Tech"
     },
     {
-      "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
-      "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
-      "summary": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests.",
-      "short": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic\u2026",
+      "title": "Supreme Court to hear Trump\u2019s appeal of US$83 million E. Jean Carroll verdict",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
+      "summary": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of sexually assaulting her decades ago.",
+      "short": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after\u2026",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
-          "text": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests."
+          "source": "BBC News",
+          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "text": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
         },
         {
-          "source": "The Guardian",
-          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-          "text": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed"
+          "source": "The New York Times",
+          "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+          "text": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office."
         },
         {
           "source": "South China Morning Post",
-          "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
-          "text": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests. Jesus Ochoa, 44, was charged in Hennepin County with second-degree\u2026"
+          "title": "Supreme Court to hear Trump\u2019s appeal of US$83 million E. Jean Carroll verdict",
+          "text": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of sexually assaulting her decades ago."
         }
       ],
       "outlets": [
-        "cbc",
-        "guardian",
+        "bbc",
+        "nyt",
         "scmp"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict"
         }
       ],
-      "published": "Dec 15",
-      "score": 13.358,
+      "published": "Dec 16",
+      "score": 14.291,
       "regions": [
         "us"
       ],
       "topics": [
         "geopolitics"
       ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "short": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "text": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+        },
+        {
+          "source": "CBC News",
+          "title": "White House envoys Kushner, Witkoff greet Ukrainian prisoners of war after swap with Russia",
+          "text": "Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war's biggest, \u200cunder the gaze of White House envoys Jared Kushner and Steve Witkoff, who hailed it as a breakthrough in U.S.-led diplomacy."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Watching Russia-Ukraine P.O.W. Swap, Witkoff and Kushner Find Some Good News",
+          "text": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
+        }
+      ],
+      "published": "Dec 16",
+      "score": 13.08,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "India-US trade deal: Motilal Oswal picks 30 stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms",
+      "summary": "India and the European Union have signed a free trade agreement that will lower tariffs on most goods traded between them and expand access to services markets. The pact gives Indian exporters preferential access to the EU for products including textiles, leather, footwear and marine\u2026",
+      "short": "India and the European Union have signed a free trade agreement that will lower tariffs on most goods traded between them and expand access to\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "India-US trade deal: Motilal Oswal picks 30 stocks",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Why India\u2019s new US trade deal is sparking warnings of a \u2018one-sided\u2019 bargain",
+          "text": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026"
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+        }
+      ],
+      "published": "Dec 16",
+      "score": 12.666,
+      "regions": [
+        "india",
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "india",
+        "markets"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield",
+      "summary": "New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him. The actor, known for The West Wing, Field of Dreams and Thirtysomething, has repeatedly denied the allegations, which stem\u2026",
+      "short": "New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+          "text": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing."
+        },
+        {
+          "source": "CBC News",
+          "title": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child",
+          "text": "New Mexico prosecutors refiled charges Tuesday accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US prosecutors refile child sex contact charges against \u2018West Wing\u2019 actor Timothy Busfield",
+          "text": "New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child, months after a judge dismissed an indictment against him. The actor, known for The West Wing, Field of Dreams and Thirtysomething, has repeatedly denied the allegations, which stem\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/entertainment/timothy-busfield-charges-refiled-9.7463339"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378265/us-prosecutors-refile-child-sex-contact-charges-against-west-wing-actor-timothy-busfield"
+        }
+      ],
+      "published": "Dec 16",
+      "score": 12.396,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
       "places": [],
       "in_title": [
         "us"
@@ -1121,14 +1215,14 @@
         }
       ],
       "published": "Dec 16",
-      "score": 13.166,
+      "score": 12.049,
       "regions": [
         "us",
         "china"
       ],
       "topics": [
-        "markets",
         "geopolitics",
+        "markets",
         "ai_tech"
       ],
       "places": [
@@ -1140,244 +1234,52 @@
       "label": "Tech"
     },
     {
-      "title": "U.S. FDA approves first multi-cancer blood test",
-      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
-      "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod.",
-      "short": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri\u2026",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "short": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "U.S. FDA approves first multi-cancer blood test",
-          "text": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
-          "text": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings"
+          "source": "BBC News",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "text": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
         },
         {
           "source": "The New York Times",
-          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-          "text": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients."
+          "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests",
+          "text": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on \u201cpoisonous incitement.\u201d His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties."
         }
       ],
       "outlets": [
-        "cbc",
-        "guardian",
+        "bbc",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 11.42,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing",
-      "short": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-          "text": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Trump tariffs merely rerouted US dependence on China",
-          "text": "US President Donald Trump\u2019s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China\u2019s grip on the US economy. The latest figures tell a more complicated story."
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
         }
       ],
       "published": "Dec 16",
-      "score": 10.925,
-      "regions": [
-        "us",
-        "china"
-      ],
-      "topics": [
-        "ai_tech",
-        "markets",
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "china",
-        "ai_tech"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "Tech"
-    },
-    {
-      "title": "India, EU disagree on one key pact before trade deal",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms",
-      "summary": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026",
-      "short": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "India, EU disagree on one key pact before trade deal",
-          "text": ""
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Why India\u2019s new US trade deal is sparking warnings of a \u2018one-sided\u2019 bargain",
-          "text": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026"
-        }
-      ],
-      "outlets": [
-        "et",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 10.499,
-      "regions": [
-        "india",
-        "eu",
-        "us"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "eu",
-        "india",
-        "markets"
-      ],
-      "where": "india",
-      "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "Trump's trade deal opens a $48 billion door for India",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-48-billion-of-exports-to-us-get-preferential-access-under-trade-deal/articleshow/136759592.cms",
-      "summary": "",
-      "short": "",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "Trump's trade deal opens a $48 billion door for India",
-          "text": ""
-        }
-      ],
-      "outlets": [
-        "et"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-48-billion-of-exports-to-us-get-preferential-access-under-trade-deal/articleshow/136759592.cms"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 9.162,
-      "regions": [
-        "us",
-        "india"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "india",
-        "markets"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron \u2013 Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "summary": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a \u2018great breakthrough\u2019",
-      "short": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a \u2018great breakthrough\u2019",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Zelenskyy arrives in Paris for Ukraine talks with Macron \u2013 Europe live",
-          "text": "US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a \u2018great breakthrough\u2019"
-        }
-      ],
-      "outlets": [
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
-        }
-      ],
-      "published": "Dec 16",
-      "score": 8.986,
-      "regions": [
-        "eu",
-        "us"
-      ],
+      "score": 10.718,
+      "regions": [],
       "topics": [
         "geopolitics"
       ],
       "places": [
-        "russia_ukraine"
+        "middle_east"
       ],
       "in_title": [
-        "eu",
         "geopolitics",
-        "russia_ukraine"
+        "middle_east"
       ],
-      "where": "eu",
+      "where": "middle_east",
       "skip": false,
-      "label": "Europe"
+      "label": "Middle East"
     }
   ],
   "markets": {
@@ -1385,18 +1287,18 @@
       {
         "symbol": "N225",
         "name": "Nikkei",
-        "label": "Nikkei",
-        "change_pct": -0.83,
-        "date": "2026-12-15",
-        "date_text": "Tue Dec 15",
-        "close": 58198.21,
-        "close_text": "58,198.21",
+        "label": "Nikkei (Wed)",
+        "change_pct": -0.28,
+        "date": "2026-12-16",
+        "date_text": "Wed Dec 16",
+        "close": 58033.11,
+        "close_text": "58,033.11",
         "source_id": "fred"
       },
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
-        "label": "Nasdaq",
+        "label": "Nasdaq (Tue)",
         "change_pct": -0.87,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1407,7 +1309,7 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500",
+        "label": "S&P 500 (Tue)",
         "change_pct": -1.3,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1418,7 +1320,7 @@
       {
         "symbol": "DJI",
         "name": "Dow",
-        "label": "Dow",
+        "label": "Dow (Tue)",
         "change_pct": -1.62,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1453,9 +1355,9 @@
         "date_text": "Dec 14"
       }
     ],
-    "headline": "Tuesday was red.",
-    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Tue Dec 15. Best: Nikkei \u22120.83%. Worst: Dow \u22121.62%.",
-    "as_of": "2026-12-15"
+    "headline": "Tuesday was red. Wednesday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Tue Dec 15; Nikkei on Wed Dec 16. Best: Nikkei \u22120.28%. Worst: Dow \u22121.62%.",
+    "as_of": "2026-12-16"
   },
   "trend": {
     "symbol": "SPX",
@@ -1564,7 +1466,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 15",
+      "as_of": "Dec 16",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1580,7 +1482,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 14",
+      "as_of": "Dec 15",
       "next": null,
       "source": {
         "name": "Bank of Canada",
@@ -1596,7 +1498,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 15",
+      "as_of": "Dec 16",
       "next": {
         "date": "Dec 17",
         "in": "tomorrow"
@@ -1640,9 +1542,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei \u22120.83%",
-      "sub": "Nikkei \u22120.83% \u00b7 Dec 15",
-      "text": "Nikkei: 58,198.21, \u22120.83% vs the previous reading (Tue Dec 15)"
+      "short": "Nikkei \u22120.28%",
+      "sub": "Nikkei \u22120.28% \u00b7 Dec 16",
+      "text": "Nikkei: 58,033.11, \u22120.28% vs the previous reading (Wed Dec 16)"
     },
     {
       "id": "BRENT",
@@ -1696,19 +1598,19 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 15); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 16); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
       "short": "BoC 2.75%",
       "sub": "BoC 2.75%",
-      "text": "Bank of Canada policy rate 2.75% (as of Dec 14); last move: hike 0.25 pt effective Dec 10"
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 15); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50% \u00b7 next Dec 17",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 15); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 16); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
     },
     {
       "id": "NVDA",
@@ -1791,21 +1693,235 @@
       "US inflation for January (Feb 11, 2027)"
     ]
   },
-  "flow": null,
-  "flow_note": "Big picture off: the DeepSeek account balance is empty",
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Homebuilder confidence low",
+        "detail": "Mortgage rates bite",
+        "tone": "risk",
+        "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+        "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "India-EU trade pact",
+        "detail": "Indian firms see gains",
+        "tone": "progress",
+        "title": "India Inc sees big gains from EU trade pact",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-boost-exports-investments-and-technology-partnerships-industry/articleshow/136798002.cms",
+        "outlets": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "US-China AI rules",
+        "detail": "Leaders discuss guardrails",
+        "tone": "progress",
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "outlets": [
+          "The Guardian",
+          "South China Morning Post"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "mortgage-rates",
+        "label": "Mortgage rates",
+        "fact": "MORT30",
+        "sub": "30-yr mortgage 7.23% \u00b7 Dec 10"
+      },
+      {
+        "id": "trade-barriers",
+        "label": "Trade barriers",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "rupee-exchange",
+        "label": "Rupee exchange rate",
+        "fact": "USDINR",
+        "sub": "Rupees per $ 92.33 \u00b7 Dec 11"
+      },
+      {
+        "id": "ai-regulation",
+        "label": "AI regulation",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "mortgage-rates",
+        "lands": "loans",
+        "weight": 3,
+        "why": "A homebuilder confidence slump tied to high mortgage rates signals borrowing costs stay elevated for home loans.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "mortgage-rates",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "High mortgage rates weaken home construction, reducing hiring and wage growth in building trades.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "trade-barriers",
+        "lands": "goods",
+        "weight": 2,
+        "why": "The India-EU trade pact cuts tariffs, lowering prices of affected imported goods for consumers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "rupee-exchange",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "Better Indian export access lifts demand for the rupee, strengthening it against the dollar.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "e3",
+        "channel": "ai-regulation",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Lighter coordinated AI guardrails lower compliance costs for large platform companies, supporting tech earnings.",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "Homebuilder confidence low \u2192 Mortgage rates \u2192 Borrowing costs (major)",
+      "Homebuilder confidence low \u2192 Mortgage rates \u2192 Jobs and wages (notable)",
+      "India-EU trade pact \u2192 Trade barriers \u2192 Prices of imported goods (notable)",
+      "India-EU trade pact \u2192 Rupee exchange rate \u2192 Currencies and travel (notable)",
+      "US-China AI rules \u2192 AI regulation \u2192 Your tech stocks (notable)"
+    ],
+    "how": [
+      {
+        "event": "Homebuilder confidence low",
+        "tone": "risk",
+        "channel": "Mortgage rates",
+        "lands": "Borrowing costs",
+        "why": "A homebuilder confidence slump tied to high mortgage rates signals borrowing costs stay elevated for home loans.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Homebuilder confidence low",
+        "tone": "risk",
+        "channel": "Mortgage rates",
+        "lands": "Jobs and wages",
+        "why": "High mortgage rates weaken home construction, reducing hiring and wage growth in building trades.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "India-EU trade pact",
+        "tone": "progress",
+        "channel": "Trade barriers",
+        "lands": "Prices of imported goods",
+        "why": "The India-EU trade pact cuts tariffs, lowering prices of affected imported goods for consumers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "India-EU trade pact",
+        "tone": "progress",
+        "channel": "Rupee exchange rate",
+        "lands": "Currencies and travel",
+        "why": "Better Indian export access lifts demand for the rupee, strengthening it against the dollar.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "US-China AI rules",
+        "tone": "progress",
+        "channel": "AI regulation",
+        "lands": "Your tech stocks",
+        "why": "Lighter coordinated AI guardrails lower compliance costs for large platform companies, supporting tech earnings.",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6184,
+      "output_tokens": 12239
+    }
+  },
+  "flow_note": null,
   "disclosure": null,
   "notes": [
-    "296 articles from 7 outlets, published Tue 7:00 a.m. to Wed 7:00 a.m. ET.",
+    "338 articles from 7 outlets, published Tue 2:25 p.m. to Wed 2:25 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,184 tokens in, 12,239 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, European Central Bank, US Bureau of Labor Statistics",
-  "warnings": [
-    "Big picture off: the DeepSeek account balance is empty",
-    "Not written today: One concept and bull/bear (the DeepSeek account balance is empty); Story sorting (the DeepSeek account balance is empty); Who wants what (the DeepSeek account balance is empty)"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -2529,15 +2645,15 @@
         "month": "\u221223.6%",
         "stories": [
           {
-            "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
-            "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
-          },
-          {
             "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
             "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+          },
+          {
+            "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+            "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
           }
         ],
-        "more": 3
+        "more": 4
       },
       {
         "ticker": "GOOGL",
@@ -2635,11 +2751,15 @@
         "month": "\u22127.5%",
         "stories": [
           {
-            "title": "The New York Times reaches AI licensing deal with Google",
-            "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+            "title": "Britain Plans New Way to Fund BBC as Viewers Head to YouTube and Netflix",
+            "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html"
+          },
+          {
+            "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+            "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
           }
         ],
-        "more": 0
+        "more": 2
       },
       {
         "ticker": "META",
@@ -2737,12 +2857,12 @@
         "month": "+5.0%",
         "stories": [
           {
-            "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-            "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+            "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
           },
           {
-            "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+            "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+            "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
           }
         ],
         "more": 0
@@ -2945,9 +3065,68 @@
     "priced": 5,
     "note": null
   },
-  "concept": null,
-  "lead": null,
-  "regions_held": 2,
+  "concept": {
+    "title": "Why mortgage rates ignore the policy rate",
+    "steps": [
+      {
+        "label": "Policy rate rises",
+        "detail": "The central bank raises the interest rate it charges banks for overnight money."
+      },
+      {
+        "label": "Short yields rise",
+        "detail": "Short-term government yields move up with the policy rate."
+      },
+      {
+        "label": "Long yields set mortgages",
+        "detail": "Mortgage lenders price long loans off long-term bond yields, which include growth and inflation expectations."
+      },
+      {
+        "label": "Buyers borrow less",
+        "detail": "Higher monthly payments reduce how much buyers can borrow, and homebuilder confidence falls."
+      }
+    ],
+    "explain": "A central bank sets only the overnight rate. Mortgage rates are priced off long-term bonds, which reflect expectations for growth, inflation and future policy over many years. So a hike does not pass through one-for-one. If long-term expectations ease, mortgage rates can hold steady or fall even while the policy rate rises. Housing demand responds to the mortgage rate, not the policy rate.",
+    "today": "The NAHB says homebuilder confidence is at a 15-year low, blaming high mortgage rates and economic uncertainty.",
+    "remember": "Mortgage rates track long-term bonds; the policy rate only sets overnight money.",
+    "story": {
+      "title": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy",
+      "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+      "outlets": [
+        "The Guardian"
+      ]
+    },
+    "number": 28
+  },
+  "lead": {
+    "question": "Does scrutiny of Huang change Nvidia's leadership or its value?",
+    "bull": {
+      "headline": "Scrutiny stays a distraction, not a risk",
+      "points": [
+        "If investors treat the disclosures as personal conduct rather than a business issue, Nvidia's valuation may hold.",
+        "If congressional attention stays on the hearing rather than new rules, the operating backdrop for chip sales is unchanged.",
+        "If the company keeps executing, customers have little reason to change suppliers over a personal matter."
+      ]
+    },
+    "bear": {
+      "headline": "Scrutiny becomes a leadership overhang",
+      "points": [
+        "If the disclosures intensify questions about Huang's suitability to lead, the company faces a distraction at a delicate time.",
+        "If rivals use the scrutiny to win customers, Nvidia could lose ground in the market for AI chips.",
+        "If governance concerns widen, investors may demand a discount on Nvidia shares even if sales hold up."
+      ]
+    },
+    "watch": "Watch whether the scrutiny leads to public calls for Huang to step aside or to visible support from Nvidia's board and customers.",
+    "story": {
+      "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+      "outlets": [
+        "CBC News",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 6,
   "ai": {
     "buckets": [
       {
@@ -2955,10 +3134,18 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "This US firm has \"more AI agents than employees\"",
-            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/more-ai-agents-than-employees-anthropic-says-artificial-intelligence-is-outnumbering-human-employees-by-81/articleshow/136780801.cms",
+            "title": "Photoshop and Lightroom will let you disable generative AI",
+            "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
             "outlets": [
-              "The Economic Times"
+              "TechCrunch",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "outlets": [
+              "The Verge"
             ]
           }
         ]
@@ -2968,31 +3155,62 @@
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "\u2018Stupid chip\u2019: Trump marvels at Anthropic\u2019s rise at G20 dinner with Xi",
-            "url": "https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi",
+            "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
+            "url": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Will Trump\u2019s olive branches on chips and Taiwan survive the new Congress?",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3378353/will-trumps-olive-branches-chips-and-taiwan-survive-new-congress",
             "outlets": [
               "South China Morning Post"
             ]
           },
           {
-            "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
-            "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
+            "title": "Post-G20, Trump-Xi rapport and chip hints spark guarded optimism across Asia",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3378354/post-g20-trump-xi-rapport-and-chip-hints-spark-guarded-optimism-across-asia",
             "outlets": [
               "South China Morning Post"
             ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+            "outlets": [
+              "The Guardian",
+              "The New York Times",
+              "The Verge"
+            ]
           },
           {
-            "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
-            "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+            "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+            "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
             "outlets": [
-              "The New York Times"
+              "The Economic Times",
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+            "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+            "outlets": [
+              "The Guardian",
+              "TechCrunch"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "162 of 394 posts in Hacker News's December \"Who is hiring?\" thread mention AI (41%), up from 38% in November.",
+      "text": "164 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (41%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -3006,117 +3224,113 @@
       "conflict": "Russia and Ukraine",
       "label": "Donbas",
       "moves": "gas and grain",
-      "fresh": false,
-      "updated_text": "Dec 14",
-      "status": "Russia and Ukraine signal support for Trump-backed holiday ceasefires and prisoner swap; Kyiv attacks ramp up, car bomb kills four.",
-      "market_impact": 2,
+      "fresh": true,
+      "updated_text": "Dec 16",
+      "status": "Russia and Ukraine exchange prisoners in war's largest swap under US envoys; Trump says Putin wants deal, Zelensky not; Zelensky meets Macron.",
+      "market_impact": 1,
       "actors": [
         {
           "name": "Russia",
-          "wants": "Conquer east Ukraine and capture parts of Donetsk; agreed to holiday ceasefires",
+          "wants": "A peace deal, according to Trump and US envoys",
           "leverage": "Escalating missile and jet-powered drone strikes on central Kyiv",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril"
-            },
-            {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
             },
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html"
             }
           ]
         },
         {
           "name": "Ukraine",
-          "wants": "Wants US support to win war; signals support for holiday ceasefires",
+          "wants": "Wants Paris talks with Macron and prisoner returns",
           "leverage": "Arms supplies from Serbia through intermediaries",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
             }
           ]
         },
         {
           "name": "United States",
-          "wants": "Broker Trump-backed holiday ceasefires and prisoner swap; press Zelensky to get deal done",
-          "leverage": "Direct calls with Putin and Zelensky; public announcements of ceasefire and prisoner swap",
+          "wants": "Broker major prisoner swap; show results in peace talks; press Kyiv to negotiate",
+          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin"
-            },
-            {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
             },
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/defence/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/articleshow/136670582.cms"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378341/kushner-hails-great-breakthrough-russia-ukraine-exchange-3400-pows"
             }
           ]
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     },
     {
       "key": "gaza",
       "conflict": "Israel and Gaza",
       "label": "Gaza",
       "moves": "regional risk",
-      "fresh": false,
-      "updated_text": "Dec 14",
-      "status": "Eisenkot's government approves Oct. 7 inquiry; Trump to host new Israeli PM; Netanyahu supporters protest; Gaza strike kills mother and husband.",
+      "fresh": true,
+      "updated_text": "Dec 16",
+      "status": "Israel's new government softens tone but keeps old red lines on Gaza and statehood; foreign minister seeks EU repair; UN peacekeepers killed in Syria.",
       "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
-          "wants": "Ease national divisions and repair strained relations with world; launch Oct. 7 inquiry",
-          "leverage": "Prime minister office and US invitation to Florida",
-          "red_line": "Not in recent coverage",
+          "wants": "Ease diplomatic isolation and repair EU relations; keep Gaza and statehood policies",
+          "leverage": "New government; foreign minister meeting EU",
+          "red_line": "Keeps old red lines on Gaza, Palestinian statehood and Iran",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
-            },
-            {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/inquiry-oct-7-security-failures-eisenkot-9.7460055"
+              "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
             }
           ]
         },
         {
-          "name": "Benjamin Netanyahu",
-          "wants": "Fight Israel's new government and take it down",
-          "leverage": "Public protests and calls to supporters",
+          "name": "European Union",
+          "wants": "Repair strained relations with Israel; discuss Gaza war and settler violence",
+          "leverage": "Top diplomat meeting Israeli foreign minister",
           "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+              "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
-            },
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
             }
           ]
         },
@@ -3134,32 +3348,28 @@
         },
         {
           "name": "United States",
-          "wants": "Host new Israeli PM in Florida and reset US-Israel ties",
-          "leverage": "Invitation to host new Israeli PM in Florida",
+          "wants": "Dismiss Palestinians' lawsuit challenging military aid to Israel",
+          "leverage": "Military aid to Israel; court defense",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
             }
           ]
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     },
     {
       "key": "hormuz",
       "conflict": "Iran and the Gulf",
       "label": "Strait of Hormuz",
       "moves": "oil",
-      "fresh": false,
-      "updated_text": "Dec 14",
-      "status": "Kuwait condemns Iranian drones targeting US base; tanker hit in Hormuz; US House limits war power; UK blames Iran cyberattacks.",
-      "market_impact": 3,
+      "fresh": true,
+      "updated_text": "Dec 16",
+      "status": "At least 31 civilian sailors killed in ship attacks; Kuwait condemns Iranian drones on US-used base; US House votes to limit Iran war powers.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Iran",
@@ -3174,10 +3384,6 @@
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/defence/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612192.cms"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
             }
           ]
         },
@@ -3202,18 +3408,6 @@
           ]
         },
         {
-          "name": "United Kingdom",
-          "wants": "Protect UK from Iranian cyber-attacks and espionage",
-          "leverage": "Charges against suspected spies for spying on Foreign Office staff",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
-            }
-          ]
-        },
-        {
           "name": "Kuwait",
           "wants": "Condemn dangerous escalation and defend against Iranian drones",
           "leverage": "Air defences scrambled to intercept Iranian drones",
@@ -3224,9 +3418,21 @@
               "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us"
             }
           ]
+        },
+        {
+          "name": "United Kingdom",
+          "wants": "Protect UK from Iranian cyber-attacks and espionage",
+          "leverage": "Charges against suspected spies for spying on Foreign Office staff",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788"
+            }
+          ]
         }
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-16"
     }
   ],
   "hotspots": [
@@ -3240,7 +3446,7 @@
       "side": null,
       "outlets": 1,
       "articles": 2,
-      "impact": 3
+      "impact": 2
     },
     {
       "key": "red_sea",
@@ -3263,8 +3469,8 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 7,
-      "articles": 14,
-      "impact": 2
+      "articles": 13,
+      "impact": 1
     },
     {
       "key": "taiwan",
@@ -3275,7 +3481,7 @@
       "moves": "chips",
       "side": null,
       "outlets": 1,
-      "articles": 2,
+      "articles": 3,
       "impact": 1
     },
     {
@@ -3298,8 +3504,8 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 3,
-      "articles": 5,
+      "outlets": 5,
+      "articles": 11,
       "impact": 1
     }
   ],
@@ -3415,6 +3621,6 @@
     },
     "is_question_day": false
   },
-  "concept_count": 27,
-  "built_line": "Built from 357 articles published Tue 7:00 a.m. to Wed 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+  "concept_count": 28,
+  "built_line": "Built from 407 articles published Tue 2:25 p.m. to Wed 2:25 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (53,870 tokens) from those sources only; code rejects any number they don't contain."
 }
