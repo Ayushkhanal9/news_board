@@ -2,69 +2,193 @@
   "date": "2026-12-15",
   "date_long": "Tuesday, December 15, 2026",
   "number": 34,
-  "compiled": "7:00 a.m.",
+  "compiled": "11:16 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 7:00 a.m. to Tue 7:00 a.m. ET",
+  "window": "Mon 11:16 p.m. to Tue 11:16 p.m. ET",
   "read_minutes": 3,
-  "words": 659,
+  "words": 745,
   "five": [
     {
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "short": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to\u2026",
+      "title": "Japan\u2019s Sanae Takaichi and China\u2019s Xi Jinping exchange handshake at G20 summit",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit",
+      "summary": "Japanese Prime Minister Sanae Takaichi approached Chinese President Xi Jinping for a handshake on the sidelines of the G20 gathering, offering a brief moment of diplomatic courtesy despite continuing tensions. As the Group of 20 summit\u2019s first plenary opened in a conference room at US\u2026",
+      "short": "Japanese Prime Minister Sanae Takaichi approached Chinese President Xi Jinping for a handshake on the sidelines of the G20 gathering, offering a brief moment of\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
         },
         {
-          "source": "CBC News",
-          "title": "Putin tells G20 his war against Ukraine is not an invasion",
-          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
+          "source": "The Economic Times",
+          "title": "G20 summit exposes global divisions on AI, trade",
+          "text": ""
         },
         {
           "source": "NPR",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "text": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "text": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
         },
         {
           "source": "The New York Times",
-          "title": "Russia Is at the G20. Ukraine Wasn\u2019t Invited.",
-          "text": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine."
+          "title": "5 Takeaways From the G20 Summit",
+          "text": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the \u201cundisputed leader of the world.\u201d"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 22.858,
+      "regions": [
+        "china",
+        "japan",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech",
+        "markets"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "china",
+        "japan",
+        "geopolitics"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+      "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
+      "summary": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests.",
+      "short": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+          "text": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "text": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+          "text": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests. Jesus Ochoa, 44, was charged in Hennepin County with second-degree\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 14.002,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "short": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
+          "text": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Largest Prisoner Exchange of Russia-Ukraine War Begins",
+          "text": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
         }
       ],
       "outlets": [
         "bbc",
         "cbc",
-        "npr",
         "nyt"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
         },
         {
           "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
         }
       ],
       "published": "Dec 15",
-      "score": 17.855,
-      "regions": [
-        "us",
-        "eu"
-      ],
+      "score": 13.438,
+      "regions": [],
       "topics": [
         "geopolitics"
       ],
@@ -79,208 +203,101 @@
       "label": "Ukraine"
     },
     {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "short": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "summary": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases",
+      "short": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases",
       "reports": [
         {
           "source": "BBC News",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "text": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "text": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands"
-        },
-        {
-          "source": "NPR",
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "text": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-          "text": "Born before his Kayap\u00f3 people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 15.853,
-      "regions": [],
-      "topics": [
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "ai_tech"
-      ],
-      "where": null,
-      "skip": false,
-      "label": "Tech"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "short": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "text": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
-          "text": "The preliminary agreements solidify American economic ties with two of China\u2019s neighbors, while leaving significant trade barriers in place."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "What Vietnam\u2019s US trade deal leaves unresolved after G20 signing",
-          "text": "Vietnam has signed a trade deal with the United States that should spare its exports a much higher tariff, but analysts say the price Hanoi paid was steep \u2013 and leaves it needing to reassure Beijing. US President Donald Trump and Vietnamese leader To Lam\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 14.067,
-      "regions": [
-        "us",
-        "india"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "india",
-        "markets"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
-      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "short": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Judge throws out classified leak case against former FBI boss James Comey",
-          "text": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "text": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
         },
         {
           "source": "CBC News",
-          "title": "U.S. federal judge throws out charges against James Comey related to alleged classified leak",
-          "text": "A federal judge has rejected the U.S. Justice Department's attempt to prosecute former FBI director James Comey over an alleged leak of classified information in 2016, potentially dooming the latest case against a longtime antagonist of President Donald Trump."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 10.675,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "'Some of them I do not like', Trump on G20 leaders",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
-      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "short": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "'Some of them I do not like', Trump on G20 leaders",
-          "text": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
+          "title": "Venezuela's acting president pardons about 1,000 political prisoners, leading to joyous scenes in Caracas",
+          "text": "Venezuela has started releasing some prisoners after acting President Delcy Rodr\u00edguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security\u2026"
         },
         {
           "source": "The Guardian",
-          "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
-          "text": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation"
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+          "text": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases"
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
         "guardian"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo"
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/venezuela-rodriguez-pardon-prisoners-9.7462065"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
         }
       ],
       "published": "Dec 15",
-      "score": 9.467,
+      "score": 12.372,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "U.S. FDA approves first multi-cancer blood test",
+      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
+      "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod.",
+      "short": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. FDA approves first multi-cancer blood test",
+          "text": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+          "text": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings"
+        },
+        {
+          "source": "The New York Times",
+          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+          "text": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 12.064,
       "regions": [
         "us"
       ],
@@ -299,55 +316,55 @@
       "key": "us",
       "label": "United States",
       "story": {
-        "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-        "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-        "summary": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
-        "short": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to\u2026",
+        "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+        "summary": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The New York Times reported on Tuesday, citing people familiar with his classified \u200ctestimony to the House Intelligence Committee, that\u2026",
+        "short": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said.\u2026",
         "reports": [
           {
-            "source": "The New York Times",
-            "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-            "text": "More than half a century of central planning left Cuba\u2019s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale."
+            "source": "South China Morning Post",
+            "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+            "text": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The New York Times reported on Tuesday, citing people familiar with his classified \u200ctestimony to the House Intelligence Committee, that\u2026"
           }
         ],
         "outlets": [
-          "nyt"
+          "scmp"
         ],
         "links": [
           {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html"
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
           }
         ],
         "published": "Dec 15",
-        "score": 8.335,
+        "score": 8.34,
         "regions": [
-          "us"
+          "us",
+          "korea_taiwan"
         ],
         "topics": [
-          "geopolitics",
-          "markets"
+          "ai_tech"
         ],
         "places": [],
         "in_title": [
           "us",
-          "geopolitics"
+          "ai_tech"
         ],
         "where": "us",
         "skip": false,
-        "label": "US"
+        "label": "Tech"
       },
       "more": [
         {
-          "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
-          "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch",
-          "summary": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026",
-          "short": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable\u2026",
+          "title": "Trump tariffs merely rerouted US dependence on China",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+          "summary": "US President Donald Trump\u2019s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China\u2019s grip on the US economy. The latest figures tell a more complicated story.",
+          "short": "US President Donald Trump\u2019s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China\u2019s grip on the US economy. The\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "An hour after Trump\u2019s tariff boast, Singapore\u2019s Wong makes his Asean pitch",
-              "text": "Singapore\u2019s Prime Minister Lawrence Wong has used the G20 summit in Miami to position the city state \u2013 and Southeast Asia \u2013 as a stable, open-trade counterweight even as new US tariffs threaten the region\u2019s export-driven economies. Addressing world leaders in a plenary session on\u2026"
+              "title": "Trump tariffs merely rerouted US dependence on China",
+              "text": "US President Donald Trump\u2019s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China\u2019s grip on the US economy. The latest figures tell a more complicated story."
             }
           ],
           "outlets": [
@@ -356,36 +373,78 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/week-asia/politics/article/3378164/hour-after-trumps-tariff-boast-singapores-wong-makes-his-asean-pitch"
+              "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china"
             }
           ],
           "published": "Dec 15",
-          "score": 8.291,
+          "score": 8.268,
           "regions": [
-            "us"
+            "us",
+            "china"
           ],
           "topics": [
             "markets",
+            "ai_tech",
             "geopolitics"
           ],
           "places": [],
           "in_title": [
             "us",
+            "china",
             "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "U.K. Orders Inquiry After Leak of Ambassador\u2019s Trump Memo",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+          "summary": "The memo from Christian Turner, the ambassador to the U.S., described President Trump\u2019s \u201cfriendship\u201d with President Vladimir V. Putin as a \u201cblocker\u201d to peace.",
+          "short": "The memo from Christian Turner, the ambassador to the U.S., described President Trump\u2019s \u201cfriendship\u201d with President Vladimir V. Putin as a \u201cblocker\u201d to peace.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "U.K. Orders Inquiry After Leak of Ambassador\u2019s Trump Memo",
+              "text": "The memo from Christian Turner, the ambassador to the U.S., described President Trump\u2019s \u201cfriendship\u201d with President Vladimir V. Putin as a \u201cblocker\u201d to peace."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 8.208,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "russia_ukraine"
+          ],
+          "in_title": [
+            "us"
           ],
           "where": "us",
           "skip": false,
           "label": "US"
         },
         {
-          "title": "India-US ambition may reshape fortunes of 50 stocks",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+          "title": "India-US interim BTA: It's a well-rounded trade deal",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-bta-its-a-well-rounded-trade-deal-with-the-oval-office/articleshow/136770291.cms",
           "summary": "",
           "short": "",
           "reports": [
             {
               "source": "The Economic Times",
-              "title": "India-US ambition may reshape fortunes of 50 stocks",
+              "title": "India-US interim BTA: It's a well-rounded trade deal",
               "text": ""
             }
           ],
@@ -395,11 +454,11 @@
           "links": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms"
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-bta-its-a-well-rounded-trade-deal-with-the-oval-office/articleshow/136770291.cms"
             }
           ],
-          "published": "Dec 14",
-          "score": 7.766,
+          "published": "Dec 15",
+          "score": 8.143,
           "regions": [
             "us",
             "india"
@@ -416,224 +475,67 @@
           "where": "us",
           "skip": false,
           "label": "US"
-        },
-        {
-          "title": "\u2018No compromise\u2019: Goyal talks fine print of US deal",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/a-strong-message-to-140-crore-indians-piyush-goyal-on-modis-india-us-trade-breakthrough/articleshow/136744461.cms",
-          "summary": "",
-          "short": "",
-          "reports": [
-            {
-              "source": "The Economic Times",
-              "title": "\u2018No compromise\u2019: Goyal talks fine print of US deal",
-              "text": ""
-            }
-          ],
-          "outlets": [
-            "et"
-          ],
-          "links": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/a-strong-message-to-140-crore-indians-piyush-goyal-on-modis-india-us-trade-breakthrough/articleshow/136744461.cms"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.688,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "geopolitics"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
         }
       ]
     },
     {
-      "key": "china",
-      "label": "China",
+      "key": "canada",
+      "label": "Canada",
       "story": {
-        "title": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more",
-        "summary": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing.",
-        "short": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our\u2026",
+        "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
+        "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546",
+        "summary": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression.",
+        "short": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression.",
         "reports": [
           {
-            "source": "South China Morning Post",
-            "title": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
-            "text": "Catch up on our coverage on the opening day of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing."
+            "source": "CBC News",
+            "title": "Carney joins Brazil and Mexico to take on Trump's trade aggression",
+            "text": "Prime Minister Mark Carney announced a new partnership with Brazil and Mexico on Tuesday as leading countries in the hemisphere band together against American aggression."
           }
         ],
         "outlets": [
-          "scmp"
+          "cbc"
         ],
         "links": [
           {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more"
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546"
           }
         ],
         "published": "Dec 15",
-        "score": 8.729,
+        "score": 7.776,
         "regions": [
-          "china",
-          "japan",
+          "canada",
           "us"
         ],
         "topics": [
-          "geopolitics",
-          "ai_tech"
+          "markets",
+          "geopolitics"
         ],
         "places": [],
         "in_title": [
-          "china",
-          "geopolitics"
+          "us",
+          "canada",
+          "markets"
         ],
-        "where": "china",
+        "where": "canada",
         "skip": false,
-        "label": "Tech"
+        "label": "Canada"
       },
-      "more": [
-        {
-          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-          "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026",
-          "short": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-              "text": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.416,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "china",
-            "ai_tech"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Ethiopia emerges as first known overseas operator of China\u2019s Wing Loong-3 drone",
-          "url": "https://www.scmp.com/news/china/military/article/3378148/ethiopia-emerges-first-known-overseas-operator-chinas-wing-loong-3-drone",
-          "summary": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking a milestone for the Chinese military drone industry and underscoring Africa\u2019s importance as an arms market. In an analysis published\u2026",
-          "short": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Ethiopia emerges as first known overseas operator of China\u2019s Wing Loong-3 drone",
-              "text": "China\u2019s Wing Loong-3 combat drone appears to have been exported for the first time, with satellite imagery showing two of the aircraft in Ethiopia, marking a milestone for the Chinese military drone industry and underscoring Africa\u2019s importance as an arms market. In an analysis published\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/military/article/3378148/ethiopia-emerges-first-known-overseas-operator-chinas-wing-loong-3-drone"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.416,
-          "regions": [
-            "china",
-            "eu"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "Is Brazil\u2019s proposed digital services tax making China\u2019s e-commerce giants nervous?",
-          "url": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous",
-          "summary": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s rapidly growing e-commerce market. The bill \u2013 passed by Brazil\u2019s Congress last week and sent to President Luiz Inacio Lula\u2026",
-          "short": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Is Brazil\u2019s proposed digital services tax making China\u2019s e-commerce giants nervous?",
-              "text": "In an effort to adapt to the digital economy, Brazil has fast-tracked debate on a bill that could impact major Chinese players in the region\u2019s rapidly growing e-commerce market. The bill \u2013 passed by Brazil\u2019s Congress last week and sent to President Luiz Inacio Lula\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/economy/global-economy/article/3378076/brazils-proposed-digital-services-tax-making-chinas-e-commerce-giants-nervous"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.374,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "ai_tech",
-            "markets",
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        }
-      ]
+      "more": []
     },
     {
       "key": "india",
       "label": "India",
       "story": {
-        "title": "India bargains its way into mega markets",
-        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-narendra-modi-donald-trump-sign-bilateral-trade-agreement-india-bargains-its-way-into-mega-markets-now-comes-the-harder-part/articleshow/136752268.cms",
+        "title": "Modi gives GDP a people-centric meaning at G20",
+        "url": "https://economictimes.indiatimes.com/news/india/g20-summit-in-miami-pm-modi-recasts-gdp-as-growth-that-delivers-for-people/articleshow/136768911.cms",
         "summary": "",
         "short": "",
         "reports": [
           {
             "source": "The Economic Times",
-            "title": "India bargains its way into mega markets",
+            "title": "Modi gives GDP a people-centric meaning at G20",
             "text": ""
           }
         ],
@@ -643,11 +545,11 @@
         "links": [
           {
             "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-narendra-modi-donald-trump-sign-bilateral-trade-agreement-india-bargains-its-way-into-mega-markets-now-comes-the-harder-part/articleshow/136752268.cms"
+            "url": "https://economictimes.indiatimes.com/news/india/g20-summit-in-miami-pm-modi-recasts-gdp-as-growth-that-delivers-for-people/articleshow/136768911.cms"
           }
         ],
         "published": "Dec 15",
-        "score": 8.27,
+        "score": 7.706,
         "regions": [
           "india"
         ],
@@ -664,6 +566,82 @@
         "label": "India"
       },
       "more": [
+        {
+          "title": "Modi calls for G20 push on energy, minerals &amp; AI",
+          "url": "https://economictimes.indiatimes.com/news/india/pm-modi-calls-for-g20-push-on-energy-security-grid-equipment-critical-minerals-and-ai-regulation/articleshow/136767769.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Modi calls for G20 push on energy, minerals &amp; AI",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/india/pm-modi-calls-for-g20-push-on-energy-security-grid-equipment-critical-minerals-and-ai-regulation/articleshow/136767769.cms"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 7.62,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "ai_tech"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "India bargains its way into mega markets",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-narendra-modi-donald-trump-sign-bilateral-trade-agreement-india-bargains-its-way-into-mega-markets-now-comes-the-harder-part/articleshow/136752268.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India bargains its way into mega markets",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-narendra-modi-donald-trump-sign-bilateral-trade-agreement-india-bargains-its-way-into-mega-markets-now-comes-the-harder-part/articleshow/136752268.cms"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 6.914,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
         {
           "title": "Stock exchange beats stock market: How BSE's 56% rally left every Nifty heavyweight behind in 2026",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/stock-exchange-beats-stock-market-how-bses-56-rally-left-every-nifty-heavyweight-behind-in-2026/articleshow/136752234.cms",
@@ -686,7 +664,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.243,
+          "score": 6.887,
           "regions": [
             "india"
           ],
@@ -701,83 +679,6 @@
           "where": "india",
           "skip": false,
           "label": "India"
-        },
-        {
-          "title": "India's edible oil stocks overwhelm ports",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-rush-to-avert-edible-oil-shortage-leaves-ships-stranded/articleshow/136748844.cms",
-          "summary": "",
-          "short": "",
-          "reports": [
-            {
-              "source": "The Economic Times",
-              "title": "India's edible oil stocks overwhelm ports",
-              "text": ""
-            }
-          ],
-          "outlets": [
-            "et"
-          ],
-          "links": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-rush-to-avert-edible-oil-shortage-leaves-ships-stranded/articleshow/136748844.cms"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.055,
-          "regions": [
-            "india"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "india",
-            "markets"
-          ],
-          "where": "india",
-          "skip": false,
-          "label": "India"
-        },
-        {
-          "title": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms",
-          "summary": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy Services (TCS) and Hindustan Unilever to Asian Paints, companies long regarded as dependable wealth creators feature among the biggest destroyers\u2026",
-          "short": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy\u2026",
-          "reports": [
-            {
-              "source": "The Economic Times",
-              "title": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
-              "text": "India's post-pandemic stock market boom has produced spectacular multibaggers, but some of Dalal Street's most trusted blue chips have left investors poorer. From Tata Consultancy Services (TCS) and Hindustan Unilever to Asian Paints, companies long regarded as dependable wealth creators feature among the biggest destroyers\u2026"
-            }
-          ],
-          "outlets": [
-            "et"
-          ],
-          "links": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.826,
-          "regions": [
-            "india"
-          ],
-          "topics": [
-            "markets",
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "india",
-            "markets"
-          ],
-          "where": "india",
-          "skip": false,
-          "label": "Tech"
         }
       ]
     },
@@ -806,7 +707,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.256,
+        "score": 6.9,
         "regions": [
           "korea_taiwan",
           "us",
@@ -847,7 +748,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.09,
+          "score": 6.734,
           "regions": [
             "korea_taiwan",
             "us",
@@ -887,48 +788,9 @@
             }
           ],
           "published": "Dec 15",
-          "score": 7.916,
+          "score": 6.56,
           "regions": [
             "korea_taiwan"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "korea_taiwan"
-          ],
-          "where": "korea_taiwan",
-          "skip": false,
-          "label": "Korea/Taiwan"
-        },
-        {
-          "title": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
-          "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
-          "summary": "Taiwanese security officials have raised the alarm over dozens of satellite navigation base stations installed across the island that could improve the accuracy of mainland Chinese missile and drone strikes. The warning came after an overseas high-precision positioning service provider offered Taiwanese residents US$500 a\u2026",
-          "short": "Taiwanese security officials have raised the alarm over dozens of satellite navigation base stations installed across the island that could improve the accuracy of mainland\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
-              "text": "Taiwanese security officials have raised the alarm over dozens of satellite navigation base stations installed across the island that could improve the accuracy of mainland Chinese missile and drone strikes. The warning came after an overseas high-precision positioning service provider offered Taiwanese residents US$500 a\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use"
-            }
-          ],
-          "published": "Dec 14",
-          "score": 7.583,
-          "regions": [
-            "korea_taiwan",
-            "us",
-            "china"
           ],
           "topics": [
             "geopolitics"
@@ -947,91 +809,57 @@
       "key": "ai_tech",
       "label": "Tech & AI",
       "story": {
-        "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-        "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons",
-        "short": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons",
+        "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+        "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+        "summary": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
+        "short": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences\u2026",
         "reports": [
           {
-            "source": "The Guardian",
-            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-            "text": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology\u2019s use in cyber-attacks and biological weapons"
+            "source": "The New York Times",
+            "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+            "text": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties."
           }
         ],
         "outlets": [
-          "guardian"
+          "nyt"
         ],
         "links": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
           }
         ],
         "published": "Dec 15",
-        "score": 8.432,
+        "score": 8.406,
         "regions": [
-          "eu"
+          "china",
+          "us"
         ],
         "topics": [
-          "ai_tech"
+          "ai_tech",
+          "geopolitics"
         ],
         "places": [],
         "in_title": [
-          "eu",
+          "us",
+          "china",
           "ai_tech"
         ],
-        "where": "eu",
+        "where": "china",
         "skip": false,
         "label": "Tech"
       },
       "more": [
         {
-          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-          "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-          "short": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms\u2026",
-          "reports": [
-            {
-              "source": "NPR",
-              "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-              "text": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls."
-            }
-          ],
-          "outlets": [
-            "npr"
-          ],
-          "links": [
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
-            }
-          ],
-          "published": "Dec 15",
-          "score": 8.431,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-          "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
-          "summary": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026",
-          "short": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a\u2026",
+          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+          "summary": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The New York Times reported on Tuesday, citing people familiar with his classified \u200ctestimony to the House Intelligence Committee, that\u2026",
+          "short": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said.\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-              "text": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company\u2019s export control compliance. The suspension covered the\u2026"
+              "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+              "text": "Nvidia CEO Jensen \u2060Huang admitted to having \u2060multiple affairs with \u2060foreign nationals during a classified congressional hearing last week, sources familiar with his testimony said. The New York Times reported on Tuesday, citing people familiar with his classified \u200ctestimony to the House Intelligence Committee, that\u2026"
             }
           ],
           "outlets": [
@@ -1040,11 +868,50 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
             }
           ],
           "published": "Dec 15",
-          "score": 8.416,
+          "score": 8.34,
+          "regions": [
+            "us",
+            "korea_taiwan"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+          "summary": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI). But some analysts argue that Beijing is playing a different game.",
+          "short": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+              "text": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI). But some analysts argue that Beijing is playing a different game."
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle"
+            }
+          ],
+          "published": "Dec 15",
+          "score": 7.977,
           "regions": [
             "china",
             "us"
@@ -1063,15 +930,15 @@
           "label": "Tech"
         },
         {
-          "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-          "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid",
-          "summary": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily reported on Monday. The newspaper affiliated with China\u2019s Ministry of Science and Technology quoted Shanghai Brain Intelli Technology as\u2026",
-          "short": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology\u2026",
+          "title": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+          "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china",
+          "summary": "A Chinese researcher who left Microsoft to launch his own company in Hangzhou is betting on China\u2019s fast path from lab to market to win the race to invent new materials. MIT-trained chemist Duan Chenru co-founded Deep Principle in 2024 with fellow MIT graduate Jia\u2026",
+          "short": "A Chinese researcher who left Microsoft to launch his own company in Hangzhou is betting on China\u2019s fast path from lab to market to win\u2026",
           "reports": [
             {
               "source": "South China Morning Post",
-              "title": "Chinese scientists grow human brain cells on silicon wafers in AI hardware bid",
-              "text": "Chinese scientists are growing human brain cells on silicon wafers in an effort to build a living computing system for next-generation AI, Science and Technology Daily reported on Monday. The newspaper affiliated with China\u2019s Ministry of Science and Technology quoted Shanghai Brain Intelli Technology as\u2026"
+              "title": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+              "text": "A Chinese researcher who left Microsoft to launch his own company in Hangzhou is betting on China\u2019s fast path from lab to market to win the race to invent new materials. MIT-trained chemist Duan Chenru co-founded Deep Principle in 2024 with fellow MIT graduate Jia\u2026"
             }
           ],
           "outlets": [
@@ -1080,19 +947,21 @@
           "links": [
             {
               "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid"
+              "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china"
             }
           ],
           "published": "Dec 15",
-          "score": 8.333,
+          "score": 7.977,
           "regions": [
-            "china"
+            "china",
+            "us"
           ],
           "topics": [
             "ai_tech"
           ],
           "places": [],
           "in_title": [
+            "us",
             "china",
             "ai_tech"
           ],
@@ -1105,6 +974,370 @@
   ],
   "stories": [
     {
+      "title": "Japan\u2019s Sanae Takaichi and China\u2019s Xi Jinping exchange handshake at G20 summit",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit",
+      "summary": "Japanese Prime Minister Sanae Takaichi approached Chinese President Xi Jinping for a handshake on the sidelines of the G20 gathering, offering a brief moment of diplomatic courtesy despite continuing tensions. As the Group of 20 summit\u2019s first plenary opened in a conference room at US\u2026",
+      "short": "Japanese Prime Minister Sanae Takaichi approached Chinese President Xi Jinping for a handshake on the sidelines of the G20 gathering, offering a brief moment of\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "text": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "G20 summit exposes global divisions on AI, trade",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Takeaways from the Trump-hosted G20 summit",
+          "text": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+        },
+        {
+          "source": "The New York Times",
+          "title": "5 Takeaways From the G20 Summit",
+          "text": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the \u201cundisputed leader of the world.\u201d"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378115/japans-sanae-takaichi-and-chinas-xi-jinping-exchange-handshake-g20-summit"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 22.858,
+      "regions": [
+        "china",
+        "japan",
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "ai_tech",
+        "markets"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "china",
+        "japan",
+        "geopolitics"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "India, EU disagree on one key pact before trade deal",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms",
+      "summary": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas. They generally expect a positive effect on both economies, but\u2026",
+      "short": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Much remains unclear about the Canada-India trade deal",
+          "text": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas. They generally expect a positive effect on both economies, but\u2026"
+        },
+        {
+          "source": "The Economic Times",
+          "title": "India, EU disagree on one key pact before trade deal",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Why India\u2019s new US trade deal is sparking warnings of a \u2018one-sided\u2019 bargain",
+          "text": "An interim US-India pact at the G20 summit targeting US$500 billion in bilateral trade by 2030 could vault New Delhi past Asian supply-chain rivals, though unresolved tariff terms and market concessions leave its manufacturing ambitions hanging on the fine print. Few details of the agreement\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fail-to-seal-investment-pact-alongside-landmark-trade-deal/articleshow/136760688.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378182/why-indias-new-us-trade-deal-sparking-warnings-one-sided-bargain"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 16.144,
+      "regions": [
+        "india",
+        "us",
+        "eu",
+        "canada"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "india",
+        "markets"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+      "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754",
+      "summary": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests.",
+      "short": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis",
+          "text": "A Minnesota prosecutor charged a U.S. federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+          "text": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+          "text": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration crackdown that shook Minneapolis and sparked daily protests. Jesus Ochoa, 44, was charged in Hennepin County with second-degree\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/federal-officer-charged-death-alex-pretti-9.7462754"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 14.002,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "short": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
+          "text": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Largest Prisoner Exchange of Russia-Ukraine War Begins",
+          "text": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 13.438,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "summary": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases",
+      "short": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "text": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
+        },
+        {
+          "source": "CBC News",
+          "title": "Venezuela's acting president pardons about 1,000 political prisoners, leading to joyous scenes in Caracas",
+          "text": "Venezuela has started releasing some prisoners after acting President Delcy Rodr\u00edguez issued a decree Monday formally granting pardons for more than 1,000 people charged with or convicted of \"acts of violence and political destabilization,\" many of whom had taken part in opposition-led protests that security\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+          "text": "Interim leader Delcy Rodr\u00edguez says pardon includes \u2018around 1,200 people\u2019 as Marco Rubio hails releases"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/venezuela-rodriguez-pardon-prisoners-9.7462065"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 12.372,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "U.S. FDA approves first multi-cancer blood test",
+      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
+      "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod.",
+      "short": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. FDA approves first multi-cancer blood test",
+          "text": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+          "text": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings"
+        },
+        {
+          "source": "The New York Times",
+          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+          "text": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 12.064,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
       "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
       "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
@@ -1116,26 +1349,14 @@
           "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
         },
         {
-          "source": "CBC News",
-          "title": "Putin tells G20 his war against Ukraine is not an invasion",
-          "text": "Russia's nearly five-year-long war against Ukraine is not an invasion, Russian President Vladimir Putin told the G20 summit of major world leaders on Monday."
-        },
-        {
           "source": "NPR",
           "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
           "text": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Russia Is at the G20. Ukraine Wasn\u2019t Invited.",
-          "text": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine."
         }
       ],
       "outlets": [
         "bbc",
-        "cbc",
-        "npr",
-        "nyt"
+        "npr"
       ],
       "links": [
         {
@@ -1143,20 +1364,12 @@
           "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
         },
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/g20-summit-trump-putin-russia-ukraine-war-invasion-9.7461020"
-        },
-        {
           "name": "NPR",
           "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html"
         }
       ],
       "published": "Dec 15",
-      "score": 17.855,
+      "score": 10.499,
       "regions": [
         "us",
         "eu"
@@ -1175,444 +1388,121 @@
       "label": "Ukraine"
     },
     {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-      "short": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "short": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-          "text": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
-          "text": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands"
-        },
-        {
-          "source": "NPR",
-          "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-          "text": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-          "text": "Born before his Kayap\u00f3 people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94."
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "text": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
         }
       ],
       "outlets": [
-        "bbc",
-        "guardian",
-        "npr",
-        "nyt"
+        "bbc"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 15.853,
-      "regions": [],
-      "topics": [
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "ai_tech"
-      ],
-      "where": null,
-      "skip": false,
-      "label": "Tech"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
-      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "short": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "US signs trade deals with Vietnam and India at G20",
-          "text": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
-          "text": "The preliminary agreements solidify American economic ties with two of China\u2019s neighbors, while leaving significant trade barriers in place."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "What Vietnam\u2019s US trade deal leaves unresolved after G20 signing",
-          "text": "Vietnam has signed a trade deal with the United States that should spare its exports a much higher tariff, but analysts say the price Hanoi paid was steep \u2013 and leaves it needing to reassure Beijing. US President Donald Trump and Vietnamese leader To Lam\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 14.067,
-      "regions": [
-        "us",
-        "india"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "us",
-        "india",
-        "markets"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Much remains unclear about the Canada-India trade deal",
-      "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395",
-      "summary": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas. They generally expect a positive effect on both economies, but\u2026",
-      "short": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to\u2026",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Much remains unclear about the Canada-India trade deal",
-          "text": "Experts say they are mostly unable to give a final verdict on the trade deal signed between Canada and India over the weekend, owing to a lack of detail about proposed tariff rates and quotas. They generally expect a positive effect on both economies, but\u2026"
-        },
-        {
-          "source": "The Economic Times",
-          "title": "India-US trade deal: The gains, the risks &amp; the catch",
-          "text": ""
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "et"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/politics/modi-carney-trade-deal-details-9.7461395"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-decoded-what-farmers-textile-exporters-and-businesses-gain-as-india-targets-500-billion-trade-by-2030/articleshow/136740614.cms"
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko"
         }
       ],
       "published": "Dec 15",
-      "score": 12.249,
-      "regions": [
-        "india",
-        "canada",
-        "us"
-      ],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "canada",
-        "india",
-        "markets"
-      ],
-      "where": "india",
-      "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o",
-      "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "short": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Judge throws out classified leak case against former FBI boss James Comey",
-          "text": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
-        },
-        {
-          "source": "CBC News",
-          "title": "U.S. federal judge throws out charges against James Comey related to alleged classified leak",
-          "text": "A federal judge has rejected the U.S. Justice Department's attempt to prosecute former FBI director James Comey over an alleged leak of classified information in 2016, potentially dooming the latest case against a longtime antagonist of President Donald Trump."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/james-comey-charges-thrown-out-classified-info-leak-9.7461339"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 10.675,
+      "score": 8.788,
       "regions": [
         "us"
       ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "'Some of them I do not like', Trump on G20 leaders",
-      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
-      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "short": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "'Some of them I do not like', Trump on G20 leaders",
-          "text": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders \u2013 US politics live",
-          "text": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 9.467,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Massive search operation after mine explosion in West Bengal",
-      "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
-      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "short": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Massive search operation after mine explosion in West Bengal",
-          "text": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening."
-        },
-        {
-          "source": "The Economic Times",
-          "title": "5 personnel hurt amid search in Bengal mine",
-          "text": ""
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "et"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/india/five-rescue-personnel-hurt-as-teams-search-for-workers-trapped-in-bengal-mine/articleshow/136747844.cms"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 9.437,
-      "regions": [
-        "india"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "india",
-      "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "US star Dionne Warwick, 86, announces retirement from performing",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "short": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "US star Dionne Warwick, 86, announces retirement from performing",
-          "text": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Dionne Warwick, 86, announces retirement from performing: \u2018My feet are getting a little tired\u2019",
-          "text": "Singer behind hits including Walk on By and I Say a Little Prayer bids farewell to fans after more than six decades on stage"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 9.427,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-      "summary": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "short": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Israel\u2019s new government approves inquiry into 7 October 2023 attacks",
-          "text": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny"
-        },
-        {
-          "source": "NPR",
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "text": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures."
-        }
-      ],
-      "outlets": [
-        "guardian",
-        "npr"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-        }
-      ],
-      "published": "Dec 14",
-      "score": 9.177,
-      "regions": [],
       "topics": [
         "geopolitics"
       ],
       "places": [
-        "middle_east"
+        "russia_ukraine"
       ],
       "in_title": [
-        "geopolitics",
-        "middle_east"
+        "us",
+        "russia_ukraine"
       ],
-      "where": "middle_east",
+      "where": "us",
       "skip": false,
-      "label": "Middle East"
+      "label": "US"
     },
     {
-      "title": "Saxony-Anhalt\u2019s far-right government moves to exit German public broadcaster",
-      "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster",
-      "summary": "AfD hopes withdrawal from \u2018woke, manipulative\u2019 regional MDR could be repeated across Germany",
-      "short": "AfD hopes withdrawal from \u2018woke, manipulative\u2019 regional MDR could be repeated across Germany",
+      "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
+      "summary": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026",
+      "short": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to\u2026",
       "reports": [
         {
-          "source": "The Guardian",
-          "title": "Saxony-Anhalt\u2019s far-right government moves to exit German public broadcaster",
-          "text": "AfD hopes withdrawal from \u2018woke, manipulative\u2019 regional MDR could be repeated across Germany"
+          "source": "South China Morning Post",
+          "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+          "text": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026"
         }
       ],
       "outlets": [
-        "guardian"
+        "scmp"
       ],
       "links": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media"
         }
       ],
       "published": "Dec 15",
-      "score": 8.822,
+      "score": 8.685,
       "regions": [
-        "eu"
+        "china"
       ],
       "topics": [
         "geopolitics"
       ],
       "places": [],
       "in_title": [
-        "eu",
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    },
+    {
+      "title": "Top Trump Advisers Split on Russia\u2019s Intentions for Ukraine",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+      "summary": "The president\u2019s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.",
+      "short": "The president\u2019s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Top Trump Advisers Split on Russia\u2019s Intentions for Ukraine",
+          "text": "The president\u2019s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 8.492,
+      "regions": [
+        "us"
+      ],
+      "topics": [
         "geopolitics"
       ],
-      "where": "eu",
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
       "skip": false,
-      "label": "Europe"
+      "label": "Ukraine"
     }
   ],
   "markets": {
@@ -1620,34 +1510,12 @@
       {
         "symbol": "N225",
         "name": "Nikkei",
-        "label": "Nikkei (Mon)",
-        "change_pct": 1.94,
-        "date": "2026-12-14",
-        "date_text": "Mon Dec 14",
-        "close": 58683.56,
-        "close_text": "58,683.56",
-        "source_id": "fred"
-      },
-      {
-        "symbol": "SPX",
-        "name": "S&P 500",
-        "label": "S&P 500 (Fri)",
-        "change_pct": 0.28,
-        "date": "2026-12-11",
-        "date_text": "Fri Dec 11",
-        "close": 7066.17,
-        "close_text": "7,066.17",
-        "source_id": "fred"
-      },
-      {
-        "symbol": "DJI",
-        "name": "Dow",
-        "label": "Dow (Mon)",
-        "change_pct": -1.01,
-        "date": "2026-12-14",
-        "date_text": "Mon Dec 14",
-        "close": 48499.55,
-        "close_text": "48,499.55",
+        "label": "Nikkei (Tue)",
+        "change_pct": -0.83,
+        "date": "2026-12-15",
+        "date_text": "Tue Dec 15",
+        "close": 58198.21,
+        "close_text": "58,198.21",
         "source_id": "fred"
       },
       {
@@ -1660,14 +1528,36 @@
         "close": 23308.75,
         "close_text": "23,308.75",
         "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Tue)",
+        "change_pct": -1.3,
+        "date": "2026-12-15",
+        "date_text": "Tue Dec 15",
+        "close": 6893.46,
+        "close_text": "6,893.46",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Tue)",
+        "change_pct": -1.62,
+        "date": "2026-12-15",
+        "date_text": "Tue Dec 15",
+        "close": 47713.51,
+        "close_text": "47,713.51",
+        "source_id": "fred"
       }
     ],
     "tiles": [
       {
         "label": "S&P 500",
-        "value": "7,066.17",
-        "note": "9.6% below 52-week high",
-        "date_text": "Dec 11"
+        "value": "6,893.46",
+        "note": "11.8% below 52-week high",
+        "date_text": "Dec 15"
       },
       {
         "label": "Brent oil",
@@ -1683,35 +1573,19 @@
       },
       {
         "label": "10-yr Treasury",
-        "value": "4.88%",
-        "note": "\u22125 bp",
-        "date_text": "Dec 11"
+        "value": "4.86%",
+        "note": "\u22122 bp",
+        "date_text": "Dec 14"
       }
     ],
-    "headline": "Friday was green. Monday was mixed.",
-    "caption": "Latest daily closes: S&P 500 on Fri Dec 11; Nasdaq and Dow and Nikkei on Mon Dec 14. Best: Nikkei +1.94%. Worst: Nasdaq \u22121.18%.",
-    "as_of": "2026-12-14"
+    "headline": "Monday was red. Tuesday was red.",
+    "caption": "Latest daily closes: Nasdaq on Mon Dec 14; S&P 500 and Dow and Nikkei on Tue Dec 15. Best: Nikkei \u22120.83%. Worst: Dow \u22121.62%.",
+    "as_of": "2026-12-15"
   },
   "trend": {
     "symbol": "SPX",
     "name": "S&P 500",
     "points": [
-      {
-        "date": "2026-11-10",
-        "close": 7520.93
-      },
-      {
-        "date": "2026-11-11",
-        "close": 7619.38
-      },
-      {
-        "date": "2026-11-12",
-        "close": 7592.4
-      },
-      {
-        "date": "2026-11-13",
-        "close": 7561.67
-      },
       {
         "date": "2026-11-16",
         "close": 7416.59
@@ -1787,11 +1661,19 @@
       {
         "date": "2026-12-11",
         "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
       }
     ],
-    "change_pct": -6.05,
-    "headline": "S&P 500 down 6.0% in a month",
-    "caption": "Daily closes, Nov 10 to Dec 11. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "change_pct": -7.05,
+    "headline": "S&P 500 down 7.1% in a month",
+    "caption": "Daily closes, Nov 16 to Dec 15. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
     "source": {
       "name": "FRED",
       "url": "https://fred.stlouisfed.org/series/SP500"
@@ -1807,7 +1689,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 14",
+      "as_of": "Dec 15",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1823,7 +1705,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 11",
+      "as_of": "Dec 14",
       "next": null,
       "source": {
         "name": "Bank of Canada",
@@ -1839,7 +1721,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 14",
+      "as_of": "Dec 15",
       "next": {
         "date": "Dec 17",
         "in": "in 2 days"
@@ -1871,21 +1753,21 @@
     },
     {
       "id": "SPX",
-      "short": "S&P 500 +0.28%",
-      "sub": "S&P 500 +0.28% \u00b7 Dec 11",
-      "text": "S&P 500: 7,066.17, +0.28% vs the previous reading (Fri Dec 11)"
+      "short": "S&P 500 \u22121.30%",
+      "sub": "S&P 500 \u22121.30% \u00b7 Dec 15",
+      "text": "S&P 500: 6,893.46, \u22121.30% vs the previous reading (Tue Dec 15)"
     },
     {
       "id": "DJI",
-      "short": "Dow \u22121.01%",
-      "sub": "Dow \u22121.01% \u00b7 Dec 14",
-      "text": "Dow: 48,499.55, \u22121.01% vs the previous reading (Mon Dec 14)"
+      "short": "Dow \u22121.62%",
+      "sub": "Dow \u22121.62% \u00b7 Dec 15",
+      "text": "Dow: 47,713.51, \u22121.62% vs the previous reading (Tue Dec 15)"
     },
     {
       "id": "N225",
-      "short": "Nikkei +1.94%",
-      "sub": "Nikkei +1.94% \u00b7 Dec 14",
-      "text": "Nikkei: 58,683.56, +1.94% vs the previous reading (Mon Dec 14)"
+      "short": "Nikkei \u22120.83%",
+      "sub": "Nikkei \u22120.83% \u00b7 Dec 15",
+      "text": "Nikkei: 58,198.21, \u22120.83% vs the previous reading (Tue Dec 15)"
     },
     {
       "id": "BRENT",
@@ -1901,15 +1783,15 @@
     },
     {
       "id": "UST10Y",
-      "short": "10-yr yield 4.88%",
-      "sub": "10-yr yield 4.88% \u00b7 Dec 11",
-      "text": "10-yr Treasury: 4.88%, \u22125 bp vs the previous reading (Fri Dec 11)"
+      "short": "10-yr yield 4.86%",
+      "sub": "10-yr yield 4.86% \u00b7 Dec 14",
+      "text": "10-yr Treasury: 4.86%, \u22122 bp vs the previous reading (Mon Dec 14)"
     },
     {
       "id": "UST2Y",
-      "short": "2-yr yield 4.74%",
-      "sub": "2-yr yield 4.74% \u00b7 Dec 11",
-      "text": "2-yr Treasury: 4.74%, \u22124 bp vs the previous reading (Fri Dec 11)"
+      "short": "2-yr yield 4.72%",
+      "sub": "2-yr yield 4.72% \u00b7 Dec 14",
+      "text": "2-yr Treasury: 4.72%, \u22122 bp vs the previous reading (Mon Dec 14)"
     },
     {
       "id": "MORT30",
@@ -1939,49 +1821,49 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 14); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 15); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
       "short": "BoC 2.75%",
       "sub": "BoC 2.75%",
-      "text": "Bank of Canada policy rate 2.75% (as of Dec 11); last move: hike 0.25 pt effective Dec 10"
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 14); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50% \u00b7 next Dec 17",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 14); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 15); last move: hike 0.25 pt effective Sep 16; next decision Dec 17"
     },
     {
       "id": "NVDA",
-      "short": "NVDA \u22123.07%",
-      "sub": "NVDA \u22123.07% \u00b7 Dec 14",
-      "text": "Nvidia (NVDA) stock: $123.62, \u22123.07% on the day (Dec 14)"
+      "short": "NVDA \u22123.56%",
+      "sub": "NVDA \u22123.56% \u00b7 Dec 15",
+      "text": "Nvidia (NVDA) stock: $119.22, \u22123.56% on the day (Dec 15)"
     },
     {
       "id": "GOOGL",
-      "short": "GOOGL \u22120.84%",
-      "sub": "GOOGL \u22120.84% \u00b7 Dec 14",
-      "text": "Alphabet (GOOGL) stock: $266.59, \u22120.84% on the day (Dec 14)"
+      "short": "GOOGL \u22121.51%",
+      "sub": "GOOGL \u22121.51% \u00b7 Dec 15",
+      "text": "Alphabet (GOOGL) stock: $262.57, \u22121.51% on the day (Dec 15)"
     },
     {
       "id": "META",
-      "short": "META \u22124.10%",
-      "sub": "META \u22124.10% \u00b7 Dec 14",
-      "text": "Meta (META) stock: $659.14, \u22124.10% on the day (Dec 14)"
+      "short": "META \u22120.22%",
+      "sub": "META \u22120.22% \u00b7 Dec 15",
+      "text": "Meta (META) stock: $657.72, \u22120.22% on the day (Dec 15)"
     },
     {
       "id": "AMZN",
-      "short": "AMZN +0.35%",
-      "sub": "AMZN +0.35% \u00b7 Dec 14",
-      "text": "Amazon (AMZN) stock: $253.28, +0.35% on the day (Dec 14)"
+      "short": "AMZN \u22120.95%",
+      "sub": "AMZN \u22120.95% \u00b7 Dec 15",
+      "text": "Amazon (AMZN) stock: $250.87, \u22120.95% on the day (Dec 15)"
     },
     {
       "id": "AMPX",
-      "short": "AMPX \u22124.54%",
-      "sub": "AMPX \u22124.54% \u00b7 Dec 14",
-      "text": "Amprius (AMPX) stock: $6.94, \u22124.54% on the day (Dec 14)"
+      "short": "AMPX \u22120.29%",
+      "sub": "AMPX \u22120.29% \u00b7 Dec 15",
+      "text": "Amprius (AMPX) stock: $6.92, \u22120.29% on the day (Dec 15)"
     }
   ],
   "agenda": {
@@ -2025,7 +1907,7 @@
   "flow_note": "Big picture off: the DeepSeek account balance is empty",
   "disclosure": null,
   "notes": [
-    "237 articles from 7 outlets, published Mon 7:00 a.m. to Tue 7:00 a.m. ET.",
+    "304 articles from 7 outlets, published Mon 11:16 p.m. to Tue 11:16 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2042,30 +1924,14 @@
       {
         "symbol": "SPX",
         "label": "S&P 500",
-        "value": "7,066.17",
-        "change": "\u22126.0%",
+        "value": "6,893.46",
+        "change": "\u22127.1%",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 11",
-        "since_text": "Nov 10",
-        "size": 6.046592642133356,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 7.053511114946358,
         "points": [
-          {
-            "date": "2026-11-10",
-            "close": 7520.93
-          },
-          {
-            "date": "2026-11-11",
-            "close": 7619.38
-          },
-          {
-            "date": "2026-11-12",
-            "close": 7592.4
-          },
-          {
-            "date": "2026-11-13",
-            "close": 7561.67
-          },
           {
             "date": "2026-11-16",
             "close": 7416.59
@@ -2141,6 +2007,14 @@
           {
             "date": "2026-12-11",
             "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
           }
         ]
       },
@@ -2446,22 +2320,14 @@
       {
         "symbol": "UST10Y",
         "label": "10-yr Treasury yield",
-        "value": "4.88%",
-        "change": "\u221210 bp",
+        "value": "4.86%",
+        "change": "\u221229 bp",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 11",
-        "since_text": "Nov 10",
-        "size": 1.0,
+        "date_text": "Dec 14",
+        "since_text": "Nov 13",
+        "size": 2.9,
         "points": [
-          {
-            "date": "2026-11-10",
-            "close": 4.98
-          },
-          {
-            "date": "2026-11-12",
-            "close": 5.1
-          },
           {
             "date": "2026-11-13",
             "close": 5.15
@@ -2541,6 +2407,10 @@
           {
             "date": "2026-12-11",
             "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
           }
         ]
       }
@@ -2665,11 +2535,11 @@
     ],
     "next": null,
     "two_year": {
-      "value": 4.74,
-      "label": "2-yr yield 4.74%"
+      "value": 4.72,
+      "label": "2-yr yield 4.72%"
     },
     "headline": "The Fed is raising rates, and markets expect more",
-    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.74% on Dec 11) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.72% on Dec 14) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
     "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
     "decisions": "Next decisions: ECB (deposit rate) Dec 17 \u00b7 Bank of Japan Dec 18."
   },
@@ -2678,15 +2548,11 @@
       {
         "ticker": "NVDA",
         "name": "Nvidia",
-        "price": "$123.62",
-        "change": "\u22123.07%",
+        "price": "$119.22",
+        "change": "\u22123.56%",
         "dir": "down",
-        "date_text": "Dec 14",
+        "date_text": "Dec 15",
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 162.85
-          },
           {
             "date": "2026-11-16",
             "close": 156.14
@@ -2766,17 +2632,21 @@
           {
             "date": "2026-12-14",
             "close": 123.62
-          }
-        ],
-        "month": "\u221224.1%",
-        "stories": [
-          {
-            "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-            "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
           },
           {
-            "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-            "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources"
+            "date": "2026-12-15",
+            "close": 119.22
+          }
+        ],
+        "month": "\u221223.6%",
+        "stories": [
+          {
+            "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+            "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html"
+          },
+          {
+            "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
           }
         ],
         "more": 5
@@ -2784,15 +2654,11 @@
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "price": "$266.59",
-        "change": "\u22120.84%",
+        "price": "$262.57",
+        "change": "\u22121.51%",
         "dir": "down",
-        "date_text": "Dec 14",
+        "date_text": "Dec 15",
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 295.77
-          },
           {
             "date": "2026-11-16",
             "close": 283.72
@@ -2872,13 +2738,17 @@
           {
             "date": "2026-12-14",
             "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
           }
         ],
-        "month": "\u22129.9%",
+        "month": "\u22127.5%",
         "stories": [
           {
-            "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-            "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+            "title": "The New York Times reaches AI licensing deal with Google",
+            "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
           },
           {
             "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
@@ -2890,15 +2760,11 @@
       {
         "ticker": "META",
         "name": "Meta",
-        "price": "$659.14",
-        "change": "\u22124.10%",
+        "price": "$657.72",
+        "change": "\u22120.22%",
         "dir": "down",
-        "date_text": "Dec 14",
+        "date_text": "Dec 15",
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 641.69
-          },
           {
             "date": "2026-11-16",
             "close": 626.41
@@ -2978,24 +2844,33 @@
           {
             "date": "2026-12-14",
             "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
           }
         ],
-        "month": "+2.7%",
-        "stories": [],
+        "month": "+5.0%",
+        "stories": [
+          {
+            "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+            "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+          },
+          {
+            "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+          }
+        ],
         "more": 0
       },
       {
         "ticker": "AMZN",
         "name": "Amazon",
-        "price": "$253.28",
-        "change": "+0.35%",
-        "dir": "up",
-        "date_text": "Dec 14",
+        "price": "$250.87",
+        "change": "\u22120.95%",
+        "dir": "down",
+        "date_text": "Dec 15",
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 266.66
-          },
           {
             "date": "2026-11-16",
             "close": 257.75
@@ -3075,33 +2950,24 @@
           {
             "date": "2026-12-14",
             "close": 253.28
-          }
-        ],
-        "month": "\u22125.0%",
-        "stories": [
-          {
-            "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-            "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo"
           },
           {
-            "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-            "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo"
+            "date": "2026-12-15",
+            "close": 250.87
           }
         ],
+        "month": "\u22122.7%",
+        "stories": [],
         "more": 0
       },
       {
         "ticker": "AMPX",
         "name": "Amprius",
-        "price": "$6.94",
-        "change": "\u22124.54%",
+        "price": "$6.92",
+        "change": "\u22120.29%",
         "dir": "down",
-        "date_text": "Dec 14",
+        "date_text": "Dec 15",
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 7.93
-          },
           {
             "date": "2026-11-16",
             "close": 7.12
@@ -3181,9 +3047,13 @@
           {
             "date": "2026-12-14",
             "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
           }
         ],
-        "month": "\u221212.5%",
+        "month": "\u22122.8%",
         "stories": [],
         "more": 0
       }
@@ -3193,7 +3063,7 @@
   },
   "concept": null,
   "lead": null,
-  "regions_held": 2,
+  "regions_held": 3,
   "ai": {
     "buckets": [
       {
@@ -3201,22 +3071,23 @@
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
-            "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+            "title": "Nvidia reportedly pauses AI chip shipments to China",
+            "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
             "outlets": [
-              "South China Morning Post"
+              "South China Morning Post",
+              "TechCrunch"
             ]
           },
           {
-            "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-            "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+            "title": "The Nvidia Scandal and A.I. Are Disrupting Trump\u2019s D\u00e9tente With China",
+            "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
             "outlets": [
-              "NPR"
+              "The New York Times"
             ]
           },
           {
-            "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-            "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+            "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
             "outlets": [
               "South China Morning Post"
             ]
@@ -3228,17 +3099,17 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "China law firm claims lawyer died of exhaustion after months of AI-fuelled client harassment",
-            "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378049/china-law-firm-claims-lawyer-died-exhaustion-after-months-ai-fuelled-client-harassment",
+            "title": "Trump rejects AI restrictions \u2018to protect brilliant geniuses\u2019 as UK seeks international safety pact",
+            "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
             "outlets": [
-              "South China Morning Post"
+              "The Guardian"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "157 of 384 posts in Hacker News's December \"Who is hiring?\" thread mention AI (41%), up from 38% in November.",
+      "text": "162 of 392 posts in Hacker News's December \"Who is hiring?\" thread mention AI (41%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -3431,8 +3302,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 4,
-      "articles": 8,
+      "outlets": 7,
+      "articles": 12,
       "impact": 2
     },
     {
@@ -3443,8 +3314,8 @@
       "lon": 119.6,
       "moves": "chips",
       "side": null,
-      "outlets": 1,
-      "articles": 1,
+      "outlets": 0,
+      "articles": 0,
       "impact": null
     },
     {
@@ -3455,8 +3326,8 @@
       "lon": 127.2,
       "moves": "chips and won",
       "side": "left",
-      "outlets": 1,
-      "articles": 1,
+      "outlets": 0,
+      "articles": 0,
       "impact": null
     },
     {
@@ -3468,7 +3339,7 @@
       "moves": "regional risk",
       "side": "left",
       "outlets": 3,
-      "articles": 6,
+      "articles": 4,
       "impact": 1
     }
   ],
@@ -3585,5 +3456,5 @@
     "is_question_day": false
   },
   "concept_count": 27,
-  "built_line": "Built from 288 articles published Mon 7:00 a.m. to Tue 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+  "built_line": "Built from 371 articles published Mon 11:16 p.m. to Tue 11:16 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
 }
