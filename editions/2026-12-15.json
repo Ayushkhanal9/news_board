@@ -2,11 +2,11 @@
   "date": "2026-12-15",
   "date_long": "Tuesday, December 15, 2026",
   "number": 34,
-  "compiled": "11:31 p.m.",
+  "compiled": "11:43 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 11:31 p.m. to Tue 11:31 p.m. ET",
+  "window": "Mon 11:43 p.m. to Tue 11:43 p.m. ET",
   "read_minutes": 3,
-  "words": 713,
+  "words": 707,
   "five": [
     {
       "title": "Japan\u2019s Sanae Takaichi and China\u2019s Xi Jinping exchange handshake at G20 summit",
@@ -65,7 +65,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 22.338,
+      "score": 22.322,
       "regions": [
         "china",
         "japan",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 16.123,
+      "score": 16.107,
       "regions": [
         "india",
         "us",
@@ -191,7 +191,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.982,
+      "score": 13.966,
       "regions": [
         "us"
       ],
@@ -248,7 +248,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.418,
+      "score": 13.402,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -305,7 +305,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.352,
+      "score": 12.336,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -343,7 +343,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.331,
+        "score": 8.315,
         "regions": [
           "us",
           "china"
@@ -385,7 +385,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.32,
+          "score": 8.304,
           "regions": [
             "us",
             "korea_taiwan"
@@ -424,7 +424,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.248,
+          "score": 8.232,
           "regions": [
             "us",
             "china"
@@ -466,7 +466,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.188,
+          "score": 8.172,
           "regions": [
             "us"
           ],
@@ -510,7 +510,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 7.685,
+        "score": 7.669,
         "regions": [
           "india"
         ],
@@ -549,7 +549,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 7.6,
+          "score": 7.583,
           "regions": [
             "india"
           ],
@@ -587,7 +587,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.867,
+          "score": 6.851,
           "regions": [
             "india"
           ],
@@ -630,7 +630,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 6.88,
+        "score": 6.864,
         "regions": [
           "korea_taiwan",
           "us",
@@ -671,7 +671,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.714,
+          "score": 6.698,
           "regions": [
             "korea_taiwan",
             "us",
@@ -711,7 +711,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.54,
+          "score": 6.523,
           "regions": [
             "korea_taiwan"
           ],
@@ -753,7 +753,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.386,
+        "score": 8.37,
         "regions": [
           "china",
           "us"
@@ -795,7 +795,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.32,
+          "score": 8.304,
           "regions": [
             "us",
             "korea_taiwan"
@@ -834,7 +834,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.059,
+          "score": 8.043,
           "regions": [
             "china",
             "us"
@@ -874,7 +874,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 7.956,
+          "score": 7.94,
           "regions": [
             "china",
             "us"
@@ -953,7 +953,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 22.338,
+      "score": 22.322,
       "regions": [
         "china",
         "japan",
@@ -1017,7 +1017,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 16.123,
+      "score": 16.107,
       "regions": [
         "india",
         "us",
@@ -1079,7 +1079,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.982,
+      "score": 13.966,
       "regions": [
         "us"
       ],
@@ -1136,7 +1136,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.418,
+      "score": 13.402,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1193,7 +1193,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.352,
+      "score": 12.336,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1246,7 +1246,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.044,
+      "score": 12.028,
       "regions": [
         "us"
       ],
@@ -1291,7 +1291,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 10.479,
+      "score": 10.463,
       "regions": [
         "us",
         "eu"
@@ -1341,7 +1341,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 9.479,
+      "score": 9.463,
       "regions": [
         "us",
         "canada"
@@ -1349,6 +1349,51 @@
       "topics": [],
       "places": [],
       "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "A G20 on Trump's turf, but not quite his terms",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/world-leaders-look-past-trump-at-g20-that-put-him-at-center/articleshow/136777118.cms",
+      "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning \u201cpeanuts a day.\u201d",
+      "short": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning \u201cpeanuts a day.\u201d",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "A G20 on Trump's turf, but not quite his terms",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+          "text": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning \u201cpeanuts a day.\u201d"
+        }
+      ],
+      "outlets": [
+        "et",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/world-leaders-look-past-trump-at-g20-that-put-him-at-center/articleshow/136777118.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 9.457,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
       "where": "us",
       "skip": false,
       "label": "US"
@@ -1375,7 +1420,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 8.768,
+      "score": 8.752,
       "regions": [
         "us"
       ],
@@ -1392,43 +1437,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
-      "summary": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026",
-      "short": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
-          "text": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 8.665,
-      "regions": [
-        "china"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "china"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "China"
     }
   ],
   "markets": {
@@ -1436,7 +1444,7 @@
       {
         "symbol": "N225",
         "name": "Nikkei",
-        "label": "Nikkei (Tue)",
+        "label": "Nikkei",
         "change_pct": -0.83,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1447,18 +1455,18 @@
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
-        "label": "Nasdaq (Mon)",
-        "change_pct": -1.18,
-        "date": "2026-12-14",
-        "date_text": "Mon Dec 14",
-        "close": 23308.75,
-        "close_text": "23,308.75",
+        "label": "Nasdaq",
+        "change_pct": -0.87,
+        "date": "2026-12-15",
+        "date_text": "Tue Dec 15",
+        "close": 23106.43,
+        "close_text": "23,106.43",
         "source_id": "fred"
       },
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500 (Tue)",
+        "label": "S&P 500",
         "change_pct": -1.3,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1469,7 +1477,7 @@
       {
         "symbol": "DJI",
         "name": "Dow",
-        "label": "Dow (Tue)",
+        "label": "Dow",
         "change_pct": -1.62,
         "date": "2026-12-15",
         "date_text": "Tue Dec 15",
@@ -1504,8 +1512,8 @@
         "date_text": "Dec 14"
       }
     ],
-    "headline": "Monday was red. Tuesday was red.",
-    "caption": "Latest daily closes: Nasdaq on Mon Dec 14; S&P 500 and Dow and Nikkei on Tue Dec 15. Best: Nikkei \u22120.83%. Worst: Dow \u22121.62%.",
+    "headline": "Tuesday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Tue Dec 15. Best: Nikkei \u22120.83%. Worst: Dow \u22121.62%.",
     "as_of": "2026-12-15"
   },
   "trend": {
@@ -1673,9 +1681,9 @@
   "facts": [
     {
       "id": "IXIC",
-      "short": "Nasdaq \u22121.18%",
-      "sub": "Nasdaq \u22121.18% \u00b7 Dec 14",
-      "text": "Nasdaq: 23,308.75, \u22121.18% vs the previous reading (Mon Dec 14)"
+      "short": "Nasdaq \u22120.87%",
+      "sub": "Nasdaq \u22120.87% \u00b7 Dec 15",
+      "text": "Nasdaq: 23,106.43, \u22120.87% vs the previous reading (Tue Dec 15)"
     },
     {
       "id": "SPX",
@@ -1833,7 +1841,7 @@
   "flow_note": "Big picture off: the DeepSeek account balance is empty",
   "disclosure": null,
   "notes": [
-    "303 articles from 7 outlets, published Mon 11:31 p.m. to Tue 11:31 p.m. ET.",
+    "306 articles from 7 outlets, published Mon 11:43 p.m. to Tue 11:43 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -1841,6 +1849,7 @@
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, European Central Bank",
   "warnings": [
+    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price",
     "Big picture off: the DeepSeek account balance is empty",
     "Not written today: One concept and bull/bear (the DeepSeek account balance is empty); Story sorting (the DeepSeek account balance is empty); Who wants what (the DeepSeek account balance is empty)"
   ],
@@ -1947,18 +1956,14 @@
       {
         "symbol": "IXIC",
         "label": "Nasdaq",
-        "value": "23,308.75",
-        "change": "\u22127.3%",
+        "value": "23,106.43",
+        "change": "\u22125.7%",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 14",
-        "since_text": "Nov 13",
-        "size": 7.270450229886934,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 5.725596660269208,
         "points": [
-          {
-            "date": "2026-11-13",
-            "close": 25136.27
-          },
           {
             "date": "2026-11-16",
             "close": 24509.76
@@ -2038,6 +2043,10 @@
           {
             "date": "2026-12-14",
             "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
           }
         ]
       },
@@ -3382,5 +3391,5 @@
     "is_question_day": false
   },
   "concept_count": 27,
-  "built_line": "Built from 370 articles published Mon 11:31 p.m. to Tue 11:31 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+  "built_line": "Built from 373 articles published Mon 11:43 p.m. to Tue 11:43 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
 }
