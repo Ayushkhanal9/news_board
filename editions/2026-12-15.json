@@ -2,11 +2,11 @@
   "date": "2026-12-15",
   "date_long": "Tuesday, December 15, 2026",
   "number": 34,
-  "compiled": "11:50 p.m.",
+  "compiled": "11:59 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Mon 11:50 p.m. to Tue 11:50 p.m. ET",
+  "window": "Mon 11:59 p.m. to Tue 11:59 p.m. ET",
   "read_minutes": 3,
-  "words": 707,
+  "words": 704,
   "five": [
     {
       "title": "Japan\u2019s Sanae Takaichi and China\u2019s Xi Jinping exchange handshake at G20 summit",
@@ -65,11 +65,11 @@
         }
       ],
       "published": "Dec 15",
-      "score": 22.311,
+      "score": 22.799,
       "regions": [
         "china",
-        "japan",
-        "us"
+        "us",
+        "japan"
       ],
       "topics": [
         "geopolitics",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 16.096,
+      "score": 16.084,
       "regions": [
         "india",
         "us",
@@ -191,7 +191,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.955,
+      "score": 13.943,
       "regions": [
         "us"
       ],
@@ -205,63 +205,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "short": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "text": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
-        },
-        {
-          "source": "CBC News",
-          "title": "Russia, Ukraine begin what is expected to be largest POW exchange of the war",
-          "text": "The latest exchange took place in the Homel region of Belarus, which borders both Russia and Ukraine, according to Belta, the official Belarusian state news agency. The swap is expected to be completed Wednesday"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Largest Prisoner Exchange of Russia-Ukraine War Begins",
-          "text": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-2-day-prisoner-exchange-9.7461961"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 13.391,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
@@ -305,7 +248,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.325,
+      "score": 12.313,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -315,6 +258,61 @@
       "where": null,
       "skip": false,
       "label": "World"
+    },
+    {
+      "title": "U.S. FDA approves first multi-cancer blood test",
+      "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604",
+      "summary": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod.",
+      "short": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. FDA approves first multi-cancer blood test",
+          "text": "Grail, a U.S.-based biotechnology company, said on Tuesday the U.S. Food and Drug Administration has granted premarket approval to its multi-cancer early detection device, Galleri, making it the first test to receive the health regulator's nod."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Food and Drug Administration approves first blood-draw cancer-screening test",
+          "text": "But experts caution that Galleri test missed 60% of cancers, gave false positives and should not replace other screenings"
+        },
+        {
+          "source": "The New York Times",
+          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+          "text": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/health/u-s-fda-approves-multi-cancer-blood-test-liquid-biopsy-9.7462604"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 12.005,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     }
   ],
   "regions": [
@@ -343,7 +341,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.305,
+        "score": 8.292,
         "regions": [
           "us",
           "china"
@@ -385,7 +383,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.293,
+          "score": 8.281,
           "regions": [
             "us",
             "korea_taiwan"
@@ -424,7 +422,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.221,
+          "score": 8.209,
           "regions": [
             "us",
             "china"
@@ -466,7 +464,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.161,
+          "score": 8.149,
           "regions": [
             "us"
           ],
@@ -510,7 +508,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 7.659,
+        "score": 7.646,
         "regions": [
           "india"
         ],
@@ -549,7 +547,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 7.573,
+          "score": 7.56,
           "regions": [
             "india"
           ],
@@ -587,7 +585,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.84,
+          "score": 6.827,
           "regions": [
             "india"
           ],
@@ -630,7 +628,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 6.853,
+        "score": 6.841,
         "regions": [
           "korea_taiwan",
           "us",
@@ -671,7 +669,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.687,
+          "score": 6.675,
           "regions": [
             "korea_taiwan",
             "us",
@@ -711,7 +709,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 6.513,
+          "score": 6.5,
           "regions": [
             "korea_taiwan"
           ],
@@ -753,7 +751,7 @@
           }
         ],
         "published": "Dec 15",
-        "score": 8.359,
+        "score": 8.347,
         "regions": [
           "china",
           "us"
@@ -795,7 +793,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.293,
+          "score": 8.281,
           "regions": [
             "us",
             "korea_taiwan"
@@ -834,7 +832,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 8.033,
+          "score": 8.02,
           "regions": [
             "china",
             "us"
@@ -874,7 +872,7 @@
             }
           ],
           "published": "Dec 15",
-          "score": 7.93,
+          "score": 7.917,
           "regions": [
             "china",
             "us"
@@ -953,11 +951,11 @@
         }
       ],
       "published": "Dec 15",
-      "score": 22.311,
+      "score": 22.799,
       "regions": [
         "china",
-        "japan",
-        "us"
+        "us",
+        "japan"
       ],
       "topics": [
         "geopolitics",
@@ -1017,7 +1015,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 16.096,
+      "score": 16.084,
       "regions": [
         "india",
         "us",
@@ -1079,7 +1077,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.955,
+      "score": 13.943,
       "regions": [
         "us"
       ],
@@ -1136,7 +1134,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 13.391,
+      "score": 13.379,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1193,7 +1191,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.325,
+      "score": 12.313,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1246,7 +1244,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 12.017,
+      "score": 12.005,
       "regions": [
         "us"
       ],
@@ -1258,56 +1256,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "short": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-          "text": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-        },
-        {
-          "source": "NPR",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "text": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "npr"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-        }
-      ],
-      "published": "Dec 15",
-      "score": 10.452,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
@@ -1341,7 +1289,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 9.452,
+      "score": 9.44,
       "regions": [
         "us",
         "canada"
@@ -1385,7 +1333,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 9.447,
+      "score": 9.434,
       "regions": [
         "us"
       ],
@@ -1420,7 +1368,7 @@
         }
       ],
       "published": "Dec 15",
-      "score": 8.741,
+      "score": 8.729,
       "regions": [
         "us"
       ],
@@ -1437,6 +1385,43 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media",
+      "summary": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026",
+      "short": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Hong Kong families urged to agree screen-time limits, bar preteens from social media",
+          "text": "Hong Kong parents should set up family agreements on screen time and not allow their preschool and primary schoolchildren to use social media, advisers to the Hong Kong government have said. The Department of Health on Tuesday released the report of the Advisory Group on\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378147/hong-kong-families-urged-agree-screen-time-limits-bar-preteens-social-media"
+        }
+      ],
+      "published": "Dec 15",
+      "score": 8.625,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
     }
   ],
   "markets": {
@@ -1841,7 +1826,7 @@
   "flow_note": "Big picture off: the DeepSeek account balance is empty",
   "disclosure": null,
   "notes": [
-    "305 articles from 7 outlets, published Mon 11:50 p.m. to Tue 11:50 p.m. ET.",
+    "306 articles from 7 outlets, published Mon 11:59 p.m. to Tue 11:59 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -3390,5 +3375,5 @@
     "is_question_day": false
   },
   "concept_count": 27,
-  "built_line": "Built from 372 articles published Mon 11:50 p.m. to Tue 11:50 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
+  "built_line": "Built from 373 articles published Mon 11:59 p.m. to Tue 11:59 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars."
 }
