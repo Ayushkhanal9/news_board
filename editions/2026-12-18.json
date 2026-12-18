@@ -2,66 +2,12 @@
   "date": "2026-12-18",
   "date_long": "Friday, December 18, 2026",
   "number": 37,
-  "compiled": "7:00 a.m.",
+  "compiled": "10:42 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Thu 7:00 a.m. to Fri 7:00 a.m. ET",
-  "read_minutes": 4,
-  "words": 909,
+  "window": "Thu 10:42 a.m. to Fri 10:42 a.m. ET",
+  "read_minutes": 5,
+  "words": 1111,
   "five": [
-    {
-      "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
-      "short": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
-          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
-        }
-      ],
-      "published": "Dec 17",
-      "score": 13.15,
-      "regions": [],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": null,
-      "skip": false,
-      "label": "Economy",
-      "situation": "Holmes, serving more than 11 years, asks a court to vacate her 2022 fraud conviction, alleging prosecutors suppressed evidence central to her defence."
-    },
     {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
@@ -81,13 +27,19 @@
         {
           "source": "The Guardian",
           "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president\u2019s intervention. Plus scientists investigate the curious case of the woman who shows signs of hibernation"
+          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president. Plus, the curious case of the woman who shows signs of hibernation"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+          "text": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump\u2019s veto."
         }
       ],
       "outlets": [
         "bbc",
         "cbc",
-        "guardian"
+        "guardian",
+        "nyt"
       ],
       "links": [
         {
@@ -101,10 +53,14 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html"
         }
       ],
       "published": "Dec 18",
-      "score": 12.476,
+      "score": 16.487,
       "regions": [
         "us"
       ],
@@ -116,41 +72,41 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "House and Senate voted overwhelmingly to override Trump's veto of a bill requiring release of more Epstein files; the Justice Department calls the law unconstitutional."
+      "situation": "Congress overrode the veto Thursday, so the bill requiring release of Epstein files is law. The Justice Department calls it unconstitutional and threatens legal action."
     },
     {
-      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-      "short": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+      "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+      "summary": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the monarch may have over his proposals. Burnham\u2019s proposal\u2026",
+      "short": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and\u2026",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
-          "text": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday."
+          "source": "The Guardian",
+          "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
+          "text": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan"
         },
         {
-          "source": "NPR",
-          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-          "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\""
+          "source": "South China Morning Post",
+          "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+          "text": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the monarch may have over his proposals. Burnham\u2019s proposal\u2026"
         }
       ],
       "outlets": [
-        "cbc",
-        "npr"
+        "guardian",
+        "scmp"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords"
         }
       ],
       "published": "Dec 18",
-      "score": 11.258,
+      "score": 11.422,
       "regions": [
         "eu",
         "us"
@@ -160,13 +116,74 @@
       ],
       "places": [],
       "in_title": [
-        "eu",
-        "geopolitics"
+        "eu"
       ],
       "where": "eu",
       "skip": false,
       "label": "Europe",
-      "situation": "PM Andy Burnham proposes abolishing the unelected House of Lords, replacing the 700-year-old upper chamber with an elected Senate of the Nations and Regions."
+      "situation": "Burnham plans an indirectly elected senate to replace the House of Lords. He denies a rift with King Charles and will hear the king's concerns."
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "short": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+        },
+        {
+          "source": "CBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
+          "text": "Elizabeth Holmes, the disgraced founder of Theranos, has launched another effort to get out of prison after accessing what her lawyers describe as \"critical data\" for her defence, according to court documents filed on Thursday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 11.29,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Elizabeth Holmes's lawyers moved Thursday to vacate her fraud conviction, alleging prosecutors concealed evidence. Convicted in 2022, she is serving more than 11 years."
     },
     {
       "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
@@ -177,7 +194,7 @@
         {
           "source": "BBC News",
           "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "text": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+          "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
         },
         {
           "source": "The Guardian",
@@ -200,7 +217,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 10.947,
+      "score": 10.638,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -214,85 +231,87 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Ukraine struck the rail span of the Kerch bridge to annexed Crimea, a Moscow-installed official said; trains halted briefly and damage is unclear."
+      "situation": "Ukraine struck the Crimea rail bridge; Russia says trains were temporarily suspended and damage is unclear. The road span was brought down last month."
     },
     {
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
-      "short": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
+      "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed in Syria",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+      "summary": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN peacekeepers in southern Syria. They formed part of the UN Disengagement Observer Forces\u2026",
+      "short": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the\u2026",
       "reports": [
         {
-          "source": "The Guardian",
-          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro"
+          "source": "The New York Times",
+          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+          "text": "Nepal\u2019s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
         },
         {
-          "source": "The New York Times",
-          "title": "Venezuelans From the Maduro Regime Are Charged With Crimes Against Humanity",
-          "text": "The International Criminal Court\u2019s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles."
+          "source": "South China Morning Post",
+          "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed in Syria",
+          "text": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN peacekeepers in southern Syria. They formed part of the UN Disengagement Observer Forces\u2026"
         }
       ],
       "outlets": [
-        "guardian",
-        "nyt"
+        "nyt",
+        "scmp"
       ],
       "links": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria"
         }
       ],
-      "published": "Dec 17",
-      "score": 10.113,
-      "regions": [
-        "us"
-      ],
+      "published": "Dec 18",
+      "score": 10.283,
+      "regions": [],
       "topics": [
         "geopolitics"
       ],
-      "places": [],
-      "in_title": [],
-      "where": "us",
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
       "skip": false,
-      "label": "US",
-      "situation": "The ICC unsealed warrants, issued last year, for two Venezuelan officials accused of overseeing torture, rape and persecution; both remain in government roles."
+      "label": "Middle East",
+      "situation": "Nepal's foreign minister plans to visit Israel and then Syria after an Israeli artillery strike killed four Nepali UN peacekeepers; protesters gathered in Kathmandu."
     }
   ],
   "regions": [
     {
-      "key": "china",
-      "label": "China",
+      "key": "japan",
+      "label": "Japan",
       "story": {
-        "title": "Japan Accelerates Defense Buildup, With Wary Eye on China",
-        "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-        "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might.",
-        "short": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might.",
+        "title": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy",
+        "summary": "Beijing said on Friday that it would watch Tokyo\u2019s next steps closely after Japan\u2019s cabinet approved revisions to three key security documents. The changes include a commitment to decide in the 2027 financial year whether to acquire nuclear-powered submarines to bolster its counterstrike capabilities, according\u2026",
+        "short": "Beijing said on Friday that it would watch Tokyo\u2019s next steps closely after Japan\u2019s cabinet approved revisions to three key security documents. The changes include\u2026",
         "reports": [
           {
-            "source": "The New York Times",
-            "title": "Japan Accelerates Defense Buildup, With Wary Eye on China",
-            "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might."
+            "source": "South China Morning Post",
+            "title": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy",
+            "text": "Beijing said on Friday that it would watch Tokyo\u2019s next steps closely after Japan\u2019s cabinet approved revisions to three key security documents. The changes include a commitment to decide in the 2027 financial year whether to acquire nuclear-powered submarines to bolster its counterstrike capabilities, according\u2026"
           }
         ],
         "outlets": [
-          "nyt"
+          "scmp"
         ],
         "links": [
           {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy"
           }
         ],
         "published": "Dec 18",
-        "score": 8.187,
+        "score": 8.185,
         "regions": [
-          "china",
-          "japan"
+          "japan",
+          "china"
         ],
         "topics": [
           "geopolitics"
@@ -300,57 +319,92 @@
         "places": [],
         "in_title": [
           "china",
-          "japan"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "China"
-      },
-      "more": [],
-      "why": "Japan plans a 54% defence spending increase to counter China's military build-up, lifting defence contractors and regional security risk."
-    },
-    {
-      "key": "japan",
-      "label": "Japan",
-      "story": {
-        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
-        "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-        "short": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-        "reports": [
-          {
-            "source": "BBC News",
-            "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-            "text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
-          }
-        ],
-        "outlets": [
-          "bbc"
-        ],
-        "links": [
-          {
-            "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
-          }
-        ],
-        "published": "Dec 18",
-        "score": 8.183,
-        "regions": [
-          "japan"
-        ],
-        "topics": [
-          "markets"
-        ],
-        "places": [],
-        "in_title": [
           "japan",
-          "markets"
+          "geopolitics"
         ],
         "where": "japan",
         "skip": false,
         "label": "Japan"
       },
       "more": [
+        {
+          "title": "North Korea blasts Japan\u2019s \u2018conspiratorial way\u2019 to build nuclear submarines",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines",
+          "summary": "Japan is strengthening \u2060its \u2060military posture to acquire \u2060pre-emptive attack capabilities in its move to a new \u201cwar state\u201d, North Korea\u2019s state media said on Friday, after Tokyo released a new \u200csecurity plan with a focus on its ability to fight. North Korea has reacted\u2026",
+          "short": "Japan is strengthening \u2060its \u2060military posture to acquire \u2060pre-emptive attack capabilities in its move to a new \u201cwar state\u201d, North Korea\u2019s state media said on\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "North Korea blasts Japan\u2019s \u2018conspiratorial way\u2019 to build nuclear submarines",
+              "text": "Japan is strengthening \u2060its \u2060military posture to acquire \u2060pre-emptive attack capabilities in its move to a new \u201cwar state\u201d, North Korea\u2019s state media said on Friday, after Tokyo released a new \u200csecurity plan with a focus on its ability to fight. North Korea has reacted\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines"
+            }
+          ],
+          "published": "Dec 18",
+          "score": 8.024,
+          "regions": [
+            "japan",
+            "korea_taiwan"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "japan",
+            "korea_taiwan",
+            "geopolitics"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        },
+        {
+          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+          "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "short": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "reports": [
+            {
+              "source": "BBC News",
+              "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+              "text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+            }
+          ],
+          "outlets": [
+            "bbc"
+          ],
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+            }
+          ],
+          "published": "Dec 18",
+          "score": 7.874,
+          "regions": [
+            "japan"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "japan",
+            "markets"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        },
         {
           "title": "Japan Declares Its Deflationary Days Over",
           "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
@@ -373,7 +427,7 @@
             }
           ],
           "published": "Dec 17",
-          "score": 7.755,
+          "score": 7.447,
           "regions": [
             "japan"
           ],
@@ -389,63 +443,10 @@
           "label": "Japan"
         }
       ],
-      "why": "The BoJ's third rate hike this year raises borrowing costs, with the yen, Japanese banks and global bond yields in play."
+      "why": "Japan's revised security plans include a possible nuclear-powered submarine decision, which could shift defence budgets and raise regional tension."
     }
   ],
   "stories": [
-    {
-      "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
-      "short": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
-          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
-        }
-      ],
-      "published": "Dec 17",
-      "score": 13.15,
-      "regions": [],
-      "topics": [
-        "markets"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": null,
-      "skip": false,
-      "label": "Economy"
-    },
     {
       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
@@ -465,13 +466,19 @@
         {
           "source": "The Guardian",
           "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
-          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president\u2019s intervention. Plus scientists investigate the curious case of the woman who shows signs of hibernation"
+          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president. Plus, the curious case of the woman who shows signs of hibernation"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+          "text": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump\u2019s veto."
         }
       ],
       "outlets": [
         "bbc",
         "cbc",
-        "guardian"
+        "guardian",
+        "nyt"
       ],
       "links": [
         {
@@ -485,10 +492,14 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html"
         }
       ],
       "published": "Dec 18",
-      "score": 12.476,
+      "score": 16.487,
       "regions": [
         "us"
       ],
@@ -502,38 +513,38 @@
       "label": "US"
     },
     {
-      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-      "short": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+      "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+      "summary": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the monarch may have over his proposals. Burnham\u2019s proposal\u2026",
+      "short": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and\u2026",
       "reports": [
         {
-          "source": "CBC News",
-          "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
-          "text": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday."
+          "source": "The Guardian",
+          "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
+          "text": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan"
         },
         {
-          "source": "NPR",
-          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-          "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\""
+          "source": "South China Morning Post",
+          "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+          "text": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the monarch may have over his proposals. Burnham\u2019s proposal\u2026"
         }
       ],
       "outlets": [
-        "cbc",
-        "npr"
+        "guardian",
+        "scmp"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords"
         }
       ],
       "published": "Dec 18",
-      "score": 11.258,
+      "score": 11.422,
       "regions": [
         "eu",
         "us"
@@ -543,12 +554,72 @@
       ],
       "places": [],
       "in_title": [
-        "eu",
-        "geopolitics"
+        "eu"
       ],
       "where": "eu",
       "skip": false,
       "label": "Europe"
+    },
+    {
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "short": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+        },
+        {
+          "source": "CBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
+          "text": "Elizabeth Holmes, the disgraced founder of Theranos, has launched another effort to get out of prison after accessing what her lawyers describe as \"critical data\" for her defence, according to court documents filed on Thursday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 11.29,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
     },
     {
       "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
@@ -559,7 +630,7 @@
         {
           "source": "BBC News",
           "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "text": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+          "text": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
         },
         {
           "source": "The Guardian",
@@ -582,7 +653,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 10.947,
+      "score": 10.638,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -596,6 +667,96 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine"
+    },
+    {
+      "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed in Syria",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+      "summary": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN peacekeepers in southern Syria. They formed part of the UN Disengagement Observer Forces\u2026",
+      "short": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+          "text": "Nepal\u2019s foreign minister was planning a trip to Israel and then to Syria, where the Nepalis killed had been part of a United Nations peacekeeping force."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed in Syria",
+          "text": "Dozens of Nepalis protested outside the \u2060embassy of Israel \u2060in Kathmandu on Friday, two \u2060days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN peacekeepers in southern Syria. They formed part of the UN Disengagement Observer Forces\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 10.283,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "short": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+          "text": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+          "text": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 9.986,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     },
     {
       "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
@@ -629,7 +790,7 @@
         }
       ],
       "published": "Dec 17",
-      "score": 10.113,
+      "score": 9.804,
       "regions": [
         "us"
       ],
@@ -638,53 +799,6 @@
       ],
       "places": [],
       "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Trump Said He\u2019d Keep Vetoing the Epstein Bill. That\u2019s Not How It Works.",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
-      "summary": "Lawmakers offered a civics lesson as the House voted to override the president.",
-      "short": "Lawmakers offered a civics lesson as the House voted to override the president.",
-      "reports": [
-        {
-          "source": "NPR",
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "text": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Trump Said He\u2019d Keep Vetoing the Epstein Bill. That\u2019s Not How It Works.",
-          "text": "Lawmakers offered a civics lesson as the House voted to override the president."
-        }
-      ],
-      "outlets": [
-        "npr",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html"
-        }
-      ],
-      "published": "Dec 17",
-      "score": 9.934,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
       "where": "us",
       "skip": false,
       "label": "US"
@@ -721,7 +835,7 @@
         }
       ],
       "published": "Dec 17",
-      "score": 9.169,
+      "score": 8.86,
       "regions": [
         "us"
       ],
@@ -735,6 +849,47 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East"
+    },
+    {
+      "title": "At the UN, it\u2019s too often the US and Israel against the world",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3378004/un-its-too-often-us-and-israel-against-world",
+      "summary": "As Israel and the United States\u2019 military and intelligence services drew ever closer, I wonder if they might also consider sharing a national anthem. May I suggest Helen Reddy\u2019s 1970s hit, You and Me Against the World?",
+      "short": "As Israel and the United States\u2019 military and intelligence services drew ever closer, I wonder if they might also consider sharing a national anthem. May\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "At the UN, it\u2019s too often the US and Israel against the world",
+          "text": "As Israel and the United States\u2019 military and intelligence services drew ever closer, I wonder if they might also consider sharing a national anthem. May I suggest Helen Reddy\u2019s 1970s hit, You and Me Against the World?"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3378004/un-its-too-often-us-and-israel-against-world"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 8.732,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     },
     {
       "title": "Why Europe Struggles to Stop Russia\u2019s Shadow War",
@@ -758,7 +913,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 8.807,
+      "score": 8.499,
       "regions": [
         "eu"
       ],
@@ -775,84 +930,6 @@
       "where": "eu",
       "skip": false,
       "label": "Tech"
-    },
-    {
-      "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan",
-      "short": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
-          "text": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan"
-        }
-      ],
-      "outlets": [
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
-        }
-      ],
-      "published": "Dec 18",
-      "score": 8.45,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "eu",
-        "geopolitics"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-      "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-      "short": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-      "reports": [
-        {
-          "source": "The New York Times",
-          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-          "text": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations."
-        }
-      ],
-      "outlets": [
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
-        }
-      ],
-      "published": "Dec 18",
-      "score": 8.417,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "eu",
-        "middle_east"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
     }
   ],
   "markets": {
@@ -869,14 +946,14 @@
         "source_id": "fred"
       },
       {
-        "symbol": "N225",
-        "name": "Nikkei",
-        "label": "Nikkei (Thu)",
-        "change_pct": 2.99,
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Thu)",
+        "change_pct": 3.19,
         "date": "2026-12-17",
         "date_text": "Thu Dec 17",
-        "close": 59765.96,
-        "close_text": "59,765.96",
+        "close": 7196.6,
+        "close_text": "7,196.60",
         "source_id": "fred"
       },
       {
@@ -891,23 +968,23 @@
         "source_id": "fred"
       },
       {
-        "symbol": "SPX",
-        "name": "S&P 500",
-        "label": "S&P 500 (Wed)",
-        "change_pct": 1.17,
-        "date": "2026-12-16",
-        "date_text": "Wed Dec 16",
-        "close": 6974.08,
-        "close_text": "6,974.08",
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": 1.2,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 60482.35,
+        "close_text": "60,482.35",
         "source_id": "fred"
       }
     ],
     "tiles": [
       {
         "label": "S&P 500",
-        "value": "6,974.08",
-        "note": "10.8% below 52-week high",
-        "date_text": "Dec 16"
+        "value": "7,196.60",
+        "note": "8.0% below 52-week high",
+        "date_text": "Dec 17"
       },
       {
         "label": "Brent oil",
@@ -928,9 +1005,9 @@
         "date_text": "Dec 16"
       }
     ],
-    "headline": "Wednesday was green. Thursday was green.",
-    "caption": "Latest daily closes: S&P 500 on Wed Dec 16; Nasdaq and Dow and Nikkei on Thu Dec 17. Best: Nasdaq +4.14%. Worst: S&P 500 +1.17%.",
-    "as_of": "2026-12-17"
+    "headline": "Thursday was green. Friday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Thu Dec 17; Nikkei on Fri Dec 18. Best: Nasdaq +4.14%. Worst: Nikkei +1.20%.",
+    "as_of": "2026-12-18"
   },
   "trend": {
     "symbol": "SPX",
@@ -1023,11 +1100,15 @@
       {
         "date": "2026-12-16",
         "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
       }
     ],
-    "change_pct": -5.97,
-    "headline": "S&P 500 down 6.0% in a month",
-    "caption": "Daily closes, Nov 16 to Dec 16. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "change_pct": -2.97,
+    "headline": "S&P 500 down 3.0% in a month",
+    "caption": "Daily closes, Nov 16 to Dec 17. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
     "source": {
       "name": "FRED",
       "url": "https://fred.stlouisfed.org/series/SP500"
@@ -1043,7 +1124,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 17",
+      "as_of": "Dec 18",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1059,7 +1140,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 16",
+      "as_of": "Dec 17",
       "next": null,
       "source": {
         "name": "Bank of Canada",
@@ -1075,7 +1156,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 17",
+      "as_of": "Dec 18",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1104,9 +1185,9 @@
     },
     {
       "id": "SPX",
-      "short": "S&P 500 +1.17%",
-      "sub": "S&P 500 +1.17% \u00b7 Dec 16",
-      "text": "S&P 500: 6,974.08, +1.17% vs the previous reading (Wed Dec 16)"
+      "short": "S&P 500 +3.19%",
+      "sub": "S&P 500 +3.19% \u00b7 Dec 17",
+      "text": "S&P 500: 7,196.60, +3.19% vs the previous reading (Thu Dec 17)"
     },
     {
       "id": "DJI",
@@ -1116,9 +1197,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei +2.99%",
-      "sub": "Nikkei +2.99% \u00b7 Dec 17",
-      "text": "Nikkei: 59,765.96, +2.99% vs the previous reading (Thu Dec 17)"
+      "short": "Nikkei +1.20%",
+      "sub": "Nikkei +1.20% \u00b7 Dec 18",
+      "text": "Nikkei: 60,482.35, +1.20% vs the previous reading (Fri Dec 18)"
     },
     {
       "id": "BRENT",
@@ -1172,49 +1253,49 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 17); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 18); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
       "short": "BoC 2.75%",
       "sub": "BoC 2.75%",
-      "text": "Bank of Canada policy rate 2.75% (as of Dec 16); last move: hike 0.25 pt effective Dec 10"
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 17); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50%",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 17); last move: hike 0.25 pt effective Sep 16"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 18); last move: hike 0.25 pt effective Sep 16"
     },
     {
       "id": "NVDA",
-      "short": "NVDA +3.41%",
-      "sub": "NVDA +3.41% \u00b7 Dec 16",
-      "text": "Nvidia (NVDA) stock: $123.28, +3.41% on the day (Dec 16)"
+      "short": "NVDA +11.75%",
+      "sub": "NVDA +11.75% \u00b7 Dec 17",
+      "text": "Nvidia (NVDA) stock: $137.77, +11.75% on the day (Dec 17)"
     },
     {
       "id": "GOOGL",
-      "short": "GOOGL +1.31%",
-      "sub": "GOOGL +1.31% \u00b7 Dec 16",
-      "text": "Alphabet (GOOGL) stock: $266.00, +1.31% on the day (Dec 16)"
+      "short": "GOOGL +5.23%",
+      "sub": "GOOGL +5.23% \u00b7 Dec 17",
+      "text": "Alphabet (GOOGL) stock: $279.92, +5.23% on the day (Dec 17)"
     },
     {
       "id": "META",
-      "short": "META +3.07%",
-      "sub": "META +3.07% \u00b7 Dec 16",
-      "text": "Meta (META) stock: $677.91, +3.07% on the day (Dec 16)"
+      "short": "META +3.82%",
+      "sub": "META +3.82% \u00b7 Dec 17",
+      "text": "Meta (META) stock: $703.80, +3.82% on the day (Dec 17)"
     },
     {
       "id": "AMZN",
-      "short": "AMZN \u22120.23%",
-      "sub": "AMZN \u22120.23% \u00b7 Dec 16",
-      "text": "Amazon (AMZN) stock: $250.29, \u22120.23% on the day (Dec 16)"
+      "short": "AMZN +3.65%",
+      "sub": "AMZN +3.65% \u00b7 Dec 17",
+      "text": "Amazon (AMZN) stock: $259.43, +3.65% on the day (Dec 17)"
     },
     {
       "id": "AMPX",
-      "short": "AMPX +5.49%",
-      "sub": "AMPX +5.49% \u00b7 Dec 16",
-      "text": "Amprius (AMPX) stock: $7.30, +5.49% on the day (Dec 16)"
+      "short": "AMPX +4.79%",
+      "sub": "AMPX +4.79% \u00b7 Dec 17",
+      "text": "Amprius (AMPX) stock: $7.65, +4.79% on the day (Dec 17)"
     }
   ],
   "agenda": {
@@ -1257,19 +1338,30 @@
     "events": [
       {
         "key": "e1",
-        "label": "Black Box order",
-        "detail": "Hyperscaler orders more",
-        "tone": "progress",
-        "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms",
+        "label": "Chip blacklist rift",
+        "detail": "Spared DeepSeek, CXMT",
+        "tone": "risk",
+        "title": "Rift erupts in Washington over decision to spare China\u2019s DeepSeek, CXMT from blacklist",
+        "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
         "outlets": [
-          "The Economic Times"
+          "South China Morning Post"
         ]
       },
       {
         "key": "e2",
-        "label": "Kerch bridge attack",
-        "detail": "Ukraine hits rail span",
+        "label": "AIIB borrowing surge",
+        "detail": "Plans record borrowing",
+        "tone": "neutral",
+        "title": "AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows",
+        "url": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Kerch bridge strike",
+        "detail": "Rail link attacked",
         "tone": "risk",
         "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
         "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
@@ -1277,47 +1369,48 @@
           "BBC News",
           "The Guardian"
         ]
-      },
-      {
-        "key": "e3",
-        "label": "Russia shadow war",
-        "detail": "AI attacks to escalate",
-        "tone": "risk",
-        "title": "Why Europe Struggles to Stop Russia\u2019s Shadow War",
-        "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-        "outlets": [
-          "The New York Times"
-        ]
       }
     ],
     "channels": [
       {
-        "id": "ai-capex",
-        "label": "AI data-centre capex",
-        "fact": "NVDA",
-        "sub": "NVDA +3.41% \u00b7 Dec 16"
+        "id": "chip_supply",
+        "label": "Chip supply",
+        "fact": null,
+        "sub": null
       },
       {
-        "id": "oil-prices",
+        "id": "ai_chip_demand",
+        "label": "AI chip demand",
+        "fact": "NVDA",
+        "sub": "NVDA +11.75% \u00b7 Dec 17"
+      },
+      {
+        "id": "bond_yields",
+        "label": "Bond yields",
+        "fact": "UST10Y",
+        "sub": "10-yr yield 4.90% \u00b7 Dec 16"
+      },
+      {
+        "id": "global_credit_demand",
+        "label": "Global credit demand",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "oil_prices",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $83.33 \u00b7 Dec 15"
-      },
-      {
-        "id": "cyber-defence",
-        "label": "Cyber-defence spending",
-        "fact": null,
-        "sub": null
       }
     ],
     "destinations": [
       {
-        "id": "funds",
-        "label": "Your index funds",
-        "sub": "S&P 500, Nasdaq, retirement",
-        "measure": "the value of index funds",
-        "good": "up",
-        "direction": "up",
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
         "effect": "good"
       },
       {
@@ -1330,6 +1423,24 @@
         "effect": "good"
       },
       {
+        "id": "savings",
+        "label": "Savings and bonds",
+        "sub": "deposit rates, bond yields",
+        "measure": "interest earned on savings and bonds",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
         "id": "prices",
         "label": "Gas and grocery prices",
         "sub": "fuel and food costs",
@@ -1337,180 +1448,140 @@
         "good": "down",
         "direction": "up",
         "effect": "bad"
-      },
-      {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains",
-        "measure": "prices of imported goods",
-        "good": "down",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "id": "jobs",
-        "label": "Jobs and wages",
-        "sub": "hiring and pay",
-        "measure": "hiring and pay",
-        "good": "up",
-        "direction": "up",
-        "effect": "good"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "ai-capex",
-        "lands": "tech",
-        "weight": 3,
-        "why": "A hyperscaler order for data-centre equipment signals sustained AI capex, supporting demand for the reader's chip and cloud stocks.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "e1",
-        "channel": "ai-capex",
-        "lands": "funds",
-        "weight": 2,
-        "why": "Large data-centre orders reinforce the AI spending cycle that underpins technology-heavy index funds.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "e1",
-        "channel": "ai-capex",
-        "lands": "jobs",
-        "weight": 1,
-        "why": "New data-centre construction requires electricians, engineers and construction crews, adding demand for skilled labour.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "e2",
-        "channel": "oil-prices",
-        "lands": "prices",
-        "weight": 2,
-        "why": "An attack on a Russian logistics bridge raises Black Sea war risk, which can lift crude and pump prices.",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "event": "e2",
-        "channel": "oil-prices",
+        "channel": "chip_supply",
         "lands": "goods",
         "weight": 1,
-        "why": "Higher crude prices raise shipping and freight costs, feeding through to the prices of imported goods.",
+        "why": "Keeping Chinese memory-chip supplier off the blacklist eases component shortages, lowering costs embedded in imported electronics.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "ai_chip_demand",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Leaving Chinese AI developers off the export blacklist supports continued model training, lifting demand for US AI chips and tech stocks.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "bond_yields",
+        "lands": "savings",
+        "weight": 2,
+        "why": "Record multilateral bond issuance adds to global bond supply, pushing yields higher and increasing returns on savings and bonds.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "global_credit_demand",
+        "lands": "loans",
+        "weight": 1,
+        "why": "Rising multilateral loan demand absorbs global capital, adding pressure to borrowing costs for households and firms.",
         "direction": "up",
         "effect": "bad"
       },
       {
         "event": "e3",
-        "channel": "cyber-defence",
-        "lands": "jobs",
-        "weight": 1,
-        "why": "Escalating hybrid attacks push governments and firms to hire cyber analysts, supporting demand for skilled workers.",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Attacking the Kerch rail bridge raises the risk of disruption to Russian fuel and grain shipments, lifting fuel and food prices.",
         "direction": "up",
-        "effect": "good"
+        "effect": "bad"
       }
     ],
     "rows": [
-      "Black Box order \u2192 AI data-centre capex \u2192 Your tech stocks (major)",
-      "Black Box order \u2192 AI data-centre capex \u2192 Your index funds (notable)",
-      "Black Box order \u2192 AI data-centre capex \u2192 Jobs and wages (minor)",
-      "Kerch bridge attack \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
-      "Kerch bridge attack \u2192 Oil prices \u2192 Prices of imported goods (minor)",
-      "Russia shadow war \u2192 Cyber-defence spending \u2192 Jobs and wages (minor)"
+      "Chip blacklist rift \u2192 Chip supply \u2192 Prices of imported goods (minor)",
+      "Chip blacklist rift \u2192 AI chip demand \u2192 Your tech stocks (notable)",
+      "AIIB borrowing surge \u2192 Bond yields \u2192 Savings and bonds (notable)",
+      "AIIB borrowing surge \u2192 Global credit demand \u2192 Borrowing costs (minor)",
+      "Kerch bridge strike \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
     ],
     "how": [
       {
-        "event": "Black Box order",
-        "tone": "progress",
-        "channel": "AI data-centre capex",
+        "event": "Chip blacklist rift",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Prices of imported goods",
+        "why": "Keeping Chinese memory-chip supplier off the blacklist eases component shortages, lowering costs embedded in imported electronics.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Chip blacklist rift",
+        "tone": "risk",
+        "channel": "AI chip demand",
         "lands": "Your tech stocks",
-        "why": "A hyperscaler order for data-centre equipment signals sustained AI capex, supporting demand for the reader's chip and cloud stocks.",
+        "why": "Leaving Chinese AI developers off the export blacklist supports continued model training, lifting demand for US AI chips and tech stocks.",
         "direction": "up",
         "effect": "good"
       },
       {
-        "event": "Black Box order",
-        "tone": "progress",
-        "channel": "AI data-centre capex",
-        "lands": "Your index funds",
-        "why": "Large data-centre orders reinforce the AI spending cycle that underpins technology-heavy index funds.",
+        "event": "AIIB borrowing surge",
+        "tone": "neutral",
+        "channel": "Bond yields",
+        "lands": "Savings and bonds",
+        "why": "Record multilateral bond issuance adds to global bond supply, pushing yields higher and increasing returns on savings and bonds.",
         "direction": "up",
         "effect": "good"
       },
       {
-        "event": "Black Box order",
-        "tone": "progress",
-        "channel": "AI data-centre capex",
-        "lands": "Jobs and wages",
-        "why": "New data-centre construction requires electricians, engineers and construction crews, adding demand for skilled labour.",
+        "event": "AIIB borrowing surge",
+        "tone": "neutral",
+        "channel": "Global credit demand",
+        "lands": "Borrowing costs",
+        "why": "Rising multilateral loan demand absorbs global capital, adding pressure to borrowing costs for households and firms.",
         "direction": "up",
-        "effect": "good"
+        "effect": "bad"
       },
       {
-        "event": "Kerch bridge attack",
+        "event": "Kerch bridge strike",
         "tone": "risk",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "An attack on a Russian logistics bridge raises Black Sea war risk, which can lift crude and pump prices.",
+        "why": "Attacking the Kerch rail bridge raises the risk of disruption to Russian fuel and grain shipments, lifting fuel and food prices.",
         "direction": "up",
         "effect": "bad"
-      },
-      {
-        "event": "Kerch bridge attack",
-        "tone": "risk",
-        "channel": "Oil prices",
-        "lands": "Prices of imported goods",
-        "why": "Higher crude prices raise shipping and freight costs, feeding through to the prices of imported goods.",
-        "direction": "up",
-        "effect": "bad"
-      },
-      {
-        "event": "Russia shadow war",
-        "tone": "risk",
-        "channel": "Cyber-defence spending",
-        "lands": "Jobs and wages",
-        "why": "Escalating hybrid attacks push governments and firms to hire cyber analysts, supporting demand for skilled workers.",
-        "direction": "up",
-        "effect": "good"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 3013,
-      "output_tokens": 9825
+      "input_tokens": 6472,
+      "output_tokens": 17570
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "164 articles from 6 outlets, published Thu 7:00 a.m. to Fri 7:00 a.m. ET.",
+    "246 articles from 7 outlets, published Thu 10:42 a.m. to Fri 10:42 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,013 tokens in, 9,825 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,472 tokens in, 17,570 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
-  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
-  "warnings": [
-    "South China Morning Post feed failed: HTTPStatusError",
-    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price"
-  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
       {
         "symbol": "SPX",
         "label": "S&P 500",
-        "value": "6,974.08",
-        "change": "\u22126.0%",
+        "value": "7,196.60",
+        "change": "\u22123.0%",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 16",
+        "date_text": "Dec 17",
         "since_text": "Nov 16",
-        "size": 5.966488642354508,
+        "size": 2.966187965089074,
         "points": [
           {
             "date": "2026-11-16",
@@ -1599,6 +1670,10 @@
           {
             "date": "2026-12-16",
             "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
           }
         ]
       },
@@ -2140,10 +2215,10 @@
       {
         "ticker": "NVDA",
         "name": "Nvidia",
-        "price": "$123.28",
-        "change": "+3.41%",
+        "price": "$137.77",
+        "change": "+11.75%",
         "dir": "up",
-        "date_text": "Dec 16",
+        "date_text": "Dec 17",
         "points": [
           {
             "date": "2026-11-16",
@@ -2232,28 +2307,28 @@
           {
             "date": "2026-12-16",
             "close": 123.28
-          }
-        ],
-        "month": "\u221221.0%",
-        "stories": [
-          {
-            "title": "Senators Ask Nvidia\u2019s Board and Others to Testify",
-            "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
           },
           {
-            "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-            "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"
+            "date": "2026-12-17",
+            "close": 137.77
           }
         ],
-        "more": 3
+        "month": "\u221211.8%",
+        "stories": [
+          {
+            "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+            "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+          }
+        ],
+        "more": 0
       },
       {
         "ticker": "GOOGL",
         "name": "Alphabet",
-        "price": "$266.00",
-        "change": "+1.31%",
+        "price": "$279.92",
+        "change": "+5.23%",
         "dir": "up",
-        "date_text": "Dec 16",
+        "date_text": "Dec 17",
         "points": [
           {
             "date": "2026-11-16",
@@ -2342,24 +2417,23 @@
           {
             "date": "2026-12-16",
             "close": 266.0
-          }
-        ],
-        "month": "\u22126.2%",
-        "stories": [
+          },
           {
-            "title": "Inside Google\u2019s Decision to Roll Out A.I. for Kids",
-            "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html"
+            "date": "2026-12-17",
+            "close": 279.92
           }
         ],
+        "month": "\u22121.3%",
+        "stories": [],
         "more": 0
       },
       {
         "ticker": "META",
         "name": "Meta",
-        "price": "$677.91",
-        "change": "+3.07%",
+        "price": "$703.80",
+        "change": "+3.82%",
         "dir": "up",
-        "date_text": "Dec 16",
+        "date_text": "Dec 17",
         "points": [
           {
             "date": "2026-11-16",
@@ -2448,17 +2522,17 @@
           {
             "date": "2026-12-16",
             "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
           }
         ],
-        "month": "+8.2%",
+        "month": "+12.4%",
         "stories": [
           {
             "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
             "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-          },
-          {
-            "title": "Meta\u2019s Muse wants to be the voice of your app",
-            "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
           }
         ],
         "more": 0
@@ -2466,10 +2540,10 @@
       {
         "ticker": "AMZN",
         "name": "Amazon",
-        "price": "$250.29",
-        "change": "\u22120.23%",
-        "dir": "down",
-        "date_text": "Dec 16",
+        "price": "$259.43",
+        "change": "+3.65%",
+        "dir": "up",
+        "date_text": "Dec 17",
         "points": [
           {
             "date": "2026-11-16",
@@ -2558,28 +2632,23 @@
           {
             "date": "2026-12-16",
             "close": 250.29
-          }
-        ],
-        "month": "\u22122.9%",
-        "stories": [
-          {
-            "title": "Amazon versus Walmart \u2013 the race for faster delivery",
-            "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
           },
           {
-            "title": "Amazon versus Walmart \u2013 the race for faster delivery",
-            "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+            "date": "2026-12-17",
+            "close": 259.43
           }
         ],
+        "month": "+0.7%",
+        "stories": [],
         "more": 0
       },
       {
         "ticker": "AMPX",
         "name": "Amprius",
-        "price": "$7.30",
-        "change": "+5.49%",
+        "price": "$7.65",
+        "change": "+4.79%",
         "dir": "up",
-        "date_text": "Dec 16",
+        "date_text": "Dec 17",
         "points": [
           {
             "date": "2026-11-16",
@@ -2668,9 +2737,13 @@
           {
             "date": "2026-12-16",
             "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
           }
         ],
-        "month": "+2.5%",
+        "month": "+7.4%",
         "stories": [],
         "more": 0
       }
@@ -2679,65 +2752,65 @@
     "note": null
   },
   "concept": {
-    "title": "Why biased training data becomes biased decisions",
+    "title": "Why investment screening targets foreign subsidies",
     "steps": [
       {
-        "label": "Data encodes history",
-        "detail": "Training examples reflect who was included, photographed and labelled in the past."
+        "label": "Home state pays",
+        "detail": "A government gives a company money, cheap loans or equity, lowering its real cost."
       },
       {
-        "label": "Model learns the pattern",
-        "detail": "The model optimises for those labels, including any skew built into them."
+        "label": "Cost gap opens",
+        "detail": "That company can bid lower or invest more than rivals that get no such support."
       },
       {
-        "label": "Errors land unevenly",
-        "detail": "Groups underrepresented in the training data get misclassified more often after deployment."
+        "label": "Host screens deals",
+        "detail": "The host country reviews the investment and can attach conditions or block the deal."
       },
       {
-        "label": "Scale turns into harm",
-        "detail": "Automated decisions then apply those errors to many people quickly."
+        "label": "Talks become bargaining",
+        "detail": "The foreign state then asks for the rules to be softened or carved out."
       }
     ],
-    "explain": "AI models learn patterns from examples. If some groups appear rarely or are labelled unevenly, the model absorbs that skew as if it were normal. At deployment, the model can be confidently wrong more often for those groups. Automated systems then spread those errors at scale. Bias is not always added later; it is often built into the data.",
-    "today": "Rights groups say the UK Home Office's age-verification AI mistook hundreds of minor asylum seekers for adults, a case of training bias becoming a real decision.",
-    "remember": "A model inherits whatever its training examples systematically over-represent or under-represent.",
+    "explain": "A foreign subsidies tool lets a country check whether an outside company's investment, merger or bid is propped up by its own government. The concern is that state support lets a firm undercut local competitors on price or win contracts it could not win on merit. The host can then impose conditions or block the deal outright.",
+    "today": "China is asking the EU to adjust the foreign subsidies tool Brussels uses to scrutinise Chinese investment in Europe.",
+    "remember": "Subsidy screening is a bargaining chip as much as a legal test.",
     "story": {
-      "title": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
-      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "title": "Beijing wants to exclude some investment from EU rules targeting foreign subsidies: source",
+      "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
       "outlets": [
-        "The Guardian"
+        "South China Morning Post"
       ]
     },
     "number": 30
   },
   "lead": {
-    "question": "Can hyperscaler data-centre orders keep growing?",
+    "question": "Will DeepSeek and CXMT stay off the US export blacklist?",
     "bull": {
-      "headline": "Repeat orders can sustain the chain",
+      "headline": "Blacklist pause holds, tensions ease",
       "points": [
-        "If the same hyperscaler keeps expanding, an additional US$140 million order points to repeat demand.",
-        "If total engagement of Rs 2,700 crore converts into revenue, the supplier gains scale.",
-        "If large cloud firms keep building capacity, data-centre suppliers can share in the growth."
+        "If the trade team's pause survives Senate pressure, the two Chinese firms stay off the list.",
+        "If Washington and Beijing keep talking, the blacklist stays unused in this round.",
+        "If the rift stays inside the administration, chip and AI supply lines avoid a new shock."
       ]
     },
     "bear": {
-      "headline": "One customer can reverse quickly",
+      "headline": "Senate pushback forces a listing",
       "points": [
-        "If AI capex slows, a single hyperscaler customer can cut or delay orders quickly.",
-        "If the extra order is lumpy, the 11% share jump may price in business that does not arrive.",
-        "If rivals win the next contract, customer concentration means the supplier loses more than one order."
+        "If Senate pressure prevails, DeepSeek and CXMT could be added to the export blacklist after all.",
+        "If the trade talks sour, export restrictions become an active bargaining chip again.",
+        "If listed, the two firms face US export restrictions, adding friction for AI and memory supply lines."
       ]
     },
-    "watch": "Watch whether the same hyperscaler places more orders or other customers join, and whether large cloud firms keep expanding data-centre spending plans.",
+    "watch": "Watch whether the Senate Banking Committee's pressure pushes the trade team to list DeepSeek and CXMT after all.",
     "story": {
-      "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms",
+      "title": "Rift erupts in Washington over decision to spare China\u2019s DeepSeek, CXMT from blacklist",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
       "outlets": [
-        "The Economic Times"
+        "South China Morning Post"
       ]
     }
   },
-  "regions_held": 5,
+  "regions_held": 7,
   "ai": {
     "buckets": [
       {
@@ -2745,17 +2818,25 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-            "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+            "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
             "outlets": [
-              "BBC News"
+              "BBC News",
+              "The Verge"
             ]
           },
           {
-            "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
-            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "title": "Winter warriors: China\u2019s AI-guided robots, drones battle ice as power demand hits records",
+            "url": "https://www.scmp.com/economy/china-economy/article/3378564/winter-warriors-chinas-ai-guided-robots-drones-battle-ice-power-demand-hits-records",
             "outlets": [
-              "TechCrunch"
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Alibaba\u2019s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+            "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+            "outlets": [
+              "South China Morning Post"
             ]
           }
         ]
@@ -2765,24 +2846,25 @@
         "label": "Chips and export controls",
         "items": [
           {
-            "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+            "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+            "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
             "outlets": [
-              "The Verge"
+              "The New York Times",
+              "TechCrunch"
             ]
           },
           {
-            "title": "This Little-Known Company Is Propping Up the A.I. Boom. What if It Collapses?",
-            "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+            "title": "Shanghai party chief urges breakthroughs in Hua Hong visit signalling tech push continuity",
+            "url": "https://www.scmp.com/economy/policy/article/3378585/shanghai-party-chief-urges-breakthroughs-hua-hong-visit-signalling-tech-push-continuity",
             "outlets": [
-              "The New York Times"
+              "South China Morning Post"
             ]
           },
           {
-            "title": "The shocking methane math of the data center boom",
-            "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+            "title": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
+            "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
             "outlets": [
-              "MIT Technology Review"
+              "South China Morning Post"
             ]
           }
         ]
@@ -2792,14 +2874,6 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "Senators Ask Nvidia\u2019s Board and Others to Testify",
-            "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-            "outlets": [
-              "The New York Times",
-              "TechCrunch"
-            ]
-          },
-          {
             "title": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
             "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
             "outlets": [
@@ -2807,10 +2881,37 @@
             ]
           },
           {
-            "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
-            "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+            "title": "AI talking toys land on US retailers\u2019 naughty list for sex chats, dangerous advice",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378597/ai-talking-toys-land-us-retailers-naughty-list-sex-talk-dangerous-advice",
             "outlets": [
-              "The Verge"
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Anthropic paid UK staff \u00a31.2m on average last year",
+            "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Over 40,000 workers to get free AI courses under rebranded retraining body",
+            "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378608/over-40000-workers-get-free-ai-courses-under-rebranded-retraining-body",
+            "outlets": [
+              "South China Morning Post"
             ]
           }
         ]
@@ -2826,6 +2927,71 @@
     }
   },
   "conflicts": [
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 18",
+      "status": "Egypt and Board of Peace sign Gaza police training deal; Hamas seeks to show power; Nepal seeks answers on peacekeepers.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Ease diplomatic isolation; keep Gaza and Palestinian statehood policies",
+          "leverage": "New government; approval of West Bank settlement expansion",
+          "red_line": "Keeps old red lines on Gaza, Palestinian statehood and Iran",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Prove it remains the most powerful Palestinian group in Gaza",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html"
+            }
+          ]
+        },
+        {
+          "name": "Egypt, Board of Peace",
+          "wants": "Train new Gaza police force; advance plans for enclave",
+          "leverage": "Signed deal; optimism about working with Eisenkot",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-18"
+    },
     {
       "key": "donbas",
       "conflict": "Russia and Ukraine",
@@ -2852,7 +3018,7 @@
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+              "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o"
             }
           ]
         },
@@ -2912,76 +3078,84 @@
       "updated": "2026-12-18"
     },
     {
-      "key": "gaza",
-      "conflict": "Israel and Gaza",
-      "label": "Gaza",
-      "moves": "regional risk",
+      "key": "korea",
+      "conflict": "Korean Peninsula",
+      "label": "Korean Peninsula",
+      "moves": "chips and won",
       "fresh": true,
       "updated_text": "Dec 18",
-      "status": "Egypt, Board of Peace sign Gaza police training deal; Hamas seeks to show power; Israel approves West Bank settlements; UN peacekeepers killed.",
-      "market_impact": 1,
+      "status": "North Korea resets nuclear posture, blames US, South Korea, Japan, and fires ballistic missiles; seeks crowdfunding for warships.",
+      "market_impact": 2,
       "actors": [
         {
-          "name": "Israel",
-          "wants": "Ease diplomatic isolation; keep Gaza and Palestinian statehood policies",
-          "leverage": "New government; approval of West Bank settlement expansion",
-          "red_line": "Keeps old red lines on Gaza, Palestinian statehood and Iran",
+          "name": "North Korea",
+          "wants": "Reset nuclear posture, expand navy and warn Japan over submarine plans",
+          "leverage": "Ballistic missile launches; threat to target Japanese missile sites in crosshairs",
+          "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks"
             }
           ]
         },
         {
-          "name": "Hamas",
-          "wants": "Prove it remains the most powerful Palestinian group in Gaza",
-          "leverage": "Not in recent coverage",
+          "name": "China",
+          "wants": "Expand cooperation with North Korea; remain diplomatic backer and economic pipeline",
+          "leverage": "Hosting Kim Jong-un state visit; inter-party exchanges; agreements to deepen relations",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378261/china-seeks-stability-north-korea-after-kim-jong-ils-death-2011-scmp-archive"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says"
             }
           ]
         },
         {
-          "name": "Egypt, Board of Peace",
-          "wants": "Train new Gaza police force; advance plans for enclave",
-          "leverage": "Signed deal; optimism about working with Eisenkot",
+          "name": "United States",
+          "wants": "Hold a meeting with Kim Jong-un",
+          "leverage": "Trump's overtures to Kim, who has so far rebuffed them",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
             }
           ]
         },
         {
-          "name": "Palestinians",
-          "wants": "Challenge military aid to Israel in court",
-          "leverage": "Lawsuit invoking Leahy law, which bars aid for human rights violations",
+          "name": "South Korea",
+          "wants": "Nuclear-powered submarines and stronger deterrence ahead of Trump talks",
+          "leverage": "North Korea's warning to Japan hands Seoul new leverage for Trump talks",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says"
             }
           ]
         }
@@ -3023,7 +3197,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 3,
-      "articles": 4,
+      "articles": 3,
       "impact": 2
     },
     {
@@ -3046,9 +3220,9 @@
       "lon": 127.2,
       "moves": "chips and won",
       "side": "left",
-      "outlets": 0,
-      "articles": 0,
-      "impact": null
+      "outlets": 1,
+      "articles": 2,
+      "impact": 2
     },
     {
       "key": "gaza",
@@ -3058,25 +3232,14 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 3,
-      "articles": 7,
+      "outlets": 5,
+      "articles": 10,
       "impact": 1
     }
   ],
   "weekly": null,
   "calls": {
     "open": [
-      {
-        "id": 6,
-        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
-        "asked": "Nov 27",
-        "settles": "Thu Dec 17",
-        "call": null,
-        "outcome": null,
-        "detail": null,
-        "correct": null,
-        "locked": true
-      },
       {
         "id": 10,
         "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
@@ -3112,6 +3275,17 @@
       }
     ],
     "resolved": [
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
       {
         "id": 1,
         "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
@@ -3166,26 +3340,15 @@
         "detail": "Closed at 7,297.07 on Dec 4, against 7,201.09 on Nov 24.",
         "correct": null,
         "locked": true
-      },
-      {
-        "id": 5,
-        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
-        "asked": "Nov 20",
-        "settles": "Fri Nov 27",
-        "call": "yes",
-        "outcome": "yes",
-        "detail": "Closed at 24,129.50 on Nov 27, against 23,879.20 on Nov 19.",
-        "correct": true,
-        "locked": true
       }
     ],
     "score": {
       "correct": 3,
       "answered": 5,
-      "missed": 3
+      "missed": 4
     },
     "is_question_day": true
   },
   "concept_count": 30,
-  "built_line": "Built from 210 articles published Thu 7:00 a.m. to Fri 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (39,451 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 299 articles published Thu 10:42 a.m. to Fri 10:42 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (58,960 tokens) from those sources only; code rejects any number they don't contain."
 }
