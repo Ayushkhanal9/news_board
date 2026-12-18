@@ -1,0 +1,3191 @@
+{
+  "date": "2026-12-18",
+  "date_long": "Friday, December 18, 2026",
+  "number": 37,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Thu 7:00 a.m. to Fri 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 909,
+  "five": [
+    {
+      "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
+      "short": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 13.15,
+      "regions": [],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "Economy",
+      "situation": "Holmes, serving more than 11 years, asks a court to vacate her 2022 fraud conviction, alleging prosecutors suppressed evidence central to her defence."
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "short": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "text": "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington."
+        },
+        {
+          "source": "The Guardian",
+          "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president\u2019s intervention. Plus scientists investigate the curious case of the woman who shows signs of hibernation"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 12.476,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "House and Senate voted overwhelmingly to override Trump's veto of a bill requiring release of more Epstein files; the Justice Department calls the law unconstitutional."
+    },
+    {
+      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "short": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
+          "text": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday."
+        },
+        {
+          "source": "NPR",
+          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+          "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\""
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 11.258,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "PM Andy Burnham proposes abolishing the unelected House of Lords, replacing the 700-year-old upper chamber with an elected Senate of the Nations and Regions."
+    },
+    {
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month",
+      "short": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "text": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "text": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 10.947,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Ukraine struck the rail span of the Kerch bridge to annexed Crimea, a Moscow-installed official said; trains halted briefly and damage is unclear."
+    },
+    {
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
+      "short": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Venezuelans From the Maduro Regime Are Charged With Crimes Against Humanity",
+          "text": "The International Criminal Court\u2019s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 10.113,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "The ICC unsealed warrants, issued last year, for two Venezuelan officials accused of overseeing torture, rape and persecution; both remain in government roles."
+    }
+  ],
+  "regions": [
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Japan Accelerates Defense Buildup, With Wary Eye on China",
+        "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+        "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might.",
+        "short": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might.",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "Japan Accelerates Defense Buildup, With Wary Eye on China",
+            "text": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing\u2019s growing military might."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+          }
+        ],
+        "published": "Dec 18",
+        "score": 8.187,
+        "regions": [
+          "china",
+          "japan"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "japan"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "China"
+      },
+      "more": [],
+      "why": "Japan plans a 54% defence spending increase to counter China's military build-up, lifting defence contractors and regional security risk."
+    },
+    {
+      "key": "japan",
+      "label": "Japan",
+      "story": {
+        "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo",
+        "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+        "short": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+        "reports": [
+          {
+            "source": "BBC News",
+            "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+            "text": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+          }
+        ],
+        "outlets": [
+          "bbc"
+        ],
+        "links": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
+          }
+        ],
+        "published": "Dec 18",
+        "score": 8.183,
+        "regions": [
+          "japan"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "japan",
+          "markets"
+        ],
+        "where": "japan",
+        "skip": false,
+        "label": "Japan"
+      },
+      "more": [
+        {
+          "title": "Japan Declares Its Deflationary Days Over",
+          "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+          "summary": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country\u2019s long battle with falling prices.",
+          "short": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country\u2019s long battle with falling prices.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Japan Declares Its Deflationary Days Over",
+              "text": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country\u2019s long battle with falling prices."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
+            }
+          ],
+          "published": "Dec 17",
+          "score": 7.755,
+          "regions": [
+            "japan"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "japan"
+          ],
+          "where": "japan",
+          "skip": false,
+          "label": "Japan"
+        }
+      ],
+      "why": "The BoJ's third rate hike this year raises borrowing costs, with the yen, Japanese banks and global bond yields in play."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+      "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
+      "short": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+          "text": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "text": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+          "text": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 13.15,
+      "regions": [],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "Economy"
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "short": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "text": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "text": "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington."
+        },
+        {
+          "source": "The Guardian",
+          "title": "First Thing: Trump humiliated as Congress overrides Epstein files veto, with DoJ threatening legal response",
+          "text": "Todd Blanche claims new Epstein bill \u2018blatantly unconstitutional\u2019 as House and Senate unite to overrule president\u2019s intervention. Plus scientists investigate the curious case of the woman who shows signs of hibernation"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 12.476,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+      "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "short": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
+          "text": "The U.K. will abolish Parliament's unelected 700-year-old House of Lords under sweeping reforms designed to carry out the \"rewiring\" of the British state and spread power around the country, Prime Minister Andy Burnham said on Thursday."
+        },
+        {
+          "source": "NPR",
+          "title": "British Prime Minister proposes abolishing the unelected House of Lords",
+          "text": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\""
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/uk-parliament-house-of-lords-burnham-9.7465237"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 11.258,
+      "regions": [
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month",
+      "short": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+          "text": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+          "text": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 10.947,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
+      "short": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicol\u00e1s Maduro"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Venezuelans From the Maduro Regime Are Charged With Crimes Against Humanity",
+          "text": "The International Criminal Court\u2019s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 10.113,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Trump Said He\u2019d Keep Vetoing the Epstein Bill. That\u2019s Not How It Works.",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
+      "summary": "Lawmakers offered a civics lesson as the House voted to override the president.",
+      "short": "Lawmakers offered a civics lesson as the House voted to override the president.",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+          "text": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Said He\u2019d Keep Vetoing the Epstein Bill. That\u2019s Not How It Works.",
+          "text": "Lawmakers offered a civics lesson as the House voted to override the president."
+        }
+      ],
+      "outlets": [
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 9.934,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "short": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+          "text": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Egypt to train new police force in Gaza after deal with Trump\u2019s Board of Peace",
+          "text": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+        }
+      ],
+      "published": "Dec 17",
+      "score": 9.169,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Why Europe Struggles to Stop Russia\u2019s Shadow War",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+      "summary": "Western officials predict \u201chybrid\u201d attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here\u2019s what you need to know.",
+      "short": "Western officials predict \u201chybrid\u201d attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here\u2019s what you need to know.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Why Europe Struggles to Stop Russia\u2019s Shadow War",
+          "text": "Western officials predict \u201chybrid\u201d attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here\u2019s what you need to know."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 8.807,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "russia_ukraine"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan",
+      "short": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan \u2013 UK politics live",
+          "text": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan"
+        }
+      ],
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 8.45,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "geopolitics"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+      "short": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+          "text": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 8.417,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "eu",
+        "middle_east"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Thu)",
+        "change_pct": 4.14,
+        "date": "2026-12-17",
+        "date_text": "Thu Dec 17",
+        "close": 24420.18,
+        "close_text": "24,420.18",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Thu)",
+        "change_pct": 2.99,
+        "date": "2026-12-17",
+        "date_text": "Thu Dec 17",
+        "close": 59765.96,
+        "close_text": "59,765.96",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Thu)",
+        "change_pct": 2.21,
+        "date": "2026-12-17",
+        "date_text": "Thu Dec 17",
+        "close": 48973.79,
+        "close_text": "48,973.79",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": 1.17,
+        "date": "2026-12-16",
+        "date_text": "Wed Dec 16",
+        "close": 6974.08,
+        "close_text": "6,974.08",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "6,974.08",
+        "note": "10.8% below 52-week high",
+        "date_text": "Dec 16"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$83.33",
+        "note": "\u22121.1%",
+        "date_text": "Dec 15"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.33",
+        "note": "\u22120.1% (stronger yen)",
+        "date_text": "Dec 11"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.90%",
+        "note": "+6 bp",
+        "date_text": "Dec 16"
+      }
+    ],
+    "headline": "Wednesday was green. Thursday was green.",
+    "caption": "Latest daily closes: S&P 500 on Wed Dec 16; Nasdaq and Dow and Nikkei on Thu Dec 17. Best: Nasdaq +4.14%. Worst: S&P 500 +1.17%.",
+    "as_of": "2026-12-17"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      }
+    ],
+    "change_pct": -5.97,
+    "headline": "S&P 500 down 6.0% in a month",
+    "caption": "Daily closes, Nov 16 to Dec 16. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 17",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 16",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 17",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Dec 18",
+        "in": "today"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +4.14%",
+      "sub": "Nasdaq +4.14% \u00b7 Dec 17",
+      "text": "Nasdaq: 24,420.18, +4.14% vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +1.17%",
+      "sub": "S&P 500 +1.17% \u00b7 Dec 16",
+      "text": "S&P 500: 6,974.08, +1.17% vs the previous reading (Wed Dec 16)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +2.21%",
+      "sub": "Dow +2.21% \u00b7 Dec 17",
+      "text": "Dow: 48,973.79, +2.21% vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +2.99%",
+      "sub": "Nikkei +2.99% \u00b7 Dec 17",
+      "text": "Nikkei: 59,765.96, +2.99% vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $83.33",
+      "sub": "Brent $83.33 \u00b7 Dec 15",
+      "text": "Brent oil: $83.33, \u22121.1% vs the previous reading (Tue Dec 15)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.33",
+      "sub": "Yen per $ 161.33 \u00b7 Dec 11",
+      "text": "Yen per dollar: 161.33, \u22120.1% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 4.90%",
+      "sub": "10-yr yield 4.90% \u00b7 Dec 16",
+      "text": "10-yr Treasury: 4.90%, +6 bp vs the previous reading (Wed Dec 16)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.71%",
+      "sub": "2-yr yield 4.71% \u00b7 Dec 16",
+      "text": "2-yr Treasury: 4.71%, +4 bp vs the previous reading (Wed Dec 16)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.15%",
+      "sub": "30-yr mortgage 7.15% \u00b7 Dec 17",
+      "text": "30-yr US mortgage rate: 7.15%, \u22128 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.16",
+      "sub": "Dollar index 125.16 \u00b7 Dec 11",
+      "text": "Broad US dollar index: 125.16, 0.0% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 11",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.1% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.33",
+      "sub": "Rupees per $ 92.33 \u00b7 Dec 11",
+      "text": "Rupees per US dollar: 92.33, \u22120.4% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 17); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 16); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50%",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 17); last move: hike 0.25 pt effective Sep 16"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +3.41%",
+      "sub": "NVDA +3.41% \u00b7 Dec 16",
+      "text": "Nvidia (NVDA) stock: $123.28, +3.41% on the day (Dec 16)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL +1.31%",
+      "sub": "GOOGL +1.31% \u00b7 Dec 16",
+      "text": "Alphabet (GOOGL) stock: $266.00, +1.31% on the day (Dec 16)"
+    },
+    {
+      "id": "META",
+      "short": "META +3.07%",
+      "sub": "META +3.07% \u00b7 Dec 16",
+      "text": "Meta (META) stock: $677.91, +3.07% on the day (Dec 16)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22120.23%",
+      "sub": "AMZN \u22120.23% \u00b7 Dec 16",
+      "text": "Amazon (AMZN) stock: $250.29, \u22120.23% on the day (Dec 16)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX +5.49%",
+      "sub": "AMPX +5.49% \u00b7 Dec 16",
+      "text": "Amprius (AMPX) stock: $7.30, +5.49% on the day (Dec 16)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Fri",
+        "day": "Dec 18",
+        "in": "today",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Dec 17\u201318. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      },
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 26 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Black Box order",
+        "detail": "Hyperscaler orders more",
+        "tone": "progress",
+        "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms",
+        "outlets": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Kerch bridge attack",
+        "detail": "Ukraine hits rail span",
+        "tone": "risk",
+        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+        "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+        "outlets": [
+          "BBC News",
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Russia shadow war",
+        "detail": "AI attacks to escalate",
+        "tone": "risk",
+        "title": "Why Europe Struggles to Stop Russia\u2019s Shadow War",
+        "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "ai-capex",
+        "label": "AI data-centre capex",
+        "fact": "NVDA",
+        "sub": "NVDA +3.41% \u00b7 Dec 16"
+      },
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $83.33 \u00b7 Dec 15"
+      },
+      {
+        "id": "cyber-defence",
+        "label": "Cyber-defence spending",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "ai-capex",
+        "lands": "tech",
+        "weight": 3,
+        "why": "A hyperscaler order for data-centre equipment signals sustained AI capex, supporting demand for the reader's chip and cloud stocks.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "ai-capex",
+        "lands": "funds",
+        "weight": 2,
+        "why": "Large data-centre orders reinforce the AI spending cycle that underpins technology-heavy index funds.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "ai-capex",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "New data-centre construction requires electricians, engineers and construction crews, adding demand for skilled labour.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "An attack on a Russian logistics bridge raises Black Sea war risk, which can lift crude and pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "oil-prices",
+        "lands": "goods",
+        "weight": 1,
+        "why": "Higher crude prices raise shipping and freight costs, feeding through to the prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "cyber-defence",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "Escalating hybrid attacks push governments and firms to hire cyber analysts, supporting demand for skilled workers.",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "Black Box order \u2192 AI data-centre capex \u2192 Your tech stocks (major)",
+      "Black Box order \u2192 AI data-centre capex \u2192 Your index funds (notable)",
+      "Black Box order \u2192 AI data-centre capex \u2192 Jobs and wages (minor)",
+      "Kerch bridge attack \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Kerch bridge attack \u2192 Oil prices \u2192 Prices of imported goods (minor)",
+      "Russia shadow war \u2192 Cyber-defence spending \u2192 Jobs and wages (minor)"
+    ],
+    "how": [
+      {
+        "event": "Black Box order",
+        "tone": "progress",
+        "channel": "AI data-centre capex",
+        "lands": "Your tech stocks",
+        "why": "A hyperscaler order for data-centre equipment signals sustained AI capex, supporting demand for the reader's chip and cloud stocks.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "Black Box order",
+        "tone": "progress",
+        "channel": "AI data-centre capex",
+        "lands": "Your index funds",
+        "why": "Large data-centre orders reinforce the AI spending cycle that underpins technology-heavy index funds.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "Black Box order",
+        "tone": "progress",
+        "channel": "AI data-centre capex",
+        "lands": "Jobs and wages",
+        "why": "New data-centre construction requires electricians, engineers and construction crews, adding demand for skilled labour.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "Kerch bridge attack",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "An attack on a Russian logistics bridge raises Black Sea war risk, which can lift crude and pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Kerch bridge attack",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Prices of imported goods",
+        "why": "Higher crude prices raise shipping and freight costs, feeding through to the prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Russia shadow war",
+        "tone": "risk",
+        "channel": "Cyber-defence spending",
+        "lands": "Jobs and wages",
+        "why": "Escalating hybrid attacks push governments and firms to hire cyber analysts, supporting demand for skilled workers.",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 3013,
+      "output_tokens": 9825
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "164 articles from 6 outlets, published Thu 7:00 a.m. to Fri 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,013 tokens in, 9,825 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [
+    "South China Morning Post feed failed: HTTPStatusError",
+    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price"
+  ],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "6,974.08",
+        "change": "\u22126.0%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 16",
+        "since_text": "Nov 16",
+        "size": 5.966488642354508,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,420.18",
+        "change": "\u22120.4%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 17",
+        "since_text": "Nov 16",
+        "size": 0.36548705495279477,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          },
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$83.33",
+        "change": "\u221210.3%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 10.301399354144248,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.33",
+        "change": "+1.6%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 11",
+        "since_text": "Nov 10",
+        "size": 1.6187956664147278,
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 159.65
+          },
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "4.90%",
+        "change": "\u221222 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 16",
+        "since_text": "Nov 16",
+        "size": 2.2,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 10.3%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-18",
+    "today": "2026-12-18",
+    "end": "2027-03-03",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-18",
+            4.75
+          ],
+          [
+            "2024-12-19",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-18",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-18",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.71,
+      "label": "2-yr yield 4.71%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 4 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.71% on Dec 16) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Dec 18."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$123.28",
+        "change": "+3.41%",
+        "dir": "up",
+        "date_text": "Dec 16",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 156.14
+          },
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          }
+        ],
+        "month": "\u221221.0%",
+        "stories": [
+          {
+            "title": "Senators Ask Nvidia\u2019s Board and Others to Testify",
+            "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+          },
+          {
+            "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+            "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html"
+          }
+        ],
+        "more": 3
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$266.00",
+        "change": "+1.31%",
+        "dir": "up",
+        "date_text": "Dec 16",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 283.72
+          },
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          }
+        ],
+        "month": "\u22126.2%",
+        "stories": [
+          {
+            "title": "Inside Google\u2019s Decision to Roll Out A.I. for Kids",
+            "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$677.91",
+        "change": "+3.07%",
+        "dir": "up",
+        "date_text": "Dec 16",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 626.41
+          },
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          }
+        ],
+        "month": "+8.2%",
+        "stories": [
+          {
+            "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          },
+          {
+            "title": "Meta\u2019s Muse wants to be the voice of your app",
+            "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$250.29",
+        "change": "\u22120.23%",
+        "dir": "down",
+        "date_text": "Dec 16",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 257.75
+          },
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          }
+        ],
+        "month": "\u22122.9%",
+        "stories": [
+          {
+            "title": "Amazon versus Walmart \u2013 the race for faster delivery",
+            "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+          },
+          {
+            "title": "Amazon versus Walmart \u2013 the race for faster delivery",
+            "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$7.30",
+        "change": "+5.49%",
+        "dir": "up",
+        "date_text": "Dec 16",
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 7.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          }
+        ],
+        "month": "+2.5%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why biased training data becomes biased decisions",
+    "steps": [
+      {
+        "label": "Data encodes history",
+        "detail": "Training examples reflect who was included, photographed and labelled in the past."
+      },
+      {
+        "label": "Model learns the pattern",
+        "detail": "The model optimises for those labels, including any skew built into them."
+      },
+      {
+        "label": "Errors land unevenly",
+        "detail": "Groups underrepresented in the training data get misclassified more often after deployment."
+      },
+      {
+        "label": "Scale turns into harm",
+        "detail": "Automated decisions then apply those errors to many people quickly."
+      }
+    ],
+    "explain": "AI models learn patterns from examples. If some groups appear rarely or are labelled unevenly, the model absorbs that skew as if it were normal. At deployment, the model can be confidently wrong more often for those groups. Automated systems then spread those errors at scale. Bias is not always added later; it is often built into the data.",
+    "today": "Rights groups say the UK Home Office's age-verification AI mistook hundreds of minor asylum seekers for adults, a case of training bias becoming a real decision.",
+    "remember": "A model inherits whatever its training examples systematically over-represent or under-represent.",
+    "story": {
+      "title": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+      "outlets": [
+        "The Guardian"
+      ]
+    },
+    "number": 30
+  },
+  "lead": {
+    "question": "Can hyperscaler data-centre orders keep growing?",
+    "bull": {
+      "headline": "Repeat orders can sustain the chain",
+      "points": [
+        "If the same hyperscaler keeps expanding, an additional US$140 million order points to repeat demand.",
+        "If total engagement of Rs 2,700 crore converts into revenue, the supplier gains scale.",
+        "If large cloud firms keep building capacity, data-centre suppliers can share in the growth."
+      ]
+    },
+    "bear": {
+      "headline": "One customer can reverse quickly",
+      "points": [
+        "If AI capex slows, a single hyperscaler customer can cut or delay orders quickly.",
+        "If the extra order is lumpy, the 11% share jump may price in business that does not arrive.",
+        "If rivals win the next contract, customer concentration means the supplier loses more than one order."
+      ]
+    },
+    "watch": "Watch whether the same hyperscaler places more orders or other customers join, and whether large cloud firms keep expanding data-centre spending plans.",
+    "story": {
+      "title": "Black Box shares jump 11% on additional Rs 1,400 crore order from US hyperscaler; total engagement reaches Rs 2,700 crore",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/black-box-shares-jump-11-on-additional-rs-1400-crore-order-from-us-hyperscaler-total-engagement-reaches-rs-2700-crore/articleshow/136840714.cms",
+      "outlets": [
+        "The Economic Times"
+      ]
+    }
+  },
+  "regions_held": 5,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+            "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+            "outlets": [
+              "BBC News"
+            ]
+          },
+          {
+            "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+            "outlets": [
+              "The Verge"
+            ]
+          },
+          {
+            "title": "This Little-Known Company Is Propping Up the A.I. Boom. What if It Collapses?",
+            "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "The shocking methane math of the data center boom",
+            "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+            "outlets": [
+              "MIT Technology Review"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "Senators Ask Nvidia\u2019s Board and Others to Testify",
+            "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+            "outlets": [
+              "The New York Times",
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "UK immigration used child refugees\u2019 images without consent to test AI age verification",
+            "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Congress found a guy they\u2019re madder at than Jensen Huang",
+            "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "163 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (41%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 18",
+      "status": "Ukraine strikes Kerch rail bridge; prisoner swap completed; Zelensky disputes Trump remark; talks with Macron in Paris.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "A peace deal, according to Trump and US envoys",
+          "leverage": "Missile and jet-powered drone strikes; sabotage in Europe; prisoner swap participation",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Prisoner returns and Paris talks with Macron; reject Trump's claim Ukraine does not want peace",
+          "leverage": "Strikes on Kerch rail bridge; arms supplies from Serbia through intermediaries",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Broker major prisoner swap; show results in peace talks; press Kyiv to negotiate",
+          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475"
+            }
+          ]
+        },
+        {
+          "name": "France",
+          "wants": "Host Ukraine talks with Zelensky",
+          "leverage": "Macron hosting Zelensky in Paris",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-18"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 18",
+      "status": "Egypt, Board of Peace sign Gaza police training deal; Hamas seeks to show power; Israel approves West Bank settlements; UN peacekeepers killed.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Ease diplomatic isolation; keep Gaza and Palestinian statehood policies",
+          "leverage": "New government; approval of West Bank settlement expansion",
+          "red_line": "Keeps old red lines on Gaza, Palestinian statehood and Iran",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Prove it remains the most powerful Palestinian group in Gaza",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html"
+            }
+          ]
+        },
+        {
+          "name": "Egypt, Board of Peace",
+          "wants": "Train new Gaza police force; advance plans for enclave",
+          "leverage": "Signed deal; optimism about working with Eisenkot",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+            }
+          ]
+        },
+        {
+          "name": "Palestinians",
+          "wants": "Challenge military aid to Israel in court",
+          "leverage": "Lawsuit invoking Leahy law, which bars aid for human rights violations",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-18"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 3,
+      "articles": 4,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 3,
+      "articles": 7,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 7,
+        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,297.07 on Dec 4, against 7,201.09 on Nov 24.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 5,
+        "question": "Will the Nasdaq close higher on Fri Nov 27 than its last close (23,879.20 on Nov 19)?",
+        "asked": "Nov 20",
+        "settles": "Fri Nov 27",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Closed at 24,129.50 on Nov 27, against 23,879.20 on Nov 19.",
+        "correct": true,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 3
+    },
+    "is_question_day": true
+  },
+  "concept_count": 30,
+  "built_line": "Built from 210 articles published Thu 7:00 a.m. to Fri 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (39,451 tokens) from those sources only; code rejects any number they don't contain."
+}
