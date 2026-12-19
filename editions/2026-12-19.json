@@ -2,11 +2,11 @@
   "date": "2026-12-19",
   "date_long": "Saturday, December 19, 2026",
   "number": 38,
-  "compiled": "10:04 a.m.",
+  "compiled": "10:09 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 10:04 a.m. to Sat 10:04 a.m. ET",
+  "window": "Fri 10:09 a.m. to Sat 10:09 a.m. ET",
   "read_minutes": 4,
-  "words": 946,
+  "words": 1006,
   "five": [
     {
       "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
@@ -50,7 +50,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 14.371,
+      "score": 14.363,
       "regions": [
         "us"
       ],
@@ -65,7 +65,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "A Manhattan jury convicted a soldier who helped capture Maduro of wire fraud over more than $400,000 in Polymarket bets; acquitted on four other charges."
+      "situation": "Gannon Ken Van Dyke, soldier on the team that captured Maduro, was convicted of wire fraud in Manhattan federal court; acquitted on four other charges."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -119,7 +119,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 14.237,
+      "score": 14.23,
       "regions": [
         "us"
       ],
@@ -129,7 +129,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson; he had admitted the shooting and apologized."
+      "situation": "Mangione was sentenced Friday to more than 35 years in federal prison for the 2024 shooting of UnitedHealthcare CEO Brian Thompson in Manhattan; he apologised."
     },
     {
       "title": "Trump ties future of US troops in South Korea to trade deficit",
@@ -163,7 +163,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.687,
+      "score": 10.679,
       "regions": [
         "us",
         "korea_taiwan"
@@ -182,7 +182,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Trump told South Korea\u2019s president US troops would be pulled unless the trade deficit is reduced; Seoul said both agreed to continue consultations."
+      "situation": "Trump told South Korea's Lee Jae Myung troops could be pulled unless the trade deficit is reduced; Seoul said the two agreed to continue consultations."
     },
     {
       "title": "Trump Says He Plans to Meet North Korea\u2019s Kim Jong-un \u2018Sometime Next Year\u2019",
@@ -216,7 +216,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 10.296,
+      "score": 10.288,
       "regions": [
         "us",
         "korea_taiwan"
@@ -232,7 +232,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Trump plans to meet Kim Jong-un sometime next year; he threatened to pull US troops unless South Korea spent more on defense."
+      "situation": "Trump said Friday, during a meeting with South Korea's president, that a meeting with Kim Jong-un would be scheduled sometime next year. No date given."
     },
     {
       "title": "Bengal coal mine death toll rises to 50",
@@ -266,7 +266,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.345,
+      "score": 9.338,
       "regions": [
         "eu"
       ],
@@ -276,7 +276,7 @@
       "where": "eu",
       "skip": false,
       "label": "Europe",
-      "situation": "The death toll from a West Bengal coal mine explosion rose to 50 after rescuers found eight more bodies underwater; eight workers remain missing."
+      "situation": "Toll in the Paschim Bardhaman, West Bengal coal mine explosion rose to 50 after rescuers found eight more bodies underwater; eight workers are still missing."
     }
   ],
   "regions": [
@@ -305,7 +305,7 @@
           }
         ],
         "published": "Dec 19",
-        "score": 8.411,
+        "score": 8.404,
         "regions": [
           "us"
         ],
@@ -348,7 +348,7 @@
             }
           ],
           "published": "Dec 19",
-          "score": 8.382,
+          "score": 8.375,
           "regions": [
             "us"
           ],
@@ -386,7 +386,7 @@
             }
           ],
           "published": "Dec 19",
-          "score": 8.244,
+          "score": 8.237,
           "regions": [
             "us",
             "china"
@@ -425,7 +425,7 @@
             }
           ],
           "published": "Dec 19",
-          "score": 8.08,
+          "score": 8.073,
           "regions": [
             "us"
           ],
@@ -441,7 +441,7 @@
           "label": "US"
         }
       ],
-      "why": "A US-backed corridor bypassing Russia and Iran could shift trade routes and supply chains across the South Caucasus and Central Asia."
+      "why": "Joining the US-backed corridor could reroute trade around Russia and Iran, changing shipping costs and supply chains across the region."
     }
   ],
   "stories": [
@@ -487,7 +487,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 14.371,
+      "score": 14.363,
       "regions": [
         "us"
       ],
@@ -555,7 +555,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 14.237,
+      "score": 14.23,
       "regions": [
         "us"
       ],
@@ -598,7 +598,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.687,
+      "score": 10.679,
       "regions": [
         "us",
         "korea_taiwan"
@@ -650,7 +650,7 @@
         }
       ],
       "published": "Dec 18",
-      "score": 10.296,
+      "score": 10.288,
       "regions": [
         "us",
         "korea_taiwan"
@@ -699,7 +699,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.345,
+      "score": 9.338,
       "regions": [
         "eu"
       ],
@@ -742,7 +742,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.288,
+      "score": 9.281,
       "regions": [
         "us"
       ],
@@ -790,7 +790,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 8.866,
+      "score": 8.858,
       "regions": [
         "us"
       ],
@@ -825,7 +825,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 8.689,
+      "score": 8.682,
       "regions": [
         "china",
         "us"
@@ -874,7 +874,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 8.687,
+      "score": 8.68,
       "regions": [
         "china"
       ],
@@ -888,15 +888,15 @@
       "label": "China"
     },
     {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they\u2019re stuck in immigration limbo",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas",
-      "short": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas",
+      "title": "\u2018Catastrophe\u2019: why the BBC funding row gripped the UK",
+      "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+      "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession",
+      "short": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive\u2026",
       "reports": [
         {
           "source": "The Guardian",
-          "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they\u2019re stuck in immigration limbo",
-          "text": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas"
+          "title": "\u2018Catastrophe\u2019: why the BBC funding row gripped the UK",
+          "text": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession"
         }
       ],
       "outlets": [
@@ -905,20 +905,20 @@
       "links": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration"
+          "url": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham"
         }
       ],
       "published": "Dec 19",
-      "score": 8.412,
+      "score": 8.488,
       "regions": [
         "eu"
       ],
       "topics": [
-        "markets"
+        "geopolitics"
       ],
       "places": [],
       "in_title": [
-        "markets"
+        "eu"
       ],
       "where": "eu",
       "skip": false,
@@ -1317,8 +1317,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "Korea trade troop link",
-        "detail": "Trump presses Seoul",
+        "label": "US-Korea trade pressure",
+        "detail": "Troops tied to deficit",
         "tone": "risk",
         "title": "Trump ties future of US troops in South Korea to trade deficit",
         "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
@@ -1329,60 +1329,63 @@
       },
       {
         "key": "e2",
-        "label": "China robot lead risk",
-        "detail": "Experts warn of US catch-up",
-        "tone": "neutral",
-        "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
-        "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
-        "outlets": [
-          "South China Morning Post"
-        ]
-      },
-      {
-        "key": "e3",
-        "label": "France passes budget",
-        "detail": "Protests test Lecornu",
+        "label": "France budget survives",
+        "detail": "Protests, fiscal strain",
         "tone": "risk",
         "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
         "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
         "outlets": [
           "The New York Times"
         ]
+      },
+      {
+        "key": "e3",
+        "label": "New Caucasus trade route",
+        "detail": "Turkey, Central Asia join",
+        "tone": "progress",
+        "title": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
+        "url": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
+        "outlets": [
+          "South China Morning Post"
+        ]
       }
     ],
     "channels": [
       {
-        "id": "tariff_risk",
-        "label": "Tariff risk",
+        "id": "import-tariffs",
+        "label": "Import tariffs",
         "fact": null,
         "sub": null
       },
       {
-        "id": "defense_spending",
-        "label": "Defense spending",
+        "id": "french-yields",
+        "label": "French bond yields",
         "fact": null,
         "sub": null
       },
       {
-        "id": "chip_demand",
-        "label": "Chip demand",
-        "fact": "NVDA",
-        "sub": "NVDA +2.50% \u00b7 Dec 18"
-      },
-      {
-        "id": "factory_automation",
-        "label": "Factory automation",
+        "id": "eurozone-growth",
+        "label": "Eurozone growth",
         "fact": null,
         "sub": null
       },
       {
-        "id": "bond_yields",
-        "label": "Bond yields",
-        "fact": "UST10Y",
-        "sub": "10-yr yield 4.99% \u00b7 Dec 17"
+        "id": "transport-costs",
+        "label": "Transport costs",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
+      {
+        "id": "savings",
+        "label": "Savings and bonds",
+        "sub": "deposit rates, bond yields",
+        "measure": "interest earned on savings and bonds",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
       {
         "id": "goods",
         "label": "Prices of imported goods",
@@ -1393,15 +1396,6 @@
         "effect": "bad"
       },
       {
-        "id": "tech",
-        "label": "Your tech stocks",
-        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
-        "measure": "the value of these stocks",
-        "good": "up",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
         "id": "funds",
         "label": "Your index funds",
         "sub": "S&P 500, Nasdaq, retirement",
@@ -1409,184 +1403,109 @@
         "good": "up",
         "direction": "down",
         "effect": "bad"
-      },
-      {
-        "id": "jobs",
-        "label": "Jobs and wages",
-        "sub": "hiring and pay",
-        "measure": "hiring and pay",
-        "good": "up",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "id": "savings",
-        "label": "Savings and bonds",
-        "sub": "deposit rates, bond yields",
-        "measure": "interest earned on savings and bonds",
-        "good": "up",
-        "direction": "up",
-        "effect": "good"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "tariff_risk",
+        "channel": "import-tariffs",
         "lands": "goods",
         "weight": 2,
-        "why": "Pressure over the trade imbalance raises the chance of tariffs on Korean imports, lifting prices of imported goods.",
+        "why": "US pressure on South Korea's trade surplus raises the risk of tariffs on Korean cars and electronics, lifting imported goods prices.",
         "direction": "up",
         "effect": "bad"
       },
       {
-        "event": "e1",
-        "channel": "defense_spending",
-        "lands": "funds",
-        "weight": 1,
-        "why": "Seoul may need to spend more on defense, potentially sending orders to US contractors held in broad index funds.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
         "event": "e2",
-        "channel": "chip_demand",
-        "lands": "tech",
-        "weight": 2,
-        "why": "Humanoid robot competition boosts demand for AI chips and cloud capacity, supporting the tech stocks you own.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "e2",
-        "channel": "factory_automation",
-        "lands": "jobs",
-        "weight": 1,
-        "why": "Faster deployment of humanoid robots could automate factory and warehouse tasks, softening hiring and wage growth.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "e2",
-        "channel": "factory_automation",
-        "lands": "goods",
-        "weight": 1,
-        "why": "Automated production may lower manufacturing costs over time, easing prices of imported goods.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "e3",
-        "channel": "bond_yields",
+        "channel": "french-yields",
         "lands": "savings",
         "weight": 2,
-        "why": "France's fragile fiscal outlook can lift European bond yields, increasing the interest earned on savings and bonds.",
+        "why": "A budget passed under fiscal stress keeps investors focused on France's borrowing needs, pushing sovereign bond yields higher.",
         "direction": "up",
         "effect": "good"
       },
       {
-        "event": "e3",
-        "channel": "bond_yields",
+        "event": "e2",
+        "channel": "eurozone-growth",
         "lands": "funds",
-        "weight": 2,
-        "why": "Higher European borrowing costs and protest uncertainty could weigh on regional profits and broad index funds.",
+        "weight": 1,
+        "why": "Fiscal tightening and renewed protests weigh on French demand and euro-area growth, a drag on global equity exposure in index funds.",
         "direction": "down",
         "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "transport-costs",
+        "lands": "goods",
+        "weight": 1,
+        "why": "A new US-backed route bypassing Russia and Iran lowers transit costs and shipping risk, easing prices of imported goods over time.",
+        "direction": "down",
+        "effect": "good"
       }
     ],
     "rows": [
-      "Korea trade troop link \u2192 Tariff risk \u2192 Prices of imported goods (notable)",
-      "Korea trade troop link \u2192 Defense spending \u2192 Your index funds (minor)",
-      "China robot lead risk \u2192 Chip demand \u2192 Your tech stocks (notable)",
-      "China robot lead risk \u2192 Factory automation \u2192 Jobs and wages (minor)",
-      "China robot lead risk \u2192 Factory automation \u2192 Prices of imported goods (minor)",
-      "France passes budget \u2192 Bond yields \u2192 Savings and bonds (notable)",
-      "France passes budget \u2192 Bond yields \u2192 Your index funds (notable)"
+      "US-Korea trade pressure \u2192 Import tariffs \u2192 Prices of imported goods (notable)",
+      "France budget survives \u2192 French bond yields \u2192 Savings and bonds (notable)",
+      "France budget survives \u2192 Eurozone growth \u2192 Your index funds (minor)",
+      "New Caucasus trade route \u2192 Transport costs \u2192 Prices of imported goods (minor)"
     ],
     "how": [
       {
-        "event": "Korea trade troop link",
+        "event": "US-Korea trade pressure",
         "tone": "risk",
-        "channel": "Tariff risk",
+        "channel": "Import tariffs",
         "lands": "Prices of imported goods",
-        "why": "Pressure over the trade imbalance raises the chance of tariffs on Korean imports, lifting prices of imported goods.",
+        "why": "US pressure on South Korea's trade surplus raises the risk of tariffs on Korean cars and electronics, lifting imported goods prices.",
         "direction": "up",
         "effect": "bad"
       },
       {
-        "event": "Korea trade troop link",
+        "event": "France budget survives",
         "tone": "risk",
-        "channel": "Defense spending",
-        "lands": "Your index funds",
-        "why": "Seoul may need to spend more on defense, potentially sending orders to US contractors held in broad index funds.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "China robot lead risk",
-        "tone": "neutral",
-        "channel": "Chip demand",
-        "lands": "Your tech stocks",
-        "why": "Humanoid robot competition boosts demand for AI chips and cloud capacity, supporting the tech stocks you own.",
-        "direction": "up",
-        "effect": "good"
-      },
-      {
-        "event": "China robot lead risk",
-        "tone": "neutral",
-        "channel": "Factory automation",
-        "lands": "Jobs and wages",
-        "why": "Faster deployment of humanoid robots could automate factory and warehouse tasks, softening hiring and wage growth.",
-        "direction": "down",
-        "effect": "bad"
-      },
-      {
-        "event": "China robot lead risk",
-        "tone": "neutral",
-        "channel": "Factory automation",
-        "lands": "Prices of imported goods",
-        "why": "Automated production may lower manufacturing costs over time, easing prices of imported goods.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "France passes budget",
-        "tone": "risk",
-        "channel": "Bond yields",
+        "channel": "French bond yields",
         "lands": "Savings and bonds",
-        "why": "France's fragile fiscal outlook can lift European bond yields, increasing the interest earned on savings and bonds.",
+        "why": "A budget passed under fiscal stress keeps investors focused on France's borrowing needs, pushing sovereign bond yields higher.",
         "direction": "up",
         "effect": "good"
       },
       {
-        "event": "France passes budget",
+        "event": "France budget survives",
         "tone": "risk",
-        "channel": "Bond yields",
+        "channel": "Eurozone growth",
         "lands": "Your index funds",
-        "why": "Higher European borrowing costs and protest uncertainty could weigh on regional profits and broad index funds.",
+        "why": "Fiscal tightening and renewed protests weigh on French demand and euro-area growth, a drag on global equity exposure in index funds.",
         "direction": "down",
         "effect": "bad"
+      },
+      {
+        "event": "New Caucasus trade route",
+        "tone": "progress",
+        "channel": "Transport costs",
+        "lands": "Prices of imported goods",
+        "why": "A new US-backed route bypassing Russia and Iran lowers transit costs and shipping risk, easing prices of imported goods over time.",
+        "direction": "down",
+        "effect": "good"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 6294,
-      "output_tokens": 17565
+      "input_tokens": 3139,
+      "output_tokens": 9208
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "209 articles from 7 outlets, published Fri 10:04 a.m. to Sat 10:04 a.m. ET.",
+    "213 articles from 7 outlets, published Fri 10:09 a.m. to Sat 10:09 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,294 tokens in, 17,565 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,139 tokens in, 9,208 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "daily",
   "sparks": {
@@ -2339,11 +2258,11 @@
             "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
           },
           {
-            "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"
+            "title": "Nvidia\u2019s Board Tells Congress It Had to Bring Jensen Huang Back",
+            "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
           }
         ],
-        "more": 2
+        "more": 1
       },
       {
         "ticker": "GOOGL",
@@ -2779,63 +2698,61 @@
     "note": null
   },
   "concept": {
-    "title": "How security guarantees become trade leverage",
+    "title": "Why shipment leadership can still lose the frontier",
     "steps": [
       {
-        "label": "Ally needs the shield",
-        "detail": "South Korea relies on US troops as a security guarantee."
+        "label": "Volume is a different moat",
+        "detail": "Making many robots cheaply rewards factories, suppliers and assembly know-how, not the smartest software."
       },
       {
-        "label": "Patron links issues",
-        "detail": "Washington ties the troops' future to trade imbalance and defense costs."
+        "label": "Shipments buy iteration",
+        "detail": "Each unit sold funds improvements and data, so today's volume can shape tomorrow's capability."
       },
       {
-        "label": "Ally faces a choice",
-        "detail": "Seoul can spend more, concede on trade, or accept a weaker shield."
+        "label": "Frontier shifts the contest",
+        "detail": "If the next round is decided by general capability, volume leaders must match frontier AI, not output."
       },
       {
-        "label": "Risk gets repriced",
-        "detail": "Uncertainty about the troops can raise security risk and market risk."
+        "label": "Leads can trade places",
+        "detail": "Leadership in hardware shipments offers little protection when the winning ingredient changes."
       }
     ],
-    "explain": "A security guarantee is a promise to defend an ally, but it is not unconditional. The patron paying for that promise can attach conditions, turning defense into a bargaining lever. The ally then chooses between spending more, conceding on trade, or living with a weaker shield. Markets watch because the linkage makes security policy less predictable.",
-    "today": "Trump pressed South Korea over its trade imbalance and troop costs, showing how a security guarantee can become a trade lever.",
-    "remember": "A security guarantee can become a bargaining chip when the patron pays.",
+    "explain": "Two kinds of advantage are at stake. Scale makes a country the cheapest, most prolific producer; frontier capability makes its product decide what it can do. The two grow by different logic, and neither substitutes for the other, so a country can dominate production today and still follow whoever builds the underlying intelligence.",
+    "today": "Industry experts warn China, which dominates humanoid shipments, could lose the lead to the US, which leads the frontier AI race.",
+    "remember": "Volume wins the market; frontier capability wins the next round.",
     "story": {
-      "title": "Trump ties future of US troops in South Korea to trade deficit",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "title": "China could lose the lead in humanoid robot race against US, industry experts warn",
+      "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
       "outlets": [
-        "The Guardian",
         "South China Morning Post"
       ]
     },
     "number": 31
   },
   "lead": {
-    "question": "Does this fraud verdict damage prediction markets?",
+    "question": "Does tying troops to the trade deficit change the alliance?",
     "bull": {
-      "headline": "Verdict cleans up prediction markets",
+      "headline": "Allies buy more, alliance holds",
       "points": [
-        "If the prosecution deters misuse of military secrets, bettors can trust prices more.",
-        "If platforms tighten monitoring, outside users may return to prediction markets.",
-        "If courts clarify insider rules, prediction markets gain legitimacy with mainstream finance."
+        "If Seoul pledges more defense spending, the troop question may be settled without a withdrawal.",
+        "If trade talks narrow the imbalance, the cost of troops and trade friction can be handled separately.",
+        "If the two presidents keep consulting, investors price a bargaining process rather than a break."
       ]
     },
     "bear": {
-      "headline": "Fraud case deepens market distrust",
+      "headline": "Troops become a trade bargaining chip",
       "points": [
-        "If traders suspect insiders can win with hidden information, they may avoid these markets.",
-        "If military secrets keep appearing in bets, regulators may restrict prediction markets.",
-        "If Polymarket is linked to fraud headlines, partners and users could pull back."
+        "If the deficit stays linked to troops, Seoul may face terms on defense and trade it would not otherwise accept.",
+        "If troop cost is tied to trade outcomes, the security commitment looks conditional and harder for firms to plan around.",
+        "If consultations end without a package, that ambiguity itself becomes a risk for companies exposed to Korea."
       ]
     },
-    "watch": "Watch whether prosecutors pursue more insider-betting cases or prediction platforms announce new information controls.",
+    "watch": "Watch whether Seoul announces new troop-cost or trade commitments during the continued consultations, and whether both sides describe them as a package.",
     "story": {
-      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+      "title": "Trump ties future of US troops in South Korea to trade deficit",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
       "outlets": [
-        "BBC News",
-        "CBC News",
+        "The Guardian",
         "South China Morning Post"
       ]
     }
@@ -2915,7 +2832,7 @@
       "fresh": true,
       "updated_text": "Dec 19",
       "status": "US approves US$6 billion arms sale and advances nearly $7 billion, bypassing Congress; Egypt and Board of Peace sign Gaza police training deal.",
-      "market_impact": 2,
+      "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
@@ -2924,16 +2841,16 @@
           "red_line": "Maintains previous red lines on Gaza, Palestinian statehood and Iran",
           "links": [
             {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064"
+            },
+            {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
             },
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/defence/trumps-7-billion-israel-arms-push-packs-40000-bombs-20000-warheads-and-1-billion-in-missiles-despite-congressional-objections/articleshow/136867397.cms"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html"
             }
           ]
         },
@@ -2951,8 +2868,8 @@
         },
         {
           "name": "Egypt, Board of Peace",
-          "wants": "Train new Gaza police force; advance plans for enclave",
-          "leverage": "Signed deal; optimism about working with Eisenkot",
+          "wants": "Train new Gaza police force; advance plan for transfer of rule from Hamas",
+          "leverage": "Signed deal to train new Gaza police force in Egypt",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3128,10 +3045,6 @@
             {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
             }
           ]
         },
@@ -3226,7 +3139,7 @@
       "side": "left",
       "outlets": 5,
       "articles": 6,
-      "impact": 2
+      "impact": 1
     }
   ],
   "weekly": null,
@@ -3342,5 +3255,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 236 articles published Fri 10:04 a.m. to Sat 10:04 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (57,954 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 240 articles published Fri 10:09 a.m. to Sat 10:09 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (44,112 tokens) from those sources only; code rejects any number they don't contain."
 }
