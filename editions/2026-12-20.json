@@ -2,114 +2,55 @@
   "date": "2026-12-20",
   "date_long": "Sunday, December 20, 2026",
   "number": 39,
-  "compiled": "7:00 a.m.",
+  "compiled": "10:12 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 7:00 a.m. to Sun 7:00 a.m. ET",
+  "window": "Sat 10:12 a.m. to Sun 10:12 a.m. ET",
   "read_minutes": 5,
-  "words": 1063,
+  "words": 1069,
   "five": [
     {
-      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-      "summary": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026",
-      "short": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze.\u2026",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "short": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
         },
         {
-          "source": "CBC News",
-          "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-          "text": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
+          "source": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
         },
         {
-          "source": "South China Morning Post",
-          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "text": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026"
+          "source": "The New York Times",
+          "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
+          "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia\u2019s supporters."
         }
       ],
       "outlets": [
         "bbc",
-        "cbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 13.81,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
-    },
-    {
-      "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-      "short": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former\u2026",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies",
-          "text": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
-        },
-        {
-          "source": "NPR",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-          "text": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally."
-        }
-      ],
-      "outlets": [
-        "cbc",
         "npr",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
         },
         {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
         }
       ],
-      "published": "Dec 19",
-      "score": 13.537,
+      "published": "Dec 20",
+      "score": 13.952,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -167,7 +108,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.455,
+      "score": 13.188,
       "regions": [
         "us"
       ],
@@ -224,7 +165,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 12.167,
+      "score": 11.9,
       "regions": [
         "us",
         "eu"
@@ -240,6 +181,51 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
+      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Hasina accuses Bangladesh forces of massacre",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 11.493,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -273,7 +259,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.853,
+      "score": 10.586,
       "regions": [
         "us"
       ],
@@ -289,434 +275,51 @@
       "label": "US"
     }
   ],
-  "regions": [
-    {
-      "key": "us",
-      "label": "United States",
-      "story": {
-        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-        "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-        "summary": "President Trump\u2019s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-        "short": "President Trump\u2019s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-        "reports": [
-          {
-            "source": "The New York Times",
-            "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-            "text": "President Trump\u2019s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil."
-          }
-        ],
-        "outlets": [
-          "nyt"
-        ],
-        "links": [
-          {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
-          }
-        ],
-        "published": "Dec 20",
-        "score": 8.333,
-        "regions": [
-          "us"
-        ],
-        "topics": [
-          "markets",
-          "geopolitics"
-        ],
-        "places": [],
-        "in_title": [
-          "us",
-          "markets"
-        ],
-        "where": "us",
-        "skip": false,
-        "label": "US"
-      },
-      "more": [
-        {
-          "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
-          "summary": "The United States Senate failed to advance an estimated US$1 trillion defence policy bill early on Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay rises for the troops and other military priorities. Despite a\u2026",
-          "short": "The United States Senate failed to advance an estimated US$1 trillion defence policy bill early on Sunday, ending for now what has been a 65-year\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
-              "text": "The United States Senate failed to advance an estimated US$1 trillion defence policy bill early on Sunday, ending for now what has been a 65-year record of Congress approving the annual package that sets pay rises for the troops and other military priorities. Despite a\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget"
-            }
-          ],
-          "published": "Dec 20",
-          "score": 8.332,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics",
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "markets"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-          "summary": "The Senate passed the legislation, clearing it for President Trump\u2019s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-          "short": "The Senate passed the legislation, clearing it for President Trump\u2019s signature, in an effort to stem what lawmakers described as chaos in the world of\u2026",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-              "text": "The Senate passed the legislation, clearing it for President Trump\u2019s signature, in an effort to stem what lawmakers described as chaos in the world of college sports."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
-            }
-          ],
-          "published": "Dec 20",
-          "score": 8.071,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        },
-        {
-          "title": "Cuba fires back at Trump\u2019s toppling threats with \u2018hell on Earth\u2019 warning",
-          "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning",
-          "summary": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find \u201chell on Earth\u201d, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana\u2026",
-          "short": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find \u201chell on Earth\u201d, delivering a stark response to threats from his US\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Cuba fires back at Trump\u2019s toppling threats with \u2018hell on Earth\u2019 warning",
-              "text": "President Miguel Diaz-Canel vowed on Saturday that anyone who attacks Cuba would find \u201chell on Earth\u201d, delivering a stark response to threats from his US counterpart Donald Trump. Diaz-Canel said he did not want a military confrontation with the United States but cautioned that Havana\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
-            }
-          ],
-          "published": "Dec 19",
-          "score": 7.812,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "us"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "US"
-        }
-      ],
-      "why": "A US deal with a Venezuelan billionaire brings closer US control over foreign oil, potentially affecting crude prices."
-    }
-  ],
+  "regions": [],
   "stories": [
     {
-      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-      "summary": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026",
-      "short": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze.\u2026",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "short": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-          "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "text": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
         },
         {
-          "source": "CBC News",
-          "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-          "text": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
+          "source": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
         },
         {
-          "source": "South China Morning Post",
-          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "text": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026"
+          "source": "The New York Times",
+          "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
+          "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia\u2019s supporters."
         }
       ],
       "outlets": [
         "bbc",
-        "cbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 13.81,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
-    },
-    {
-      "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-      "short": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former\u2026",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies",
-          "text": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
-        },
-        {
-          "source": "NPR",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
-          "text": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally."
-        }
-      ],
-      "outlets": [
-        "cbc",
         "npr",
         "nyt"
       ],
       "links": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
         },
         {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 13.537,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
-      "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
-      "short": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-        },
-        {
-          "source": "CBC News",
-          "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
-          "text": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
-          "text": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her. \u201cYour accusations and innuendo are lies, [Thomas] Massie."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 13.455,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "summary": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "short": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
-        },
-        {
-          "source": "The New York Times",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 12.167,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "russia_ukraine"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
-      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu",
-      "short": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "Israel sees mass protests after Netanyahu's exit",
-          "text": ""
-        },
-        {
-          "source": "The Guardian",
-          "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
-          "text": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu"
-        }
-      ],
-      "outlets": [
-        "et",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/thousands-rally-in-israels-largest-anti-government-protest-since-prime-minister-gadi-eisenkot-took-office/articleshow/136887827.cms"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
         }
       ],
       "published": "Dec 20",
-      "score": 11.958,
+      "score": 13.952,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -744,6 +347,11 @@
           "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
         },
         {
+          "source": "The New York Times",
+          "title": "Eisenkot Vows No \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
+          "text": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets."
+        },
+        {
           "source": "South China Morning Post",
           "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot\u2019s government",
           "text": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel\u2019s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire \u200con the road, injuring 29 police officers."
@@ -751,6 +359,7 @@
       ],
       "outlets": [
         "bbc",
+        "nyt",
         "scmp"
       ],
       "links": [
@@ -759,12 +368,16 @@
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
         },
         {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+        },
+        {
           "name": "South China Morning Post",
           "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
         }
       ],
       "published": "Dec 20",
-      "score": 10.936,
+      "score": 13.839,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -779,6 +392,273 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East"
+    },
+    {
+      "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+      "short": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Israel PM decries 'violent witch hunt' against Arabs as anti-government unrest intensifies",
+          "text": "Thousands of anti-government protesters in Israel gathered on Saturday night for their largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
+        },
+        {
+          "source": "NPR",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "text": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Thousands Demonstrate Against Eisenkot\u2019s Government in Israel",
+          "text": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israel-protests-arabs-government-netanyahu-9.7468973"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.27,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+      "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+      "short": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+        },
+        {
+          "source": "CBC News",
+          "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+          "text": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
+          "text": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her. \u201cYour accusations and innuendo are lies, [Thomas] Massie."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.188,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "summary": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "short": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
+        {
+          "source": "The New York Times",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 11.9,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "us",
+        "russia_ukraine"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv",
+      "short": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Israel sees mass protests after Netanyahu's exit",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
+          "text": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv"
+        }
+      ],
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/thousands-rally-in-israels-largest-anti-government-protest-since-prime-minister-gadi-eisenkot-took-office/articleshow/136887827.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 11.691,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
+      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Hasina accuses Bangladesh forces of massacre",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 11.493,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -812,7 +692,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.853,
+      "score": 10.586,
       "regions": [
         "us"
       ],
@@ -826,6 +706,55 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
+      "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+      "short": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+          "text": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "text": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 10.543,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
     },
     {
       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
@@ -859,7 +788,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.546,
+      "score": 9.279,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -874,79 +803,6 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine"
-    },
-    {
-      "title": "Sonia Gandhi India\u2019s Rajmata: Karnataka CM",
-      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/sonia-gandhi-indias-rajmata-bjp-targeting-her-out-of-political-vendetta-karnataka-cm-shivakumar/articleshow/136894658.cms",
-      "summary": "Bengaluru: Karnataka Chief Minister DK Shivakumar on Sunday accused the BJP of targeting Congress leader Sonia Gandhi out of political vendetta, describing her as the country's \u201cRajmata\u201d (Queen Mother) who sacrificed the opportunity to become Prime Minister.Speaking to reporters in Bengaluru, Shivakumar said Sonia Gandhi\u2026",
-      "short": "Bengaluru: Karnataka Chief Minister DK Shivakumar on Sunday accused the BJP of targeting Congress leader Sonia Gandhi out of political vendetta, describing her as the\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "Sonia Gandhi India\u2019s Rajmata: Karnataka CM",
-          "text": "Bengaluru: Karnataka Chief Minister DK Shivakumar on Sunday accused the BJP of targeting Congress leader Sonia Gandhi out of political vendetta, describing her as the country's \u201cRajmata\u201d (Queen Mother) who sacrificed the opportunity to become Prime Minister.Speaking to reporters in Bengaluru, Shivakumar said Sonia Gandhi\u2026"
-        }
-      ],
-      "outlets": [
-        "et"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/sonia-gandhi-indias-rajmata-bjp-targeting-her-out-of-political-vendetta-karnataka-cm-shivakumar/articleshow/136894658.cms"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 8.437,
-      "regions": [
-        "india",
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "india"
-      ],
-      "where": "india",
-      "skip": false,
-      "label": "India"
-    },
-    {
-      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
-      "short": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of\u2026",
-      "reports": [
-        {
-          "source": "The New York Times",
-          "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-          "text": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity."
-        }
-      ],
-      "outlets": [
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 8.334,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US"
     }
   ],
   "markets": {
@@ -1341,7 +1197,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "189 articles from 7 outlets, published Sat 7:00 a.m. to Sun 7:00 a.m. ET.",
+    "199 articles from 7 outlets, published Sat 10:12 a.m. to Sun 10:12 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2523,7 +2379,7 @@
     "priced": 5,
     "note": null
   },
-  "regions_held": 6,
+  "regions_held": 7,
   "ai": {
     "buckets": [
       {
@@ -2551,10 +2407,10 @@
             ]
           },
           {
-            "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+            "title": "'Prepare for war': NATO tells Microsoft, others",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/prepare-for-war-nato-tells-microsoft-palo-alto-networks-as-canada-urges-residents-to-stock-food-cash-amid-ai-doomsday-fears-new-zealand-issues-survival-guidelines/articleshow/136897127.cms",
             "outlets": [
-              "South China Morning Post"
+              "The Economic Times"
             ]
           },
           {
@@ -2571,10 +2427,24 @@
         "label": "Jobs and hiring",
         "items": [
           {
+            "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
             "title": "'AI may take jobs, taxes must pay the price'",
             "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms",
             "outlets": [
               "The Economic Times"
+            ]
+          },
+          {
+            "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+            "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+            "outlets": [
+              "The Guardian"
             ]
           }
         ]
@@ -2597,8 +2467,8 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "US approves US$6 billion arms sale to Israel, bypassing Congress, and advances US$7 billion; Israel protests; Egypt Gaza police deal stands.",
-      "market_impact": 1,
+      "status": "Mass protests in Israel against Eisenkot's government turn violent; Hezbollah supporters in Beirut rally against disarmament plans.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Israel",
@@ -2607,16 +2477,16 @@
           "red_line": "Maintains previous red lines on Gaza, Palestinian statehood and Iran",
           "links": [
             {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            },
+            {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
-            },
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
             }
           ]
         },
@@ -2668,13 +2538,74 @@
       "updated": "2026-12-20"
     },
     {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 20",
+      "status": "Ukraine strikes Kerch Bridge again, halting rail traffic; Zelensky urges extended ceasefire; Russia steps up sabotage in Europe; Kyiv car-bomb suspect identified.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report",
+          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace",
+          "leverage": "Strikes on Kerch rail bridge",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war",
+          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-20"
+    },
+    {
       "key": "hormuz",
       "conflict": "Iran and the Gulf",
       "label": "Strait of Hormuz",
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; defense bill stalls; coal use at record high.",
+      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; defense bill stalls; Iran uses gold to evade sanctions.",
       "market_impact": 3,
       "actors": [
         {
@@ -2686,10 +2617,6 @@
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
             },
             {
               "name": "The New York Times",
@@ -2704,16 +2631,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
-            },
-            {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
             },
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy"
             }
           ]
         },
@@ -2746,75 +2673,6 @@
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
-            }
-          ]
-        }
-      ],
-      "updated": "2026-12-20"
-    },
-    {
-      "key": "donbas",
-      "conflict": "Russia and Ukraine",
-      "label": "Donbas",
-      "moves": "gas and grain",
-      "fresh": true,
-      "updated_text": "Dec 20",
-      "status": "Ukraine strikes Kerch Bridge again, urges extended ceasefire; Russia steps up sabotage; Zaluzhnyi resigns as UK ambassador; Kyiv car-bomb suspect identified.",
-      "market_impact": 2,
-      "actors": [
-        {
-          "name": "Russia",
-          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report",
-          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
-            }
-          ]
-        },
-        {
-          "name": "Ukraine",
-          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace",
-          "leverage": "Strikes on Kerch rail bridge",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war",
-          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
             }
           ]
         }
@@ -2855,8 +2713,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 2,
-      "articles": 3,
+      "outlets": 4,
+      "articles": 6,
       "impact": 2
     },
     {
@@ -2892,77 +2750,77 @@
       "moves": "regional risk",
       "side": "left",
       "outlets": 7,
-      "articles": 12,
-      "impact": 1
+      "articles": 16,
+      "impact": 2
     }
   ],
   "weekly": {
     "week": [
       {
-        "headline": "G20 closes, Ukraine dominates",
-        "line": "Trump confirmed a Modi meeting and said Putin wants a deal but Zelenskyy does not; the summit made little progress on AI regulation.",
+        "headline": "G20 ends: Ukraine, little AI",
+        "line": "Leaders met in Miami as Trump confirmed a Modi meeting, Xi and Takaichi spoke, Ukraine dominated, and AI regulation saw little progress.",
         "story": {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+          "title": "Trump confirms meeting with Modi at G20 summit",
+          "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
         }
       },
       {
-        "headline": "Congress overrides Epstein veto",
-        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of a bill that would force release of more Epstein files.",
+        "headline": "Black Sea attacks on shipping",
+        "line": "Romania\u2019s president accused Russia of drone attacks that struck three merchant ships in the Black Sea, leaving one ablaze, as Europe worries about escalation.",
         "story": {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
         }
       },
       {
-        "headline": "Nvidia CEO admits more affairs",
-        "line": "Jensen Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing, intensifying scrutiny of his suitability to lead Nvidia.",
+        "headline": "Nvidia CEO discloses more affairs",
+        "line": "Jensen Huang admitted multiple affairs with foreign nationals at a classified congressional hearing, raising questions about his suitability to lead Nvidia.",
         "story": {
           "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
         }
       },
       {
-        "headline": "Largest Ukraine prisoner swap",
-        "line": "Ukraine and Russia exchanged over 2,000 prisoners-of-war in Belarus, with US envoys Kushner and Witkoff attending and hailing a breakthrough.",
+        "headline": "Congress overrides Epstein veto",
+        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump\u2019s veto of a bill forcing release of more Epstein files; Trump said he has 'nothing to hide'.",
         "story": {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
         }
       },
       {
-        "headline": "India-EU trade pact signed",
-        "line": "India and the EU signed a free trade agreement; an interim US-India pact at the G20 targeted US$500 billion in bilateral trade by 2030.",
+        "headline": "Senate averts US government shutdown",
+        "line": "The Senate passed stopgap legislation hours before a midnight deadline, funding most agencies through March 19 and placing no restrictions on the Iran war.",
         "story": {
-          "title": "India-US trade deal: Motilal Oswal picks 30 stocks",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-motilal-oswal-picks-over-30-stocks-from-10-sectors-as-key-beneficiaries/articleshow/136783455.cms"
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
         }
       }
     ],
     "deep_dive": {
-      "title": "The G20 summit: Ukraine, trade and AI",
+      "title": "G20 in Miami: Handshakes, Ukraine and AI",
       "paragraphs": [
-        "The Group of 20 summit in Miami ended with Ukraine dominating discussion and little progress on AI regulation. President Trump confirmed a meeting with Modi and said Putin wants a deal while Zelenskyy does not. Xi Jinping attended, and Japan's Sanae Takaichi approached him for a handshake after a diplomatic row over Taiwan.",
-        "The summit was held at the president's own golf course, and the Trump administration set an assertive America First tone. Putin joined remotely, and Ukraine was not invited; Trump said Russia is a member of the G20 while Zelenskyy is not. The meeting also produced an interim US-India pact targeting US$500 billion in bilateral trade by 2030, though tariff terms and concessions remained unresolved.",
-        "Leaders and exporters watched the summit for signals on trade and security. India and the European Union also signed a free trade agreement that lowers tariffs on most goods and expands access to services markets, giving Indian exporters preferential access for products including textiles, leather and footwear. AI companies and regulators saw little progress on AI rules.",
-        "Watch the fine print of the US-India pact and the India-EU agreement, including tariff rates and quotas. Watch whether Ukraine diplomacy moves beyond the prisoner exchange that US envoys attended. On AI, the summit offered little to suggest rules will advance soon."
+        "The G20 met in Miami at a golf course owned by President Trump, with an America First tone. Trump confirmed he would meet India\u2019s Modi, said Putin would join remotely, and noted that Russia is a G20 member while Ukraine\u2019s Zelenskyy was not invited. Xi Jinping attended with a delegation.",
+        "The summit produced symbolic contacts. Japan\u2019s Sanae Takaichi approached Xi for a handshake, and the two held a rare face-to-face conversation more than a year after a diplomatic row over Taiwan sent relations into a tailspin. Trump also confirmed a meeting with Modi. These contacts matter because they show which bilateral channels remain open even when the wider summit makes little progress.",
+        "Ukraine dominated the two-day event, but there was little progress on AI regulation. Trump closed the summit saying Putin wants a deal but Zelenskyy does not. For markets and the AI industry, the signal is that leaders are discussing the technology without agreeing new rules, while the war\u2019s diplomacy and escalation continue to set the geopolitical backdrop.",
+        "The summit matters to investors watching AI regulation, to Ukraine and its European supporters, and to Japan and China. Watch whether Trump\u2019s meeting with Modi produces concrete commitments, whether Ukraine talks advance after the large prisoner swap, and whether AI regulation moves from discussion to proposals. Also watch Japan-China contacts after the Taiwan row."
       ],
-      "takeaway": "Leaders can agree trade frameworks and exchange courtesies while leaving AI rules and difficult tariff details unresolved.",
+      "takeaway": "A handshake is not a deal: watch follow-through on Ukraine and AI rules, not summit atmospherics.",
       "story": {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "title": "Trump confirms meeting with Modi at G20 summit",
+        "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms",
         "links": [
           {
-            "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
           },
           {
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance/articleshow/136775742.cms"
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
           },
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+            "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
           }
         ]
       }
@@ -2973,7 +2831,7 @@
       "source": "Foreign Affairs",
       "text": "Why existing tech regulations fall short.",
       "published": "Dec 16",
-      "why": "With G20 leaders making little progress on AI regulation, this piece asks why existing tech regulations fall short."
+      "why": "With G20 leaders making little progress on AI rules, this piece examines why existing tech regulations fall short."
     }
   },
   "week_concepts": [
@@ -3252,5 +3110,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 214 articles published Sat 7:00 a.m. to Sun 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (32,786 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 216 articles published Sat 10:12 a.m. to Sun 10:12 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (29,242 tokens) from those sources only; code rejects any number they don't contain."
 }
