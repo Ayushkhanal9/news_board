@@ -2,11 +2,11 @@
   "date": "2026-12-20",
   "date_long": "Sunday, December 20, 2026",
   "number": 39,
-  "compiled": "10:38 a.m.",
+  "compiled": "10:43 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 10:38 a.m. to Sun 10:38 a.m. ET",
+  "window": "Sat 10:43 a.m. to Sun 10:43 a.m. ET",
   "read_minutes": 5,
-  "words": 1036,
+  "words": 1039,
   "five": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -50,7 +50,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.917,
+      "score": 13.909,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -108,7 +108,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.153,
+      "score": 13.145,
       "regions": [
         "us"
       ],
@@ -165,7 +165,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.864,
+      "score": 11.857,
       "regions": [
         "us",
         "eu"
@@ -181,51 +181,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
-      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "Hasina accuses Bangladesh forces of massacre",
-          "text": ""
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
-        }
-      ],
-      "outlets": [
-        "et",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 11.457,
-      "regions": [
-        "india"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "india",
-      "skip": false,
-      "label": "India"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -259,7 +214,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.551,
+      "score": 10.544,
       "regions": [
         "us"
       ],
@@ -273,6 +228,54 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
+      "short": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "text": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 9.236,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
     }
   ],
   "regions": [],
@@ -319,7 +322,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.917,
+      "score": 13.909,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -377,7 +380,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.804,
+      "score": 13.796,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -435,7 +438,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.234,
+      "score": 13.227,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -493,7 +496,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.153,
+      "score": 13.145,
       "regions": [
         "us"
       ],
@@ -550,7 +553,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.864,
+      "score": 11.857,
       "regions": [
         "us",
         "eu"
@@ -599,7 +602,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.655,
+      "score": 11.648,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -614,51 +617,6 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East"
-    },
-    {
-      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
-      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "Hasina accuses Bangladesh forces of massacre",
-          "text": ""
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
-        }
-      ],
-      "outlets": [
-        "et",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/sheikh-hasina-accuses-bangladesh-forces-of-massacre-as-government-reports-eight-deaths-in-clashes/articleshow/136894809.cms"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 11.457,
-      "regions": [
-        "india"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [],
-      "where": "india",
-      "skip": false,
-      "label": "India"
     },
     {
       "title": "Vance calls out hecklers as he's booed at conservative conference",
@@ -692,7 +650,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.551,
+      "score": 10.544,
       "regions": [
         "us"
       ],
@@ -706,55 +664,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
-      "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
-      "short": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that\u2026",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-          "text": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-          "text": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026"
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 10.508,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
@@ -788,7 +697,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.244,
+      "score": 9.236,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -803,6 +712,79 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine"
+    },
+    {
+      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
+      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 8.45,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+      "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+      "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin.",
+      "short": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded.\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+          "text": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin."
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 8.356,
+      "regions": [
+        "china",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "china"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
     }
   ],
   "markets": {
@@ -1197,7 +1179,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "199 articles from 7 outlets, published Sat 10:38 a.m. to Sun 10:38 a.m. ET.",
+    "198 articles from 7 outlets, published Sat 10:43 a.m. to Sun 10:43 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -1205,7 +1187,7 @@
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "weekly",
   "sparks": {
@@ -2414,8 +2396,8 @@
             ]
           },
           {
-            "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
             "outlets": [
               "TechCrunch"
             ]
@@ -2441,10 +2423,10 @@
             ]
           },
           {
-            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+            "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
             "outlets": [
-              "TechCrunch"
+              "The Guardian"
             ]
           }
         ]
@@ -2467,7 +2449,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Hezbollah supporters rally in Beirut against disarmament plans; Israeli protests against Eisenkot's government turn violent.",
+      "status": "Hezbollah supporters rally in Beirut against disarmament plans; Israeli protests against Prime Minister Eisenkot's government turn violent.",
       "market_impact": 1,
       "actors": [
         {
@@ -2481,12 +2463,32 @@
               "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
-            },
-            {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans",
+          "leverage": "Mass protests and show of force in Beirut",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament"
             }
           ]
         },
@@ -2494,18 +2496,6 @@
           "name": "Hamas",
           "wants": "Prove it remains the most powerful Palestinian group in Gaza",
           "leverage": "Not in recent coverage",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
-            }
-          ]
-        },
-        {
-          "name": "Egypt, Board of Peace",
-          "wants": "Train new Gaza police force; advance plan for transfer of rule from Hamas",
-          "leverage": "Signed deal to train new Gaza police force in Egypt",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -2578,12 +2568,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-            },
-            {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
             }
           ]
         },
@@ -2596,6 +2586,10 @@
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
             }
           ]
         }
@@ -2620,11 +2614,11 @@
           "links": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
             },
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
             },
             {
               "name": "The Guardian",
@@ -2640,15 +2634,15 @@
           "links": [
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
-            },
-            {
-              "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
             },
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy"
             }
           ]
         },
@@ -2765,55 +2759,55 @@
   "weekly": {
     "week": [
       {
-        "headline": "G20 closes with Ukraine focus",
-        "line": "Summit in Miami closed with Ukraine dominating talks, a brief Xi\u2013Takaichi handshake and little progress on AI regulation.",
+        "headline": "G20: Ukraine Dominates, AI Stalls",
+        "line": "The Miami summit closed with Ukraine dominating talks and little progress on AI regulation, after Xi and Takaichi held a rare face-to-face exchange.",
         "story": {
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
         }
       },
       {
-        "headline": "Nvidia CEO faces new scrutiny",
-        "line": "Jensen Huang admitted to more affairs with foreign nationals in a classified hearing, raising questions about his suitability to lead Nvidia.",
+        "headline": "Nvidia CEO Scrutiny Grows",
+        "line": "Jensen Huang admitted to more affairs with foreign nationals at a classified congressional hearing, intensifying scrutiny of his suitability to lead Nvidia.",
         "story": {
           "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
         }
       },
       {
-        "headline": "Congress overrides Epstein veto",
-        "line": "Republican-controlled Congress voted overwhelmingly to override Trump\u2019s veto of a bill forcing release of more Epstein records.",
+        "headline": "Largest Ukraine-Russia Prisoner Swap",
+        "line": "More than 2,000 prisoners were exchanged in Belarus, the war's largest swap, with US envoys Kushner and Witkoff attending and hailing it as a breakthrough.",
         "story": {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
         }
       },
       {
-        "headline": "Largest Ukraine prisoner swap",
-        "line": "Ukraine and Russia began the war\u2019s largest prisoner exchange in Belarus, with US envoys present, as thousands return home.",
-        "story": {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
-        }
-      },
-      {
-        "headline": "Senate averts government shutdown",
-        "line": "Senate passed stopgap funding legislation hours before the deadline, keeping most agencies open through March 19.",
+        "headline": "Shutdown Averted Until March",
+        "line": "The Senate passed temporary funding hours before the midnight deadline, keeping agencies open through March 19 and placing no restrictions on the war with Iran.",
         "story": {
           "title": "Senate passes funding bill to avert US government shutdown",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
         }
+      },
+      {
+        "headline": "Congress Overrides Epstein Veto",
+        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of the Epstein files bill, a rare rebuke signaling his waning influence in Washington.",
+        "story": {
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+        }
       }
     ],
     "deep_dive": {
-      "title": "What the G20 summit did and did not settle",
+      "title": "G20 in Miami: Ukraine Dominates, AI Rules Stall",
       "paragraphs": [
-        "The G20 summit opened in Miami at a golf course owned by President Trump, with an America First tone. Ukraine dominated discussions. Trump said Putin would join remotely and that Russia is a G20 member while Ukraine was not invited. The meeting closed with little progress on AI regulation.",
-        "The G20 is a forum where major economies meet to discuss coordination; this session was held under the US presidency. Xi Jinping attended with senior officials. Japanese Prime Minister Sanae Takaichi approached Xi for a handshake, a brief exchange after a row over Taiwan. Such gestures can ease tensions without resolving disputes.",
-        "Ukraine was the main subject. Trump closed the summit saying Putin wants a deal but Zelensky does not. US envoys attended the largest Ukraine-Russia prisoner exchange in Belarus. Governments and businesses watching AI rules saw no new G20 agreement.",
-        "Watch whether the prisoner exchange leads to further talks, and whether Trump\u2019s stated expectations about Putin and Zelensky change. Also watch whether the Xi\u2013Takaichi handshake leads to improved China-Japan relations, and whether AI regulation returns to any G20 agreement."
+        "The two-day G20 summit in Miami closed with Ukraine dominating discussions and little progress on AI regulation. President Trump met India's Modi, said Putin would join remotely, and said of Ukraine not being invited: 'Russia's a member of the G20, Zelenskyy's not.' Xi Jinping attended with Foreign Minister Wang Yi, Vice-Premier He Lifeng and Cai Qi.",
+        "The summit also produced a rare face-to-face exchange between Xi and Japanese Prime Minister Sanae Takaichi, more than a year after a diplomatic row over Taiwan sent relations between Asia's two largest economies into a tailspin. Takaichi approached Xi for a handshake on the sidelines, a brief moment of diplomatic courtesy despite continuing tensions.",
+        "For markets and technology, the lack of progress on AI regulation leaves rules unsettled across major economies. For Ukraine, the summit ended with Trump saying Putin wants a deal but Zelensky does not, after US envoys attended a large prisoner swap with Russia. Japan and China remain tense over Taiwan.",
+        "Watch whether the handshake between Xi and Takaichi leads to further contacts after the Taiwan row, and whether US-led diplomacy on Ukraine produces more than prisoner exchanges. Also watch whether AI regulation moves to other forums, since the G20 produced little progress."
       ],
-      "takeaway": "Summits can produce signals and prisoner exchanges without settling the war or writing AI rules.",
+      "takeaway": "Summits can produce symbols and prisoner swaps without settling hard issues such as Ukraine and AI rules.",
       "story": {
         "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
@@ -2839,7 +2833,7 @@
       "source": "Foreign Affairs",
       "text": "Why existing tech regulations fall short.",
       "published": "Dec 16",
-      "why": "With the G20 making little progress on AI regulation, this essay examines why existing tech rules fall short."
+      "why": "With the G20 making little progress on AI regulation and Nvidia's CEO under scrutiny, this essay examines why existing tech rules fall short."
     }
   },
   "week_concepts": [
@@ -3118,5 +3112,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 216 articles published Sat 10:38 a.m. to Sun 10:38 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (27,166 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 215 articles published Sat 10:43 a.m. to Sun 10:43 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (35,961 tokens) from those sources only; code rejects any number they don't contain."
 }
