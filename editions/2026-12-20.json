@@ -2,12 +2,72 @@
   "date": "2026-12-20",
   "date_long": "Sunday, December 20, 2026",
   "number": 39,
-  "compiled": "11:18 a.m.",
+  "compiled": "12:20 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 11:18 a.m. to Sun 11:18 a.m. ET",
-  "read_minutes": 5,
-  "words": 1037,
+  "window": "Sat 12:20 p.m. to Sun 12:20 p.m. ET",
+  "read_minutes": 4,
+  "words": 1017,
   "five": [
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 14.964,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
@@ -50,7 +110,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.861,
+      "score": 13.775,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -108,7 +168,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.097,
+      "score": 13.011,
       "regions": [
         "us"
       ],
@@ -118,65 +178,6 @@
       "places": [],
       "in_title": [
         "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "summary": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "short": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
-        },
-        {
-          "source": "The New York Times",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 11.809,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "russia_ukraine"
       ],
       "where": "us",
       "skip": false,
@@ -214,7 +215,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.496,
+      "score": 10.409,
       "regions": [
         "us"
       ],
@@ -230,43 +231,113 @@
       "label": "US"
     },
     {
-      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
-      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
       "reports": [
         {
+          "source": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
+        {
           "source": "South China Morning Post",
-          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
-          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
         }
       ],
       "outlets": [
+        "bbc",
         "scmp"
       ],
       "links": [
         {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
         }
       ],
-      "published": "Dec 20",
-      "score": 8.402,
+      "published": "Dec 19",
+      "score": 8.723,
       "regions": [
-        "india"
+        "us"
       ],
-      "topics": [
-        "geopolitics"
+      "topics": [],
+      "places": [
+        "russia_ukraine"
       ],
-      "places": [],
       "in_title": [],
-      "where": "india",
+      "where": "us",
       "skip": false,
-      "label": "India"
+      "label": "US"
     }
   ],
   "regions": [],
   "stories": [
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 14.964,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
@@ -309,7 +380,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.861,
+      "score": 13.775,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -339,7 +410,7 @@
         {
           "source": "The New York Times",
           "title": "Eisenkot Vows No \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
-          "text": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets."
+          "text": "Right-wing opponents of Gadi Eisenkot\u2019s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets."
         },
         {
           "source": "South China Morning Post",
@@ -367,7 +438,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.748,
+      "score": 13.662,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -425,7 +496,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.179,
+      "score": 13.093,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -483,7 +554,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.097,
+      "score": 13.011,
       "regions": [
         "us"
       ],
@@ -493,65 +564,6 @@
       "places": [],
       "in_title": [
         "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "summary": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "short": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
-        },
-        {
-          "source": "The New York Times",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "nyt",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 11.809,
-      "regions": [
-        "us",
-        "eu"
-      ],
-      "topics": [],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "us",
-        "russia_ukraine"
       ],
       "where": "us",
       "skip": false,
@@ -589,7 +601,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.6,
+      "score": 11.513,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -637,7 +649,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.496,
+      "score": 10.409,
       "regions": [
         "us"
       ],
@@ -647,6 +659,89 @@
       "places": [],
       "in_title": [
         "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 8.723,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Trump says US report on election fraud and foreign interference submitted",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "summary": "Trump says report \u2018will be declassified at \u200bthe \u200bappropriate \u2060time\u2019 without giving further \u2060details",
+      "short": "Trump says report \u2018will be declassified at \u200bthe \u200bappropriate \u2060time\u2019 without giving further \u2060details",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Trump says US report on election fraud and foreign interference submitted",
+          "text": "Trump says report \u2018will be declassified at \u200bthe \u200bappropriate \u2060time\u2019 without giving further \u2060details"
+        }
+      ],
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 8.402,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
       ],
       "where": "us",
       "skip": false,
@@ -674,7 +769,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 8.402,
+      "score": 8.316,
       "regions": [
         "india"
       ],
@@ -686,82 +781,6 @@
       "where": "india",
       "skip": false,
       "label": "India"
-    },
-    {
-      "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
-      "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
-      "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin.",
-      "short": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded.\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
-          "text": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin."
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 8.308,
-      "regions": [
-        "china",
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "china"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "China"
-    },
-    {
-      "title": "America should first answer for its own human rights abuses",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses",
-      "summary": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped to consider what their own government\u2019s conduct has cost people, at home and abroad. China\u2019s hands are not clean.",
-      "short": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "America should first answer for its own human rights abuses",
-          "text": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped to consider what their own government\u2019s conduct has cost people, at home and abroad. China\u2019s hands are not clean."
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 8.183,
-      "regions": [
-        "us",
-        "china"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US"
     }
   ],
   "markets": {
@@ -1156,7 +1175,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "199 articles from 7 outlets, published Sat 11:18 a.m. to Sun 11:18 a.m. ET.",
+    "197 articles from 7 outlets, published Sat 12:20 p.m. to Sun 12:20 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -1164,7 +1183,7 @@
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "weekly",
   "sparks": {
@@ -2366,13 +2385,6 @@
             ]
           },
           {
-            "title": "'Prepare for war': NATO tells Microsoft, others",
-            "url": "https://economictimes.indiatimes.com/news/international/world-news/prepare-for-war-nato-tells-microsoft-palo-alto-networks-as-canada-urges-residents-to-stock-food-cash-amid-ai-doomsday-fears-new-zealand-issues-survival-guidelines/articleshow/136897127.cms",
-            "outlets": [
-              "The Economic Times"
-            ]
-          },
-          {
             "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
             "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
             "outlets": [
@@ -2386,10 +2398,10 @@
         "label": "Jobs and hiring",
         "items": [
           {
-            "title": "'AI may take jobs, taxes must pay the price'",
-            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms",
+            "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
             "outlets": [
-              "The Economic Times"
+              "The Guardian"
             ]
           }
         ]
@@ -2412,7 +2424,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Hezbollah supporters rally in Beirut against disarmament; Israeli protests against Eisenkot's government turn violent.",
+      "status": "Hezbollah supporters rally in Beirut against disarmament plans; Israeli protests against Eisenkot's government turn violent.",
       "market_impact": 1,
       "actors": [
         {
@@ -2497,7 +2509,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Zelensky urges extended ceasefire and rejects Trump's claim Ukraine does not want peace.",
+      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Zelensky urges extended ceasefire; Russia steps up sabotage in Europe.",
       "market_impact": 2,
       "actors": [
         {
@@ -2507,16 +2519,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
+            },
+            {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
             },
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
             }
           ]
         },
@@ -2527,16 +2539,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            },
+            {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
             },
             {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             }
           ]
         },
@@ -2573,15 +2585,15 @@
           "links": [
             {
               "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
+            },
+            {
+              "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
             },
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
             }
           ]
         },
@@ -2674,8 +2686,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 4,
-      "articles": 5,
+      "outlets": 5,
+      "articles": 6,
       "impact": 2
     },
     {
@@ -2719,31 +2731,31 @@
     "week": [
       {
         "headline": "G20 closes with Ukraine focus",
-        "line": "The Miami summit ended with Ukraine dominating talks, a Xi\u2013Takaichi handshake, and little progress on AI regulation.",
+        "line": "The Miami summit ended with little progress on AI regulation, as Trump said Putin wants a deal but Zelensky does not.",
         "story": {
           "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
           "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
         }
       },
       {
-        "headline": "Nvidia CEO faces scrutiny",
-        "line": "Nvidia CEO Jensen Huang admitted more affairs with foreign nationals at a congressional hearing, intensifying scrutiny of his leadership.",
-        "story": {
-          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
-        }
-      },
-      {
-        "headline": "Largest Ukraine-Russia prisoner swap",
-        "line": "Ukraine and Russia swapped prisoners in the war\u2019s largest exchange, attended by US envoys Kushner and Witkoff.",
+        "headline": "Largest POW swap completed",
+        "line": "Ukraine and Russia exchanged over 2,000 prisoners in Belarus, the war\u2019s largest swap, with US envoys Kushner and Witkoff present.",
         "story": {
           "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
           "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
         }
       },
       {
-        "headline": "US shutdown averted",
-        "line": "The Senate passed stopgap funding hours before the deadline, avoiding a government shutdown and funding most agencies through March 19.",
+        "headline": "Nvidia CEO admits more affairs",
+        "line": "Jensen Huang admitted multiple affairs with foreign nationals in a classified congressional hearing, intensifying scrutiny of his suitability to lead Nvidia.",
+        "story": {
+          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+        }
+      },
+      {
+        "headline": "Senate averts government shutdown",
+        "line": "The Senate passed a temporary funding bill keeping the government open through March 19, hours before a midnight deadline, with no restrictions on the Iran war.",
         "story": {
           "title": "Senate passes funding bill to avert US government shutdown",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
@@ -2751,7 +2763,7 @@
       },
       {
         "headline": "Congress overrides Epstein veto",
-        "line": "Congress voted overwhelmingly to override Trump\u2019s veto of a bill requiring more Epstein files to be released.",
+        "line": "Congress voted overwhelmingly to override Trump\u2019s veto of legislation forcing release of more Epstein files, a rare rebuke and a sign of his waning influence.",
         "story": {
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
@@ -2759,29 +2771,29 @@
       }
     ],
     "deep_dive": {
-      "title": "What the G20 summit did and did not deliver",
+      "title": "The Largest Prisoner Swap of the War",
       "paragraphs": [
-        "The G20 met in Miami at the president\u2019s own golf course, with the Trump administration setting an America First tone. Xi Jinping attended with Wang Yi, He Lifeng and Cai Qi. Sanae Takaichi approached Xi for a handshake more than a year after a Taiwan row. Trump confirmed he would meet Modi; Putin joined remotely.",
-        "The Trump administration set an America First tone, and Ukraine dominated the discussions. Trump said Russia is a G20 member while Zelenskyy is not, and at the close said Putin wants a deal but Zelenskyy does not. The summit produced little progress on AI regulation.",
-        "The gathering touches the G20 economies, including China, Japan, India, the EU and the US, as well as Ukraine. For markets, it offered signals on diplomacy rather than new rules: no AI regulation progress was reported. For AI businesses and investors, that leaves the policy backdrop unresolved.",
-        "Watch whether US diplomacy on Ukraine produces further steps after the prisoner exchange, and whether G20 members return to AI regulation. Also watch whether the Xi\u2013Takaichi handshake leads to more contact between China and Japan. Symbolic exchanges matter, but they are not policy outcomes."
+        "Between Tuesday and Wednesday, Ukraine and Russia exchanged more than 2,000 prisoners of war in Belarus. Ukraine and Russia exchanged 1,000 prisoners for a second straight day on Wednesday, part of a swap billed as the war\u2019s biggest. US envoys Jared Kushner and Steve Witkoff attended and hailed it as a breakthrough in US-led diplomacy.",
+        "The exchange was agreed during talks in Abu Dhabi last month and brokered by the United States. The latest swap took place in the Homel region of Belarus, which borders both countries. Such exchanges are reciprocal: each side returns captured personnel, and a third country hosts the handover.",
+        "The immediate beneficiaries are the returned prisoners and their families. Politically, the swap gives the US envoys a concrete result as they seek to show progress in peace talks after criticism that they have been too soft on Russia. It also keeps a US-brokered channel open between Ukraine and Russia while the wider war continues.",
+        "What to watch next is whether further exchanges follow and whether this step is linked to broader peace talks. The US envoys still face criticism that they have been too soft on Russia, so the political test is whether prisoner releases translate into movement on the wider conflict."
       ],
-      "takeaway": "Summits can produce useful symbols and contacts, but lasting judgement requires watching follow-through: prisoner exchanges, Ukraine talks and AI rules, not handshakes alone.",
+      "takeaway": "Prisoner exchanges can deliver concrete humanitarian results while leaving the core political dispute unresolved.",
       "story": {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
         "links": [
           {
             "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+            "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
           },
           {
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance/articleshow/136775742.cms"
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475"
           },
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
           }
         ]
       }
@@ -2792,7 +2804,7 @@
       "source": "Foreign Affairs",
       "text": "Why existing tech regulations fall short.",
       "published": "Dec 16",
-      "why": "It directly addresses the AI-governance gap left by the G20\u2019s lack of progress on AI regulation."
+      "why": "With AI regulation stalling at the G20 and Nvidia\u2019s leadership under scrutiny, this essay on why existing tech rules fall short fits the week."
     }
   },
   "week_concepts": [
@@ -3071,5 +3083,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 217 articles published Sat 11:18 a.m. to Sun 11:18 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (26,904 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 213 articles published Sat 12:20 p.m. to Sun 12:20 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (29,380 tokens) from those sources only; code rejects any number they don't contain."
 }
