@@ -2,11 +2,11 @@
   "date": "2026-12-20",
   "date_long": "Sunday, December 20, 2026",
   "number": 39,
-  "compiled": "10:48 a.m.",
+  "compiled": "11:03 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 10:48 a.m. to Sun 10:48 a.m. ET",
-  "read_minutes": 4,
-  "words": 983,
+  "window": "Sat 11:03 a.m. to Sun 11:03 a.m. ET",
+  "read_minutes": 5,
+  "words": 1055,
   "five": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -50,7 +50,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.903,
+      "score": 13.881,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -108,7 +108,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.139,
+      "score": 13.118,
       "regions": [
         "us"
       ],
@@ -165,7 +165,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.851,
+      "score": 11.829,
       "regions": [
         "us",
         "eu"
@@ -214,7 +214,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.537,
+      "score": 10.516,
       "regions": [
         "us"
       ],
@@ -230,52 +230,39 @@
       "label": "US"
     },
     {
-      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
-      "short": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
+      "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
+      "summary": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026",
+      "short": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-          "text": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia"
+          "source": "South China Morning Post",
+          "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
+          "text": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite being\u2026"
         }
       ],
       "outlets": [
-        "bbc",
-        "guardian"
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm"
         }
       ],
-      "published": "Dec 19",
-      "score": 9.23,
-      "regions": [],
+      "published": "Dec 20",
+      "score": 8.422,
+      "regions": [
+        "india"
+      ],
       "topics": [
         "geopolitics"
       ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
+      "places": [],
+      "in_title": [],
+      "where": "india",
       "skip": false,
-      "label": "Ukraine"
+      "label": "India"
     }
   ],
   "regions": [],
@@ -322,7 +309,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.903,
+      "score": 13.881,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -380,7 +367,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.79,
+      "score": 13.768,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -438,7 +425,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.221,
+      "score": 13.199,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -496,7 +483,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.139,
+      "score": 13.118,
       "regions": [
         "us"
       ],
@@ -553,7 +540,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.851,
+      "score": 11.829,
       "regions": [
         "us",
         "eu"
@@ -602,7 +589,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.642,
+      "score": 11.62,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -650,7 +637,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.537,
+      "score": 10.516,
       "regions": [
         "us"
       ],
@@ -664,54 +651,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
-      "short": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-          "text": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-          "text": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
-        }
-      ],
-      "published": "Dec 19",
-      "score": 9.23,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "Bangladesh tensions mount as Hasina\u2019s Awami League rally for ousted PM",
@@ -735,7 +674,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 8.444,
+      "score": 8.422,
       "regions": [
         "india"
       ],
@@ -770,7 +709,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 8.35,
+      "score": 8.328,
       "regions": [
         "china",
         "us"
@@ -785,6 +724,44 @@
       "where": "china",
       "skip": false,
       "label": "China"
+    },
+    {
+      "title": "America should first answer for its own human rights abuses",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses",
+      "summary": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped to consider what their own government\u2019s conduct has cost people, at home and abroad. China\u2019s hands are not clean.",
+      "short": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "America should first answer for its own human rights abuses",
+          "text": "The US Congressional-Executive Commission on China has published a report on \u201cThe Human Cost of China\u2019s Repression\u201d, and one wonders if the commissioners have stopped to consider what their own government\u2019s conduct has cost people, at home and abroad. China\u2019s hands are not clean."
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/opinion/world-opinion/article/3378588/america-should-first-answer-its-own-human-rights-abuses"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 8.203,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     }
   ],
   "markets": {
@@ -1179,7 +1156,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "199 articles from 7 outlets, published Sat 10:48 a.m. to Sun 10:48 a.m. ET.",
+    "198 articles from 7 outlets, published Sat 11:03 a.m. to Sun 11:03 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2394,6 +2371,13 @@
             "outlets": [
               "TechCrunch"
             ]
+          },
+          {
+            "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+            "outlets": [
+              "TechCrunch"
+            ]
           }
         ]
       },
@@ -2413,6 +2397,13 @@
             "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms",
             "outlets": [
               "The Economic Times"
+            ]
+          },
+          {
+            "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+            "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+            "outlets": [
+              "The Guardian"
             ]
           }
         ]
@@ -2449,12 +2440,12 @@
               "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
-            },
-            {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
             }
           ]
         },
@@ -2520,7 +2511,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Fresh Ukraine strikes halt rail traffic on Kerch Bridge; Zelensky seeks extended ceasefire and rejects Trump's remark.",
+      "status": "Ukraine strikes Kerch Bridge again, halting rail traffic; Zelensky urges extended ceasefire and rejects Trump's claim Ukraine does not want peace.",
       "market_impact": 2,
       "actors": [
         {
@@ -2530,16 +2521,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
-            },
-            {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
             },
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
             }
           ]
         },
@@ -2554,12 +2545,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-            },
-            {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
             }
           ]
         },
@@ -2572,10 +2563,6 @@
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
             }
           ]
         }
@@ -2589,7 +2576,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate probes war; defense bill stalls; UK warns US; Iran uses gold.",
+      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe war; defense bill stalls; UK warns US; Iran uses gold.",
       "market_impact": 3,
       "actors": [
         {
@@ -2620,15 +2607,15 @@
           "links": [
             {
               "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
+            },
+            {
+              "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
             },
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy"
             }
           ]
         },
@@ -2702,7 +2689,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 4,
-      "articles": 6,
+      "articles": 5,
       "impact": 2
     },
     {
@@ -2738,47 +2725,47 @@
       "moves": "regional risk",
       "side": "left",
       "outlets": 7,
-      "articles": 16,
+      "articles": 15,
       "impact": 1
     }
   ],
   "weekly": {
     "week": [
       {
-        "headline": "G20 Closes on Ukraine",
-        "line": "The summit ended with Ukraine dominating talks and little progress on AI regulation, after Trump confirmed a Modi meeting and Xi and Takaichi spoke.",
+        "headline": "G20 Ends Without AI Rules",
+        "line": "Trump-hosted G20 in Miami ended with Ukraine dominating talks and little progress on AI rules, while Xi and Takaichi exchanged a rare handshake.",
         "story": {
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
-        }
-      },
-      {
-        "headline": "Largest Ukraine-Russia Prisoner Swap",
-        "line": "Over 2,000 prisoners-of-war were swapped in Belarus, with US envoys Jared Kushner and Steve Witkoff hailing it as a breakthrough in US-led diplomacy.",
-        "story": {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+          "title": "Trump confirms meeting with Modi at G20 summit",
+          "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
         }
       },
       {
         "headline": "Congress Overrides Epstein Veto",
-        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of legislation forcing release of more Epstein files, a rare rebuke.",
+        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of a bill forcing release of more files related to Jeffrey Epstein, a rare rebuke.",
         "story": {
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
         }
       },
       {
+        "headline": "War's Largest Prisoner Swap",
+        "line": "Ukraine and Russia exchanged prisoners in Belarus in the war's largest swap, expected to return more than 3,000, brokered by the US.",
+        "story": {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        }
+      },
+      {
         "headline": "Nvidia CEO Admits More Affairs",
-        "line": "Jensen Huang admitted multiple affairs with foreign nationals at a classified congressional hearing, intensifying scrutiny of his suitability to lead Nvidia.",
+        "line": "Nvidia CEO Jensen Huang admitted multiple affairs with foreign nationals in a classified congressional hearing, intensifying scrutiny of his suitability to lead the chipmaker.",
         "story": {
           "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
         }
       },
       {
-        "headline": "Senate Averts US Shutdown",
-        "line": "The Senate passed stopgap legislation hours before a midnight deadline, funding most agencies through March 19 and placing no restrictions on the war with Iran.",
+        "headline": "Shutdown Averted at Deadline",
+        "line": "Senate passed stopgap funding to keep the government open just hours before midnight, funding most agencies through March 19 with no restrictions on the Iran war.",
         "story": {
           "title": "Senate passes funding bill to avert US government shutdown",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
@@ -2786,29 +2773,29 @@
       }
     ],
     "deep_dive": {
-      "title": "Nvidia CEO Scrutiny and AI Governance",
+      "title": "G20 in Miami: Ukraine Talks, No AI Rules",
       "paragraphs": [
-        "Nvidia CEO Jensen Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing last week, according to sources familiar with his testimony. The chief executive disclosed more affairs, raising questions about apparent discrepancies under oath to congressional committees.",
-        "The disclosures are likely to intensify scrutiny of Huang's suitability to lead Nvidia, a chipmaker. Sworn testimony, meaning statements made under oath to tell the truth, matters because apparent inconsistencies can prompt further congressional questions about a chief executive's suitability.",
-        "Nvidia investors and the congressional committees involved are directly affected. The questions also arrive as the G20 closes with little progress on AI regulation, keeping AI leadership in the political spotlight.",
-        "Watch whether congressional committees pursue the apparent discrepancies in Huang's testimony, and whether Nvidia or its investors respond to the scrutiny. Nvidia shares closed at $141.22 on Dec 18, up 2.50% on the day."
+        "The Group of 20 (G20) summit met in Miami at a golf course owned by President Trump, with an America First tone. Trump confirmed a meeting with India's Modi. Xi Jinping attended with Foreign Minister Wang Yi, Vice-Premier He Lifeng and Cai Qi. Ukraine dominated talks, but there was little progress on AI regulation.",
+        "The summit's agenda was shaped by who was invited and who was not. Trump said Russia's Vladimir Putin would join remotely and said of Ukraine's absence that Russia is a G20 member while Zelenskyy is not. On the sidelines, Japan's Sanae Takaichi approached Xi for a handshake, a rare exchange after a diplomatic row over Taiwan.",
+        "For markets and AI policy, the meeting produced few concrete rules. The summit closed with Ukraine still central and no progress on AI regulation, while Trump said Putin wants a deal but Zelensky does not. Leaders and companies watching AI rules, and countries in the Taiwan dispute, got signals of tone rather than settled policy.",
+        "Watch whether the G20 follows up with AI rules and whether Ukraine talks produce further steps. Also watch relations between China and Japan after the handshake, and whether Trump's meeting with Modi changes US-India ties. A handshake can ease tone without resolving the dispute."
       ],
-      "takeaway": "Leadership conduct and sworn testimony can become governance risks for a key AI chipmaker, even when the technology story is strong.",
+      "takeaway": "A summit can change tone without changing rules; judge it by follow-through on AI, Ukraine and bilateral meetings.",
       "story": {
-        "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+        "title": "Trump confirms meeting with Modi at G20 summit",
+        "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms",
         "links": [
           {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
           },
           {
-            "name": "CBC News",
-            "url": "https://www.cbc.ca/news/world/nvidia-huang-new-affairs-report-9.7463498"
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
           },
           {
-            "name": "The New York Times",
-            "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
           }
         ]
       }
@@ -3098,5 +3085,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 216 articles published Sat 10:48 a.m. to Sun 10:48 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (30,751 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 215 articles published Sat 11:03 a.m. to Sun 11:03 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (28,326 tokens) from those sources only; code rejects any number they don't contain."
 }
