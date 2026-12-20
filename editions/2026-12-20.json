@@ -2,11 +2,11 @@
   "date": "2026-12-20",
   "date_long": "Sunday, December 20, 2026",
   "number": 39,
-  "compiled": "10:20 a.m.",
+  "compiled": "10:25 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 10:20 a.m. to Sun 10:20 a.m. ET",
-  "read_minutes": 5,
-  "words": 1101,
+  "window": "Sat 10:25 a.m. to Sun 10:25 a.m. ET",
+  "read_minutes": 4,
+  "words": 1008,
   "five": [
     {
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -50,7 +50,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.942,
+      "score": 13.935,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -108,7 +108,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.178,
+      "score": 13.171,
       "regions": [
         "us"
       ],
@@ -165,7 +165,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.89,
+      "score": 11.882,
       "regions": [
         "us",
         "eu"
@@ -214,7 +214,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.483,
+      "score": 11.475,
       "regions": [
         "india"
       ],
@@ -259,7 +259,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.576,
+      "score": 10.569,
       "regions": [
         "us"
       ],
@@ -319,7 +319,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.942,
+      "score": 13.935,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -377,7 +377,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 13.829,
+      "score": 13.821,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -435,7 +435,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.26,
+      "score": 13.252,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -493,7 +493,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 13.178,
+      "score": 13.171,
       "regions": [
         "us"
       ],
@@ -550,7 +550,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 11.89,
+      "score": 11.882,
       "regions": [
         "us",
         "eu"
@@ -599,7 +599,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.681,
+      "score": 11.673,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -647,7 +647,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 11.483,
+      "score": 11.475,
       "regions": [
         "india"
       ],
@@ -692,7 +692,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.576,
+      "score": 10.569,
       "regions": [
         "us"
       ],
@@ -739,7 +739,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 10.533,
+      "score": 10.526,
       "regions": [
         "eu"
       ],
@@ -788,7 +788,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 9.269,
+      "score": 9.261,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1197,7 +1197,7 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "200 articles from 7 outlets, published Sat 10:20 a.m. to Sun 10:20 a.m. ET.",
+    "199 articles from 7 outlets, published Sat 10:25 a.m. to Sun 10:25 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
@@ -2407,6 +2407,13 @@
             ]
           },
           {
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          },
+          {
             "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
             "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
             "outlets": [
@@ -2434,10 +2441,10 @@
             ]
           },
           {
-            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
-            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "title": "\u2018Everyone is a target now\u2019: AI-enabled hacks leave cybersecurity firms \u2018maxed out\u2019",
+            "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
             "outlets": [
-              "TechCrunch"
+              "The Guardian"
             ]
           }
         ]
@@ -2460,7 +2467,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Mass protests in Israel against Eisenkot's government turn violent; Hezbollah supporters in Beirut rally against disarmament plans.",
+      "status": "Hezbollah supporters rally in Beirut against disarmament plans; Israeli protests against Eisenkot's government turn violent.",
       "market_impact": 2,
       "actors": [
         {
@@ -2474,12 +2481,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
-            },
-            {
               "name": "NPR",
               "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
             }
           ]
         },
@@ -2537,7 +2544,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Zelensky urges extended ceasefire; Kyiv car-bomb suspect tied to Russia; Trump says Ukraine does not want peace.",
+      "status": "Ukraine strikes Kerch Bridge again, halting rail traffic; Zelensky urges extended ceasefire and rejects Trump's remark.",
       "market_impact": 2,
       "actors": [
         {
@@ -2556,7 +2563,7 @@
             },
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html"
             }
           ]
         },
@@ -2571,12 +2578,12 @@
               "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-            },
-            {
               "name": "South China Morning Post",
               "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
             }
           ]
         },
@@ -2606,7 +2613,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 20",
-      "status": "Rubio: Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; defense bill stalls; UK warns US; Iran gold evades sanctions.",
+      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe war; defense bill stalls; UK warns US; Iran uses gold.",
       "market_impact": 3,
       "actors": [
         {
@@ -2636,8 +2643,8 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
             },
             {
               "name": "The Economic Times",
@@ -2763,39 +2770,39 @@
     "week": [
       {
         "headline": "G20 closes with little progress",
-        "line": "Trump closed the Miami summit saying Putin wants a deal, Zelensky does not; Ukraine dominated while AI regulation saw little progress and Xi and Takaichi shook hands.",
+        "line": "Ukraine dominated the Miami summit and AI regulation saw little progress, while Trump said Putin wants a deal and Zelensky does not.",
         "story": {
-          "title": "Trump confirms meeting with Modi at G20 summit",
-          "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
         }
       },
       {
-        "headline": "Largest prisoner swap of war",
-        "line": "Ukraine and Russia exchanged 1,000 prisoners on two straight days in Belarus, the war's biggest swap, with US envoys Kushner and Witkoff attending.",
-        "story": {
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
-        }
-      },
-      {
-        "headline": "Nvidia CEO discloses more affairs",
-        "line": "Jensen Huang told a classified congressional hearing of more affairs with foreign nationals, intensifying scrutiny of his suitability to lead Nvidia.",
-        "story": {
-          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
-        }
-      },
-      {
-        "headline": "Shutdown averted with stopgap funding",
-        "line": "The Senate passed stopgap legislation keeping agencies funded through March 19, hours before a midnight deadline, with no restrictions on the war with Iran.",
+        "headline": "US shutdown averted",
+        "line": "The Senate passed stopgap legislation keeping the government open through March 19, with no restrictions on the war with Iran.",
         "story": {
           "title": "Senate passes funding bill to avert US government shutdown",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
         }
       },
       {
-        "headline": "Congress overrides Epstein files veto",
-        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of a bill forcing the release of more Epstein files, a rare rebuke.",
+        "headline": "Record Ukraine prisoner swap",
+        "line": "Over 2,000 prisoners-of-war were exchanged between Tuesday and Wednesday in Belarus in the war's largest swap, with US envoys Kushner and Witkoff present.",
+        "story": {
+          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+        }
+      },
+      {
+        "headline": "Nvidia CEO faces scrutiny",
+        "line": "Jensen Huang admitted to multiple affairs with foreign nationals at a classified congressional hearing, raising questions about his suitability to lead Nvidia.",
+        "story": {
+          "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
+        }
+      },
+      {
+        "headline": "Congress overrides Epstein veto",
+        "line": "The Republican-controlled Congress voted overwhelmingly to override Trump's veto of legislation requiring release of more Epstein files.",
         "story": {
           "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
@@ -2803,40 +2810,40 @@
       }
     ],
     "deep_dive": {
-      "title": "G20 in Miami: Handshakes, Ukraine, and Little on AI",
+      "title": "What the Nvidia CEO disclosures mean",
       "paragraphs": [
-        "The two-day G20 summit closed in Miami, held at a golf course owned by the US president. Xi Jinping attended with foreign minister Wang Yi, vice-premier He Lifeng and Cai Qi; Vladimir Putin joined remotely, and Ukraine was not invited. On the sidelines, Japanese Prime Minister Sanae Takaichi approached Xi for a handshake, a rare face-to-face exchange after a row over Taiwan.",
-        "The G20 is a forum where leaders meet in plenary sessions and on the sidelines; its statements are political rather than binding law. This week Ukraine dominated the discussion, and the closing brought little progress on AI regulation \u2014 the rules that would govern how AI systems are built and used across borders. Trump said Putin wants a deal and Zelensky does not.",
-        "Anyone who builds or buys AI is affected by where those rules get written: companies waiting on cross-border standards, and investors who price regulation as a risk. Japan and China are Asia's two largest economies, so the Takaichi\u2013Xi exchange matters regionally. Ukraine and Russia are directly affected by the diplomatic track behind this week's prisoner exchange, in which US envoys Kushner and Witkoff took part.",
-        "Watch whether the handshake leads to formal talks between Tokyo and Beijing, and whether the Ukraine diplomatic track keeps producing exchanges. Watch, too, whether AI rules advance in other forums, since little progress came here. For market context: the 10-year Treasury yielded 4.99% and the Fed's policy rate stood at 4.00\u20134.25% after a 0.25 point hike effective December 10."
+        "Nvidia CEO Jensen Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing last week, according to two sources familiar with his testimony. The disclosures were reported this week and add to questions about his leadership of the chipmaker.",
+        "The material says the latest disclosures are likely to intensify scrutiny of Huang's suitability to lead Nvidia. It also points to apparent discrepancies under oath to congressional committees: statements made while sworn to tell the truth that may not match other accounts.",
+        "The affected parties include Nvidia shareholders and employees, and the congressional committees that questioned Huang. Nvidia is a chipmaker, so leadership questions can matter to investors who hold the stock and to those who follow the company.",
+        "What to watch next: whether congressional committees pursue the apparent discrepancies, whether Huang or Nvidia responds, and whether the scrutiny affects his position. The material does not say what action, if any, has been taken."
       ],
-      "takeaway": "Summits are for signalling, not settling: a handshake can ease tension while the hard rules on trade, war and AI stay unwritten.",
+      "takeaway": "Questions about a chipmaker CEO's statements under oath can affect governance and investor confidence before any formal action.",
       "story": {
-        "title": "Trump confirms meeting with Modi at G20 summit",
-        "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms",
+        "title": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
         "links": [
           {
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/india/india-us-trade-deal-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit/articleshow/136687963.cms"
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing"
           },
           {
-            "name": "NPR",
-            "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/world/nvidia-huang-new-affairs-report-9.7463498"
           },
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
           }
         ]
       }
     },
     "long_read": {
-      "title": "The World Is Re-Risking",
-      "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
+      "title": "Only AI Can Govern AI",
+      "url": "https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai",
       "source": "Foreign Affairs",
-      "text": "America, China, and the new interdependence.",
-      "published": "Dec 15",
-      "why": "With Xi at the G20, a US-brokered prisoner swap and trade pacts in flux, this essay frames the new interdependence between America and China."
+      "text": "Why existing tech regulations fall short.",
+      "published": "Dec 16",
+      "why": "With the G20 making little progress on AI regulation, this essay examines why existing tech rules fall short."
     }
   },
   "week_concepts": [
@@ -3115,5 +3122,5 @@
     "is_question_day": false
   },
   "concept_count": 31,
-  "built_line": "Built from 217 articles published Sat 10:20 a.m. to Sun 10:20 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (38,834 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 216 articles published Sat 10:25 a.m. to Sun 10:25 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (32,374 tokens) from those sources only; code rejects any number they don't contain."
 }
