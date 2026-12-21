@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "7:00 a.m.",
+  "compiled": "1:52 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 7:00 a.m. to Mon 7:00 a.m. ET",
-  "read_minutes": 5,
-  "words": 1063,
+  "window": "Fri 1:52 p.m. to Mon 1:52 p.m. ET",
+  "read_minutes": 4,
+  "words": 1030,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.666,
+      "score": 16.094,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,33 +75,33 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah supporters held one of their largest anti-government rallies in weeks in Beirut; one person was killed. Their leader vowed no limits in the stand-off."
+      "situation": "Hezbollah held an anti-government rally in Beirut, with reports of hundreds of thousands attending; one person was killed as its standoff with the government intensifies."
     },
     {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
         },
         {
           "source": "The Guardian",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "text": "Brussels \u2018deeply concerned\u2019 at reports that US believes Russian spies were behind explosions that killed at least 16"
         },
         {
           "source": "The New York Times",
-          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
         },
         {
           "source": "South China Morning Post",
-          "title": "Ukraine hits Crimea\u2019s Kerch Bridge again as Zelensky urges extended ceasefire",
-          "text": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. \u201cWe conducted an inspection,\u201d Russian Deputy Prime Minister\u2026"
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
         }
       ],
       "outlets": [
@@ -113,40 +113,100 @@
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
         }
       ],
-      "published": "Dec 20",
-      "score": 16.408,
+      "published": "Dec 19",
+      "score": 15.997,
       "regions": [
+        "us",
         "eu"
       ],
-      "topics": [
-        "geopolitics"
-      ],
+      "topics": [],
       "places": [
         "russia_ukraine"
       ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
+      "in_title": [],
+      "where": "us",
       "skip": false,
-      "label": "Ukraine",
-      "situation": "Ukraine struck the Kerch Bridge to occupied Crimea, suspending rail traffic for hours. Russia reported no critical damage and said officials were inspecting the structure."
+      "label": "US",
+      "situation": "Serbia seeks international help to investigate a factory blast that killed at least 16 and injured over 1,700; reports say U.S. intelligence blames Russian spies."
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        },
+        {
+          "source": "CBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Luigi Mangione\u2019s sentencing marks end of two-year saga that shocked America",
+          "text": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson\u2019s family spoke about the impact of his death"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 14.0,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024; he apologized."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -212,298 +272,153 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department moved to deport more than 4,400 Somali refugees without green cards citing a national security threat. Homeland Security can begin removal proceedings."
+      "situation": "The State Department is moving to deport more than 4,400 Somali refugees without green cards, calling them a national security threat; removal proceedings can begin."
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-        },
-        {
-          "source": "CBC News",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
         },
         {
           "source": "The Guardian",
-          "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson \u2013 live",
-          "text": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione\u2019s defense requested a prison term of no more than 25 years"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
-        }
-      ],
-      "published": "Dec 18",
-      "score": 13.5,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson. He apologized in court."
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
         },
         {
           "source": "The New York Times",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
         }
       ],
       "outlets": [
         "bbc",
-        "nyt",
-        "scmp"
+        "guardian",
+        "nyt"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
         }
       ],
-      "published": "Dec 19",
-      "score": 13.493,
+      "published": "Dec 20",
+      "score": 13.0,
       "regions": [
-        "us",
         "eu"
       ],
-      "topics": [],
+      "topics": [
+        "geopolitics"
+      ],
       "places": [
         "russia_ukraine"
       ],
-      "in_title": [],
-      "where": "us",
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
       "skip": false,
-      "label": "US",
-      "situation": "Serbia seeks international help to investigate an explosives factory blast that killed 16. U.S. intelligence blames Russia's GRU spy agency, the New York Times reported."
+      "label": "Ukraine",
+      "situation": "Ukraine struck the Kerch Bridge again, halting rail traffic for damage inspections; destroying Russia's only link to occupied Crimea is a long-standing Ukrainian objective."
     }
   ],
   "regions": [
     {
-      "key": "ai_tech",
-      "label": "Tech & AI",
+      "key": "japan",
+      "label": "Japan",
       "story": {
-        "title": "US Senate passes export-control bill amid Nvidia concerns",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-        "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
-        "short": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+        "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
+        "summary": "Japan\u2019s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target year to decide on nuclear-powered submarines. At the same time, Tokyo shelved a controversial proposal to add emergency exceptions to\u2026",
+        "short": "Japan\u2019s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target\u2026",
         "reports": [
           {
-            "source": "The Guardian",
-            "title": "US Senate passes export-control bill amid Nvidia concerns",
-            "text": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips"
+            "source": "South China Morning Post",
+            "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+            "text": "Japan\u2019s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target year to decide on nuclear-powered submarines. At the same time, Tokyo shelved a controversial proposal to add emergency exceptions to\u2026"
           }
         ],
         "outlets": [
-          "guardian"
+          "scmp"
         ],
         "links": [
           {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits"
           }
         ],
-        "published": "Dec 20",
-        "score": 8.975,
+        "published": "Dec 21",
+        "score": 8.094,
         "regions": [
-          "us",
-          "china"
+          "japan"
         ],
         "topics": [
-          "ai_tech"
+          "geopolitics"
         ],
         "places": [],
         "in_title": [
-          "us",
-          "ai_tech"
+          "japan",
+          "geopolitics"
         ],
-        "where": "us",
+        "where": "japan",
         "skip": false,
-        "label": "Tech"
+        "label": "Japan"
       },
       "more": [
         {
-          "title": "Markets shrug off US export control legislation on chip sales to China \u2013 business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-          "summary": "Rolling coverage of the latest economic and financial news",
-          "short": "Rolling coverage of the latest economic and financial news",
+          "title": "Inflation, tax gap char Japan\u2019s all-you-can-eat barbecue joints",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints",
+          "summary": "Bankruptcies among Japan\u2019s yakiniku barbecue restaurants, a national favourite alongside ramen eateries, remain elevated amid rising costs, with a food tax cut possibly further threatening venues where young people have traditionally gathered to socialise. All-you-can-eat menus offer a predictable bill, making them a preferred option\u2026",
+          "short": "Bankruptcies among Japan\u2019s yakiniku barbecue restaurants, a national favourite alongside ramen eateries, remain elevated amid rising costs, with a food tax cut possibly further threatening\u2026",
           "reports": [
             {
-              "source": "The Guardian",
-              "title": "Markets shrug off US export control legislation on chip sales to China \u2013 business live",
-              "text": "Rolling coverage of the latest economic and financial news"
+              "source": "South China Morning Post",
+              "title": "Inflation, tax gap char Japan\u2019s all-you-can-eat barbecue joints",
+              "text": "Bankruptcies among Japan\u2019s yakiniku barbecue restaurants, a national favourite alongside ramen eateries, remain elevated amid rising costs, with a food tax cut possibly further threatening venues where young people have traditionally gathered to socialise. All-you-can-eat menus offer a predictable bill, making them a preferred option\u2026"
             }
           ],
           "outlets": [
-            "guardian"
+            "scmp"
           ],
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3378745/inflation-tax-gap-char-japans-all-you-can-eat-barbecue-joints"
             }
           ],
-          "published": "Dec 21",
-          "score": 8.471,
+          "published": "Dec 20",
+          "score": 6.5,
           "regions": [
-            "us",
-            "china"
+            "japan"
           ],
           "topics": [
-            "markets",
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "china",
-            "ai_tech",
-            "markets"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "short": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-          "reports": [
-            {
-              "source": "BBC News",
-              "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-              "text": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
-            }
-          ],
-          "outlets": [
-            "bbc"
-          ],
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
-            }
-          ],
-          "published": "Dec 21",
-          "score": 8.445,
-          "regions": [
-            "us",
-            "china"
-          ],
-          "topics": [
-            "ai_tech",
             "markets"
           ],
           "places": [],
           "in_title": [
-            "us",
-            "china",
-            "ai_tech",
+            "japan",
             "markets"
           ],
-          "where": "us",
+          "where": "japan",
           "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
-          "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-          "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-          "short": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-          "reports": [
-            {
-              "source": "The New York Times",
-              "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
-              "text": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers."
-            }
-          ],
-          "outlets": [
-            "nyt"
-          ],
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"
-            }
-          ],
-          "published": "Dec 21",
-          "score": 8.333,
-          "regions": [
-            "us"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "ai_tech"
-          ],
-          "where": "us",
-          "skip": false,
-          "label": "Tech"
+          "label": "Japan"
         }
       ],
-      "why": "Bill moves to House; clamping down on Chinese access to advanced US chips could affect Nvidia and chip supply chains."
+      "why": "Japan's cabinet approved a defense-spending surge and long-range strike capabilities, creating demand for defense suppliers and raising regional security risks."
     }
   ],
   "stories": [
@@ -559,7 +474,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.666,
+      "score": 16.094,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -576,30 +491,30 @@
       "label": "Middle East"
     },
     {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
         },
         {
           "source": "The Guardian",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "text": "Brussels \u2018deeply concerned\u2019 at reports that US believes Russian spies were behind explosions that killed at least 16"
         },
         {
           "source": "The New York Times",
-          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
         },
         {
           "source": "South China Morning Post",
-          "title": "Ukraine hits Crimea\u2019s Kerch Bridge again as Zelensky urges extended ceasefire",
-          "text": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. \u201cWe conducted an inspection,\u201d Russian Deputy Prime Minister\u2026"
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
         }
       ],
       "outlets": [
@@ -611,107 +526,98 @@
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+          "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
         }
       ],
-      "published": "Dec 20",
-      "score": 16.408,
+      "published": "Dec 19",
+      "score": 15.997,
       "regions": [
+        "us",
         "eu"
       ],
-      "topics": [
-        "geopolitics"
-      ],
+      "topics": [],
       "places": [
         "russia_ukraine"
       ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
+      "in_title": [],
+      "where": "us",
       "skip": false,
-      "label": "Ukraine"
+      "label": "US"
     },
     {
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "short": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        },
+        {
+          "source": "CBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
         },
         {
           "source": "The Guardian",
-          "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-          "text": "Prime minister points finger at predecessor and promises his government will crack down on the violence"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Eisenkot Vows No \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
-          "text": "Right-wing opponents of Gadi Eisenkot\u2019s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets."
+          "title": "Luigi Mangione\u2019s sentencing marks end of two-year saga that shocked America",
+          "text": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson\u2019s family spoke about the impact of his death"
         },
         {
           "source": "South China Morning Post",
-          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot\u2019s government",
-          "text": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel\u2019s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire \u200con the road, injuring 29 police officers."
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
         "guardian",
-        "nyt",
         "scmp"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
         }
       ],
-      "published": "Dec 20",
-      "score": 15.106,
-      "regions": [],
-      "topics": [
-        "geopolitics"
+      "published": "Dec 18",
+      "score": 14.0,
+      "regions": [
+        "us"
       ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
       "skip": false,
-      "label": "Middle East"
+      "label": "US"
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -779,123 +685,64 @@
       "label": "US"
     },
     {
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-        },
-        {
-          "source": "CBC News",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
         },
         {
           "source": "The Guardian",
-          "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson \u2013 live",
-          "text": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione\u2019s defense requested a prison term of no more than 25 years"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "guardian",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
-        }
-      ],
-      "published": "Dec 18",
-      "score": 13.5,
-      "regions": [
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "us",
-      "skip": false,
-      "label": "US"
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Serbia seeks international help to investigate factory explosion",
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
         },
         {
           "source": "The New York Times",
-          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
-          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
         }
       ],
       "outlets": [
         "bbc",
-        "nyt",
-        "scmp"
+        "guardian",
+        "nyt"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
         }
       ],
-      "published": "Dec 19",
-      "score": 13.493,
+      "published": "Dec 20",
+      "score": 13.0,
       "regions": [
-        "us",
         "eu"
       ],
-      "topics": [],
+      "topics": [
+        "geopolitics"
+      ],
       "places": [
         "russia_ukraine"
       ],
-      "in_title": [],
-      "where": "us",
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
       "skip": false,
-      "label": "US"
+      "label": "Ukraine"
     },
     {
       "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
@@ -1072,47 +919,105 @@
       "label": "US"
     },
     {
-      "title": "Vance 2028? Young Conservatives at Turning Point Conference Aren\u2019t Sold.",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-      "summary": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
-      "short": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run\u2026",
+      "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
+      "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+      "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv",
+      "short": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Israel sees mass protests after Netanyahu's exit",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Israel security minister accuses Netanyahu of fuelling \u2018violence and chaos\u2019 after protesters injure police \u2013 latest updates",
+          "text": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv"
+        }
+      ],
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/thousands-rally-in-israels-largest-anti-government-protest-since-prime-minister-gadi-eisenkot-took-office/articleshow/136887827.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 12.331,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Trump sued over renaming Lake Ontario \u2018Lake America\u2019 in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "summary": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name",
+      "short": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+          "text": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump sued over renaming Lake Ontario \u2018Lake America\u2019 in a fit of pique",
+          "text": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name"
         },
         {
           "source": "The New York Times",
-          "title": "Vance 2028? Young Conservatives at Turning Point Conference Aren\u2019t Sold.",
-          "text": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president."
+          "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+          "text": "The city said in its suit that the president\u2019s executive order renaming the body of water Lake America was illegal."
         }
       ],
       "outlets": [
         "bbc",
+        "guardian",
         "nyt"
       ],
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+          "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html"
         }
       ],
       "published": "Dec 20",
-      "score": 12.337,
+      "score": 12.209,
       "regions": [
-        "us"
+        "us",
+        "canada"
       ],
-      "topics": [
-        "geopolitics"
-      ],
+      "topics": [],
       "places": [],
       "in_title": [
-        "us"
+        "us",
+        "canada"
       ],
       "where": "us",
       "skip": false,
@@ -1327,7 +1232,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 17",
+      "as_of": "Dec 18",
       "next": null,
       "source": {
         "name": "Bank of Canada",
@@ -1446,7 +1351,7 @@
       "id": "BOC",
       "short": "BoC 2.75%",
       "sub": "BoC 2.75%",
-      "text": "Bank of Canada policy rate 2.75% (as of Dec 17); last move: hike 0.25 pt effective Dec 10"
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 18); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "ECB",
@@ -1507,20 +1412,194 @@
       "US inflation for January (Feb 11, 2027)"
     ]
   },
-  "flow": null,
-  "flow_note": "Big picture failed its checks: use at most 5 destinations",
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "EU-UK EV tariff pause",
+        "detail": "Levies suspended",
+        "tone": "progress",
+        "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Canada Pacific pipeline",
+        "detail": "Hodgson backs pipeline",
+        "tone": "progress",
+        "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+        "outlets": [
+          "BBC News"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Strikes hit Crimean Bridge",
+        "detail": "Ukraine attacks key link",
+        "tone": "risk",
+        "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+        "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+        "outlets": [
+          "BBC News",
+          "The Guardian",
+          "The New York Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "ev-trade-tariffs",
+        "label": "EV trade tariffs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "canadian-dollar",
+        "label": "Canadian dollar",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
+      },
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $83.33 \u00b7 Dec 15"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "ev-trade-tariffs",
+        "lands": "goods",
+        "weight": 3,
+        "why": "Suspending EV tariffs lowers the landed cost of electric vehicles and parts imported across the Channel.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Added Pacific export capacity could ease seaborne crude prices, lowering fuel costs for North American drivers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "canadian-dollar",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "More pipeline investment and export revenue support the Canadian dollar, reducing the dollar's value against it.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "e3",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Attacks on the bridge heighten risks to Black Sea energy flows, adding an oil risk premium that can lift pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "EU-UK EV tariff pause \u2192 EV trade tariffs \u2192 Prices of imported goods (major)",
+      "Canada Pacific pipeline \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Canada Pacific pipeline \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Strikes hit Crimean Bridge \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
+    ],
+    "how": [
+      {
+        "event": "EU-UK EV tariff pause",
+        "tone": "progress",
+        "channel": "EV trade tariffs",
+        "lands": "Prices of imported goods",
+        "why": "Suspending EV tariffs lowers the landed cost of electric vehicles and parts imported across the Channel.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Canada Pacific pipeline",
+        "tone": "progress",
+        "channel": "Canadian dollar",
+        "lands": "Currencies and travel",
+        "why": "More pipeline investment and export revenue support the Canadian dollar, reducing the dollar's value against it.",
+        "direction": "down",
+        "effect": "neutral"
+      },
+      {
+        "event": "Canada Pacific pipeline",
+        "tone": "progress",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Added Pacific export capacity could ease seaborne crude prices, lowering fuel costs for North American drivers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Strikes hit Crimean Bridge",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Attacks on the bridge heighten risks to Black Sea energy flows, adding an oil risk premium that can lift pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 3044,
+      "output_tokens": 2429
+    }
+  },
+  "flow_note": null,
   "disclosure": null,
   "notes": [
-    "648 articles from 7 outlets, published Fri 7:00 a.m. to Mon 7:00 a.m. ET.",
+    "651 articles from 7 outlets, published Fri 1:52 p.m. to Mon 1:52 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,044 tokens in, 2,429 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate",
-    "Big picture failed its checks: use at most 5 destinations"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "daily",
   "sparks": {
@@ -2269,15 +2348,15 @@
         "month": "\u22129.2%",
         "stories": [
           {
-            "title": "US Senate passes export-control bill amid Nvidia concerns",
-            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+            "title": "Nvidia\u2019s Huang Tells Employees \u2018I Let You Down\u2019",
+            "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html"
           },
           {
             "title": "US Senate passes export-control bill amid Nvidia concerns",
             "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
           }
         ],
-        "more": 4
+        "more": 5
       },
       {
         "ticker": "GOOGL",
@@ -2381,8 +2460,17 @@
           }
         ],
         "month": "+0.8%",
-        "stories": [],
-        "more": 0
+        "stories": [
+          {
+            "title": "US stock market rises today as Alphabet jumps 4%",
+            "url": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms"
+          },
+          {
+            "title": "US stock market rises today as Alphabet jumps 4%",
+            "url": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms"
+          }
+        ],
+        "more": 2
       },
       {
         "ticker": "META",
@@ -2591,7 +2679,12 @@
           }
         ],
         "month": "+2.5%",
-        "stories": [],
+        "stories": [
+          {
+            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+          }
+        ],
         "more": 0
       },
       {
@@ -2704,64 +2797,65 @@
     "note": null
   },
   "concept": {
-    "title": "Why a pipeline can signal policy reliability",
+    "title": "Why insider bets corrupt prediction markets",
     "steps": [
       {
-        "label": "Long-lived project",
-        "detail": "A pipeline needs large spending over years before it earns any return."
+        "label": "Private information enters odds",
+        "detail": "A trader with secret knowledge can bet before the public learns the news."
       },
       {
-        "label": "Sunk costs bind",
-        "detail": "Money already spent on a fixed asset is hard to recover if policy changes."
+        "label": "Price loses its meaning",
+        "detail": "The market price now reflects a leak, not the crowd's public analysis."
       },
       {
-        "label": "Credible signal",
-        "detail": "Completing the project shows the government expects stable rules to hold."
+        "label": "Outsiders misread distorted odds",
+        "detail": "Ordinary users read the odds as impartial and may take the wrong side."
       },
       {
-        "label": "Investors update",
-        "detail": "Foreign investors read that as evidence of reliability and become more willing to commit capital."
+        "label": "Rules restore trust",
+        "detail": "Enforcement aims to make insider betting costly enough to deter it."
       }
     ],
-    "explain": "A promise to treat investors predictably is cheap to make, so markets give it little weight. A pipeline is different: it is long-lived, and the money spent is sunk, meaning it cannot easily be recovered. Completing such a project is a costly signal, believable because it is expensive to fake, that the government expects stable rules to last. That can make other investors more willing to commit capital.",
-    "today": "Canada's energy minister told the BBC that completing the proposed Pacific Link pipeline would show the world Canada is open for business and a reliable partner.",
-    "remember": "Costly commitments speak louder than policy promises.",
+    "explain": "Prediction markets work like betting on events: prices show what traders collectively expect. If someone bets with secrets, the price stops being a neutral summary; it leaks private information. Other users then trade against an informed insider without knowing it. Enforcement tries to keep odds trustworthy by making such betting costly.",
+    "today": "A US soldier was convicted after he was accused of using military secrets to win over US$400,000 in Polymarket bets on Maduro's ousting.",
+    "remember": "Markets are only trustworthy when outsiders know insiders cannot bet.",
     "story": {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
       "outlets": [
-        "BBC News"
+        "BBC News",
+        "CBC News",
+        "South China Morning Post"
       ]
     },
     "number": 32
   },
   "lead": {
-    "question": "Will strikes on Crimea's bridge widen the war and hit markets?",
+    "question": "Do fresh Crimean bridge strikes weaken Russia or raise market risk?",
     "bull": {
-      "headline": "Strikes stay contained, markets shrug",
+      "headline": "Strikes weaken Russia's Crimean grip",
       "points": [
-        "If the strikes stay limited to the bridge and do not widen the war, energy prices can stay calm.",
-        "Brent oil fell 1.1% and US stocks rose in the latest readings, so investors are not pricing wider conflict.",
-        "Repeated strikes could advance Ukraine's stated objective of destroying Russia's only link to Crimea without an immediate market shock."
+        "If the bridge is badly damaged, Russia's only link to occupied Crimea is disrupted.",
+        "If repairs take time, supplies to Russian forces in Crimea become harder to move.",
+        "If Ukraine keeps the bridge unusable, its long-stated objective advances."
       ]
     },
     "bear": {
-      "headline": "Escalation puts energy and stocks at risk",
+      "headline": "Strikes invite escalation and repair race",
       "points": [
-        "If the strikes prompt a wider response, the conflict could raise economic costs and unsettle markets.",
-        "A wider war could push oil prices higher and pressure broad equity index funds.",
-        "The Nasdaq rose 4.14% in the latest reading, so tech stocks could be more exposed if investors turn cautious."
+        "If Russia repairs the bridge quickly, repeated Ukrainian strikes produce little lasting disruption.",
+        "If Russia responds with escalation, the war's market risk could rise.",
+        "If the bridge stays usable enough, Russia retains its only connection to Crimea."
       ]
     },
-    "watch": "Watch whether Brent oil reverses its 1.1% decline or US equities give back their gains; that would show the bear reading gaining.",
+    "watch": "Watch whether fresh strikes leave the bridge unusable long enough to disrupt Russia's only link to occupied Crimea.",
     "story": {
       "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
       "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
       "outlets": [
         "BBC News",
         "The Guardian",
-        "The New York Times",
-        "South China Morning Post"
+        "The New York Times"
       ]
     }
   },
@@ -2773,17 +2867,27 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-            "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+            "title": "OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry",
+            "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
             "outlets": [
-              "TechCrunch"
+              "The New York Times",
+              "South China Morning Post",
+              "The Verge"
             ]
           },
           {
-            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-            "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
             "outlets": [
-              "BBC News"
+              "TechCrunch",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+            "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "outlets": [
+              "TechCrunch"
             ]
           }
         ]
@@ -2802,15 +2906,16 @@
             ]
           },
           {
-            "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-            "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+            "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+            "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
             "outlets": [
-              "BBC News"
+              "NPR",
+              "South China Morning Post"
             ]
           },
           {
-            "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
-            "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+            "title": "Nvidia\u2019s Huang Tells Employees \u2018I Let You Down\u2019",
+            "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
             "outlets": [
               "The New York Times"
             ]
@@ -2822,8 +2927,8 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
-            "url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+            "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
+            "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
             "outlets": [
               "South China Morning Post"
             ]
@@ -2835,17 +2940,17 @@
         "label": "Jobs and hiring",
         "items": [
           {
-            "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
-            "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+            "title": "Another AI employee leaves Google over frontier pacing concerns",
+            "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
             "outlets": [
-              "South China Morning Post"
+              "TechCrunch"
             ]
           }
         ]
       }
     ],
     "hiring": {
-      "text": "160 of 396 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "text": "160 of 395 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -2861,33 +2966,33 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Hezbollah supporters rally in Beirut against disarmament plans; gunfire reported after rally; Israeli protests against Eisenkot's government turn violent.",
+      "status": "Israeli shells hit UN warehouse in Gaza; Israel gives Trump's Board of Peace 90 days to disarm Hamas; Hezbollah and Israeli protests continue.",
       "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
-          "wants": "Ease diplomatic isolation; keep Gaza and Palestinian statehood policies; government says it will not surrender",
-          "leverage": "US arms sales; new government under Eisenkot; military operations in Lebanon",
-          "red_line": "Maintains previous red lines on Gaza, Palestinian statehood and Iran",
+          "wants": "Disarm Hamas within 90 days; keep Gaza and Palestinian statehood policies; no surrender",
+          "leverage": "US arms sales; military strikes in Gaza; 90-day ultimatum to disarm Hamas",
+          "red_line": "Will not accept Hamas remaining armed after 90 days",
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/un-warehouse-gaza-israeli-strike-9.7470319"
             },
             {
               "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent"
             }
           ]
         },
         {
           "name": "Hezbollah",
           "wants": "Oppose Lebanese disarmament plans",
-          "leverage": "Mass protests and show of force in Beirut",
+          "leverage": "Mass protests; leader vows 'no limits'",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -2911,8 +3016,8 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             }
           ]
         },
@@ -2923,16 +3028,8 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             }
           ]
         }
@@ -2946,7 +3043,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Kyiv car-bomb suspect charged; Zelensky urges extended ceasefire.",
+      "status": "Ukraine strikes Kerch Bridge again, halting rail traffic; Zelensky urges extended ceasefire; car-bomb suspect charged.",
       "market_impact": 2,
       "actors": [
         {
@@ -2957,15 +3054,15 @@
           "links": [
             {
               "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+            },
+            {
+              "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             },
             {
               "name": "CBC News",
               "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
             }
           ]
         },
@@ -2976,16 +3073,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball"
+            },
+            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             }
           ]
         },
@@ -2996,8 +3093,8 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/player/play/9.7469583"
             }
           ]
         }
@@ -3017,7 +3114,7 @@
         {
           "name": "Iran",
           "wants": "Use gold to evade US sanctions; continue secret operations",
-          "leverage": "Gold reserves; attacks on ships; gas resources; oil wealth",
+          "leverage": "Gold reserves; attacks on ships; oil wealth; self-funding military system",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3030,14 +3127,14 @@
             },
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
             }
           ]
         },
         {
           "name": "United States",
           "wants": "Continue Iran war and sanctions; Democrats in Congress seek to end the war",
-          "leverage": "Economic sanctions; military funding; Senate oversight",
+          "leverage": "Economic sanctions; military funding; Senate oversight; defense bill",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3095,8 +3192,8 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 5,
-      "articles": 14,
+      "outlets": 4,
+      "articles": 13,
       "impact": 3
     },
     {
@@ -3120,7 +3217,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 6,
-      "articles": 12,
+      "articles": 13,
       "impact": 2
     },
     {
@@ -3131,8 +3228,8 @@
       "lon": 119.6,
       "moves": "chips",
       "side": null,
-      "outlets": 1,
-      "articles": 5,
+      "outlets": 2,
+      "articles": 6,
       "impact": 1
     },
     {
@@ -3273,5 +3370,5 @@
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 727 articles published Fri 7:00 a.m. to Mon 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (35,698 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 745 articles published Fri 1:52 p.m. to Mon 1:52 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (43,105 tokens) from those sources only; code rejects any number they don't contain."
 }
