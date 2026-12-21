@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "1:52 p.m.",
+  "compiled": "2:13 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 1:52 p.m. to Mon 1:52 p.m. ET",
-  "read_minutes": 4,
-  "words": 1030,
+  "window": "Fri 2:13 p.m. to Mon 2:13 p.m. ET",
+  "read_minutes": 5,
+  "words": 1055,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.094,
+      "score": 16.065,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,7 +75,7 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah held an anti-government rally in Beirut, with reports of hundreds of thousands attending; one person was killed as its standoff with the government intensifies."
+      "situation": "Hezbollah supporters held one of their largest anti-government rallies in weeks in Beirut; a security source counted over 150,000, and one person was killed."
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.997,
+      "score": 15.967,
       "regions": [
         "us",
         "eu"
@@ -142,7 +142,68 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Serbia seeks international help to investigate a factory blast that killed at least 16 and injured over 1,700; reports say U.S. intelligence blames Russian spies."
+      "situation": "Serbia seeks international help and the EU is sending experts, ruling out no cause. Reports say U.S. intelligence blames Russia's GRU; at least 16 died."
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "short": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine\u2019s latest strike",
+          "text": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 15.049,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Ukraine struck the Kerch bridge, suspending rail traffic while Russia inspects it. With the bridge closed, the only overland route runs through occupied southern Ukraine."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -206,7 +267,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024; he apologized."
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson; he apologized in court."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -272,68 +333,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department is moving to deport more than 4,400 Somali refugees without green cards, calling them a national security threat; removal proceedings can begin."
-    },
-    {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 13.0,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine",
-      "situation": "Ukraine struck the Kerch Bridge again, halting rail traffic for damage inspections; destroying Russia's only link to occupied Crimea is a long-standing Ukrainian objective."
+      "situation": "The State Department is moving to deport more than 4,400 Somali refugees without green cards, calling them a national security threat. Removal proceedings can begin."
     }
   ],
   "regions": [
@@ -362,7 +362,7 @@
           }
         ],
         "published": "Dec 21",
-        "score": 8.094,
+        "score": 8.065,
         "regions": [
           "japan"
         ],
@@ -418,7 +418,7 @@
           "label": "Japan"
         }
       ],
-      "why": "Japan's cabinet approved a defense-spending surge and long-range strike capabilities, creating demand for defense suppliers and raising regional security risks."
+      "why": "Japan's cabinet approved higher defense spending and long-range strike capabilities, affecting defense suppliers and Japan's fiscal plans."
     }
   ],
   "stories": [
@@ -474,7 +474,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.094,
+      "score": 16.065,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -542,7 +542,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.997,
+      "score": 15.967,
       "regions": [
         "us",
         "eu"
@@ -555,6 +555,66 @@
       "where": "us",
       "skip": false,
       "label": "US"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "short": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine\u2019s latest strike",
+          "text": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 15.049,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -683,66 +743,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "guardian",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-        }
-      ],
-      "published": "Dec 20",
-      "score": 13.0,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "russia_ukraine",
-      "skip": false,
-      "label": "Ukraine"
     },
     {
       "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
@@ -950,7 +950,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 12.331,
+      "score": 12.301,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1008,7 +1008,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 12.209,
+      "score": 12.18,
       "regions": [
         "us",
         "canada"
@@ -1416,19 +1416,22 @@
     "events": [
       {
         "key": "e1",
-        "label": "EU-UK EV tariff pause",
-        "detail": "Levies suspended",
-        "tone": "progress",
-        "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
-        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "label": "Beirut protests escalate",
+        "detail": "Hezbollah supporters rally",
+        "tone": "risk",
+        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
         "outlets": [
-          "The Guardian"
+          "BBC News",
+          "The Guardian",
+          "NPR",
+          "The New York Times"
         ]
       },
       {
         "key": "e2",
-        "label": "Canada Pacific pipeline",
-        "detail": "Hodgson backs pipeline",
+        "label": "Canada pipeline push",
+        "detail": "Pacific Link proposal",
         "tone": "progress",
         "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
@@ -1438,24 +1441,22 @@
       },
       {
         "key": "e3",
-        "label": "Strikes hit Crimean Bridge",
-        "detail": "Ukraine attacks key link",
-        "tone": "risk",
-        "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-        "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+        "label": "EV tariff suspension",
+        "detail": "EU-UK levy pause",
+        "tone": "progress",
+        "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
         "outlets": [
-          "BBC News",
-          "The Guardian",
-          "The New York Times"
+          "The Guardian"
         ]
       }
     ],
     "channels": [
       {
-        "id": "ev-trade-tariffs",
-        "label": "EV trade tariffs",
-        "fact": null,
-        "sub": null
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $83.33 \u00b7 Dec 15"
       },
       {
         "id": "canadian-dollar",
@@ -1464,21 +1465,33 @@
         "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
       },
       {
-        "id": "oil-prices",
-        "label": "Oil prices",
-        "fact": "BRENT",
-        "sub": "Brent $83.33 \u00b7 Dec 15"
+        "id": "energy-investment",
+        "label": "Energy investment",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ev-tariffs",
+        "label": "EV tariffs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "car-production",
+        "label": "Car production",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
       {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains",
-        "measure": "prices of imported goods",
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
         "good": "down",
-        "direction": "down",
-        "effect": "good"
+        "direction": "up",
+        "effect": "bad"
       },
       {
         "id": "currencies",
@@ -1490,116 +1503,163 @@
         "effect": "neutral"
       },
       {
-        "id": "prices",
-        "label": "Gas and grocery prices",
-        "sub": "fuel and food costs",
-        "measure": "fuel and food prices",
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
         "good": "down",
-        "direction": "unclear",
-        "effect": "mixed"
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "ev-trade-tariffs",
-        "lands": "goods",
-        "weight": 3,
-        "why": "Suspending EV tariffs lowers the landed cost of electric vehicles and parts imported across the Channel.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "e2",
         "channel": "oil-prices",
         "lands": "prices",
-        "weight": 2,
-        "why": "Added Pacific export capacity could ease seaborne crude prices, lowering fuel costs for North American drivers.",
-        "direction": "down",
-        "effect": "good"
+        "weight": 1,
+        "why": "Escalating Beirut power struggle raises Middle East supply risk, which can lift crude and pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "oil-prices",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "Higher crude import costs would pressure India's rupee, lifting the dollar against it.",
+        "direction": "up",
+        "effect": "neutral"
       },
       {
         "event": "e2",
         "channel": "canadian-dollar",
         "lands": "currencies",
         "weight": 2,
-        "why": "More pipeline investment and export revenue support the Canadian dollar, reducing the dollar's value against it.",
+        "why": "More Canadian crude exports would raise demand for the loonie, strengthening it against the US dollar.",
         "direction": "down",
         "effect": "neutral"
+      },
+      {
+        "event": "e2",
+        "channel": "energy-investment",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "Pipeline construction and related spending would increase demand for energy workers, supporting Canadian hiring and pay.",
+        "direction": "up",
+        "effect": "good"
       },
       {
         "event": "e3",
-        "channel": "oil-prices",
-        "lands": "prices",
+        "channel": "ev-tariffs",
+        "lands": "goods",
         "weight": 2,
-        "why": "Attacks on the bridge heighten risks to Black Sea energy flows, adding an oil risk premium that can lift pump prices.",
-        "direction": "up",
-        "effect": "bad"
-      }
-    ],
-    "rows": [
-      "EU-UK EV tariff pause \u2192 EV trade tariffs \u2192 Prices of imported goods (major)",
-      "Canada Pacific pipeline \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
-      "Canada Pacific pipeline \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
-      "Strikes hit Crimean Bridge \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
-    ],
-    "how": [
-      {
-        "event": "EU-UK EV tariff pause",
-        "tone": "progress",
-        "channel": "EV trade tariffs",
-        "lands": "Prices of imported goods",
-        "why": "Suspending EV tariffs lowers the landed cost of electric vehicles and parts imported across the Channel.",
+        "why": "Suspending EU-UK electric-car levies lowers import costs for vehicles and parts, easing traded-goods prices.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "Canada Pacific pipeline",
+        "event": "e3",
+        "channel": "car-production",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "Lower tariff costs help European carmakers maintain output while competing with Chinese rivals, supporting auto-sector hiring.",
+        "direction": "up",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "Beirut protests escalate \u2192 Oil prices \u2192 Gas and grocery prices (minor)",
+      "Beirut protests escalate \u2192 Oil prices \u2192 Currencies and travel (minor)",
+      "Canada pipeline push \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Canada pipeline push \u2192 Energy investment \u2192 Jobs and wages (minor)",
+      "EV tariff suspension \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
+      "EV tariff suspension \u2192 Car production \u2192 Jobs and wages (minor)"
+    ],
+    "how": [
+      {
+        "event": "Beirut protests escalate",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Escalating Beirut power struggle raises Middle East supply risk, which can lift crude and pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Beirut protests escalate",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Currencies and travel",
+        "why": "Higher crude import costs would pressure India's rupee, lifting the dollar against it.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "Canada pipeline push",
         "tone": "progress",
         "channel": "Canadian dollar",
         "lands": "Currencies and travel",
-        "why": "More pipeline investment and export revenue support the Canadian dollar, reducing the dollar's value against it.",
+        "why": "More Canadian crude exports would raise demand for the loonie, strengthening it against the US dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
-        "event": "Canada Pacific pipeline",
+        "event": "Canada pipeline push",
         "tone": "progress",
-        "channel": "Oil prices",
-        "lands": "Gas and grocery prices",
-        "why": "Added Pacific export capacity could ease seaborne crude prices, lowering fuel costs for North American drivers.",
+        "channel": "Energy investment",
+        "lands": "Jobs and wages",
+        "why": "Pipeline construction and related spending would increase demand for energy workers, supporting Canadian hiring and pay.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "EV tariff suspension",
+        "tone": "progress",
+        "channel": "EV tariffs",
+        "lands": "Prices of imported goods",
+        "why": "Suspending EU-UK electric-car levies lowers import costs for vehicles and parts, easing traded-goods prices.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "Strikes hit Crimean Bridge",
-        "tone": "risk",
-        "channel": "Oil prices",
-        "lands": "Gas and grocery prices",
-        "why": "Attacks on the bridge heighten risks to Black Sea energy flows, adding an oil risk premium that can lift pump prices.",
+        "event": "EV tariff suspension",
+        "tone": "progress",
+        "channel": "Car production",
+        "lands": "Jobs and wages",
+        "why": "Lower tariff costs help European carmakers maintain output while competing with Chinese rivals, supporting auto-sector hiring.",
         "direction": "up",
-        "effect": "bad"
+        "effect": "good"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 3044,
-      "output_tokens": 2429
+      "input_tokens": 3034,
+      "output_tokens": 9013
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "651 articles from 7 outlets, published Fri 1:52 p.m. to Mon 1:52 p.m. ET.",
+    "655 articles from 7 outlets, published Fri 2:13 p.m. to Mon 2:13 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,044 tokens in, 2,429 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,034 tokens in, 9,013 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 2-yr Treasury, 30-yr US mortgage rate, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "daily",
   "sparks": {
@@ -2797,65 +2857,63 @@
     "note": null
   },
   "concept": {
-    "title": "Why insider bets corrupt prediction markets",
+    "title": "Why infrastructure strikes are bargaining chips",
     "steps": [
       {
-        "label": "Private information enters odds",
-        "detail": "A trader with secret knowledge can bet before the public learns the news."
+        "label": "Strike a chokepoint",
+        "detail": "A bridge or rail line is a narrow link that cargo depends on."
       },
       {
-        "label": "Price loses its meaning",
-        "detail": "The market price now reflects a leak, not the crowd's public analysis."
+        "label": "Raise the other side's costs",
+        "detail": "Halting traffic forces rerouting, delays and repairs, which weakens daily operations."
       },
       {
-        "label": "Outsiders misread distorted odds",
-        "detail": "Ordinary users read the odds as impartial and may take the wrong side."
+        "label": "Create a trading token",
+        "detail": "Damaged infrastructure can be offered back, repaired, or spared in exchange for concessions."
       },
       {
-        "label": "Rules restore trust",
-        "detail": "Enforcement aims to make insider betting costly enough to deter it."
+        "label": "Signal resolve",
+        "detail": "Each strike shows the attacker can repeat the damage, strengthening its negotiating position."
       }
     ],
-    "explain": "Prediction markets work like betting on events: prices show what traders collectively expect. If someone bets with secrets, the price stops being a neutral summary; it leaks private information. Other users then trade against an informed insider without knowing it. Enforcement tries to keep odds trustworthy by making such betting costly.",
-    "today": "A US soldier was convicted after he was accused of using military secrets to win over US$400,000 in Polymarket bets on Maduro's ousting.",
-    "remember": "Markets are only trustworthy when outsiders know insiders cannot bet.",
+    "explain": "War is not only fighting; it is bargaining. Attacking infrastructure that the other side relies on imposes real costs and creates something to trade at the table. Because bridges and rail lines are hard to replace quickly, even limited damage can shape what each side will accept in talks. The target is leverage as much as logistics.",
+    "today": "Ukraine says fresh strikes halted rail traffic on the Crimean Bridge, turning a transport link into both a military target and a bargaining token.",
+    "remember": "Infrastructure strikes aim at logistics, but they also create leverage for negotiations.",
     "story": {
-      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
       "outlets": [
         "BBC News",
-        "CBC News",
-        "South China Morning Post"
+        "The Guardian",
+        "The New York Times"
       ]
     },
     "number": 32
   },
   "lead": {
-    "question": "Do fresh Crimean bridge strikes weaken Russia or raise market risk?",
+    "question": "Can a two-year tariff pause help European carmakers compete?",
     "bull": {
-      "headline": "Strikes weaken Russia's Crimean grip",
+      "headline": "Tariff pause buys time to retool",
       "points": [
-        "If the bridge is badly damaged, Russia's only link to occupied Crimea is disrupted.",
-        "If repairs take time, supplies to Russian forces in Crimea become harder to move.",
-        "If Ukraine keeps the bridge unusable, its long-stated objective advances."
+        "The delay removes levies required under the Brexit deal, lowering costs for carmakers selling across the EU-UK channel.",
+        "Industry groups that welcomed the pause may use the two years to adjust models and supply chains.",
+        "If the pause holds, carmakers get a stable planning window while they compete with Chinese rivals."
       ]
     },
     "bear": {
-      "headline": "Strikes invite escalation and repair race",
+      "headline": "Pause only postpones the tariff hit",
       "points": [
-        "If Russia repairs the bridge quickly, repeated Ukrainian strikes produce little lasting disruption.",
-        "If Russia responds with escalation, the war's market risk could rise.",
-        "If the bridge stays usable enough, Russia retains its only connection to Crimea."
+        "The levies are only delayed, so the same costs return when the two-year suspension ends.",
+        "Chinese rivals may keep improving during the pause, leaving European carmakers still struggling to compete.",
+        "If carmakers expect tariffs later, they may defer investment and lose more ground."
       ]
     },
-    "watch": "Watch whether fresh strikes leave the bridge unusable long enough to disrupt Russia's only link to occupied Crimea.",
+    "watch": "Watch whether carmakers announce new EV investment or plant changes before the two-year delay ends.",
     "story": {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "outlets": [
-        "BBC News",
-        "The Guardian",
-        "The New York Times"
+        "The Guardian"
       ]
     }
   },
@@ -2876,18 +2934,19 @@
             ]
           },
           {
-            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
-            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "title": "Anthropic debuts new models with controversial restrictions on AI research",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
             "outlets": [
               "TechCrunch",
               "The Verge"
             ]
           },
           {
-            "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-            "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
             "outlets": [
-              "TechCrunch"
+              "TechCrunch",
+              "The Verge"
             ]
           }
         ]
@@ -2932,6 +2991,13 @@
             "outlets": [
               "South China Morning Post"
             ]
+          },
+          {
+            "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+            "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+            "outlets": [
+              "The New York Times"
+            ]
           }
         ]
       },
@@ -2966,14 +3032,14 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Israeli shells hit UN warehouse in Gaza; Israel gives Trump's Board of Peace 90 days to disarm Hamas; Hezbollah and Israeli protests continue.",
+      "status": "Israeli shells hit UN warehouse in Gaza; Israel gives Board of Peace 90 days to disarm Hamas; Hezbollah and Israeli protests continue.",
       "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
-          "wants": "Disarm Hamas within 90 days; keep Gaza and Palestinian statehood policies; no surrender",
-          "leverage": "US arms sales; military strikes in Gaza; 90-day ultimatum to disarm Hamas",
-          "red_line": "Will not accept Hamas remaining armed after 90 days",
+          "wants": "Disarm Hamas within 90 days; no surrender.",
+          "leverage": "Military strikes in Gaza; 90-day deadline; all means at its disposal.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
           "links": [
             {
               "name": "CBC News",
@@ -2984,15 +3050,27 @@
               "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             }
           ]
         },
         {
           "name": "Hezbollah",
-          "wants": "Oppose Lebanese disarmament plans",
-          "leverage": "Mass protests; leader vows 'no limits'",
+          "wants": "Oppose Lebanese disarmament plans; leader vows 'no limits'.",
+          "leverage": "Mass protests; leader's vow of no limits.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3010,21 +3088,9 @@
           ]
         },
         {
-          "name": "Hamas",
-          "wants": "Remain the most powerful Palestinian group in Gaza",
-          "leverage": "Not in recent coverage",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
-            }
-          ]
-        },
-        {
           "name": "United States",
-          "wants": "Approve arms sales to Israel; back Board of Peace deal",
-          "leverage": "Arms sales bypassing Congress; Board of Peace deal with Egypt",
+          "wants": "Approve arms sales to Israel; back Board of Peace deal.",
+          "leverage": "Arms sales bypassing Congress; Board of Peace deal with Egypt.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3043,33 +3109,33 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Ukraine strikes Kerch Bridge again, halting rail traffic; Zelensky urges extended ceasefire; car-bomb suspect charged.",
+      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Christmas Day truce set, participation unclear; car-bomb suspect charged.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
-          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report",
-          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers",
+          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report.",
+          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers.",
           "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
             },
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             },
             {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
             }
           ]
         },
         {
           "name": "Ukraine",
-          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace",
-          "leverage": "Strikes on Kerch rail bridge; drone pilots target Russian drones",
+          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace.",
+          "leverage": "Strikes on Kerch rail bridge; drone pilots target Russian drones.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3088,8 +3154,8 @@
         },
         {
           "name": "United States",
-          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war",
-          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
+          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war.",
+          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3113,8 +3179,8 @@
       "actors": [
         {
           "name": "Iran",
-          "wants": "Use gold to evade US sanctions; continue secret operations",
-          "leverage": "Gold reserves; attacks on ships; oil wealth; self-funding military system",
+          "wants": "Use gold to evade US sanctions (trade penalties); continue secret operations.",
+          "leverage": "Gold reserves; attacks on ships; oil wealth; self-funding military system.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3133,13 +3199,13 @@
         },
         {
           "name": "United States",
-          "wants": "Continue Iran war and sanctions; Democrats in Congress seek to end the war",
-          "leverage": "Economic sanctions; military funding; Senate oversight; defense bill",
+          "wants": "Continue Iran war and sanctions (trade penalties); Democrats in Congress seek to end the war.",
+          "leverage": "Economic sanctions (trade penalties); military funding; Senate oversight; defense bill.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
             },
             {
               "name": "The Economic Times",
@@ -3153,8 +3219,8 @@
         },
         {
           "name": "United Kingdom",
-          "wants": "Warn US against renewing hostilities; protect UK from Iranian spying",
-          "leverage": "Diplomatic warning; jailing two Iranian men for spying",
+          "wants": "Warn US against renewing hostilities; protect UK from Iranian spying.",
+          "leverage": "Diplomatic warning; jailing two Iranian men for spying.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3217,7 +3283,7 @@
       "moves": "gas and grain",
       "side": null,
       "outlets": 6,
-      "articles": 13,
+      "articles": 14,
       "impact": 2
     },
     {
@@ -3370,5 +3436,5 @@
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 745 articles published Fri 1:52 p.m. to Mon 1:52 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (43,105 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 750 articles published Fri 2:13 p.m. to Mon 2:13 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (47,454 tokens) from those sources only; code rejects any number they don't contain."
 }
