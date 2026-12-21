@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "3:10 p.m.",
+  "compiled": "3:26 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 3:10 p.m. to Mon 3:10 p.m. ET",
+  "window": "Fri 3:26 p.m. to Mon 3:26 p.m. ET",
   "read_minutes": 5,
-  "words": 1050,
+  "words": 1049,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.985,
+      "score": 15.964,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,7 +75,7 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah supporters held a large Beirut protest in a power struggle with Lebanon's government; the group's leader vowed 'no limits' and one person was killed."
+      "situation": "Hezbollah supporters held their largest anti-government rally in weeks in Beirut as a power struggle with Lebanese authorities intensifies; one person was killed."
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.887,
+      "score": 15.866,
       "regions": [
         "us",
         "eu"
@@ -142,7 +142,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Serbia seeks international help investigating a factory blast that killed at least 16; the EU is sending experts, and US intelligence reportedly blames Russian spies."
+      "situation": "EU experts are joining Serbia\u2019s investigation into explosions at an explosives factory that killed at least 16 people; reports say U.S. intelligence blames Russian spies."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -206,7 +206,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson; he apologized in court, ending a two-year case."
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson in 2024; he apologized in court."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -272,7 +272,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department says Somali refugees without permanent residence pose a national security threat, allowing DHS to begin removal proceedings against more than 4,400 people."
+      "situation": "The State Department calls Somali refugees without permanent residence a national security threat, allowing Homeland Security to begin removal proceedings against more than 4,400 people."
     },
     {
       "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
@@ -333,10 +333,181 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Ukraine says fresh strikes halted rail traffic on the Kerch bridge, the only link between Russia and occupied Crimea, while officials inspect damage."
+      "situation": "Ukraine says fresh strikes halted rail traffic on the Kerch bridge, the only link between Russia and occupied Crimea; officials are inspecting for damage."
     }
   ],
   "regions": [
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+        "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+        "summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026",
+        "short": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts\u2026",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "8th Pay Commission may hike pay, pensions by 20%",
+            "text": ""
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+            "text": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026"
+          }
+        ],
+        "outlets": [
+          "et",
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts"
+          }
+        ],
+        "published": "Dec 20",
+        "score": 9.881,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "china"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "China"
+      },
+      "more": [
+        {
+          "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
+          "summary": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026",
+          "short": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+              "text": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.912,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says",
+          "summary": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026",
+          "short": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
+              "text": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.797,
+          "regions": [
+            "china",
+            "us",
+            "eu"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+          "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
+          "summary": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026",
+          "short": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+              "text": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.714,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "markets"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ],
+      "why": "China will raise pensions for salaried retirees and urban and rural residents outside employer schemes, favouring lower payouts and supporting consumer spending."
+    },
     {
       "key": "japan",
       "label": "Japan",
@@ -362,7 +533,7 @@
           }
         ],
         "published": "Dec 21",
-        "score": 7.985,
+        "score": 7.964,
         "regions": [
           "japan"
         ],
@@ -418,7 +589,7 @@
           "label": "Japan"
         }
       ],
-      "why": "Japan's cabinet approved a defense spending surge and long-range strike capabilities, affecting Japanese defense contractors and regional security."
+      "why": "Japan\u2019s cabinet approved higher defence spending and long-range strike capabilities, a demand signal for defence contractors and a shift in regional security."
     }
   ],
   "stories": [
@@ -474,7 +645,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.985,
+      "score": 15.964,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -542,7 +713,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.887,
+      "score": 15.866,
       "regions": [
         "us",
         "eu"
@@ -598,7 +769,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.454,
+      "score": 15.432,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -977,61 +1148,57 @@
       "label": "US"
     },
     {
-      "title": "Trump sued over renaming Lake Ontario \u2018Lake America\u2019 in a fit of pique",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "summary": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name",
-      "short": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name",
+      "title": "Bengal coal mine death toll rises to 50",
+      "url": "https://economictimes.indiatimes.com/news/india/bengal-coal-mine-blast-death-toll-rises-to-50-eight-workers-still-missing/articleshow/136877628.cms",
+      "summary": "The death toll in the explosion in West Bengal's Paschim Bardhaman coal mine rose to 50 on Saturday after rescuers found eight more bodies underwater, Eastern Coalfields Limited (ECL) chairman Satish Chandra Jha said, according to Reuters.Eight workers are still missing as rescue and recovery\u2026",
+      "short": "The death toll in the explosion in West Bengal's Paschim Bardhaman coal mine rose to 50 on Saturday after rescuers found eight more bodies underwater\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-          "text": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
+          "source": "The Economic Times",
+          "title": "Bengal coal mine death toll rises to 50",
+          "text": "The death toll in the explosion in West Bengal's Paschim Bardhaman coal mine rose to 50 on Saturday after rescuers found eight more bodies underwater, Eastern Coalfields Limited (ECL) chairman Satish Chandra Jha said, according to Reuters.Eight workers are still missing as rescue and recovery\u2026"
         },
         {
           "source": "The Guardian",
-          "title": "Trump sued over renaming Lake Ontario \u2018Lake America\u2019 in a fit of pique",
-          "text": "Upstate New York governments dispute what they call \u2018petty, unlawful\u2019 discarding of Indigenous-derived name"
+          "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+          "text": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer"
         },
         {
-          "source": "The New York Times",
-          "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
-          "text": "The city said in its suit that the president\u2019s executive order renaming the body of water Lake America was illegal."
+          "source": "South China Morning Post",
+          "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
+          "text": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy\u2019s Lampedusa island, raising the death toll to 17 migrants, all women and children. Nine women and eight children died, while 32 people were rescued."
         }
       ],
       "outlets": [
-        "bbc",
+        "et",
         "guardian",
-        "nyt"
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o"
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/india/bengal-coal-mine-blast-death-toll-rises-to-50-eight-workers-still-missing/articleshow/136877628.cms"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll"
         },
         {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children"
         }
       ],
-      "published": "Dec 20",
-      "score": 12.1,
+      "published": "Dec 19",
+      "score": 12.466,
       "regions": [
-        "us",
-        "canada"
+        "eu"
       ],
       "topics": [],
       "places": [],
-      "in_title": [
-        "us",
-        "canada"
-      ],
-      "where": "us",
+      "in_title": [],
+      "where": "eu",
       "skip": false,
-      "label": "US"
+      "label": "Europe"
     }
   ],
   "markets": {
@@ -1226,7 +1393,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 18",
+      "as_of": "Dec 21",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1258,7 +1425,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 18",
+      "as_of": "Dec 21",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1323,9 +1490,9 @@
     },
     {
       "id": "UST2Y",
-      "short": "2-yr yield 4.71%",
-      "sub": "2-yr yield 4.71% \u00b7 Dec 16",
-      "text": "2-yr Treasury: 4.71%, +4 bp vs the previous reading (Wed Dec 16)"
+      "short": "2-yr yield 4.81%",
+      "sub": "2-yr yield 4.81% \u00b7 Dec 17",
+      "text": "2-yr Treasury: 4.81%, +10 bp vs the previous reading (Thu Dec 17)"
     },
     {
       "id": "MORT30",
@@ -1355,7 +1522,7 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 18); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 21); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
@@ -1367,7 +1534,7 @@
       "id": "ECB",
       "short": "ECB 2.50%",
       "sub": "ECB 2.50%",
-      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 18); last move: hike 0.25 pt effective Sep 16"
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 21); last move: hike 0.25 pt effective Sep 16"
     },
     {
       "id": "NVDA",
@@ -1426,8 +1593,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "Canada Pacific pipeline",
-        "detail": "Energy minister backs route",
+        "label": "Pacific Link pipeline",
+        "detail": "Minister backs project",
         "tone": "progress",
         "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
@@ -1437,8 +1604,8 @@
       },
       {
         "key": "e2",
-        "label": "EV tariff suspension",
-        "detail": "Temporary suspension agreed",
+        "label": "EU-UK EV tariff pause",
+        "detail": "Levies paused for EVs",
         "tone": "progress",
         "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
         "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
@@ -1448,7 +1615,7 @@
       },
       {
         "key": "e3",
-        "label": "Crimea bridge struck",
+        "label": "Strikes on Crimean bridge",
         "detail": "Ukraine hits key link",
         "tone": "risk",
         "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
@@ -1462,10 +1629,10 @@
     ],
     "channels": [
       {
-        "id": "pipeline-capacity",
-        "label": "Pipeline capacity",
-        "fact": null,
-        "sub": null
+        "id": "canadian-dollar",
+        "label": "Canadian dollar",
+        "fact": "USDCAD",
+        "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
       },
       {
         "id": "ev-tariffs",
@@ -1505,35 +1672,35 @@
         "sub": "fuel and food costs",
         "measure": "fuel and food prices",
         "good": "down",
-        "direction": "unclear",
-        "effect": "mixed"
+        "direction": "up",
+        "effect": "bad"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "pipeline-capacity",
-        "lands": "currencies",
-        "weight": 2,
-        "why": "More Canadian crude reaching Pacific ports would lift export volumes and demand for Canadian dollars.",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 1,
+        "why": "Adding Canadian crude export capacity could ease global oil tightness and lower fuel prices at the pump.",
         "direction": "down",
-        "effect": "neutral"
+        "effect": "good"
       },
       {
         "event": "e1",
-        "channel": "oil-prices",
-        "lands": "prices",
+        "channel": "canadian-dollar",
+        "lands": "currencies",
         "weight": 2,
-        "why": "Additional Canadian crude supply would soften global oil prices and ease fuel costs at the pump.",
+        "why": "A new export outlet would support Canadian crude demand and the Canadian dollar, weakening the US dollar against it.",
         "direction": "down",
-        "effect": "good"
+        "effect": "neutral"
       },
       {
         "event": "e2",
         "channel": "ev-tariffs",
         "lands": "goods",
-        "weight": 3,
-        "why": "Suspending EV tariffs lowers the landed cost of UK-built cars and imported components.",
+        "weight": 2,
+        "why": "Suspending tariffs on EU-UK electric vehicle trade lowers import costs and prices of those vehicles for buyers.",
         "direction": "down",
         "effect": "good"
       },
@@ -1542,74 +1709,74 @@
         "channel": "oil-prices",
         "lands": "prices",
         "weight": 2,
-        "why": "Strikes on a key Russian bridge raise disruption risk for oil and fuel shipments.",
+        "why": "Strikes on a key Russian logistics bridge raise the risk of crude supply disruption and higher fuel prices.",
         "direction": "up",
         "effect": "bad"
       }
     ],
     "rows": [
-      "Canada Pacific pipeline \u2192 Pipeline capacity \u2192 Currencies and travel (notable)",
-      "Canada Pacific pipeline \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
-      "EV tariff suspension \u2192 EV tariffs \u2192 Prices of imported goods (major)",
-      "Crimea bridge struck \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
+      "Pacific Link pipeline \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Pacific Link pipeline \u2192 Oil prices \u2192 Gas and grocery prices (minor)",
+      "EU-UK EV tariff pause \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
+      "Strikes on Crimean bridge \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
     ],
     "how": [
       {
-        "event": "Canada Pacific pipeline",
+        "event": "Pacific Link pipeline",
         "tone": "progress",
-        "channel": "Pipeline capacity",
+        "channel": "Canadian dollar",
         "lands": "Currencies and travel",
-        "why": "More Canadian crude reaching Pacific ports would lift export volumes and demand for Canadian dollars.",
+        "why": "A new export outlet would support Canadian crude demand and the Canadian dollar, weakening the US dollar against it.",
         "direction": "down",
         "effect": "neutral"
       },
       {
-        "event": "Canada Pacific pipeline",
+        "event": "Pacific Link pipeline",
         "tone": "progress",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Additional Canadian crude supply would soften global oil prices and ease fuel costs at the pump.",
+        "why": "Adding Canadian crude export capacity could ease global oil tightness and lower fuel prices at the pump.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "EV tariff suspension",
+        "event": "EU-UK EV tariff pause",
         "tone": "progress",
         "channel": "EV tariffs",
         "lands": "Prices of imported goods",
-        "why": "Suspending EV tariffs lowers the landed cost of UK-built cars and imported components.",
+        "why": "Suspending tariffs on EU-UK electric vehicle trade lowers import costs and prices of those vehicles for buyers.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "Crimea bridge struck",
+        "event": "Strikes on Crimean bridge",
         "tone": "risk",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Strikes on a key Russian bridge raise disruption risk for oil and fuel shipments.",
+        "why": "Strikes on a key Russian logistics bridge raise the risk of crude supply disruption and higher fuel prices.",
         "direction": "up",
         "effect": "bad"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 6108,
-      "output_tokens": 11122
+      "input_tokens": 3044,
+      "output_tokens": 4850
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "658 articles from 7 outlets, published Fri 3:10 p.m. to Mon 3:10 p.m. ET.",
+    "660 articles from 7 outlets, published Fri 3:26 p.m. to Mon 3:26 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,108 tokens in, 11,122 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,044 tokens in, 4,850 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar"
   ],
   "mode": "daily",
   "sparks": {
@@ -2244,11 +2411,11 @@
     ],
     "next": null,
     "two_year": {
-      "value": 4.71,
-      "label": "2-yr yield 4.71%"
+      "value": 4.81,
+      "label": "2-yr yield 4.81%"
     },
     "headline": "The Fed is raising rates, and markets expect more",
-    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.71% on Dec 16) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.81% on Dec 17) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
     "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
     "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
   },
@@ -2480,7 +2647,7 @@
             "url": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms"
           }
         ],
-        "more": 2
+        "more": 3
       },
       {
         "ticker": "META",
@@ -2807,67 +2974,67 @@
     "note": null
   },
   "concept": {
-    "title": "Why long-lived projects make promises credible",
+    "title": "Why an expiry date weakens a tariff cut",
     "steps": [
       {
-        "label": "Assets outlive governments",
-        "detail": "A pipeline is built to earn for decades, so its value depends on policy staying put."
+        "label": "Tariff raises import cost",
+        "detail": "A tariff is a tax that makes imported electric vehicles more expensive."
       },
       {
-        "label": "Future policy can change",
-        "detail": "A later government can delay or block a project, so investors demand a discount for that risk."
+        "label": "Pause lowers price now",
+        "detail": "Suspending the tariff for two years makes UK electric vehicles cheaper in the EU today."
       },
       {
-        "label": "Permits put credibility at stake",
-        "detail": "Letting a project proceed ties the government's word to it, because reversing course later is visible."
+        "label": "Expiry date creates doubt",
+        "detail": "Because the pause ends, buyers and investors cannot assume the lower price will last."
       },
       {
-        "label": "Discounts fall across the country",
-        "detail": "If the project is completed, investors apply a smaller risk discount to the country's other projects too."
+        "label": "Firms delay long projects",
+        "detail": "When the future tax is uncertain, companies postpone costly investments that take years to pay back."
       }
     ],
-    "explain": "Infrastructure outlives governments. Investors know a pipeline approved today can be delayed or blocked later, so they price that risk into what they will pay. When a government lets a long-lived project proceed and calls it proof the country is open for business, it stakes its credibility on the outcome. Completion then signals that policy promises survive, and investors demand less of a discount on other projects.",
-    "today": "Canada's energy minister told the BBC that completing the proposed Pacific Link pipeline would show the world Canada is open for business.",
-    "remember": "Long-lived projects are credible promises; watch what governments permit, not what they say.",
+    "explain": "A tariff is a tax on imports. When it is suspended, the imported good gets cheaper today. But if the pause has a fixed end date, buyers and investors know the tax can return. So a temporary cut may change current prices without changing long-term plans. The longer the pause looks likely to last, the more it changes behaviour.",
+    "today": "The EU and UK have agreed to suspend tariffs on each other's electric vehicle exports for two years while both car industries face Chinese rivals.",
+    "remember": "A policy that expires is discounted before it ends.",
     "story": {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+      "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "outlets": [
-        "BBC News"
+        "The Guardian"
       ]
     },
     "number": 32
   },
   "lead": {
-    "question": "Do the Crimean bridge strikes widen the war?",
+    "question": "Will the betting conviction deter insider betting on Polymarket?",
     "bull": {
-      "headline": "Familiar target, contained response",
+      "headline": "Conviction could make betting markets cleaner",
       "points": [
-        "If the bridge stays usable, the strikes read as pressure on a goal Ukraine has long held.",
-        "If the damage is limited, the bridge keeps its role as the only link to the occupied peninsula.",
-        "If both sides treat the strikes as a long-standing objective, not a new front, markets have little new to price."
+        "If the verdict warns insiders that secret knowledge is costly, fewer may trade on leaks.",
+        "If betting markets tighten monitoring, users could trust prices more as forecasts.",
+        "If the legal risk reaches beyond one soldier, sensitive information may carry a higher price."
       ]
     },
     "bear": {
-      "headline": "Bridge down, war widens",
+      "headline": "Insider leaks still poison betting markets",
       "points": [
-        "If the bridge is destroyed, the only connection to the occupied peninsula is cut, and the fight over it intensifies.",
-        "If strikes on that single link draw retaliation elsewhere, the war's reach grows beyond the bridge.",
-        "If the conflict widens, traders may reprice energy and shipping risk before any physical supply is lost."
+        "If military secrets remain tradeable, a few insider bets can still distort prices for everyone.",
+        "If users see enforcement as rare, they may discount every prediction-market price as possibly informed.",
+        "If legal risk falls only on one soldier, the temptation to use secret information may persist."
       ]
     },
-    "watch": "Watch whether the bridge keeps functioning and whether either side widens its targets beyond that single link.",
+    "watch": "Watch whether Polymarket changes its trading rules or more cases emerge over bets using military secrets.",
     "story": {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
       "outlets": [
         "BBC News",
-        "The Guardian",
-        "The New York Times"
+        "CBC News",
+        "South China Morning Post"
       ]
     }
   },
-  "regions_held": 7,
+  "regions_held": 6,
   "ai": {
     "buckets": [
       {
@@ -2962,8 +3129,8 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Israeli shells hit UN aid shelter, killing three; Israel gives Trump's Board of Peace 90 days to disarm Hamas; Hezbollah protests Lebanese disarmament plans.",
-      "market_impact": 1,
+      "status": "Israeli shells hit a UN aid shelter in Gaza, killing three; Israel sets a 90-day deadline to disarm Hamas; Hezbollah protests Lebanese disarmament.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Israel",
@@ -3012,8 +3179,8 @@
               "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament"
             }
           ]
         },
@@ -3047,7 +3214,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Ukraine strikes Kerch bridge, halting rail traffic; Russia approves Arctic gas production; Christmas truce set; Ukraine charges Kyiv car bomb suspect.",
+      "status": "Russia suspends Kerch bridge rail traffic after Ukraine strike; Putin praises Arctic gas; Christmas truce set; Ukraine charges car bomb suspect.",
       "market_impact": 2,
       "actors": [
         {
@@ -3065,8 +3232,8 @@
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             },
             {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
             }
           ]
         },
@@ -3081,12 +3248,12 @@
               "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
             }
           ]
         },
@@ -3137,7 +3304,7 @@
         },
         {
           "name": "United States",
-          "wants": "Continue Iran war and sanctions; Democrats seek to end war; Republican split over war.",
+          "wants": "Continue Iran war and sanctions; Senate to probe war; Democrats seek to end war.",
           "leverage": "Economic sanctions blocking Iranian oil; Senate oversight; defense bill.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3242,7 +3409,7 @@
       "side": "left",
       "outlets": 7,
       "articles": 29,
-      "impact": 1
+      "impact": 2
     }
   ],
   "weekly": null,
@@ -3358,5 +3525,5 @@
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 754 articles published Fri 3:10 p.m. to Mon 3:10 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (49,760 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 757 articles published Fri 3:26 p.m. to Mon 3:26 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (39,629 tokens) from those sources only; code rejects any number they don't contain."
 }
