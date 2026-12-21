@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "2:45 p.m.",
+  "compiled": "2:51 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 2:45 p.m. to Mon 2:45 p.m. ET",
+  "window": "Fri 2:51 p.m. to Mon 2:51 p.m. ET",
   "read_minutes": 4,
-  "words": 1010,
+  "words": 983,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.02,
+      "score": 16.012,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,7 +75,7 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah supporters held a major Beirut protest; one person was killed and its leader vowed 'no limits' in the standoff with Lebanon's government."
+      "situation": "Hezbollah supporters held their largest anti-government rally in weeks in Beirut; its leader vowed 'no limits' as the stand-off with Lebanon's government deepens."
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.922,
+      "score": 15.914,
       "regions": [
         "us",
         "eu"
@@ -142,7 +142,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Serbia hasn't ruled out any cause for a factory blast that killed at least 16; EU sends experts and US intelligence reportedly blames Russian spies."
+      "situation": "Blast at Serbia's explosives factory killed 16 people; Serbia rules out no cause, the EU is sending experts, and US intelligence reportedly blames Russian spies."
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -186,7 +186,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.005,
+      "score": 14.997,
       "regions": [
         "eu"
       ],
@@ -203,7 +203,7 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Ukraine says fresh strikes halted rail traffic on the Crimean Bridge, with services suspended while officials inspect damage to the only link to occupied Crimea."
+      "situation": "Fresh Ukrainian strikes halted rail traffic on the Kerch bridge, Russia's only link to occupied Crimea, while officials inspect it for damage."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -267,7 +267,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson; he apologized as Thompson's family testified."
+      "situation": "Mangione was sentenced Friday to more than 35 years in federal prison for fatally shooting UnitedHealthcare CEO Brian Thompson in 2024; he apologized in court."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -333,7 +333,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department says Somali refugees without permanent residence pose a national security threat, allowing DHS to begin removal proceedings against more than 4,400 people."
+      "situation": "The State Department says Somali refugees without green cards pose a national security threat, letting Homeland Security begin removal proceedings against more than 4,400 people."
     }
   ],
   "regions": [
@@ -362,7 +362,7 @@
           }
         ],
         "published": "Dec 21",
-        "score": 8.02,
+        "score": 8.012,
         "regions": [
           "japan"
         ],
@@ -418,7 +418,7 @@
           "label": "Japan"
         }
       ],
-      "why": "Japan's cabinet approved a defence spending surge and long-range strike capabilities, a tailwind for defence suppliers and a fiscal burden."
+      "why": "Japan's cabinet approved higher defence spending and long-range strike capability, a multi-year boost for defence contractors and a fiscal burden to watch."
     }
   ],
   "stories": [
@@ -474,7 +474,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.02,
+      "score": 16.012,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -542,7 +542,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.922,
+      "score": 15.914,
       "regions": [
         "us",
         "eu"
@@ -598,7 +598,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.488,
+      "score": 15.48,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -656,7 +656,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.005,
+      "score": 14.997,
       "regions": [
         "eu"
       ],
@@ -1018,7 +1018,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 12.135,
+      "score": 12.127,
       "regions": [
         "us",
         "canada"
@@ -1426,8 +1426,19 @@
     "events": [
       {
         "key": "e1",
+        "label": "Canada pipeline pitch",
+        "detail": "Pacific Link proposed",
+        "tone": "progress",
+        "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+        "outlets": [
+          "BBC News"
+        ]
+      },
+      {
+        "key": "e2",
         "label": "EU-UK EV tariff pause",
-        "detail": "Levies suspended under deal",
+        "detail": "Levies delayed",
         "tone": "progress",
         "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
         "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
@@ -1436,19 +1447,8 @@
         ]
       },
       {
-        "key": "e2",
-        "label": "Canada pipeline push",
-        "detail": "Minister touts Pacific link",
-        "tone": "neutral",
-        "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-        "outlets": [
-          "BBC News"
-        ]
-      },
-      {
         "key": "e3",
-        "label": "Crimea bridge strikes",
+        "label": "Crimean bridge strikes",
         "detail": "Rail traffic halted",
         "tone": "risk",
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -1462,34 +1462,31 @@
     ],
     "channels": [
       {
-        "id": "ev_tariffs",
-        "label": "EV tariffs",
-        "fact": null,
-        "sub": null
-      },
-      {
-        "id": "cad_fx",
-        "label": "Canadian dollar",
+        "id": "cad-fx",
+        "label": "CAD exchange rate",
         "fact": "USDCAD",
         "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
       },
       {
-        "id": "oil_prices",
+        "id": "pipeline-investment",
+        "label": "Pipeline investment",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "oil-prices",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $83.33 \u00b7 Dec 15"
+      },
+      {
+        "id": "ev-import-prices",
+        "label": "EV import prices",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
-      {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains",
-        "measure": "prices of imported goods",
-        "good": "down",
-        "direction": "down",
-        "effect": "good"
-      },
       {
         "id": "currencies",
         "label": "Currencies and travel",
@@ -1500,93 +1497,130 @@
         "effect": "neutral"
       },
       {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
         "id": "prices",
         "label": "Gas and grocery prices",
         "sub": "fuel and food costs",
         "measure": "fuel and food prices",
         "good": "down",
-        "direction": "unclear",
-        "effect": "mixed"
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "ev_tariffs",
-        "lands": "goods",
-        "weight": 2,
-        "why": "Suspending tariffs removes duties on EU-UK electric vehicles, lowering costs for imported cars and auto parts.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "e2",
-        "channel": "oil_prices",
+        "channel": "oil-prices",
         "lands": "prices",
-        "weight": 1,
-        "why": "Additional Canadian crude exports would add global supply, potentially lowering oil prices and fuel costs.",
+        "weight": 2,
+        "why": "Additional Canadian crude reaching Pacific markets would ease global supply, softening fuel prices at the margin.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "e2",
-        "channel": "cad_fx",
+        "event": "e1",
+        "channel": "cad-fx",
         "lands": "currencies",
         "weight": 2,
-        "why": "More Canadian oil sales abroad would raise demand for Canadian dollars, strengthening the loonie against the US dollar.",
+        "why": "Greater Canadian oil exports would increase demand for the loonie, weakening the US dollar against the Canadian dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
+        "event": "e1",
+        "channel": "pipeline-investment",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "Building the proposed pipeline would support construction and energy hiring across western Canada.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "ev-import-prices",
+        "lands": "goods",
+        "weight": 1,
+        "why": "Suspending EV tariffs cuts landed costs for cars traded between the EU and UK, lowering imported vehicle prices.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
         "event": "e3",
-        "channel": "oil_prices",
+        "channel": "oil-prices",
         "lands": "prices",
         "weight": 1,
-        "why": "Strikes halting rail traffic over the Crimean bridge threaten fuel logistics, which could lift oil prices and pump costs.",
+        "why": "Strikes disrupting a key Russian logistics route raise energy supply risk, adding upward pressure on fuel prices.",
         "direction": "up",
         "effect": "bad"
       }
     ],
     "rows": [
-      "EU-UK EV tariff pause \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
-      "Canada pipeline push \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
-      "Canada pipeline push \u2192 Oil prices \u2192 Gas and grocery prices (minor)",
-      "Crimea bridge strikes \u2192 Oil prices \u2192 Gas and grocery prices (minor)"
+      "Canada pipeline pitch \u2192 CAD exchange rate \u2192 Currencies and travel (notable)",
+      "Canada pipeline pitch \u2192 Pipeline investment \u2192 Jobs and wages (minor)",
+      "Canada pipeline pitch \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "EU-UK EV tariff pause \u2192 EV import prices \u2192 Prices of imported goods (minor)",
+      "Crimean bridge strikes \u2192 Oil prices \u2192 Gas and grocery prices (minor)"
     ],
     "how": [
       {
-        "event": "EU-UK EV tariff pause",
+        "event": "Canada pipeline pitch",
         "tone": "progress",
-        "channel": "EV tariffs",
-        "lands": "Prices of imported goods",
-        "why": "Suspending tariffs removes duties on EU-UK electric vehicles, lowering costs for imported cars and auto parts.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "Canada pipeline push",
-        "tone": "neutral",
-        "channel": "Canadian dollar",
+        "channel": "CAD exchange rate",
         "lands": "Currencies and travel",
-        "why": "More Canadian oil sales abroad would raise demand for Canadian dollars, strengthening the loonie against the US dollar.",
+        "why": "Greater Canadian oil exports would increase demand for the loonie, weakening the US dollar against the Canadian dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
-        "event": "Canada pipeline push",
-        "tone": "neutral",
+        "event": "Canada pipeline pitch",
+        "tone": "progress",
+        "channel": "Pipeline investment",
+        "lands": "Jobs and wages",
+        "why": "Building the proposed pipeline would support construction and energy hiring across western Canada.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "Canada pipeline pitch",
+        "tone": "progress",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Additional Canadian crude exports would add global supply, potentially lowering oil prices and fuel costs.",
+        "why": "Additional Canadian crude reaching Pacific markets would ease global supply, softening fuel prices at the margin.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "Crimea bridge strikes",
+        "event": "EU-UK EV tariff pause",
+        "tone": "progress",
+        "channel": "EV import prices",
+        "lands": "Prices of imported goods",
+        "why": "Suspending EV tariffs cuts landed costs for cars traded between the EU and UK, lowering imported vehicle prices.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Crimean bridge strikes",
         "tone": "risk",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Strikes halting rail traffic over the Crimean bridge threaten fuel logistics, which could lift oil prices and pump costs.",
+        "why": "Strikes disrupting a key Russian logistics route raise energy supply risk, adding upward pressure on fuel prices.",
         "direction": "up",
         "effect": "bad"
       }
@@ -1594,17 +1628,17 @@
     "model": "deepseek-flash",
     "usage": {
       "input_tokens": 3034,
-      "output_tokens": 5651
+      "output_tokens": 5773
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "653 articles from 7 outlets, published Fri 2:45 p.m. to Mon 2:45 p.m. ET.",
+    "653 articles from 7 outlets, published Fri 2:51 p.m. to Mon 2:51 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,034 tokens in, 5,651 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,034 tokens in, 5,773 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
@@ -2807,61 +2841,64 @@
     "note": null
   },
   "concept": {
-    "title": "Why pipelines are bets on policy stability",
+    "title": "Why rivals suspend tariffs against each other",
     "steps": [
       {
-        "label": "Long-lived asset",
-        "detail": "A pipeline costs a lot upfront and earns returns over a long life."
+        "label": "Third rival gains ground",
+        "detail": "Chinese EV makers win share, so European and UK carmakers face a common competitor."
       },
       {
-        "label": "Policy risk matters",
-        "detail": "Permits, taxes and political opposition can change over its operating life."
+        "label": "Tariffs raise both costs",
+        "detail": "Tariffs on each other's EV exports raise costs for both domestic car industries."
       },
       {
-        "label": "Visible support lowers risk",
-        "detail": "A minister backing completion signals that the rules will hold."
+        "label": "Shared cost weakens defense",
+        "detail": "Those extra costs leave both carmakers less able to compete with the Chinese rival."
       },
       {
-        "label": "Investment follows credibility",
-        "detail": "Firms read completed projects as evidence that a country honors commitments."
+        "label": "Delay buys breathing room",
+        "detail": "Suspending the levies lets both industries focus resources on the common rival instead of each other."
       }
     ],
-    "explain": "Infrastructure that cannot be moved is hostage to future policy. Because a pipeline's costs are sunk early and its returns arrive over a long life, investors price the chance that rules or permits change. A government that visibly backs a project lowers that perceived risk. Completing it becomes a costly signal \u2014 proof that is expensive to fake \u2014 that the country is open for business.",
-    "today": "Canada's energy minister told the BBC that completing the proposed Pacific Link pipeline would show the country is a reliable economic partner.",
-    "remember": "Long-lived projects are priced on whether policy promises survive.",
-    "story": {
-      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-      "outlets": [
-        "BBC News"
-      ]
-    },
-    "number": 32
-  },
-  "lead": {
-    "question": "Will the tariff pause help UK and EU EV makers compete?",
-    "bull": {
-      "headline": "Pause buys time to adapt",
-      "points": [
-        "If the pause lowers near-term costs, EU and UK carmakers can price EVs more competitively against Chinese rivals.",
-        "If the two years give firms time, they could retool plants and sourcing before the levies return.",
-        "If cross-border trade stays cheap, both markets may keep sharing components and models without tariff penalties."
-      ]
-    },
-    "bear": {
-      "headline": "Delay only postpones the decision",
-      "points": [
-        "If the levies return after two years, firms may face the same tariff costs with little time left to adjust.",
-        "If carmakers treat the pause as temporary, they may delay plant and sourcing decisions instead of committing.",
-        "If Chinese rivals remain strong, a two-year window may prove too short to close the gap."
-      ]
-    },
-    "watch": "Watch whether EU and UK carmakers announce new plant or sourcing investment during the pause, or merely wait for the two-year deadline.",
+    "explain": "A tariff is a tax on imports. Two trading partners often use tariffs to protect their own producers. But when a third rival is taking market share, a tariff between the partners raises costs for both of their industries. Suspending it lets them compete with the outside rival rather than spend money fighting each other.",
+    "today": "The EU and UK are suspending EV tariffs for two years as their car industries battle Chinese rivals.",
+    "remember": "When a common rival grows, rivals may prefer free trade with each other.",
     "story": {
       "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "outlets": [
         "The Guardian"
+      ]
+    },
+    "number": 32
+  },
+  "lead": {
+    "question": "Will Lebanon's protest wave stay contained?",
+    "bull": {
+      "headline": "Protests stay contained",
+      "points": [
+        "If the demonstrations remain largely peaceful, Beirut can absorb the pressure without wider disruption.",
+        "If the power struggle settles into negotiation, regional uncertainty can fade and broad markets can steady.",
+        "If no wider conflict follows, investors can look past Lebanon and focus on company earnings."
+      ]
+    },
+    "bear": {
+      "headline": "Power struggle deepens",
+      "points": [
+        "If demonstrations spread beyond Beirut, the two sides could harden their positions and raise tensions.",
+        "If the two sides refuse compromise, government paralysis can worsen and unsettle the region.",
+        "If unrest spreads, investors may seek safety and weigh on risk assets such as stocks."
+      ]
+    },
+    "watch": "Watch whether the Beirut demonstrations remain peaceful and confined to the capital rather than spreading.",
+    "story": {
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "outlets": [
+        "BBC News",
+        "The Guardian",
+        "NPR",
+        "The New York Times"
       ]
     }
   },
@@ -2921,8 +2958,8 @@
             ]
           },
           {
-            "title": "Nvidia\u2019s Huang Tells Employees \u2018I Let You Down\u2019",
-            "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+            "title": "Nvidia\u2019s Political Problems Complicate a Drive to Make A.I. a Commodity",
+            "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
             "outlets": [
               "The New York Times"
             ]
@@ -2938,6 +2975,19 @@
             "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
             "outlets": [
               "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Nvidia\u2019s Huang Tells Employees \u2018I Let You Down\u2019",
+            "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+            "outlets": [
+              "The New York Times"
             ]
           }
         ]
@@ -2960,8 +3010,8 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Israeli shells hit a UN aid centre in Gaza; Israel sets a 90-day deadline to disarm Hamas; Hezbollah protests in Beirut.",
-      "market_impact": 2,
+      "status": "Israeli shells hit UN aid centre; Israel sets 90-day deadline to disarm Hamas; Hezbollah protests in Beirut.",
+      "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
@@ -2997,7 +3047,7 @@
         },
         {
           "name": "Hezbollah",
-          "wants": "Oppose Lebanese disarmament plans; leader vows 'no limits'.",
+          "wants": "Oppose Lebanese disarmament plans; leader says authorities are 'under American tutelage'.",
           "leverage": "Mass protests; leader's vow of 'no limits'.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3010,8 +3060,8 @@
               "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament"
             }
           ]
         },
@@ -3021,10 +3071,6 @@
           "leverage": "Not in recent coverage",
           "red_line": "Not in recent coverage",
           "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
-            },
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
@@ -3050,7 +3096,7 @@
       "actors": [
         {
           "name": "Russia",
-          "wants": "Start Arctic gas production; no stated position on Christmas truce.",
+          "wants": "Start Arctic gas production.",
           "leverage": "Missile and drone strikes; Arctic gas production; incidents in Europe beyond the frontline.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3060,11 +3106,11 @@
             },
             {
               "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+              "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
             }
           ]
         },
@@ -3098,7 +3144,7 @@
       "moves": "oil",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; defense bill stalls; UK warns US.",
+      "status": "Iran's military seizes oil wealth; Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; UK warns US.",
       "market_impact": 3,
       "actors": [
         {
@@ -3132,12 +3178,12 @@
               "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
             },
             {
               "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
             }
           ]
         },
@@ -3228,7 +3274,7 @@
       "side": "left",
       "outlets": 7,
       "articles": 29,
-      "impact": 2
+      "impact": 1
     }
   ],
   "weekly": null,
@@ -3344,5 +3390,5 @@
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 748 articles published Fri 2:45 p.m. to Mon 2:45 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (37,978 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 748 articles published Fri 2:51 p.m. to Mon 2:51 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (46,603 tokens) from those sources only; code rejects any number they don't contain."
 }
