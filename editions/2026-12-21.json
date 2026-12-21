@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "3:26 p.m.",
+  "compiled": "4:03 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 3:26 p.m. to Mon 3:26 p.m. ET",
-  "read_minutes": 5,
-  "words": 1049,
+  "window": "Fri 4:03 p.m. to Mon 4:03 p.m. ET",
+  "read_minutes": 4,
+  "words": 1029,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.964,
+      "score": 15.913,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,7 +75,7 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah supporters held their largest anti-government rally in weeks in Beirut as a power struggle with Lebanese authorities intensifies; one person was killed."
+      "situation": "Hezbollah supporters held their largest anti-government rally in weeks in Beirut; one person died and the group's leader vowed 'no limits' in the stand-off."
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.866,
+      "score": 15.815,
       "regions": [
         "us",
         "eu"
@@ -142,7 +142,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "EU experts are joining Serbia\u2019s investigation into explosions at an explosives factory that killed at least 16 people; reports say U.S. intelligence blames Russian spies."
+      "situation": "Serbia's December 12 explosives factory blast killed at least 16; Serbia is not ruling out any cause and the US reportedly blames Russian spies."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -206,7 +206,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson in 2024; he apologized in court."
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024; he apologized."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -272,7 +272,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department calls Somali refugees without permanent residence a national security threat, allowing Homeland Security to begin removal proceedings against more than 4,400 people."
+      "situation": "The State Department says Somali refugees without permanent residence pose a national security threat, allowing DHS to begin removal proceedings against more than 4,400 Somalis."
     },
     {
       "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
@@ -333,181 +333,10 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Ukraine says fresh strikes halted rail traffic on the Kerch bridge, the only link between Russia and occupied Crimea; officials are inspecting for damage."
+      "situation": "Ukraine struck the Kerch bridge again, halting rail traffic for inspection; destroying Russia's only link to occupied Crimea is a long-standing Ukrainian objective."
     }
   ],
   "regions": [
-    {
-      "key": "china",
-      "label": "China",
-      "story": {
-        "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
-        "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
-        "summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026",
-        "short": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts\u2026",
-        "reports": [
-          {
-            "source": "The Economic Times",
-            "title": "8th Pay Commission may hike pay, pensions by 20%",
-            "text": ""
-          },
-          {
-            "source": "South China Morning Post",
-            "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
-            "text": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026"
-          }
-        ],
-        "outlets": [
-          "et",
-          "scmp"
-        ],
-        "links": [
-          {
-            "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms"
-          },
-          {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts"
-          }
-        ],
-        "published": "Dec 20",
-        "score": 9.881,
-        "regions": [
-          "china"
-        ],
-        "topics": [
-          "markets"
-        ],
-        "places": [],
-        "in_title": [
-          "china"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "China"
-      },
-      "more": [
-        {
-          "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
-          "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
-          "summary": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026",
-          "short": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
-              "text": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge"
-            }
-          ],
-          "published": "Dec 21",
-          "score": 7.912,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "geopolitics"
-          ],
-          "places": [],
-          "in_title": [
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says",
-          "summary": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026",
-          "short": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
-              "text": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says"
-            }
-          ],
-          "published": "Dec 21",
-          "score": 7.797,
-          "regions": [
-            "china",
-            "us",
-            "eu"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "china"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        },
-        {
-          "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
-          "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
-          "summary": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026",
-          "short": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
-              "text": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement"
-            }
-          ],
-          "published": "Dec 21",
-          "score": 7.714,
-          "regions": [
-            "china",
-            "us"
-          ],
-          "topics": [
-            "markets"
-          ],
-          "places": [],
-          "in_title": [
-            "us",
-            "china",
-            "markets"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "China"
-        }
-      ],
-      "why": "China will raise pensions for salaried retirees and urban and rural residents outside employer schemes, favouring lower payouts and supporting consumer spending."
-    },
     {
       "key": "japan",
       "label": "Japan",
@@ -533,7 +362,7 @@
           }
         ],
         "published": "Dec 21",
-        "score": 7.964,
+        "score": 7.912,
         "regions": [
           "japan"
         ],
@@ -589,7 +418,7 @@
           "label": "Japan"
         }
       ],
-      "why": "Japan\u2019s cabinet approved higher defence spending and long-range strike capabilities, a demand signal for defence contractors and a shift in regional security."
+      "why": "Japan's cabinet approved a defense-spending surge and long-range strike capabilities, affecting defense suppliers and regional security."
     }
   ],
   "stories": [
@@ -645,7 +474,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.964,
+      "score": 15.913,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -713,7 +542,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.866,
+      "score": 15.815,
       "regions": [
         "us",
         "eu"
@@ -769,7 +598,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.432,
+      "score": 15.381,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1189,7 +1018,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 12.466,
+      "score": 12.415,
       "regions": [
         "eu"
       ],
@@ -1206,23 +1035,34 @@
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
-        "label": "Nasdaq (Thu)",
-        "change_pct": 4.14,
-        "date": "2026-12-17",
-        "date_text": "Thu Dec 17",
-        "close": 24420.18,
-        "close_text": "24,420.18",
+        "label": "Nasdaq (Fri)",
+        "change_pct": 1.92,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 24888.18,
+        "close_text": "24,888.18",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Mon)",
+        "change_pct": 1.58,
+        "date": "2026-12-21",
+        "date_text": "Mon Dec 21",
+        "close": 61438.76,
+        "close_text": "61,438.76",
         "source_id": "fred"
       },
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500 (Thu)",
-        "change_pct": 3.19,
-        "date": "2026-12-17",
-        "date_text": "Thu Dec 17",
-        "close": 7196.6,
-        "close_text": "7,196.60",
+        "label": "S&P 500 (Fri)",
+        "change_pct": 1.46,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 7301.33,
+        "close_text": "7,301.33",
         "source_id": "fred"
       },
       {
@@ -1235,25 +1075,14 @@
         "close": 49574.63,
         "close_text": "49,574.63",
         "source_id": "fred"
-      },
-      {
-        "symbol": "N225",
-        "name": "Nikkei",
-        "label": "Nikkei (Fri)",
-        "change_pct": 1.2,
-        "date": "2026-12-18",
-        "date_text": "Fri Dec 18",
-        "close": 60482.35,
-        "close_text": "60,482.35",
-        "source_id": "fred"
       }
     ],
     "tiles": [
       {
         "label": "S&P 500",
-        "value": "7,196.60",
-        "note": "8.0% below 52-week high",
-        "date_text": "Dec 17"
+        "value": "7,301.33",
+        "note": "6.6% below 52-week high",
+        "date_text": "Dec 18"
       },
       {
         "label": "Brent oil",
@@ -1274,18 +1103,14 @@
         "date_text": "Dec 17"
       }
     ],
-    "headline": "Thursday was green. Friday was green.",
-    "caption": "Latest daily closes: Nasdaq and S&P 500 on Thu Dec 17; Dow and Nikkei on Fri Dec 18. Best: Nasdaq +4.14%. Worst: Nikkei +1.20%.",
-    "as_of": "2026-12-18"
+    "headline": "Friday was green. Monday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Fri Dec 18; Nikkei on Mon Dec 21. Best: Nasdaq +1.92%. Worst: Dow +1.23%.",
+    "as_of": "2026-12-21"
   },
   "trend": {
     "symbol": "SPX",
     "name": "S&P 500",
     "points": [
-      {
-        "date": "2026-11-16",
-        "close": 7416.59
-      },
       {
         "date": "2026-11-17",
         "close": 7340.53
@@ -1373,11 +1198,15 @@
       {
         "date": "2026-12-17",
         "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
       }
     ],
-    "change_pct": -2.97,
-    "headline": "S&P 500 down 3.0% in a month",
-    "caption": "Daily closes, Nov 16 to Dec 17. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "change_pct": -0.53,
+    "headline": "S&P 500 down 0.5% in a month",
+    "caption": "Daily closes, Nov 17 to Dec 18. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
     "source": {
       "name": "FRED",
       "url": "https://fred.stlouisfed.org/series/SP500"
@@ -1448,15 +1277,15 @@
   "facts": [
     {
       "id": "IXIC",
-      "short": "Nasdaq +4.14%",
-      "sub": "Nasdaq +4.14% \u00b7 Dec 17",
-      "text": "Nasdaq: 24,420.18, +4.14% vs the previous reading (Thu Dec 17)"
+      "short": "Nasdaq +1.92%",
+      "sub": "Nasdaq +1.92% \u00b7 Dec 18",
+      "text": "Nasdaq: 24,888.18, +1.92% vs the previous reading (Fri Dec 18)"
     },
     {
       "id": "SPX",
-      "short": "S&P 500 +3.19%",
-      "sub": "S&P 500 +3.19% \u00b7 Dec 17",
-      "text": "S&P 500: 7,196.60, +3.19% vs the previous reading (Thu Dec 17)"
+      "short": "S&P 500 +1.46%",
+      "sub": "S&P 500 +1.46% \u00b7 Dec 18",
+      "text": "S&P 500: 7,301.33, +1.46% vs the previous reading (Fri Dec 18)"
     },
     {
       "id": "DJI",
@@ -1466,9 +1295,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei +1.20%",
-      "sub": "Nikkei +1.20% \u00b7 Dec 18",
-      "text": "Nikkei: 60,482.35, +1.20% vs the previous reading (Fri Dec 18)"
+      "short": "Nikkei +1.58%",
+      "sub": "Nikkei +1.58% \u00b7 Dec 21",
+      "text": "Nikkei: 61,438.76, +1.58% vs the previous reading (Mon Dec 21)"
     },
     {
       "id": "BRENT",
@@ -1593,8 +1422,8 @@
     "events": [
       {
         "key": "e1",
-        "label": "Pacific Link pipeline",
-        "detail": "Minister backs project",
+        "label": "Canada pipeline push",
+        "detail": "Minister backs Pacific link",
         "tone": "progress",
         "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
@@ -1604,19 +1433,8 @@
       },
       {
         "key": "e2",
-        "label": "EU-UK EV tariff pause",
-        "detail": "Levies paused for EVs",
-        "tone": "progress",
-        "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
-        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-        "outlets": [
-          "The Guardian"
-        ]
-      },
-      {
-        "key": "e3",
-        "label": "Strikes on Crimean bridge",
-        "detail": "Ukraine hits key link",
+        "label": "Crimean bridge strike",
+        "detail": "Ukraine hits key bridge",
         "tone": "risk",
         "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
         "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -1625,26 +1443,37 @@
           "The Guardian",
           "The New York Times"
         ]
+      },
+      {
+        "key": "e3",
+        "label": "EU-China dairy tariffs",
+        "detail": "WTO challenge on dairy duties",
+        "tone": "risk",
+        "title": "EU hits China with WTO challenge over \u2018retaliatory\u2019 duties on European dairy products",
+        "url": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products",
+        "outlets": [
+          "South China Morning Post"
+        ]
       }
     ],
     "channels": [
       {
-        "id": "canadian-dollar",
-        "label": "Canadian dollar",
-        "fact": "USDCAD",
-        "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
-      },
-      {
-        "id": "ev-tariffs",
-        "label": "EV tariffs",
+        "id": "energy_exports",
+        "label": "Energy export revenue",
         "fact": null,
         "sub": null
       },
       {
-        "id": "oil-prices",
+        "id": "oil_prices",
         "label": "Oil prices",
         "fact": "BRENT",
         "sub": "Brent $83.33 \u00b7 Dec 15"
+      },
+      {
+        "id": "dairy_tariffs",
+        "label": "Dairy tariffs",
+        "fact": null,
+        "sub": null
       }
     ],
     "destinations": [
@@ -1658,19 +1487,19 @@
         "effect": "neutral"
       },
       {
-        "id": "goods",
-        "label": "Prices of imported goods",
-        "sub": "tariffs, supply chains",
-        "measure": "prices of imported goods",
-        "good": "down",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
         "id": "prices",
         "label": "Gas and grocery prices",
         "sub": "fuel and food costs",
         "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
         "good": "down",
         "direction": "up",
         "effect": "bad"
@@ -1679,123 +1508,117 @@
     "paths": [
       {
         "event": "e1",
-        "channel": "oil-prices",
+        "channel": "oil_prices",
         "lands": "prices",
-        "weight": 1,
-        "why": "Adding Canadian crude export capacity could ease global oil tightness and lower fuel prices at the pump.",
+        "weight": 2,
+        "why": "More Canadian crude reaching global markets would ease oil prices and eventually pump and freight costs.",
         "direction": "down",
         "effect": "good"
       },
       {
         "event": "e1",
-        "channel": "canadian-dollar",
+        "channel": "energy_exports",
         "lands": "currencies",
-        "weight": 2,
-        "why": "A new export outlet would support Canadian crude demand and the Canadian dollar, weakening the US dollar against it.",
+        "weight": 1,
+        "why": "A completed pipeline would raise Canadian energy export revenue, supporting the Canadian dollar against the US dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
         "event": "e2",
-        "channel": "ev-tariffs",
-        "lands": "goods",
+        "channel": "oil_prices",
+        "lands": "prices",
         "weight": 2,
-        "why": "Suspending tariffs on EU-UK electric vehicle trade lowers import costs and prices of those vehicles for buyers.",
-        "direction": "down",
-        "effect": "good"
+        "why": "Strikes on the Crimean bridge raise the risk of energy disruption, which can push fuel prices higher.",
+        "direction": "up",
+        "effect": "bad"
       },
       {
         "event": "e3",
-        "channel": "oil-prices",
-        "lands": "prices",
+        "channel": "dairy_tariffs",
+        "lands": "goods",
         "weight": 2,
-        "why": "Strikes on a key Russian logistics bridge raise the risk of crude supply disruption and higher fuel prices.",
+        "why": "Chinese duties on European dairy raise traded food costs and can lift prices of imported dairy goods.",
         "direction": "up",
         "effect": "bad"
       }
     ],
     "rows": [
-      "Pacific Link pipeline \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
-      "Pacific Link pipeline \u2192 Oil prices \u2192 Gas and grocery prices (minor)",
-      "EU-UK EV tariff pause \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
-      "Strikes on Crimean bridge \u2192 Oil prices \u2192 Gas and grocery prices (notable)"
+      "Canada pipeline push \u2192 Energy export revenue \u2192 Currencies and travel (minor)",
+      "Canada pipeline push \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Crimean bridge strike \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "EU-China dairy tariffs \u2192 Dairy tariffs \u2192 Prices of imported goods (notable)"
     ],
     "how": [
       {
-        "event": "Pacific Link pipeline",
+        "event": "Canada pipeline push",
         "tone": "progress",
-        "channel": "Canadian dollar",
+        "channel": "Energy export revenue",
         "lands": "Currencies and travel",
-        "why": "A new export outlet would support Canadian crude demand and the Canadian dollar, weakening the US dollar against it.",
+        "why": "A completed pipeline would raise Canadian energy export revenue, supporting the Canadian dollar against the US dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
-        "event": "Pacific Link pipeline",
+        "event": "Canada pipeline push",
         "tone": "progress",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Adding Canadian crude export capacity could ease global oil tightness and lower fuel prices at the pump.",
+        "why": "More Canadian crude reaching global markets would ease oil prices and eventually pump and freight costs.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "EU-UK EV tariff pause",
-        "tone": "progress",
-        "channel": "EV tariffs",
-        "lands": "Prices of imported goods",
-        "why": "Suspending tariffs on EU-UK electric vehicle trade lowers import costs and prices of those vehicles for buyers.",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "event": "Strikes on Crimean bridge",
+        "event": "Crimean bridge strike",
         "tone": "risk",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Strikes on a key Russian logistics bridge raise the risk of crude supply disruption and higher fuel prices.",
+        "why": "Strikes on the Crimean bridge raise the risk of energy disruption, which can push fuel prices higher.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "EU-China dairy tariffs",
+        "tone": "risk",
+        "channel": "Dairy tariffs",
+        "lands": "Prices of imported goods",
+        "why": "Chinese duties on European dairy raise traded food costs and can lift prices of imported dairy goods.",
         "direction": "up",
         "effect": "bad"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 3044,
-      "output_tokens": 4850
+      "input_tokens": 6164,
+      "output_tokens": 21146
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "660 articles from 7 outlets, published Fri 3:26 p.m. to Mon 3:26 p.m. ET.",
+    "661 articles from 7 outlets, published Fri 4:03 p.m. to Mon 4:03 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,044 tokens in, 4,850 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,164 tokens in, 21,146 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
-  "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
       {
         "symbol": "SPX",
         "label": "S&P 500",
-        "value": "7,196.60",
-        "change": "\u22123.0%",
+        "value": "7,301.33",
+        "change": "\u22120.5%",
         "dir": "down",
         "note": null,
-        "date_text": "Dec 17",
-        "since_text": "Nov 16",
-        "size": 2.966187965089074,
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 0.5340213853768028,
         "points": [
-          {
-            "date": "2026-11-16",
-            "close": 7416.59
-          },
           {
             "date": "2026-11-17",
             "close": 7340.53
@@ -1883,24 +1706,24 @@
           {
             "date": "2026-12-17",
             "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
           }
         ]
       },
       {
         "symbol": "IXIC",
         "label": "Nasdaq",
-        "value": "24,420.18",
-        "change": "\u22120.4%",
-        "dir": "down",
+        "value": "24,888.18",
+        "change": "+2.3%",
+        "dir": "up",
         "note": null,
-        "date_text": "Dec 17",
-        "since_text": "Nov 16",
-        "size": 0.36548705495279477,
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 2.301016343874928,
         "points": [
-          {
-            "date": "2026-11-16",
-            "close": 24509.76
-          },
           {
             "date": "2026-11-17",
             "close": 24328.38
@@ -1988,6 +1811,10 @@
           {
             "date": "2026-12-17",
             "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
           }
         ]
       },
@@ -2974,67 +2801,65 @@
     "note": null
   },
   "concept": {
-    "title": "Why an expiry date weakens a tariff cut",
+    "title": "Why a WTO challenge is a pressure tactic",
     "steps": [
       {
-        "label": "Tariff raises import cost",
-        "detail": "A tariff is a tax that makes imported electric vehicles more expensive."
+        "label": "Tariffs hit exports",
+        "detail": "China's duties raise the price of European dairy in its market, squeezing exporters."
       },
       {
-        "label": "Pause lowers price now",
-        "detail": "Suspending the tariff for two years makes UK electric vehicles cheaper in the EU today."
+        "label": "EU files a case",
+        "detail": "The EU asks the WTO to rule that the duties break agreed trade rules."
       },
       {
-        "label": "Expiry date creates doubt",
-        "detail": "Because the pause ends, buyers and investors cannot assume the lower price will last."
+        "label": "Ruling takes years",
+        "detail": "The legal process moves slowly, so the challenge brings little immediate relief to exporters."
       },
       {
-        "label": "Firms delay long projects",
-        "detail": "When the future tax is uncertain, companies postpone costly investments that take years to pay back."
+        "label": "Leverage builds",
+        "detail": "Filing signals the EU will keep fighting, giving it a bargaining chip in trade talks."
       }
     ],
-    "explain": "A tariff is a tax on imports. When it is suspended, the imported good gets cheaper today. But if the pause has a fixed end date, buyers and investors know the tax can return. So a temporary cut may change current prices without changing long-term plans. The longer the pause looks likely to last, the more it changes behaviour.",
-    "today": "The EU and UK have agreed to suspend tariffs on each other's electric vehicle exports for two years while both car industries face Chinese rivals.",
-    "remember": "A policy that expires is discounted before it ends.",
+    "explain": "A WTO challenge is a formal complaint that another country's trade measure breaks agreed rules. It is slow: a ruling can take years and rarely brings quick relief. Because the remedy comes late, governments file to build legal pressure and a negotiating chip, not to fix the problem this quarter.",
+    "today": "The EU launched a WTO challenge against China's duties on European dairy, starting a slow legal process while keeping the trade dispute alive.",
+    "remember": "A trade complaint is leverage first and remedy later.",
+    "story": {
+      "title": "EU hits China with WTO challenge over \u2018retaliatory\u2019 duties on European dairy products",
+      "url": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 32
+  },
+  "lead": {
+    "question": "Will a two-year tariff pause help European EV makers compete?",
+    "bull": {
+      "headline": "Pause gives European EVs breathing room",
+      "points": [
+        "If the two-year suspension cuts costs for EU-UK EV trade, makers can price more competitively against Chinese rivals.",
+        "If the delay gives carmakers time to adjust supply chains, they may avoid the levies required under the Brexit deal.",
+        "If the UK and EU keep cooperating, the pause could become a template for reducing other trade friction."
+      ]
+    },
+    "bear": {
+      "headline": "Pause only delays the tariff bill",
+      "points": [
+        "If the suspension expires after two years, carmakers could face the same levies just when they need to invest.",
+        "If Chinese rivals keep cutting prices, a temporary pause may not be enough to protect market share.",
+        "If carmakers expect the tariffs to return, they may delay factory decisions rather than commit now."
+      ]
+    },
+    "watch": "Watch whether the EU and UK extend the suspension beyond two years or let it lapse, and whether carmakers cite the pause when announcing investment.",
     "story": {
       "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
       "outlets": [
         "The Guardian"
       ]
-    },
-    "number": 32
-  },
-  "lead": {
-    "question": "Will the betting conviction deter insider betting on Polymarket?",
-    "bull": {
-      "headline": "Conviction could make betting markets cleaner",
-      "points": [
-        "If the verdict warns insiders that secret knowledge is costly, fewer may trade on leaks.",
-        "If betting markets tighten monitoring, users could trust prices more as forecasts.",
-        "If the legal risk reaches beyond one soldier, sensitive information may carry a higher price."
-      ]
-    },
-    "bear": {
-      "headline": "Insider leaks still poison betting markets",
-      "points": [
-        "If military secrets remain tradeable, a few insider bets can still distort prices for everyone.",
-        "If users see enforcement as rare, they may discount every prediction-market price as possibly informed.",
-        "If legal risk falls only on one soldier, the temptation to use secret information may persist."
-      ]
-    },
-    "watch": "Watch whether Polymarket changes its trading rules or more cases emerge over bets using military secrets.",
-    "story": {
-      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-      "outlets": [
-        "BBC News",
-        "CBC News",
-        "South China Morning Post"
-      ]
     }
   },
-  "regions_held": 6,
+  "regions_held": 7,
   "ai": {
     "buckets": [
       {
@@ -3077,7 +2902,6 @@
             "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
             "outlets": [
               "The Guardian",
-              "The New York Times",
               "TechCrunch"
             ]
           },
@@ -3129,8 +2953,8 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Israeli shells hit a UN aid shelter in Gaza, killing three; Israel sets a 90-day deadline to disarm Hamas; Hezbollah protests Lebanese disarmament.",
-      "market_impact": 2,
+      "status": "Israeli shells hit UN aid shelter, killing three; Israel's defense minister gives Trump's Board of Peace 90 days to disarm Hamas; Hezbollah supporters protest.",
+      "market_impact": 1,
       "actors": [
         {
           "name": "Israel",
@@ -3179,8 +3003,8 @@
               "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
             }
           ]
         },
@@ -3192,11 +3016,11 @@
           "links": [
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
             },
             {
               "name": "South China Morning Post",
@@ -3214,13 +3038,13 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Russia suspends Kerch bridge rail traffic after Ukraine strike; Putin praises Arctic gas; Christmas truce set; Ukraine charges car bomb suspect.",
+      "status": "Russia suspends Kerch bridge rail traffic after fresh Ukraine strikes; Putin praises Arctic gas; Christmas truce set; Ukraine charges car bomb suspect.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
           "wants": "Approve start of Arctic gas production once intended for export to China.",
-          "leverage": "Missile and drone strikes; Arctic gas production; incidents in Europe beyond the frontline.",
+          "leverage": "Missile and drone strikes; Arctic gas production; incidents in Europe beyond frontline.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3408,24 +3232,13 @@
       "moves": "regional risk",
       "side": "left",
       "outlets": 7,
-      "articles": 29,
-      "impact": 2
+      "articles": 28,
+      "impact": 1
     }
   ],
   "weekly": null,
   "calls": {
     "open": [
-      {
-        "id": 10,
-        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
-        "asked": "Dec 11",
-        "settles": "Fri Dec 18",
-        "call": null,
-        "outcome": null,
-        "detail": null,
-        "correct": null,
-        "locked": true
-      },
       {
         "id": 11,
         "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
@@ -3450,6 +3263,17 @@
       }
     ],
     "resolved": [
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
       {
         "id": 6,
         "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
@@ -3504,26 +3328,15 @@
         "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
         "correct": null,
         "locked": true
-      },
-      {
-        "id": 7,
-        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
-        "asked": "Nov 27",
-        "settles": "Fri Dec 4",
-        "call": null,
-        "outcome": "yes",
-        "detail": "Closed at 7,297.07 on Dec 4, against 7,201.09 on Nov 24.",
-        "correct": null,
-        "locked": true
       }
     ],
     "score": {
       "correct": 3,
       "answered": 5,
-      "missed": 4
+      "missed": 5
     },
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 757 articles published Fri 3:26 p.m. to Mon 3:26 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (39,629 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 756 articles published Fri 4:03 p.m. to Mon 4:03 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (60,006 tokens) from those sources only; code rejects any number they don't contain."
 }
