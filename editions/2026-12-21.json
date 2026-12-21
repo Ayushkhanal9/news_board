@@ -1,0 +1,3277 @@
+{
+  "date": "2026-12-21",
+  "date_long": "Monday, December 21, 2026",
+  "number": 40,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Mon 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1063,
+  "five": [
+    {
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "short": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Hezbollah chief vows \u2018no limits\u2019 as one killed at huge anti-government protest in Beirut",
+          "text": "Iran-backed group\u2019s leader claims Lebanese authorities \u2018under American tutelage\u2019 as 200,000 supporters join rally"
+        },
+        {
+          "source": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
+          "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia\u2019s supporters."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 16.666,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Hezbollah supporters held one of their largest anti-government rallies in weeks in Beirut; one person was killed. Their leader vowed no limits in the stand-off."
+    },
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Ukraine hits Crimea\u2019s Kerch Bridge again as Zelensky urges extended ceasefire",
+          "text": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. \u201cWe conducted an inspection,\u201d Russian Deputy Prime Minister\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 16.408,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Ukraine struck the Kerch Bridge to occupied Crimea, suspending rail traffic for hours. Russia reported no critical damage and said officials were inspecting the structure."
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "short": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US says thousands of Somali refugees could be deported",
+          "text": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Ilhan Omar to be deported to Somalia?",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "text": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings"
+        },
+        {
+          "source": "The New York Times",
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "text": "More than 4,400 Somalis without green cards could be forced to leave the country."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/ilhan-omar-to-be-deported-marco-rubios-latest-move-puts-4400-somalis-at-risk-as-us-clears-way-for-removal/articleshow/136881013.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "The State Department moved to deport more than 4,400 Somali refugees without green cards citing a national security threat. Homeland Security can begin removal proceedings."
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        },
+        {
+          "source": "CBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson \u2013 live",
+          "text": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione\u2019s defense requested a prison term of no more than 25 years"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 13.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson. He apologized in court."
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
+        {
+          "source": "The New York Times",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.493,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Serbia seeks international help to investigate an explosives factory blast that killed 16. U.S. intelligence blames Russia's GRU spy agency, the New York Times reported."
+    }
+  ],
+  "regions": [
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "US Senate passes export-control bill amid Nvidia concerns",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+        "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+        "short": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "US Senate passes export-control bill amid Nvidia concerns",
+            "text": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips"
+          }
+        ],
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          }
+        ],
+        "published": "Dec 20",
+        "score": 8.975,
+        "regions": [
+          "us",
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Markets shrug off US export control legislation on chip sales to China \u2013 business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+          "summary": "Rolling coverage of the latest economic and financial news",
+          "short": "Rolling coverage of the latest economic and financial news",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Markets shrug off US export control legislation on chip sales to China \u2013 business live",
+              "text": "Rolling coverage of the latest economic and financial news"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 8.471,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "markets",
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "short": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "reports": [
+            {
+              "source": "BBC News",
+              "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+              "text": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+            }
+          ],
+          "outlets": [
+            "bbc"
+          ],
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 8.445,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
+          "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+          "summary": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+          "short": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
+              "text": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 8.333,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "Bill moves to House; clamping down on Chinese access to advanced US chips could affect Nvidia and chip supply chains."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "short": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Hezbollah chief vows \u2018no limits\u2019 as one killed at huge anti-government protest in Beirut",
+          "text": "Iran-backed group\u2019s leader claims Lebanese authorities \u2018under American tutelage\u2019 as 200,000 supporters join rally"
+        },
+        {
+          "source": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "text": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
+          "text": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia\u2019s supporters."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 16.666,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "summary": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "short": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "text": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+          "text": "Series of incidents in Europe signal apparent steep escalation of Moscow\u2019s war on Ukraine beyond the frontline"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "text": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine\u2019s main objectives."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Ukraine hits Crimea\u2019s Kerch Bridge again as Zelensky urges extended ceasefire",
+          "text": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. \u201cWe conducted an inspection,\u201d Russian Deputy Prime Minister\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 16.408,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "short": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+          "text": "Prime minister points finger at predecessor and promises his government will crack down on the violence"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Eisenkot Vows No \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
+          "text": "Right-wing opponents of Gadi Eisenkot\u2019s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot\u2019s government",
+          "text": "Demonstrators clashed with police in Tel Aviv on Saturday as thousands gathered for protests against Israel\u2019s new government, encouraged by former prime minister Benjamin Netanyahu. Israeli police said protesters hurled stones, lit fireworks and started a fire \u200con the road, injuring 29 police officers."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 15.106,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "short": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US says thousands of Somali refugees could be deported",
+          "text": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Ilhan Omar to be deported to Somalia?",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
+          "text": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings"
+        },
+        {
+          "source": "The New York Times",
+          "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+          "text": "More than 4,400 Somalis without green cards could be forced to leave the country."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/ilhan-omar-to-be-deported-marco-rubios-latest-move-puts-4400-somalis-at-risk-as-us-clears-way-for-removal/articleshow/136881013.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "short": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "text": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+        },
+        {
+          "source": "CBC News",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said \u200bhe hoped his plea and sentence would give Thompson's\u2026"
+        },
+        {
+          "source": "The Guardian",
+          "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson \u2013 live",
+          "text": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione\u2019s defense requested a prison term of no more than 25 years"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "text": "Luigi Mangione was sentenced to more than 35 years in federal \u2060prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep public anger over the US healthcare system. Mangione in August admitted to shooting\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
+        }
+      ],
+      "published": "Dec 18",
+      "score": 13.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "short": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
+        {
+          "source": "The New York Times",
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "text": "The mysterious disaster at one of Europe\u2019s largest TNT producers killed at least 16 people and injured more than 1,700."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+          "text": "US intelligence believes that Russia\u2019s military spy agency, known as the GRU, was responsible for last weekend\u2019s blast at an explosives factory in Serbia that killed 16 people, The New York Times reported on Saturday. The December 12 blast at the Pva Iskra factory devastated\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.493,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+      "summary": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026",
+      "short": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze.\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "text": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        },
+        {
+          "source": "CBC News",
+          "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+          "text": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "text": "Romania\u2019s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. \u201cThere is absolutely no doubt: this is Russian aggression against commercial vessels,\u201d Nicusor Dan told a press conference, adding that\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 13.0,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+      "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957",
+      "summary": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her.",
+      "short": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "text": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+        },
+        {
+          "source": "CBC News",
+          "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
+          "text": "In an unusual attack on a public figure by a U.S. president's wife, Melania Trump blasted a Republican lawmaker on Saturday for suggesting, without evidence, that the Jeffrey Epstein files contain embarrassing revelations about her."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Melania Trump demands apology from US lawmaker over Epstein comments",
+          "text": "US first lady Melania Trump demanded an apology Saturday from a Republican congressman who speculated that her husband vetoed a bill forcing the release of more Jeffrey Epstein files because they contained embarrassing information about her. \u201cYour accusations and innuendo are lies, [Thomas] Massie."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 12.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
+      "summary": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro\u2019s downfall. A Manhattan federal court jury returned the guilty verdict\u2026",
+      "short": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "text": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+        },
+        {
+          "source": "CBC News",
+          "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicol\u00e1s Maduro raid",
+          "text": "A U.S. army soldier on the team that captured ex-Venezuelan president Nicol\u00e1s Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's downfall."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
+          "text": "An Army soldier on the team that captured ex-Venezuelan President Nicolas Maduro has been convicted of wire fraud after he was accused of using military secrets to win over US$400,000 in Polymarket bets involving Maduro\u2019s downfall. A Manhattan federal court jury returned the guilty verdict\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting"
+        }
+      ],
+      "published": "Dec 19",
+      "score": 12.5,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Vance 2028? Young Conservatives at Turning Point Conference Aren\u2019t Sold.",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+      "summary": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+      "short": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "text": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Vance 2028? Young Conservatives at Turning Point Conference Aren\u2019t Sold.",
+          "text": "Vice President JD Vance\u2019s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html"
+        }
+      ],
+      "published": "Dec 20",
+      "score": 12.337,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Thu)",
+        "change_pct": 4.14,
+        "date": "2026-12-17",
+        "date_text": "Thu Dec 17",
+        "close": 24420.18,
+        "close_text": "24,420.18",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Thu)",
+        "change_pct": 3.19,
+        "date": "2026-12-17",
+        "date_text": "Thu Dec 17",
+        "close": 7196.6,
+        "close_text": "7,196.60",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Fri)",
+        "change_pct": 1.23,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 49574.63,
+        "close_text": "49,574.63",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": 1.2,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 60482.35,
+        "close_text": "60,482.35",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,196.60",
+        "note": "8.0% below 52-week high",
+        "date_text": "Dec 17"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$83.33",
+        "note": "\u22121.1%",
+        "date_text": "Dec 15"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.33",
+        "note": "\u22120.1% (stronger yen)",
+        "date_text": "Dec 11"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.99%",
+        "note": "+9 bp",
+        "date_text": "Dec 17"
+      }
+    ],
+    "headline": "Thursday was green. Friday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 on Thu Dec 17; Dow and Nikkei on Fri Dec 18. Best: Nasdaq +4.14%. Worst: Nikkei +1.20%.",
+    "as_of": "2026-12-18"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-16",
+        "close": 7416.59
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      }
+    ],
+    "change_pct": -2.97,
+    "headline": "S&P 500 down 3.0% in a month",
+    "caption": "Daily closes, Nov 16 to Dec 17. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 18",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 17",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 18",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 32 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +4.14%",
+      "sub": "Nasdaq +4.14% \u00b7 Dec 17",
+      "text": "Nasdaq: 24,420.18, +4.14% vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +3.19%",
+      "sub": "S&P 500 +3.19% \u00b7 Dec 17",
+      "text": "S&P 500: 7,196.60, +3.19% vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +1.23%",
+      "sub": "Dow +1.23% \u00b7 Dec 18",
+      "text": "Dow: 49,574.63, +1.23% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +1.20%",
+      "sub": "Nikkei +1.20% \u00b7 Dec 18",
+      "text": "Nikkei: 60,482.35, +1.20% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $83.33",
+      "sub": "Brent $83.33 \u00b7 Dec 15",
+      "text": "Brent oil: $83.33, \u22121.1% vs the previous reading (Tue Dec 15)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.33",
+      "sub": "Yen per $ 161.33 \u00b7 Dec 11",
+      "text": "Yen per dollar: 161.33, \u22120.1% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 4.99%",
+      "sub": "10-yr yield 4.99% \u00b7 Dec 17",
+      "text": "10-yr Treasury: 4.99%, +9 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.71%",
+      "sub": "2-yr yield 4.71% \u00b7 Dec 16",
+      "text": "2-yr Treasury: 4.71%, +4 bp vs the previous reading (Wed Dec 16)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.15%",
+      "sub": "30-yr mortgage 7.15% \u00b7 Dec 17",
+      "text": "30-yr US mortgage rate: 7.15%, \u22128 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.16",
+      "sub": "Dollar index 125.16 \u00b7 Dec 11",
+      "text": "Broad US dollar index: 125.16, 0.0% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 11",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.1% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.33",
+      "sub": "Rupees per $ 92.33 \u00b7 Dec 11",
+      "text": "Rupees per US dollar: 92.33, \u22120.4% vs the previous reading (Fri Dec 11)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 18); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 17); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50%",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 18); last move: hike 0.25 pt effective Sep 16"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +2.50%",
+      "sub": "NVDA +2.50% \u00b7 Dec 18",
+      "text": "Nvidia (NVDA) stock: $141.22, +2.50% on the day (Dec 18)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL +0.92%",
+      "sub": "GOOGL +0.92% \u00b7 Dec 18",
+      "text": "Alphabet (GOOGL) stock: $282.49, +0.92% on the day (Dec 18)"
+    },
+    {
+      "id": "META",
+      "short": "META +1.23%",
+      "sub": "META +1.23% \u00b7 Dec 18",
+      "text": "Meta (META) stock: $712.46, +1.23% on the day (Dec 18)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +1.91%",
+      "sub": "AMZN +1.91% \u00b7 Dec 18",
+      "text": "Amazon (AMZN) stock: $264.38, +1.91% on the day (Dec 18)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX +13.86%",
+      "sub": "AMPX +13.86% \u00b7 Dec 18",
+      "text": "Amprius (AMPX) stock: $8.71, +13.86% on the day (Dec 18)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 23 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": null,
+  "flow_note": "Big picture failed its checks: use at most 5 destinations",
+  "disclosure": null,
+  "notes": [
+    "648 articles from 7 outlets, published Fri 7:00 a.m. to Mon 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
+  "warnings": [
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 10-yr Treasury, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate",
+    "Big picture failed its checks: use at most 5 destinations"
+  ],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,196.60",
+        "change": "\u22123.0%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 17",
+        "since_text": "Nov 16",
+        "size": 2.966187965089074,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 7416.59
+          },
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,420.18",
+        "change": "\u22120.4%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 17",
+        "since_text": "Nov 16",
+        "size": 0.36548705495279477,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 24509.76
+          },
+          {
+            "date": "2026-11-17",
+            "close": 24328.38
+          },
+          {
+            "date": "2026-11-18",
+            "close": 24429.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 23879.2
+          },
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$83.33",
+        "change": "\u221210.3%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 10.301399354144248,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.33",
+        "change": "+1.6%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 11",
+        "since_text": "Nov 10",
+        "size": 1.6187956664147278,
+        "points": [
+          {
+            "date": "2026-11-10",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-12",
+            "close": 159.6
+          },
+          {
+            "date": "2026-11-13",
+            "close": 159.93
+          },
+          {
+            "date": "2026-11-16",
+            "close": 159.65
+          },
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "4.99%",
+        "change": "\u221213 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 17",
+        "since_text": "Nov 16",
+        "size": 1.3,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 5.12
+          },
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 10.3%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-21",
+    "today": "2026-12-21",
+    "end": "2027-03-06",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-21",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-21",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-21",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.71,
+      "label": "2-yr yield 4.71%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.71% on Dec 16) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$141.22",
+        "change": "+2.50%",
+        "dir": "up",
+        "date_text": "Dec 18",
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 155.46
+          },
+          {
+            "date": "2026-11-18",
+            "close": 150.96
+          },
+          {
+            "date": "2026-11-19",
+            "close": 145.98
+          },
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          }
+        ],
+        "month": "\u22129.2%",
+        "stories": [
+          {
+            "title": "US Senate passes export-control bill amid Nvidia concerns",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          },
+          {
+            "title": "US Senate passes export-control bill amid Nvidia concerns",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+          }
+        ],
+        "more": 4
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$282.49",
+        "change": "+0.92%",
+        "dir": "up",
+        "date_text": "Dec 18",
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 280.2
+          },
+          {
+            "date": "2026-11-18",
+            "close": 282.44
+          },
+          {
+            "date": "2026-11-19",
+            "close": 272.66
+          },
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          }
+        ],
+        "month": "+0.8%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$712.46",
+        "change": "+1.23%",
+        "dir": "up",
+        "date_text": "Dec 18",
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 618.87
+          },
+          {
+            "date": "2026-11-18",
+            "close": 616.38
+          },
+          {
+            "date": "2026-11-19",
+            "close": 596.22
+          },
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          }
+        ],
+        "month": "+15.1%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$264.38",
+        "change": "+1.91%",
+        "dir": "up",
+        "date_text": "Dec 18",
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 257.89
+          },
+          {
+            "date": "2026-11-18",
+            "close": 267.74
+          },
+          {
+            "date": "2026-11-19",
+            "close": 257.37
+          },
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          }
+        ],
+        "month": "+2.5%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.71",
+        "change": "+13.86%",
+        "dir": "up",
+        "date_text": "Dec 18",
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 6.77
+          },
+          {
+            "date": "2026-11-18",
+            "close": 6.73
+          },
+          {
+            "date": "2026-11-19",
+            "close": 6.4
+          },
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          }
+        ],
+        "month": "+28.7%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why a pipeline can signal policy reliability",
+    "steps": [
+      {
+        "label": "Long-lived project",
+        "detail": "A pipeline needs large spending over years before it earns any return."
+      },
+      {
+        "label": "Sunk costs bind",
+        "detail": "Money already spent on a fixed asset is hard to recover if policy changes."
+      },
+      {
+        "label": "Credible signal",
+        "detail": "Completing the project shows the government expects stable rules to hold."
+      },
+      {
+        "label": "Investors update",
+        "detail": "Foreign investors read that as evidence of reliability and become more willing to commit capital."
+      }
+    ],
+    "explain": "A promise to treat investors predictably is cheap to make, so markets give it little weight. A pipeline is different: it is long-lived, and the money spent is sunk, meaning it cannot easily be recovered. Completing such a project is a costly signal, believable because it is expensive to fake, that the government expects stable rules to last. That can make other investors more willing to commit capital.",
+    "today": "Canada's energy minister told the BBC that completing the proposed Pacific Link pipeline would show the world Canada is open for business and a reliable partner.",
+    "remember": "Costly commitments speak louder than policy promises.",
+    "story": {
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+      "outlets": [
+        "BBC News"
+      ]
+    },
+    "number": 32
+  },
+  "lead": {
+    "question": "Will strikes on Crimea's bridge widen the war and hit markets?",
+    "bull": {
+      "headline": "Strikes stay contained, markets shrug",
+      "points": [
+        "If the strikes stay limited to the bridge and do not widen the war, energy prices can stay calm.",
+        "Brent oil fell 1.1% and US stocks rose in the latest readings, so investors are not pricing wider conflict.",
+        "Repeated strikes could advance Ukraine's stated objective of destroying Russia's only link to Crimea without an immediate market shock."
+      ]
+    },
+    "bear": {
+      "headline": "Escalation puts energy and stocks at risk",
+      "points": [
+        "If the strikes prompt a wider response, the conflict could raise economic costs and unsettle markets.",
+        "A wider war could push oil prices higher and pressure broad equity index funds.",
+        "The Nasdaq rose 4.14% in the latest reading, so tech stocks could be more exposed if investors turn cautious."
+      ]
+    },
+    "watch": "Watch whether Brent oil reverses its 1.1% decline or US equities give back their gains; that would show the bear reading gaining.",
+    "story": {
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "outlets": [
+        "BBC News",
+        "The Guardian",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 7,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+            "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+            "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+            "outlets": [
+              "BBC News"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "US Senate passes export-control bill amid Nvidia concerns",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+            "outlets": [
+              "The Guardian",
+              "The New York Times",
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+            "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+            "outlets": [
+              "BBC News"
+            ]
+          },
+          {
+            "title": "Data Center Developers Bet Texas Democrats Won\u2019t Derail Them",
+            "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns",
+            "url": "https://www.scmp.com/business/banking-finance/article/3378713/financial-sector-maps-out-2027-risks-ai-hacking-dominates-concerns",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+            "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "160 of 396 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 21",
+      "status": "Hezbollah supporters rally in Beirut against disarmament plans; gunfire reported after rally; Israeli protests against Eisenkot's government turn violent.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Ease diplomatic isolation; keep Gaza and Palestinian statehood policies; government says it will not surrender",
+          "leverage": "US arms sales; new government under Eisenkot; military operations in Lebanon",
+          "red_line": "Maintains previous red lines on Gaza, Palestinian statehood and Iran",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378781/israels-pm-eisenkot-condemns-anti-government-protest-turned-violent"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans",
+          "leverage": "Mass protests and show of force in Beirut",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Approve arms sales to Israel; back Board of Peace deal",
+          "leverage": "Arms sales bypassing Congress; Board of Peace deal with Egypt",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-21"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 21",
+      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Kyiv car-bomb suspect charged; Zelensky urges extended ceasefire.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report",
+          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/drones-kyiv-russia-9.7467151"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace",
+          "leverage": "Strikes on Kerch rail bridge; drone pilots target Russian drones",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war",
+          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-21"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 21",
+      "status": "Rubio says Hormuz flows up to 80%, Iranian oil blocked; Senate to probe Iran war; defense bill stalls; UK warns US.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Use gold to evade US sanctions; continue secret operations",
+          "leverage": "Gold reserves; attacks on ships; gas resources; oil wealth",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Continue Iran war and sanctions; Democrats in Congress seek to end the war",
+          "leverage": "Economic sanctions; military funding; Senate oversight",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senate-will-probe-how-trump-took-us-to-war-in-iran-senior-lawmaker-says-report/articleshow/136875105.cms"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "wants": "Warn US against renewing hostilities; protect UK from Iranian spying",
+          "leverage": "Diplomatic warning; jailing two Iranian men for spying",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+            }
+          ]
+        },
+        {
+          "name": "Canada",
+          "wants": "Not in recent coverage",
+          "leverage": "Intelligence findings on Iran's role in attacks",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-21"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 5,
+      "articles": 14,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 6,
+      "articles": 12,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 5,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 2,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 7,
+      "articles": 28,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 7,
+        "question": "Will the S&P 500 close higher on Fri Dec 4 than its last close (7,201.09 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,297.07 on Dec 4, against 7,201.09 on Nov 24.",
+        "correct": null,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 4
+    },
+    "is_question_day": false
+  },
+  "concept_count": 32,
+  "built_line": "Built from 727 articles published Fri 7:00 a.m. to Mon 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (35,698 tokens) from those sources only; code rejects any number they don't contain."
+}
