@@ -2,11 +2,11 @@
   "date": "2026-12-21",
   "date_long": "Monday, December 21, 2026",
   "number": 40,
-  "compiled": "2:13 p.m.",
+  "compiled": "2:23 p.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Fri 2:13 p.m. to Mon 2:13 p.m. ET",
-  "read_minutes": 5,
-  "words": 1055,
+  "window": "Fri 2:23 p.m. to Mon 2:23 p.m. ET",
+  "read_minutes": 4,
+  "words": 991,
   "five": [
     {
       "title": "Hezbollah supporters stream into Beirut for anti-government protest",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.065,
+      "score": 16.051,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -75,7 +75,7 @@
       "where": "middle_east",
       "skip": false,
       "label": "Middle East",
-      "situation": "Hezbollah supporters held one of their largest anti-government rallies in weeks in Beirut; a security source counted over 150,000, and one person was killed."
+      "situation": "Hezbollah supporters staged one of their largest anti-government rallies in weeks in Beirut, as a power struggle with Lebanon's government intensifies; one person was killed."
     },
     {
       "title": "Serbia seeks international help to investigate factory explosion",
@@ -129,7 +129,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.967,
+      "score": 15.953,
       "regions": [
         "us",
         "eu"
@@ -142,7 +142,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Serbia seeks international help and the EU is sending experts, ruling out no cause. Reports say U.S. intelligence blames Russia's GRU; at least 16 died."
+      "situation": "Serbia is not ruling out a cause for the blast that killed 16; EU experts are being sent and U.S. intelligence reportedly blames Russian spies."
     },
     {
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -186,7 +186,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.049,
+      "score": 15.035,
       "regions": [
         "eu"
       ],
@@ -203,7 +203,7 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "Ukraine struck the Kerch bridge, suspending rail traffic while Russia inspects it. With the bridge closed, the only overland route runs through occupied southern Ukraine."
+      "situation": "Ukraine says fresh strikes halted rail traffic on the Crimean Bridge, which Russia is inspecting for damage; it is the only link to occupied Crimea."
     },
     {
       "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -267,7 +267,7 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson; he apologized in court."
+      "situation": "Luigi Mangione was sentenced to more than 35 years in federal prison for fatally shooting UnitedHealthcare CEO Brian Thompson in Manhattan in 2024; he apologized."
     },
     {
       "title": "US says thousands of Somali refugees could be deported",
@@ -333,10 +333,181 @@
       "where": "us",
       "skip": false,
       "label": "US",
-      "situation": "The State Department is moving to deport more than 4,400 Somali refugees without green cards, calling them a national security threat. Removal proceedings can begin."
+      "situation": "The State Department moved to deport more than 4,400 Somali refugees without green cards, calling them a national security threat; removal proceedings can begin."
     }
   ],
   "regions": [
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+        "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+        "summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026",
+        "short": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts\u2026",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "8th Pay Commission may hike pay, pensions by 20%",
+            "text": ""
+          },
+          {
+            "source": "South China Morning Post",
+            "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+            "text": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said. Han Wenxiu, deputy director of the Central Financial and Economic Affairs Commission\u2019s general office, made\u2026"
+          }
+        ],
+        "outlets": [
+          "et",
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts"
+          }
+        ],
+        "published": "Dec 20",
+        "score": 9.967,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "china"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "China"
+      },
+      "more": [
+        {
+          "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+          "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
+          "summary": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026",
+          "short": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
+              "text": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine. The Education Bureau announced details of the scheme, which could take effect as\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.999,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says",
+          "summary": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026",
+          "short": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "China won\u2019t change development model due to Western pressure, leading scholar says",
+              "text": "China will not bend to Western pressure and change its development model, according to a prominent scholar. Zheng Yongnian, dean of the School of Public Policy at the Chinese University of Hong Kong, Shenzhen, said the three big markets of the US, Europe and China\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378874/china-wont-change-development-model-due-western-pressure-leading-scholar-says"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.884,
+          "regions": [
+            "china",
+            "us",
+            "eu"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+          "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement",
+          "summary": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026",
+          "short": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Hong Kong and Indonesia bypass US dollar with direct yuan-rupiah trade settlement",
+              "text": "Hong Kong and Indonesia have put a framework in place that allows designated banks to convert and settle the rupiah and the offshore yuan directly, as their two central banks push to widen local-currency use in cross-border trade and investment. The Hong Kong Monetary Authority\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/banking-finance/article/3378870/hong-kong-and-indonesia-bypass-us-dollar-direct-yuan-rupiah-trade-settlement"
+            }
+          ],
+          "published": "Dec 21",
+          "score": 7.8,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "markets"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        }
+      ],
+      "why": "Higher pensions for lower-paid retirees could support Chinese consumer demand, affecting consumer stocks and the growth outlook."
+    },
     {
       "key": "japan",
       "label": "Japan",
@@ -362,7 +533,7 @@
           }
         ],
         "published": "Dec 21",
-        "score": 8.065,
+        "score": 8.05,
         "regions": [
           "japan"
         ],
@@ -418,7 +589,7 @@
           "label": "Japan"
         }
       ],
-      "why": "Japan's cabinet approved higher defense spending and long-range strike capabilities, affecting defense suppliers and Japan's fiscal plans."
+      "why": "Japan's cabinet approved higher defense spending, long-range strike capabilities and a target year to decide on nuclear-powered submarines, supporting defense suppliers."
     }
   ],
   "stories": [
@@ -474,7 +645,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 16.065,
+      "score": 16.051,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -542,7 +713,7 @@
         }
       ],
       "published": "Dec 19",
-      "score": 15.967,
+      "score": 15.953,
       "regions": [
         "us",
         "eu"
@@ -598,7 +769,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 15.049,
+      "score": 15.035,
       "regions": [
         "eu"
       ],
@@ -950,7 +1121,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 12.301,
+      "score": 12.287,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -1008,7 +1179,7 @@
         }
       ],
       "published": "Dec 20",
-      "score": 12.18,
+      "score": 12.166,
       "regions": [
         "us",
         "canada"
@@ -1416,22 +1587,21 @@
     "events": [
       {
         "key": "e1",
-        "label": "Beirut protests escalate",
-        "detail": "Hezbollah supporters rally",
+        "label": "Crimean Bridge rail halt",
+        "detail": "Strikes suspend rail traffic",
         "tone": "risk",
-        "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
         "outlets": [
           "BBC News",
           "The Guardian",
-          "NPR",
           "The New York Times"
         ]
       },
       {
         "key": "e2",
-        "label": "Canada pipeline push",
-        "detail": "Pacific Link proposal",
+        "label": "Canada Pacific pipeline",
+        "detail": "Minister touts export link",
         "tone": "progress",
         "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
@@ -1441,8 +1611,8 @@
       },
       {
         "key": "e3",
-        "label": "EV tariff suspension",
-        "detail": "EU-UK levy pause",
+        "label": "EU-UK EV tariff pause",
+        "detail": "Tariffs paused for exports",
         "tone": "progress",
         "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
         "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
@@ -1465,20 +1635,20 @@
         "sub": "C$ per US$ 1.44 \u00b7 Dec 11"
       },
       {
-        "id": "energy-investment",
-        "label": "Energy investment",
+        "id": "pipeline-investment",
+        "label": "Pipeline investment",
         "fact": null,
         "sub": null
       },
       {
-        "id": "ev-tariffs",
-        "label": "EV tariffs",
+        "id": "ev-trade-costs",
+        "label": "EV trade costs",
         "fact": null,
         "sub": null
       },
       {
-        "id": "car-production",
-        "label": "Car production",
+        "id": "auto-demand",
+        "label": "Auto demand",
         "fact": null,
         "sub": null
       }
@@ -1490,8 +1660,8 @@
         "sub": "fuel and food costs",
         "measure": "fuel and food prices",
         "good": "down",
-        "direction": "up",
-        "effect": "bad"
+        "direction": "unclear",
+        "effect": "mixed"
       },
       {
         "id": "currencies",
@@ -1526,117 +1696,117 @@
         "event": "e1",
         "channel": "oil-prices",
         "lands": "prices",
-        "weight": 1,
-        "why": "Escalating Beirut power struggle raises Middle East supply risk, which can lift crude and pump prices.",
+        "weight": 2,
+        "why": "Bridge damage and rail disruption raise Black Sea freight and war-risk costs, adding pressure to fuel prices.",
         "direction": "up",
         "effect": "bad"
       },
       {
-        "event": "e1",
+        "event": "e2",
         "channel": "oil-prices",
-        "lands": "currencies",
-        "weight": 1,
-        "why": "Higher crude import costs would pressure India's rupee, lifting the dollar against it.",
-        "direction": "up",
-        "effect": "neutral"
+        "lands": "prices",
+        "weight": 2,
+        "why": "Added Canadian export capacity would ease global crude supply, softening fuel costs at the pump.",
+        "direction": "down",
+        "effect": "good"
       },
       {
         "event": "e2",
         "channel": "canadian-dollar",
         "lands": "currencies",
         "weight": 2,
-        "why": "More Canadian crude exports would raise demand for the loonie, strengthening it against the US dollar.",
+        "why": "Greater energy export capacity supports demand for Canadian dollars, strengthening the loonie against the US dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
         "event": "e2",
-        "channel": "energy-investment",
+        "channel": "pipeline-investment",
         "lands": "jobs",
         "weight": 1,
-        "why": "Pipeline construction and related spending would increase demand for energy workers, supporting Canadian hiring and pay.",
+        "why": "A new export link would spur construction and energy-sector hiring, though the project is still proposed.",
         "direction": "up",
         "effect": "good"
       },
       {
         "event": "e3",
-        "channel": "ev-tariffs",
+        "channel": "ev-trade-costs",
         "lands": "goods",
         "weight": 2,
-        "why": "Suspending EU-UK electric-car levies lowers import costs for vehicles and parts, easing traded-goods prices.",
+        "why": "Suspending tariffs lowers trade costs for electric vehicles, reducing prices of imported cars and components.",
         "direction": "down",
         "effect": "good"
       },
       {
         "event": "e3",
-        "channel": "car-production",
+        "channel": "auto-demand",
         "lands": "jobs",
         "weight": 1,
-        "why": "Lower tariff costs help European carmakers maintain output while competing with Chinese rivals, supporting auto-sector hiring.",
+        "why": "Lower EV trade costs lift sales and production, supporting hiring and pay in auto manufacturing.",
         "direction": "up",
         "effect": "good"
       }
     ],
     "rows": [
-      "Beirut protests escalate \u2192 Oil prices \u2192 Gas and grocery prices (minor)",
-      "Beirut protests escalate \u2192 Oil prices \u2192 Currencies and travel (minor)",
-      "Canada pipeline push \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
-      "Canada pipeline push \u2192 Energy investment \u2192 Jobs and wages (minor)",
-      "EV tariff suspension \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
-      "EV tariff suspension \u2192 Car production \u2192 Jobs and wages (minor)"
+      "Crimean Bridge rail halt \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Canada Pacific pipeline \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Canada Pacific pipeline \u2192 Canadian dollar \u2192 Currencies and travel (notable)",
+      "Canada Pacific pipeline \u2192 Pipeline investment \u2192 Jobs and wages (minor)",
+      "EU-UK EV tariff pause \u2192 EV trade costs \u2192 Prices of imported goods (notable)",
+      "EU-UK EV tariff pause \u2192 Auto demand \u2192 Jobs and wages (minor)"
     ],
     "how": [
       {
-        "event": "Beirut protests escalate",
+        "event": "Crimean Bridge rail halt",
         "tone": "risk",
         "channel": "Oil prices",
         "lands": "Gas and grocery prices",
-        "why": "Escalating Beirut power struggle raises Middle East supply risk, which can lift crude and pump prices.",
+        "why": "Bridge damage and rail disruption raise Black Sea freight and war-risk costs, adding pressure to fuel prices.",
         "direction": "up",
         "effect": "bad"
       },
       {
-        "event": "Beirut protests escalate",
-        "tone": "risk",
+        "event": "Canada Pacific pipeline",
+        "tone": "progress",
         "channel": "Oil prices",
-        "lands": "Currencies and travel",
-        "why": "Higher crude import costs would pressure India's rupee, lifting the dollar against it.",
-        "direction": "up",
-        "effect": "neutral"
+        "lands": "Gas and grocery prices",
+        "why": "Added Canadian export capacity would ease global crude supply, softening fuel costs at the pump.",
+        "direction": "down",
+        "effect": "good"
       },
       {
-        "event": "Canada pipeline push",
+        "event": "Canada Pacific pipeline",
         "tone": "progress",
         "channel": "Canadian dollar",
         "lands": "Currencies and travel",
-        "why": "More Canadian crude exports would raise demand for the loonie, strengthening it against the US dollar.",
+        "why": "Greater energy export capacity supports demand for Canadian dollars, strengthening the loonie against the US dollar.",
         "direction": "down",
         "effect": "neutral"
       },
       {
-        "event": "Canada pipeline push",
+        "event": "Canada Pacific pipeline",
         "tone": "progress",
-        "channel": "Energy investment",
+        "channel": "Pipeline investment",
         "lands": "Jobs and wages",
-        "why": "Pipeline construction and related spending would increase demand for energy workers, supporting Canadian hiring and pay.",
+        "why": "A new export link would spur construction and energy-sector hiring, though the project is still proposed.",
         "direction": "up",
         "effect": "good"
       },
       {
-        "event": "EV tariff suspension",
+        "event": "EU-UK EV tariff pause",
         "tone": "progress",
-        "channel": "EV tariffs",
+        "channel": "EV trade costs",
         "lands": "Prices of imported goods",
-        "why": "Suspending EU-UK electric-car levies lowers import costs for vehicles and parts, easing traded-goods prices.",
+        "why": "Suspending tariffs lowers trade costs for electric vehicles, reducing prices of imported cars and components.",
         "direction": "down",
         "effect": "good"
       },
       {
-        "event": "EV tariff suspension",
+        "event": "EU-UK EV tariff pause",
         "tone": "progress",
-        "channel": "Car production",
+        "channel": "Auto demand",
         "lands": "Jobs and wages",
-        "why": "Lower tariff costs help European carmakers maintain output while competing with Chinese rivals, supporting auto-sector hiring.",
+        "why": "Lower EV trade costs lift sales and production, supporting hiring and pay in auto manufacturing.",
         "direction": "up",
         "effect": "good"
       }
@@ -1644,22 +1814,22 @@
     "model": "deepseek-flash",
     "usage": {
       "input_tokens": 3034,
-      "output_tokens": 9013
+      "output_tokens": 4791
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "655 articles from 7 outlets, published Fri 2:13 p.m. to Mon 2:13 p.m. ET.",
+    "652 articles from 7 outlets, published Fri 2:23 p.m. to Mon 2:23 p.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,034 tokens in, 9,013 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,034 tokens in, 4,791 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
   "warnings": [
-    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 2-yr Treasury, 30-yr US mortgage rate, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
+    "Market data failed: Nasdaq, S&P 500, Dow, Nikkei, Brent oil, Yen per dollar, 2-yr Treasury, 30-yr US mortgage rate, Broad US dollar index, Canadian dollars per US dollar, Rupees per US dollar, Fed target range (low), Fed target range (high), ECB deposit rate"
   ],
   "mode": "daily",
   "sparks": {
@@ -2857,58 +3027,58 @@
     "note": null
   },
   "concept": {
-    "title": "Why infrastructure strikes are bargaining chips",
+    "title": "Why insider bets break a prediction market",
     "steps": [
       {
-        "label": "Strike a chokepoint",
-        "detail": "A bridge or rail line is a narrow link that cargo depends on."
+        "label": "Markets pool dispersed bets",
+        "detail": "A prediction market's price is a summary of what many traders expect to happen."
       },
       {
-        "label": "Raise the other side's costs",
-        "detail": "Halting traffic forces rerouting, delays and repairs, which weakens daily operations."
+        "label": "Insiders trade on private facts",
+        "detail": "Someone who knows a non-public fact can bet before the public learns it."
       },
       {
-        "label": "Create a trading token",
-        "detail": "Damaged infrastructure can be offered back, repaired, or spared in exchange for concessions."
+        "label": "Price stops being a forecast",
+        "detail": "Other traders then see a price set by secrets they cannot check or share."
       },
       {
-        "label": "Signal resolve",
-        "detail": "Each strike shows the attacker can repeat the damage, strengthening its negotiating position."
+        "label": "Trust in the market erodes",
+        "detail": "If leaked knowledge pays, participants either demand enforcement or stop trusting the quoted price."
       }
     ],
-    "explain": "War is not only fighting; it is bargaining. Attacking infrastructure that the other side relies on imposes real costs and creates something to trade at the table. Because bridges and rail lines are hard to replace quickly, even limited damage can shape what each side will accept in talks. The target is leverage as much as logistics.",
-    "today": "Ukraine says fresh strikes halted rail traffic on the Crimean Bridge, turning a transport link into both a military target and a bargaining token.",
-    "remember": "Infrastructure strikes aim at logistics, but they also create leverage for negotiations.",
+    "explain": "Prediction markets work because prices pool many people's information. That only holds if traders act on roughly the same facts. An insider who knows something private can bet before anyone else, so the quoted price reflects secrets rather than shared judgment. Enforcement, such as a fraud conviction, is what keeps the price a public signal instead of a private tip.",
+    "today": "A US soldier was convicted of using military secrets to win over US$400,000 in Polymarket bets on Maduro's ouster.",
+    "remember": "A price is only a forecast if insiders cannot trade on secrets.",
     "story": {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "title": "US soldier convicted of wire fraud involving bets on Maduro\u2019s ousting",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
       "outlets": [
         "BBC News",
-        "The Guardian",
-        "The New York Times"
+        "CBC News",
+        "South China Morning Post"
       ]
     },
     "number": 32
   },
   "lead": {
-    "question": "Can a two-year tariff pause help European carmakers compete?",
+    "question": "Will the EV tariff pause help UK and EU carmakers compete?",
     "bull": {
-      "headline": "Tariff pause buys time to retool",
+      "headline": "Tariff reprieve buys time to adapt",
       "points": [
-        "The delay removes levies required under the Brexit deal, lowering costs for carmakers selling across the EU-UK channel.",
-        "Industry groups that welcomed the pause may use the two years to adjust models and supply chains.",
-        "If the pause holds, carmakers get a stable planning window while they compete with Chinese rivals."
+        "Carmakers get a two-year delay of levies required under the Brexit deal, easing near-term costs.",
+        "The car industry hailed the delay, so two years without those levies may support investment planning.",
+        "If UK and EU producers use the window to cut costs, they could hold ground against Chinese competition."
       ]
     },
     "bear": {
-      "headline": "Pause only postpones the tariff hit",
+      "headline": "Two years won't fix the competition gap",
       "points": [
-        "The levies are only delayed, so the same costs return when the two-year suspension ends.",
-        "Chinese rivals may keep improving during the pause, leaving European carmakers still struggling to compete.",
-        "If carmakers expect tariffs later, they may defer investment and lose more ground."
+        "The levies are only delayed for two years; the Brexit-deal tariffs return afterward unless replaced.",
+        "The industry still names Chinese rivals as its main competition, and a pause does not change rivals' costs.",
+        "Firms knowing tariffs can return may hold back long-term investment rather than commit during the window."
       ]
     },
-    "watch": "Watch whether carmakers announce new EV investment or plant changes before the two-year delay ends.",
+    "watch": "Watch whether UK and EU carmakers announce new investment commitments during the two-year suspension, signalling they treat the delay as durable.",
     "story": {
       "title": "EU and UK agree to suspend tariffs on each other\u2019s EV exports",
       "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
@@ -2917,7 +3087,7 @@
       ]
     }
   },
-  "regions_held": 7,
+  "regions_held": 6,
   "ai": {
     "buckets": [
       {
@@ -2991,13 +3161,6 @@
             "outlets": [
               "South China Morning Post"
             ]
-          },
-          {
-            "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
-            "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-            "outlets": [
-              "The New York Times"
-            ]
           }
         ]
       },
@@ -3032,12 +3195,12 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Israeli shells hit UN warehouse in Gaza; Israel gives Board of Peace 90 days to disarm Hamas; Hezbollah and Israeli protests continue.",
-      "market_impact": 1,
+      "status": "Israeli shells hit UN aid centre; Israel gives Trump's Board of Peace 90 days to disarm Hamas; Hezbollah protests.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Israel",
-          "wants": "Disarm Hamas within 90 days; no surrender.",
+          "wants": "Disarm Hamas within 90 days; government will not surrender.",
           "leverage": "Military strikes in Gaza; 90-day deadline; all means at its disposal.",
           "red_line": "Will not accept Hamas remaining armed after 90 days.",
           "links": [
@@ -3050,8 +3213,8 @@
               "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
             }
           ]
         },
@@ -3086,18 +3249,6 @@
               "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
             }
           ]
-        },
-        {
-          "name": "United States",
-          "wants": "Approve arms sales to Israel; back Board of Peace deal.",
-          "leverage": "Arms sales bypassing Congress; Board of Peace deal with Egypt.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
-            }
-          ]
         }
       ],
       "updated": "2026-12-21"
@@ -3109,32 +3260,32 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 21",
-      "status": "Ukraine strikes Kerch Bridge, halting rail traffic; Christmas Day truce set, participation unclear; car-bomb suspect charged.",
+      "status": "Ukraine strikes Kerch bridge again, halting rail traffic; Christmas Day truce set; Russia starts Arctic gas production.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
-          "wants": "A peace deal, per Trump; spread war across Europe to undercut Ukraine support, per report.",
-          "leverage": "Missile and drone strikes; sabotage in Europe; prisoner-swap participation; poisoning soldiers.",
+          "wants": "Start Arctic gas production; no stated position on Christmas truce.",
+          "leverage": "Missile and drone strikes; sabotage in Europe.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball"
             },
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens"
             }
           ]
         },
         {
           "name": "Ukraine",
-          "wants": "Extended ceasefire; prisoner returns; reject Trump's claim Ukraine does not want peace.",
+          "wants": "Extended ceasefire; prisoner returns; reject claim Ukraine does not want peace.",
           "leverage": "Strikes on Kerch rail bridge; drone pilots target Russian drones.",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3149,18 +3300,6 @@
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "wants": "Broker prisoner swap; press Kyiv to negotiate; Trump says Ukraine does not want to end war.",
-          "leverage": "US envoys Kushner and Witkoff; brokered prisoner exchange.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "CBC News",
-              "url": "https://www.cbc.ca/player/play/9.7469583"
             }
           ]
         }
@@ -3179,8 +3318,8 @@
       "actors": [
         {
           "name": "Iran",
-          "wants": "Use gold to evade US sanctions (trade penalties); continue secret operations.",
-          "leverage": "Gold reserves; attacks on ships; oil wealth; self-funding military system.",
+          "wants": "Fund military with oil wealth; acquire Russian arms.",
+          "leverage": "Self-funding military system; oil wealth; attacks on ships.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3192,15 +3331,15 @@
               "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
             },
             {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/ships-in-hormuz-hit-by-strikes-not-mines-report/articleshow/136873032.cms"
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
             }
           ]
         },
         {
           "name": "United States",
-          "wants": "Continue Iran war and sanctions (trade penalties); Democrats in Congress seek to end the war.",
-          "leverage": "Economic sanctions (trade penalties); military funding; Senate oversight; defense bill.",
+          "wants": "Continue Iran war and sanctions; congressional Democrats seek to end war.",
+          "leverage": "Economic sanctions; military funding; Senate oversight; defense bill.",
           "red_line": "Not in recent coverage",
           "links": [
             {
@@ -3219,29 +3358,13 @@
         },
         {
           "name": "United Kingdom",
-          "wants": "Warn US against renewing hostilities; protect UK from Iranian spying.",
-          "leverage": "Diplomatic warning; jailing two Iranian men for spying.",
+          "wants": "Warn US against renewing hostilities against Iran.",
+          "leverage": "Diplomatic warning at European and Middle Eastern ministers' summit.",
           "red_line": "Not in recent coverage",
           "links": [
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
-            }
-          ]
-        },
-        {
-          "name": "Canada",
-          "wants": "Not in recent coverage",
-          "leverage": "Intelligence findings on Iran's role in attacks",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
             }
           ]
         }
@@ -3320,7 +3443,7 @@
       "side": "left",
       "outlets": 7,
       "articles": 28,
-      "impact": 1
+      "impact": 2
     }
   ],
   "weekly": null,
@@ -3436,5 +3559,5 @@
     "is_question_day": false
   },
   "concept_count": 32,
-  "built_line": "Built from 750 articles published Fri 2:13 p.m. to Mon 2:13 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (47,454 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 747 articles published Fri 2:23 p.m. to Mon 2:23 p.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (59,557 tokens) from those sources only; code rejects any number they don't contain."
 }
