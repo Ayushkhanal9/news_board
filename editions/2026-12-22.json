@@ -1,0 +1,3377 @@
+{
+  "date": "2026-12-22",
+  "date_long": "Tuesday, December 22, 2026",
+  "number": 41,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Mon 7:00 a.m. to Tue 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1047,
+  "five": [
+    {
+      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "summary": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
+      "short": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+          "text": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+          "text": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 12.973,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Eisenkot, Israeli PM for 12 days, meets Trump Tuesday at Mar-a-Lago as Democrats, taking Congress in January, signal they want to curtail US military aid."
+    },
+    {
+      "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+      "summary": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian elements. Iraq\u2019s official security information service said four charred bodies were found in the burned vehicle.",
+      "short": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Drone Strike in Iraq Kills Several Iranians",
+          "text": "Iraq\u2019s prime minister condemned the attack on a civilian vehicle as a violation of the country\u2019s sovereignty, but did not say who might be responsible."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+          "text": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian elements. Iraq\u2019s official security information service said four charred bodies were found in the burned vehicle."
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 11.656,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Iraqi PM Al-Zaidi says drone hit vehicle in southern Iraq Monday, killing several Iranians; he condemned it without naming culprit. Axios reported US involvement."
+    },
+    {
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "summary": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "short": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Trump administration \u2018places profits over national interests\u2019, says Democrat after House votes to limit AI chip exports \u2013 US politics live",
+          "text": "\u2018Status quo has failed\u2019, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act"
+        },
+        {
+          "source": "The New York Times",
+          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "text": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+        }
+      ],
+      "published": "Dec 21",
+      "score": 11.469,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech",
+      "situation": "The House voted 331-0 for the Export Controls Modernization Act amid concern Chinese firms circumvented US controls to get semiconductors for training AI models."
+    },
+    {
+      "title": "Amid Right-Wing Protests, Israel Boosts Security Around Minister",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+      "summary": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+      "short": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Israel increases security minister\u2019s protection after violent rightwing protests",
+          "text": "Yair Golan says \u2018elected officials are under attack\u2019 after violent far-right protests and incitement by opposition politicians"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Amid Right-Wing Protests, Israel Boosts Security Around Minister",
+          "text": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+        }
+      ],
+      "published": "Dec 21",
+      "score": 9.635,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Israel boosted protection for police minister Yair Golan after his office cited credible assassination threats. Netanyahu called protests against the new government; they turned violent."
+    },
+    {
+      "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era",
+      "short": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "text": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+          "text": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 9.443,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "A 150-square-metre mosaic floor was found at Mieza, where Aristotle taught Alexander the Great; Greece's culture minister calls it among the most beautiful Classical-era mosaics."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs",
+        "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+        "summary": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology.",
+        "short": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology.",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs",
+            "text": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+          }
+        ],
+        "published": "Dec 22",
+        "score": 8.464,
+        "regions": [
+          "us",
+          "eu",
+          "china",
+          "japan"
+        ],
+        "topics": [
+          "ai_tech",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "eu",
+          "china",
+          "japan",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+          "summary": "The president\u2019s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+          "short": "The president\u2019s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+              "text": "The president\u2019s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.333,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+          "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
+          "summary": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
+          "short": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
+          "reports": [
+            {
+              "source": "CBC News",
+              "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+              "text": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
+            }
+          ],
+          "outlets": [
+            "cbc"
+          ],
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.319,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "India's US tariff relief comes with a 53% trade catch",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India's US tariff relief comes with a 53% trade catch",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.293,
+          "regions": [
+            "us",
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "india",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ],
+      "why": "Pending chip export law could tighten global access to advanced US semiconductors, affecting chip supply chains and exporters."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+        "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
+        "summary": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
+        "short": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
+        "reports": [
+          {
+            "source": "CBC News",
+            "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+            "text": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements."
+          }
+        ],
+        "outlets": [
+          "cbc"
+        ],
+        "links": [
+          {
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307"
+          }
+        ],
+        "published": "Dec 22",
+        "score": 8.319,
+        "regions": [
+          "us",
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "china",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline",
+          "summary": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable without in-house specialists. Steve Pang Chung-yan, a cybersecurity expert and member of the Hong Kong Anti-Fraud Alliance, said on Tuesday\u2026",
+          "short": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
+              "text": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable without in-house specialists. Steve Pang Chung-yan, a cybersecurity expert and member of the Hong Kong Anti-Fraud Alliance, said on Tuesday\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.996,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs",
+          "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+          "summary": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology.",
+          "short": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology.",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs",
+              "text": "Legislation awaiting President Trump\u2019s approval would make it harder for countries to buy advanced American technology."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.464,
+          "regions": [
+            "us",
+            "eu",
+            "china",
+            "japan"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "eu",
+            "china",
+            "japan",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+          "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+          "summary": "Intel \u2060has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia\u2019s deepening troubles in the world\u2019s second-largest economy. The previously unreported push could mark a breakthrough for the\u2026",
+          "short": "Intel \u2060has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+              "text": "Intel \u2060has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia\u2019s deepening troubles in the world\u2019s second-largest economy. The previously unreported push could mark a breakthrough for the\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 8.229,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "China's threatened countermeasures against pending US AI chip export rules could disrupt semiconductor trade and supply chains."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "summary": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
+      "short": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+          "text": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+          "text": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 12.973,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+      "summary": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian elements. Iraq\u2019s official security information service said four charred bodies were found in the burned vehicle.",
+      "short": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Drone Strike in Iraq Kills Several Iranians",
+          "text": "Iraq\u2019s prime minister condemned the attack on a civilian vehicle as a violation of the country\u2019s sovereignty, but did not say who might be responsible."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+          "text": "Iraqi Prime Minister \u2060Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian elements. Iraq\u2019s official security information service said four charred bodies were found in the burned vehicle."
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 11.656,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "summary": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "short": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Trump administration \u2018places profits over national interests\u2019, says Democrat after House votes to limit AI chip exports \u2013 US politics live",
+          "text": "\u2018Status quo has failed\u2019, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act"
+        },
+        {
+          "source": "The New York Times",
+          "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+          "text": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"
+        }
+      ],
+      "published": "Dec 21",
+      "score": 11.469,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "ai_tech",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Amid Right-Wing Protests, Israel Boosts Security Around Minister",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+      "summary": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+      "short": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Israel increases security minister\u2019s protection after violent rightwing protests",
+          "text": "Yair Golan says \u2018elected officials are under attack\u2019 after violent far-right protests and incitement by opposition politicians"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Amid Right-Wing Protests, Israel Boosts Security Around Minister",
+          "text": "Yair Golan, the new police minister, faces \u201ccredible threats\u201d of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+        }
+      ],
+      "published": "Dec 21",
+      "score": 9.635,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era",
+      "short": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+          "text": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Huge mosaic found at \u2018world\u2019s first university\u2019 where Aristotle taught Alexander the Great",
+          "text": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 9.443,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "short": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Singapore jails man who punched passenger for reclining seat on flight",
+          "text": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
+          "text": "A man who switched seats on a Scoot flight got into a fight with another passenger over a reclined seat, prompting the plane to turn back to Singapore. The man later slapped another passenger who had turned to see what was happening."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 9.265,
+      "regions": [
+        "india"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "SCMP Plus\u2019 year in review 2026",
+      "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
+      "summary": "A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and his US counterpart Donald Trump were headline news in 2026. So, too, were the efforts of Chinese policymakers to contain\u2026",
+      "short": "A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "SCMP Plus\u2019 year in review 2026",
+          "text": "A historic trilateral meeting between the leaders of China, the United States and Russia and the four face-to-face meetings between Chinese President Xi Jinping and his US counterpart Donald Trump were headline news in 2026. So, too, were the efforts of Chinese policymakers to contain\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 9.249,
+      "regions": [
+        "china",
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "markets",
+        "ai_tech",
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east",
+        "russia_ukraine"
+      ],
+      "in_title": [],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline",
+      "summary": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable without in-house specialists. Steve Pang Chung-yan, a cybersecurity expert and member of the Hong Kong Anti-Fraud Alliance, said on Tuesday\u2026",
+      "short": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Hong Kong braces for cyberattack surge over holidays as IT experts go offline",
+          "text": "Hong Kong is bracing for a holiday surge in cybersecurity attacks as IT experts go offline, with experts warning that smaller businesses are especially vulnerable without in-house specialists. Steve Pang Chung-yan, a cybersecurity expert and member of the Hong Kong Anti-Fraud Alliance, said on Tuesday\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379026/hong-kong-braces-cyberattack-surge-over-holidays-it-experts-go-offline"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 8.996,
+      "regions": [
+        "china"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "ai_tech"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Turkey\u2019s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
+      "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys",
+      "summary": "Indonesia could plug a gap in its long-range air defences by acquiring the Russian-made S-400 missile systems Turkey is seeking to offload, but analysts warn Jakarta risks inheriting some of Ankara\u2019s geopolitical headaches. Even if Indonesia bought the systems from Turkey, it would still need\u2026",
+      "short": "Indonesia could plug a gap in its long-range air defences by acquiring the Russian-made S-400 missile systems Turkey is seeking to offload, but analysts warn\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Turkey\u2019s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
+          "text": "Indonesia could plug a gap in its long-range air defences by acquiring the Russian-made S-400 missile systems Turkey is seeking to offload, but analysts warn Jakarta risks inheriting some of Ankara\u2019s geopolitical headaches. Even if Indonesia bought the systems from Turkey, it would still need\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 8.75,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "iPhones hold a Santa secret",
+      "url": "https://economictimes.indiatimes.com/news/new-updates/all-iphones-hold-a-santa-secret-swipe-type-santa-isnt-real-on-a-ios-keyboard-and-the-last-word-can-come-out-wrong-tech-creator-marques-brownlee-shares-the-trick/articleshow/136941835.cms",
+      "summary": "The Indian stock market extended losses for the second consecutive session, with Sensex and Nifty slipping up to 0.6% to trade in red, even when investors were hoping for a Santa Rally around Christmas.Sensex dropped more than 600 points to drop below 82,600 while Nifty\u2026",
+      "short": "The Indian stock market extended losses for the second consecutive session, with Sensex and Nifty slipping up to 0.6% to trade in red, even when\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "iPhones hold a Santa secret",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "et"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/all-iphones-hold-a-santa-secret-swipe-type-santa-isnt-real-on-a-ios-keyboard-and-the-last-word-can-come-out-wrong-tech-creator-marques-brownlee-shares-the-trick/articleshow/136941835.cms"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 8.581,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Mon)",
+        "change_pct": 1.58,
+        "date": "2026-12-21",
+        "date_text": "Mon Dec 21",
+        "close": 61438.76,
+        "close_text": "61,438.76",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Fri)",
+        "change_pct": 1.46,
+        "date": "2026-12-18",
+        "date_text": "Fri Dec 18",
+        "close": 7301.33,
+        "close_text": "7,301.33",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Mon)",
+        "change_pct": 0.52,
+        "date": "2026-12-21",
+        "date_text": "Mon Dec 21",
+        "close": 25017.28,
+        "close_text": "25,017.28",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Mon)",
+        "change_pct": 0.45,
+        "date": "2026-12-21",
+        "date_text": "Mon Dec 21",
+        "close": 49799.83,
+        "close_text": "49,799.83",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,301.33",
+        "note": "6.6% below 52-week high",
+        "date_text": "Dec 18"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$83.33",
+        "note": "\u22121.1%",
+        "date_text": "Dec 15"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "note": "0.0% (weaker yen)",
+        "date_text": "Dec 18"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "4.98%",
+        "note": "\u22121 bp",
+        "date_text": "Dec 18"
+      }
+    ],
+    "headline": "Friday was green. Monday was green.",
+    "caption": "Latest daily closes: S&P 500 on Fri Dec 18; Nasdaq and Dow and Nikkei on Mon Dec 21. Best: Nikkei +1.58%. Worst: Dow +0.45%.",
+    "as_of": "2026-12-21"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-17",
+        "close": 7340.53
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7323.63
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7175.83
+      },
+      {
+        "date": "2026-11-20",
+        "close": 6910.39
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      }
+    ],
+    "change_pct": -0.53,
+    "headline": "S&P 500 down 0.5% in a month",
+    "caption": "Daily closes, Nov 17 to Dec 18. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 21",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 18",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 21",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 31 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +0.52%",
+      "sub": "Nasdaq +0.52% \u00b7 Dec 21",
+      "text": "Nasdaq: 25,017.28, +0.52% vs the previous reading (Mon Dec 21)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +1.46%",
+      "sub": "S&P 500 +1.46% \u00b7 Dec 18",
+      "text": "S&P 500: 7,301.33, +1.46% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +0.45%",
+      "sub": "Dow +0.45% \u00b7 Dec 21",
+      "text": "Dow: 49,799.83, +0.45% vs the previous reading (Mon Dec 21)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +1.58%",
+      "sub": "Nikkei +1.58% \u00b7 Dec 21",
+      "text": "Nikkei: 61,438.76, +1.58% vs the previous reading (Mon Dec 21)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $83.33",
+      "sub": "Brent $83.33 \u00b7 Dec 15",
+      "text": "Brent oil: $83.33, \u22121.1% vs the previous reading (Tue Dec 15)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.67",
+      "sub": "Yen per $ 161.67 \u00b7 Dec 18",
+      "text": "Yen per dollar: 161.67, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 4.98%",
+      "sub": "10-yr yield 4.98% \u00b7 Dec 18",
+      "text": "10-yr Treasury: 4.98%, \u22121 bp vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.81%",
+      "sub": "2-yr yield 4.81% \u00b7 Dec 18",
+      "text": "2-yr Treasury: 4.81%, 0 bp vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.15%",
+      "sub": "30-yr mortgage 7.15% \u00b7 Dec 17",
+      "text": "30-yr US mortgage rate: 7.15%, \u22128 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.88",
+      "sub": "Dollar index 125.88 \u00b7 Dec 18",
+      "text": "Broad US dollar index: 125.88, +0.1% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 18",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.2% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.31",
+      "sub": "Rupees per $ 92.31 \u00b7 Dec 18",
+      "text": "Rupees per US dollar: 92.31, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 21); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 18); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50%",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 21); last move: hike 0.25 pt effective Sep 16"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +0.16%",
+      "sub": "NVDA +0.16% \u00b7 Dec 21",
+      "text": "Nvidia (NVDA) stock: $141.44, +0.16% on the day (Dec 21)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL +2.72%",
+      "sub": "GOOGL +2.72% \u00b7 Dec 21",
+      "text": "Alphabet (GOOGL) stock: $290.16, +2.72% on the day (Dec 21)"
+    },
+    {
+      "id": "META",
+      "short": "META +1.41%",
+      "sub": "META +1.41% \u00b7 Dec 21",
+      "text": "Meta (META) stock: $722.49, +1.41% on the day (Dec 21)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +1.98%",
+      "sub": "AMZN +1.98% \u00b7 Dec 21",
+      "text": "Amazon (AMZN) stock: $269.62, +1.98% on the day (Dec 21)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX +0.46%",
+      "sub": "AMPX +0.46% \u00b7 Dec 21",
+      "text": "Amprius (AMPX) stock: $8.75, +0.46% on the day (Dec 21)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 22 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "House backs chip curbs",
+        "detail": "Tighter export rules",
+        "tone": "risk",
+        "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+        "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+        "outlets": [
+          "The Guardian",
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "China warns over chips",
+        "detail": "Countermeasures to AI curbs",
+        "tone": "risk",
+        "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+        "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
+        "outlets": [
+          "CBC News"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "India tariff relief",
+        "detail": "Trade catch attached",
+        "tone": "neutral",
+        "title": "India's US tariff relief comes with a 53% trade catch",
+        "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
+        "outlets": [
+          "The Economic Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "chip_supply",
+        "label": "Chip supply",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "trade_retaliation",
+        "label": "Trade retaliation",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "us_tariff_policy",
+        "label": "US tariff policy",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "indian_rupee",
+        "label": "Indian rupee",
+        "fact": "USDINR",
+        "sub": "Rupees per $ 92.31 \u00b7 Dec 18"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "chip_supply",
+        "lands": "tech",
+        "weight": 3,
+        "why": "Tighter export controls limit Chinese demand for advanced US chips, pressuring Nvidia and other chip-exposed technology holdings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "chip_supply",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Restricted chip flows raise compliance and scarcity costs for electronics, lifting prices of imported chip-dependent goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "trade_retaliation",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Chinese retaliation could restrict components and raise duties, pushing up prices of imported goods that use affected supply chains.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "trade_retaliation",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "Escalating US-China controls boost safe-haven demand for dollars, which weighs on CAD, INR and JPY exchange values.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "e2",
+        "channel": "chip_supply",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Countermeasures and tighter verification threaten semiconductor sales to China, weighing on Nvidia and other chip-exposed tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "us_tariff_policy",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Tariff relief would lower US import costs, but the trade catch could offset the benefit, leaving imported goods prices uncertain.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "e3",
+        "channel": "indian_rupee",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "Improved US market access supports Indian exports and the rupee, reducing the dollar's value against the Indian currency.",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "rows": [
+      "House backs chip curbs \u2192 Chip supply \u2192 Your tech stocks (major)",
+      "House backs chip curbs \u2192 Chip supply \u2192 Prices of imported goods (notable)",
+      "China warns over chips \u2192 Chip supply \u2192 Your tech stocks (notable)",
+      "China warns over chips \u2192 Trade retaliation \u2192 Prices of imported goods (notable)",
+      "China warns over chips \u2192 Trade retaliation \u2192 Currencies and travel (minor)",
+      "India tariff relief \u2192 US tariff policy \u2192 Prices of imported goods (notable)",
+      "India tariff relief \u2192 Indian rupee \u2192 Currencies and travel (notable)"
+    ],
+    "how": [
+      {
+        "event": "House backs chip curbs",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Your tech stocks",
+        "why": "Tighter export controls limit Chinese demand for advanced US chips, pressuring Nvidia and other chip-exposed technology holdings.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "House backs chip curbs",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Prices of imported goods",
+        "why": "Restricted chip flows raise compliance and scarcity costs for electronics, lifting prices of imported chip-dependent goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "China warns over chips",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Your tech stocks",
+        "why": "Countermeasures and tighter verification threaten semiconductor sales to China, weighing on Nvidia and other chip-exposed tech stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "China warns over chips",
+        "tone": "risk",
+        "channel": "Trade retaliation",
+        "lands": "Prices of imported goods",
+        "why": "Chinese retaliation could restrict components and raise duties, pushing up prices of imported goods that use affected supply chains.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "China warns over chips",
+        "tone": "risk",
+        "channel": "Trade retaliation",
+        "lands": "Currencies and travel",
+        "why": "Escalating US-China controls boost safe-haven demand for dollars, which weighs on CAD, INR and JPY exchange values.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "India tariff relief",
+        "tone": "neutral",
+        "channel": "US tariff policy",
+        "lands": "Prices of imported goods",
+        "why": "Tariff relief would lower US import costs, but the trade catch could offset the benefit, leaving imported goods prices uncertain.",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "event": "India tariff relief",
+        "tone": "neutral",
+        "channel": "Indian rupee",
+        "lands": "Currencies and travel",
+        "why": "Improved US market access supports Indian exports and the rupee, reducing the dollar's value against the Indian currency.",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6208,
+      "output_tokens": 12126
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "242 articles from 7 outlets, published Mon 7:00 a.m. to Tue 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,208 tokens in, 12,126 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,301.33",
+        "change": "\u22120.5%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 0.5340213853768028,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 7340.53
+          },
+          {
+            "date": "2026-11-18",
+            "close": 7323.63
+          },
+          {
+            "date": "2026-11-19",
+            "close": 7175.83
+          },
+          {
+            "date": "2026-11-20",
+            "close": 6910.39
+          },
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "25,017.28",
+        "change": "+10.6%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 21",
+        "since_text": "Nov 20",
+        "size": 10.609154853294294,
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 22617.73
+          },
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$83.33",
+        "change": "\u221210.3%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 10.301399354144248,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "change": "+1.5%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 1.5068751177246043,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "4.98%",
+        "change": "\u221212 bp",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 1.2,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 5.1
+          },
+          {
+            "date": "2026-11-18",
+            "close": 5.07
+          },
+          {
+            "date": "2026-11-19",
+            "close": 5.04
+          },
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Nasdaq, up 10.6%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-22",
+    "today": "2026-12-22",
+    "end": "2027-03-07",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-22",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-22",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-22",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.81,
+      "label": "2-yr yield 4.81%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.81% on Dec 18) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$141.44",
+        "change": "+0.16%",
+        "dir": "up",
+        "date_text": "Dec 21",
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 125.53
+          },
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          }
+        ],
+        "month": "+12.7%",
+        "stories": [
+          {
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+          },
+          {
+            "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+          }
+        ],
+        "more": 4
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$290.16",
+        "change": "+2.72%",
+        "dir": "up",
+        "date_text": "Dec 21",
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 265.29
+          },
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          }
+        ],
+        "month": "+9.4%",
+        "stories": [
+          {
+            "title": "Bengaluru woman who won gold now leads Google AI",
+            "url": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-who-won-international-gold-in-powerlifting-worked-on-google-assistant-and-gemini-now-leads-search-ai-team/articleshow/136942008.cms"
+          },
+          {
+            "title": "US stock market rises today as Alphabet jumps 4%",
+            "url": "https://economictimes.indiatimes.com/world/us/why-is-the-us-stock-market-rising-today-5-reasons-wall-street-rallies-before-christmas-as-dow-sp-500-and-nasdaq-gain-alphabet-jumps-4-and-nvidia-rebounds/articleshow/136927926.cms"
+          }
+        ],
+        "more": 2
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$722.49",
+        "change": "+1.41%",
+        "dir": "up",
+        "date_text": "Dec 21",
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 560.84
+          },
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          }
+        ],
+        "month": "+28.8%",
+        "stories": [
+          {
+            "title": "Meta Muses can now talk to each other",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$269.62",
+        "change": "+1.98%",
+        "dir": "up",
+        "date_text": "Dec 21",
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 246.82
+          },
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          }
+        ],
+        "month": "+9.2%",
+        "stories": [
+          {
+            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.75",
+        "change": "+0.46%",
+        "dir": "up",
+        "date_text": "Dec 21",
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 5.77
+          },
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          }
+        ],
+        "month": "+51.6%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why cash matters when payment rails fail",
+    "steps": [
+      {
+        "label": "Networks carry payments",
+        "detail": "A cyber-attack can disrupt the digital systems people rely on daily."
+      },
+      {
+        "label": "Payments may stop",
+        "detail": "If payment systems go down, cards and phone transfers may not work."
+      },
+      {
+        "label": "Cash works offline",
+        "detail": "Physical cash lets households buy essentials without a network connection."
+      },
+      {
+        "label": "Cash buys time",
+        "detail": "Households can cover basic needs while systems are restored."
+      }
+    ],
+    "explain": "Digital payments are efficient because they run through shared networks, but that concentration is also a vulnerability. A cyber-attack or outage can interrupt cards and transfers. Cash requires no network, so it acts as a backup that lets households buy essentials while systems are repaired. The value is resilience, not return.",
+    "today": "Canada's new cyber-attack preparedness guidelines, which ask citizens to keep cash on hand, reflect this logic.",
+    "remember": "Keep some cash for when networks fail.",
+    "story": {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+      "outlets": [
+        "BBC News"
+      ]
+    },
+    "number": 33
+  },
+  "lead": {
+    "question": "Will tighter chip rules slow China's AI while sparing US chip sales?",
+    "bull": {
+      "headline": "Tighter rules entrench US AI lead",
+      "points": [
+        "Chinese firms still need advanced US chips to train AI models, so compliant demand may persist.",
+        "Stronger enforcement can close the loopholes that let rivals narrow the AI gap.",
+        "Clearer verification rules may reduce uncertainty for US chipmakers once they are in place."
+      ]
+    },
+    "bear": {
+      "headline": "Retaliation and lost sales hurt chipmakers",
+      "points": [
+        "China has warned of countermeasures, raising the risk of barriers to US chip sales.",
+        "Tighter rules could push foreign buyers toward non-US suppliers and away from American chips.",
+        "If workarounds persist, US chipmakers absorb the cost without slowing China's AI progress."
+      ]
+    },
+    "watch": "Watch whether China publishes formal countermeasures and whether enforcement actually reduces the workarounds Congress cited.",
+    "story": {
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "outlets": [
+        "The Guardian",
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 6,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "outlets": [
+              "TechCrunch",
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+            "outlets": [
+              "BBC News",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "\u2018Unnecessary and Unwise\u2019: China, Europe and Japan Blast U.S. Chip Curbs",
+            "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+            "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
+            "outlets": [
+              "CBC News"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "Tracing Chinese civilisation, AI\u2019s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+            "url": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Japan has a term for losing your job to AI \u2013 and it\u2019s the new word of the year",
+            "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "160 of 396 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 22",
+      "status": "Israeli strikes kill seven in Gaza; Liberman gives Board of Peace 90 days to disarm Hamas; Hezbollah protests in Beirut.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Disarm Hamas within 90 days and reset ties with Trump.",
+          "leverage": "Military strikes in Gaza; 90-day deadline; all means at its disposal.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans; leader says authorities are 'under American tutelage'.",
+          "leverage": "Mass protests; leader's vow of 'no limits'.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            }
+          ]
+        },
+        {
+          "name": "Lebanese government",
+          "wants": "Pursue disarmament plans opposed by Hezbollah.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-22"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 22",
+      "status": "LPG tanker hit by projectile in Hormuz; Kuwait reports missile and drone attack; Rubio says Hormuz flows up to 80%, Iranian oil blocked.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Fund military through oil wealth; arms deals with Russia.",
+          "leverage": "Oil-funded self-sustaining military; strikes on Hormuz ships; claim of strike on US Patriot system.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/nri/latest-updates/lpg-tanker-mt-sheng-hai-long-with-five-indians-hit-by-projectile-in-strait-of-hormuz/articleshow/136944884.cms"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Continue Iran war and sanctions; Senate to probe war; Democrats seek to end war.",
+          "leverage": "Economic sanctions blocking Iranian oil; Senate oversight; defense bill.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/rubio-says-strait-of-hormuz-energy-flows-recover-to-80-iranian-oil-remains-blocked/articleshow/136890241.cms"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378736/vance-confronts-hecklers-americafest-republican-rift-deepens-over-iran-war"
+            }
+          ]
+        },
+        {
+          "name": "United Kingdom",
+          "wants": "Warn US against renewing hostilities against Iran.",
+          "leverage": "Diplomatic warning at European and Middle Eastern ministers' summit.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "Respond to missile and drone attack; says it was targeted.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-22"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 22",
+      "status": "Russia suspends Kerch bridge rail traffic after Ukraine strikes; Putin praises Arctic gas; Pope welcomes ceasefire; Ukraine charges car bomb suspect.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Approve start of Arctic gas production once intended for export to China.",
+          "leverage": "Missile and drone strikes; Arctic gas production; incidents in Europe beyond frontline.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Extended ceasefire; prisoner returns; reject claim Ukraine does not want peace.",
+          "leverage": "Strikes on Kerch bridge halting rail traffic; drone pilots target Russian drones.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            }
+          ]
+        },
+        {
+          "name": "Pope Leo",
+          "wants": "Welcome a Christmas ceasefire in Ukraine and a prisoner release in Cuba.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-22"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 3,
+      "articles": 5,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 3,
+      "articles": 5,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 4,
+      "articles": 9,
+      "impact": 2
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
+        "correct": null,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 5
+    },
+    "is_question_day": false
+  },
+  "concept_count": 33,
+  "built_line": "Built from 300 articles published Mon 7:00 a.m. to Tue 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (62,896 tokens) from those sources only; code rejects any number they don't contain."
+}
