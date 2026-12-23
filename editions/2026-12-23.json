@@ -1,0 +1,3572 @@
+{
+  "date": "2026-12-23",
+  "date_long": "Wednesday, December 23, 2026",
+  "number": 42,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Tue 7:00 a.m. to Wed 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1106,
+  "five": [
+    {
+      "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+      "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+      "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "short": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+          "text": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+          "text": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid"
+        },
+        {
+          "source": "NPR",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "text": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 24.414,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Trump met new Israeli PM Gadi Eisenkot for the first time; talks covered US aid. Trump says no new military action against Iran is needed."
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires",
+      "short": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+          "text": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least 12 people, injuring dozens, and striking infrastructure and residential buildings, officials said, two \u200cdays before a holiday ceasefire takes effect."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "text": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 13.902,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Russian missile and drone strikes killed at least 10 people, with CBC reporting at least 12, ahead of a holiday ceasefire; infrastructure was hit."
+    },
+    {
+      "title": "North Korea accuses Japan of escalating tensions with \u2018reckless\u2019 military buildup",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase",
+      "short": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "North Korea accuses Japan of escalating tensions with \u2018reckless\u2019 military buildup",
+          "text": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Japan\u2019s \u2018reckless\u2019 military build-up draws attack warning from North Korea",
+          "text": "North Korea slammed Tokyo\u2019s new security strategy as a \u201creckless\u201d military build-up and warned that it could make Japan a target, the country\u2019s state news agency reported on Wednesday. \u201cAs regards Japan\u2019s reckless military moves, the DPRK has already warned that it cannot but inevitably\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 10.934,
+      "regions": [
+        "japan",
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "japan",
+        "korea_taiwan",
+        "geopolitics"
+      ],
+      "where": "japan",
+      "skip": false,
+      "label": "Japan",
+      "situation": "North Korea warned Japan's new security strategy and higher defence budget could make Japan a target, days after Tokyo announced the overhaul."
+    },
+    {
+      "title": "Why India\u2019s balancing act on Iran just got easier with Netanyahu out",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out",
+      "summary": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said. Benjamin Netanyahu, a driving force behind the US-Israel war on Iran, had advocated overthrowing the country\u2019s leadership and repeatedly pressed\u2026",
+      "short": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said.\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why India\u2019s balancing act on Iran just got easier with Netanyahu out",
+          "text": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said. Benjamin Netanyahu, a driving force behind the US-Israel war on Iran, had advocated overthrowing the country\u2019s leadership and repeatedly pressed\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.916,
+      "regions": [
+        "us",
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "india",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Israel's new prime minister gives India room to repair ties with Iran without harming its Israel relationship, analysts say; Netanyahu pushed to overthrow Iran's leadership."
+    },
+    {
+      "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+      "summary": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine, with some reports\u2026",
+      "short": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+          "text": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine, with some reports\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.815,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Thailand's foreign minister said some Thais were deceived into joining Russia's military, others volunteered for Ukraine; Moscow recruits across Africa, Asia and Latin America."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "2027 to see key AI copyright battles in US courts over fair use",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+        "summary": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026",
+        "short": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "2027 to see key AI copyright battles in US courts over fair use",
+            "text": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use"
+          }
+        ],
+        "published": "Dec 23",
+        "score": 8.496,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Trump says a shrinking US population is a \u2018major win\u2019 \u2013 but it\u2019s bad news for jobs",
+          "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+          "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit",
+          "short": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Trump says a shrinking US population is a \u2018major win\u2019 \u2013 but it\u2019s bad news for jobs",
+              "text": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.416,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+          "summary": "One year after the U.S. ousted Nicol\u00e1s Maduro, Venezuela\u2019s political future is being shaped in Washington. President Trump has sidelined the country\u2019s democratic opposition in favor of an unelected leader willing to meet his demands.",
+          "short": "One year after the U.S. ousted Nicol\u00e1s Maduro, Venezuela\u2019s political future is being shaped in Washington. President Trump has sidelined the country\u2019s democratic opposition in\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+              "text": "One year after the U.S. ousted Nicol\u00e1s Maduro, Venezuela\u2019s political future is being shaped in Washington. President Trump has sidelined the country\u2019s democratic opposition in favor of an unelected leader willing to meet his demands."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.416,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+          "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions",
+          "short": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+              "text": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.365,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "Courts will weigh fair use for AI training with the White House backing AI firms, shaping legal risk for AI stocks."
+    },
+    {
+      "key": "canada",
+      "label": "Canada",
+      "story": {
+        "title": "Tariff thaw: electric SUVs spearhead Geely\u2019s foray into Canada amid China\u2019s go-global push",
+        "url": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
+        "summary": "Geely Auto, China\u2019s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company said the arrival\u2026",
+        "short": "Geely Auto, China\u2019s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "Tariff thaw: electric SUVs spearhead Geely\u2019s foray into Canada amid China\u2019s go-global push",
+            "text": "Geely Auto, China\u2019s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company said the arrival\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push"
+          }
+        ],
+        "published": "Dec 23",
+        "score": 8.083,
+        "regions": [
+          "canada",
+          "china"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "canada",
+          "china",
+          "markets"
+        ],
+        "where": "canada",
+        "skip": false,
+        "label": "Canada"
+      },
+      "more": [],
+      "why": "Geely's first Canadian EV shipment follows a Beijing-Ottawa trade deal, opening a new export route for Chinese automakers."
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "Indonesia chases manufacturing rival Vietnam with new EU trade deal",
+        "url": "https://www.scmp.com/week-asia/economics/article/3379074/indonesia-chases-manufacturing-rival-vietnam-new-eu-trade-deal",
+        "summary": "Indonesia\u2019s new free-trade deal with the European Union takes effect on January 1, but economists say it will take more than lower tariffs to replicate Vietnam\u2019s export success. The agreement, signed on November 21 after nearly a decade of talks, removes EU import duties on\u2026",
+        "short": "Indonesia\u2019s new free-trade deal with the European Union takes effect on January 1, but economists say it will take more than lower tariffs to replicate\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "Indonesia chases manufacturing rival Vietnam with new EU trade deal",
+            "text": "Indonesia\u2019s new free-trade deal with the European Union takes effect on January 1, but economists say it will take more than lower tariffs to replicate Vietnam\u2019s export success. The agreement, signed on November 21 after nearly a decade of talks, removes EU import duties on\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/week-asia/economics/article/3379074/indonesia-chases-manufacturing-rival-vietnam-new-eu-trade-deal"
+          }
+        ],
+        "published": "Dec 23",
+        "score": 7.999,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "markets",
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "eu",
+          "markets"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Europe"
+      },
+      "more": [
+        {
+          "title": "Britain may veto Argentina joining trade deal over \u2018economic warfare\u2019 against Falklands",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+          "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei\u2019s government to stop threats against islands\u2019 economy and people",
+          "short": "Exclusive: UK is already member of Pacific partnership and wants Milei\u2019s government to stop threats against islands\u2019 economy and people",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Britain may veto Argentina joining trade deal over \u2018economic warfare\u2019 against Falklands",
+              "text": "Exclusive: UK is already member of Pacific partnership and wants Milei\u2019s government to stop threats against islands\u2019 economy and people"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
+            }
+          ],
+          "published": "Dec 22",
+          "score": 6.749,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "markets"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ],
+      "why": "The EU-Indonesia free trade deal takes effect January 1, cutting EU import duties and shifting trade flows toward Indonesia."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions",
+        "short": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+            "text": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington\u2019s \u2060tech restrictions"
+          }
+        ],
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+          }
+        ],
+        "published": "Dec 23",
+        "score": 8.365,
+        "regions": [
+          "us",
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "china",
+          "ai_tech"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "2027 to see key AI copyright battles in US courts over fair use",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+          "summary": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026",
+          "short": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "2027 to see key AI copyright battles in US courts over fair use",
+              "text": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.496,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "ai_tech"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Experimental Parkinson\u2019s therapy built with Alibaba AI model cleared for US clinical trials",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+          "summary": "An experimental Parkinson\u2019s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding\u2019s Damo Academy has won US Food and Drug Administration (FDA) approval for first-in-human clinical trials. The drug, named ALC01, was developed using Qiyuan, a virtual stem cell artificial\u2026",
+          "short": "An experimental Parkinson\u2019s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding\u2019s Damo Academy has won US Food and Drug\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Experimental Parkinson\u2019s therapy built with Alibaba AI model cleared for US clinical trials",
+              "text": "An experimental Parkinson\u2019s disease therapy co-developed by researchers at Hangzhou-based West Lake University and Alibaba Group Holding\u2019s Damo Academy has won US Food and Drug Administration (FDA) approval for first-in-human clinical trials. The drug, named ALC01, was developed using Qiyuan, a virtual stem cell artificial\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.466,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+          "summary": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design automation (EDA) tools, as China seeks to overcome computing constraints amid tightening US semiconductor export controls. The Shanghai-based\u2026",
+          "short": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+              "text": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software companies to apply its AI model capabilities to improving specialised electronic design automation (EDA) tools, as China seeks to overcome computing constraints amid tightening US semiconductor export controls. The Shanghai-based\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools"
+            }
+          ],
+          "published": "Dec 23",
+          "score": 8.292,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "A reported Chinese rare earth export ban would hit chip and other supply chains, raising costs for makers and their customers."
+    }
+  ],
+  "stories": [
+    {
+      "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+      "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+      "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "short": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "text": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+        },
+        {
+          "source": "CBC News",
+          "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+          "text": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+          "text": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid"
+        },
+        {
+          "source": "NPR",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "text": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 24.414,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires",
+      "short": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "text": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+          "text": "Russian forces attacked the Ukrainian capital Kyiv and other cities with ballistic missiles and drones overnight, killing at least 12 people, injuring dozens, and striking infrastructure and residential buildings, officials said, two \u200cdays before a holiday ceasefire takes effect."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "text": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 13.902,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+      "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311",
+      "summary": "\u200cU.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its \u200bassessed\u2026",
+      "short": "\u200cU.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Inside Trump's $25m deal to buy American Red Cross building",
+          "text": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
+        },
+        {
+          "source": "CBC News",
+          "title": "Democrats outraged by Trump administration's plan to sell Red Cross building in D.C. for presidential library",
+          "text": "\u200cU.S. President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for $25 million US to the non-profit foundation he has set up to build a post-presidential library, a fraction of its \u200bassessed\u2026"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Wants to Do What, Exactly, With the Red Cross Building?",
+          "text": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 13.44,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "North Korea accuses Japan of escalating tensions with \u2018reckless\u2019 military buildup",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase",
+      "short": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "North Korea accuses Japan of escalating tensions with \u2018reckless\u2019 military buildup",
+          "text": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Japan\u2019s \u2018reckless\u2019 military build-up draws attack warning from North Korea",
+          "text": "North Korea slammed Tokyo\u2019s new security strategy as a \u201creckless\u201d military build-up and warned that it could make Japan a target, the country\u2019s state news agency reported on Wednesday. \u201cAs regards Japan\u2019s reckless military moves, the DPRK has already warned that it cannot but inevitably\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 10.934,
+      "regions": [
+        "japan",
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "japan",
+        "korea_taiwan",
+        "geopolitics"
+      ],
+      "where": "japan",
+      "skip": false,
+      "label": "Japan"
+    },
+    {
+      "title": "Ahead of Holiday Truce, Russia Pummels Ukraine With Missiles",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "short": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "text": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ahead of Holiday Truce, Russia Pummels Ukraine With Missiles",
+          "text": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 10.915,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Why India\u2019s balancing act on Iran just got easier with Netanyahu out",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out",
+      "summary": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said. Benjamin Netanyahu, a driving force behind the US-Israel war on Iran, had advocated overthrowing the country\u2019s leadership and repeatedly pressed\u2026",
+      "short": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said.\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Why India\u2019s balancing act on Iran just got easier with Netanyahu out",
+          "text": "Israel\u2019s change of prime minister could give India more room to repair relations with Iran without endangering its close relationship with Israel, analysts have said. Benjamin Netanyahu, a driving force behind the US-Israel war on Iran, had advocated overthrowing the country\u2019s leadership and repeatedly pressed\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.916,
+      "regions": [
+        "us",
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "india",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Eisenkot Strikes a New Tone to Reset Israel\u2019s Relationship With the U.S.",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "summary": "Prime Minister Gadi Eisenkot\u2019s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "short": "Prime Minister Gadi Eisenkot\u2019s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Eisenkot Strikes a New Tone to Reset Israel\u2019s Relationship With the U.S.",
+          "text": "Prime Minister Gadi Eisenkot\u2019s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.902,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+      "summary": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine, with some reports\u2026",
+      "short": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+          "text": "Thailand\u2019s foreign minister said on Wednesday that some Thais were deceived into joining the Russian military, but others \u201cwent voluntarily\u201d to fight against Ukraine. Russia is increasingly turning to recruits from across Africa, Asia and Latin America to power its war machine, with some reports\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.815,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96",
+      "summary": "Clint Eastwood, who defined movie-screen machismo by portraying steely characters such as Dirty Harry and \u201cthe Man with No Name\u201d before becoming an Oscar-winning director, has died at the age of 96. Susie Arons, a spokesperson for the Eastwood family, \u2060said the actor died peacefully\u2026",
+      "short": "Clint Eastwood, who defined movie-screen machismo by portraying steely characters such as Dirty Harry and \u201cthe Man with No Name\u201d before becoming an Oscar-winning director\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
+          "text": "Clint Eastwood \u2014 the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world \u2026"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Hollywood titan Clint Eastwood dead at 96, leaving a towering film legacy",
+          "text": "Clint Eastwood, who defined movie-screen machismo by portraying steely characters such as Dirty Harry and \u201cthe Man with No Name\u201d before becoming an Oscar-winning director, has died at the age of 96. Susie Arons, a spokesperson for the Eastwood family, \u2060said the actor died peacefully\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379053/clint-eastwood-iconic-movie-star-and-oscar-winning-director-dead-96"
+        }
+      ],
+      "published": "Dec 22",
+      "score": 8.682,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "2027 to see key AI copyright battles in US courts over fair use",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+      "summary": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026",
+      "short": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "2027 to see key AI copyright battles in US courts over fair use",
+          "text": "US courts could deliver some of their most consequential \u2060rulings yet on the use of copyrighted material to train artificial intelligence \u2060in 2027, as the Trump administration throws its weight behind AI companies in their multibillion-dollar legal battles with authors, news outlets and other creators.\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 8.496,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "ai_tech"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow",
+        "change_pct": -0.04,
+        "date": "2026-12-22",
+        "date_text": "Tue Dec 22",
+        "close": 49781.23,
+        "close_text": "49,781.23",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500",
+        "change_pct": -0.42,
+        "date": "2026-12-22",
+        "date_text": "Tue Dec 22",
+        "close": 7318.07,
+        "close_text": "7,318.07",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei",
+        "change_pct": -0.69,
+        "date": "2026-12-22",
+        "date_text": "Tue Dec 22",
+        "close": 61013.6,
+        "close_text": "61,013.60",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq",
+        "change_pct": -1.08,
+        "date": "2026-12-22",
+        "date_text": "Tue Dec 22",
+        "close": 24745.98,
+        "close_text": "24,745.98",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,318.07",
+        "note": "6.4% below 52-week high",
+        "date_text": "Dec 22"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$83.33",
+        "note": "\u22121.1%",
+        "date_text": "Dec 15"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "note": "0.0% (weaker yen)",
+        "date_text": "Dec 18"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.02%",
+        "note": "+4 bp",
+        "date_text": "Dec 21"
+      }
+    ],
+    "headline": "Tuesday was red.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Tue Dec 22. Best: Dow \u22120.04%. Worst: Nasdaq \u22121.08%.",
+    "as_of": "2026-12-22"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      }
+    ],
+    "change_pct": 1.12,
+    "headline": "S&P 500 up 1.1% in a month",
+    "caption": "Daily closes, Nov 23 to Dec 22. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 22",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 21",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.50%",
+      "move": {
+        "dir": "hike",
+        "date": "Sep 16",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 22",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 30 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22121.08%",
+      "sub": "Nasdaq \u22121.08% \u00b7 Dec 22",
+      "text": "Nasdaq: 24,745.98, \u22121.08% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.42%",
+      "sub": "S&P 500 \u22120.42% \u00b7 Dec 22",
+      "text": "S&P 500: 7,318.07, \u22120.42% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.04%",
+      "sub": "Dow \u22120.04% \u00b7 Dec 22",
+      "text": "Dow: 49,781.23, \u22120.04% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22120.69%",
+      "sub": "Nikkei \u22120.69% \u00b7 Dec 22",
+      "text": "Nikkei: 61,013.60, \u22120.69% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $83.33",
+      "sub": "Brent $83.33 \u00b7 Dec 15",
+      "text": "Brent oil: $83.33, \u22121.1% vs the previous reading (Tue Dec 15)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.67",
+      "sub": "Yen per $ 161.67 \u00b7 Dec 18",
+      "text": "Yen per dollar: 161.67, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.02%",
+      "sub": "10-yr yield 5.02% \u00b7 Dec 21",
+      "text": "10-yr Treasury: 5.02%, +4 bp vs the previous reading (Mon Dec 21)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.86%",
+      "sub": "2-yr yield 4.86% \u00b7 Dec 21",
+      "text": "2-yr Treasury: 4.86%, +5 bp vs the previous reading (Mon Dec 21)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.15%",
+      "sub": "30-yr mortgage 7.15% \u00b7 Dec 17",
+      "text": "30-yr US mortgage rate: 7.15%, \u22128 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.88",
+      "sub": "Dollar index 125.88 \u00b7 Dec 18",
+      "text": "Broad US dollar index: 125.88, +0.1% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 18",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.2% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.31",
+      "sub": "Rupees per $ 92.31 \u00b7 Dec 18",
+      "text": "Rupees per US dollar: 92.31, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 22); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 21); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.50%",
+      "sub": "ECB 2.50%",
+      "text": "ECB (deposit rate) policy rate 2.50% (as of Dec 22); last move: hike 0.25 pt effective Sep 16"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22124.60%",
+      "sub": "NVDA \u22124.60% \u00b7 Dec 22",
+      "text": "Nvidia (NVDA) stock: $134.93, \u22124.60% on the day (Dec 22)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22120.08%",
+      "sub": "GOOGL \u22120.08% \u00b7 Dec 22",
+      "text": "Alphabet (GOOGL) stock: $289.92, \u22120.08% on the day (Dec 22)"
+    },
+    {
+      "id": "META",
+      "short": "META +1.32%",
+      "sub": "META +1.32% \u00b7 Dec 22",
+      "text": "Meta (META) stock: $732.04, +1.32% on the day (Dec 22)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +1.19%",
+      "sub": "AMZN +1.19% \u00b7 Dec 22",
+      "text": "Amazon (AMZN) stock: $272.83, +1.19% on the day (Dec 22)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22124.69%",
+      "sub": "AMPX \u22124.69% \u00b7 Dec 22",
+      "text": "Amprius (AMPX) stock: $8.34, \u22124.69% on the day (Dec 22)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 21 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Rare earth export threat",
+        "detail": "China weighs ban",
+        "tone": "risk",
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Geely EVs reach Canada",
+        "detail": "First shipment arrives",
+        "tone": "progress",
+        "title": "Tariff thaw: electric SUVs spearhead Geely\u2019s foray into Canada amid China\u2019s go-global push",
+        "url": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "US population shrinks",
+        "detail": "Immigration curbs stall growth",
+        "tone": "bad",
+        "title": "Trump says a shrinking US population is a \u2018major win\u2019 \u2013 but it\u2019s bad news for jobs",
+        "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+        "outlets": [
+          "The Guardian"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "critical-minerals",
+        "label": "Critical minerals",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "chip-supply",
+        "label": "Chip supply",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ev-tariffs",
+        "label": "EV tariffs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "auto-competition",
+        "label": "Auto competition",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "labor-supply",
+        "label": "Labor supply",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "critical-minerals",
+        "lands": "tech",
+        "weight": 3,
+        "why": "Export curbs on rare earths raise costs for chip and hardware makers, pressuring the tech stocks you hold.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "critical-minerals",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Rare earths go into motors, batteries and electronics, so tighter Chinese exports raise prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "chip-supply",
+        "lands": "funds",
+        "weight": 2,
+        "why": "US curbs on AI chips and Chinese retaliation threaten semiconductor earnings that carry heavy weight in index funds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ev-tariffs",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Lower Canadian tariffs on Chinese EVs cut the price of imported cars and components reaching buyers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "auto-competition",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "A first wave of Chinese EVs pressures Canadian assembly and parts plants, weighing on auto hiring.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "labor-supply",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "Slower immigration shrinks the workforce, so firms hire less and wage growth cools over time.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "labor-supply",
+        "lands": "funds",
+        "weight": 1,
+        "why": "A smaller workforce caps long-run economic growth, a modest drag on the earnings behind index funds.",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "Rare earth export threat \u2192 Critical minerals \u2192 Your tech stocks (major)",
+      "Rare earth export threat \u2192 Critical minerals \u2192 Prices of imported goods (notable)",
+      "Rare earth export threat \u2192 Chip supply \u2192 Your index funds (notable)",
+      "Geely EVs reach Canada \u2192 EV tariffs \u2192 Prices of imported goods (notable)",
+      "Geely EVs reach Canada \u2192 Auto competition \u2192 Jobs and wages (notable)",
+      "US population shrinks \u2192 Labor supply \u2192 Jobs and wages (notable)",
+      "US population shrinks \u2192 Labor supply \u2192 Your index funds (minor)"
+    ],
+    "how": [
+      {
+        "event": "Rare earth export threat",
+        "tone": "risk",
+        "channel": "Critical minerals",
+        "lands": "Your tech stocks",
+        "why": "Export curbs on rare earths raise costs for chip and hardware makers, pressuring the tech stocks you hold.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Rare earth export threat",
+        "tone": "risk",
+        "channel": "Critical minerals",
+        "lands": "Prices of imported goods",
+        "why": "Rare earths go into motors, batteries and electronics, so tighter Chinese exports raise prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Rare earth export threat",
+        "tone": "risk",
+        "channel": "Chip supply",
+        "lands": "Your index funds",
+        "why": "US curbs on AI chips and Chinese retaliation threaten semiconductor earnings that carry heavy weight in index funds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Geely EVs reach Canada",
+        "tone": "progress",
+        "channel": "EV tariffs",
+        "lands": "Prices of imported goods",
+        "why": "Lower Canadian tariffs on Chinese EVs cut the price of imported cars and components reaching buyers.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Geely EVs reach Canada",
+        "tone": "progress",
+        "channel": "Auto competition",
+        "lands": "Jobs and wages",
+        "why": "A first wave of Chinese EVs pressures Canadian assembly and parts plants, weighing on auto hiring.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "US population shrinks",
+        "tone": "bad",
+        "channel": "Labor supply",
+        "lands": "Jobs and wages",
+        "why": "Slower immigration shrinks the workforce, so firms hire less and wage growth cools over time.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "US population shrinks",
+        "tone": "bad",
+        "channel": "Labor supply",
+        "lands": "Your index funds",
+        "why": "A smaller workforce caps long-run economic growth, a modest drag on the earnings behind index funds.",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6534,
+      "output_tokens": 11593
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "219 articles from 7 outlets, published Tue 7:00 a.m. to Wed 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,534 tokens in, 11,593 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,318.07",
+        "change": "+1.1%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 1.1178402607649072,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,745.98",
+        "change": "+2.7%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 2.724914859383061,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$83.33",
+        "change": "\u221210.3%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 15",
+        "since_text": "Nov 16",
+        "size": 10.301399354144248,
+        "points": [
+          {
+            "date": "2026-11-16",
+            "close": 92.9
+          },
+          {
+            "date": "2026-11-17",
+            "close": 92.94
+          },
+          {
+            "date": "2026-11-18",
+            "close": 92.88
+          },
+          {
+            "date": "2026-11-19",
+            "close": 95.17
+          },
+          {
+            "date": "2026-11-20",
+            "close": 92.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "change": "+1.5%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 1.5068751177246043,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.02%",
+        "change": "+10 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 21",
+        "since_text": "Nov 20",
+        "size": 1.0,
+        "points": [
+          {
+            "date": "2026-11-20",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 10.3%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-23",
+    "today": "2026-12-23",
+    "end": "2027-03-08",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-23",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-23",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.50%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-23",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.86,
+      "label": "2-yr yield 4.86%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.86% on Dec 21) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$134.93",
+        "change": "\u22124.60%",
+        "dir": "down",
+        "date_text": "Dec 22",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          }
+        ],
+        "month": "\u221218.2%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$289.92",
+        "change": "\u22120.08%",
+        "dir": "down",
+        "date_text": "Dec 22",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          }
+        ],
+        "month": "+2.8%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$732.04",
+        "change": "+1.32%",
+        "dir": "up",
+        "date_text": "Dec 22",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          }
+        ],
+        "month": "+22.5%",
+        "stories": [
+          {
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+            "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$272.83",
+        "change": "+1.19%",
+        "dir": "up",
+        "date_text": "Dec 22",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          }
+        ],
+        "month": "+6.8%",
+        "stories": [
+          {
+            "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+            "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"
+          },
+          {
+            "title": "The Chaos of Amazon Is Staring Right at Us",
+            "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.34",
+        "change": "\u22124.69%",
+        "dir": "down",
+        "date_text": "Dec 22",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          }
+        ],
+        "month": "+35.6%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why a smaller population can hurt workers",
+    "steps": [
+      {
+        "label": "Immigration slows",
+        "detail": "An immigration crackdown stalls population growth by cutting the number of new arrivals."
+      },
+      {
+        "label": "Customer base shrinks",
+        "detail": "Fewer people mean less demand for housing, food, services and new businesses."
+      },
+      {
+        "label": "Hiring plans soften",
+        "detail": "Firms facing weaker demand trim hiring, expansion and investment plans."
+      },
+      {
+        "label": "Workers gain little",
+        "detail": "With fewer openings, US-born workers may find no offsetting benefit."
+      }
+    ],
+    "explain": "Population growth creates demand as well as supply. New residents buy goods, use services and start businesses, so slower population growth can shrink the customer base. When firms expect weaker demand, they hire less and delay expansion. A smaller labor supply would normally help workers; if demand shrinks too, the gain can disappear.",
+    "today": "The story says an immigration crackdown has stalled US population growth, and evidence suggests US-born workers will not benefit.",
+    "remember": "A smaller workforce cuts demand as well as supply.",
+    "story": {
+      "title": "Trump says a shrinking US population is a \u2018major win\u2019 \u2013 but it\u2019s bad news for jobs",
+      "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+      "outlets": [
+        "The Guardian"
+      ]
+    },
+    "number": 34
+  },
+  "lead": {
+    "question": "Will 'no immediate plan' on Iran keep war risk lower?",
+    "bull": {
+      "headline": "Pause holds, risk recedes",
+      "points": [
+        "Both leaders say there is no immediate plan for new military action against Iran.",
+        "If no strike follows, regional tensions may cool and markets may price less danger.",
+        "Calmer conditions could ease energy-supply worries and support stock markets."
+      ]
+    },
+    "bear": {
+      "headline": "No plan is not a promise",
+      "points": [
+        "The statement rules out only immediate action, leaving later military options open.",
+        "A later decision to strike Iran could quickly reverse any improvement in tensions.",
+        "Renewed confrontation could revive energy-supply fears and weigh on stocks."
+      ]
+    },
+    "watch": "Watch whether either leader signals later military action against Iran, or whether talks replace the pause.",
+    "story": {
+      "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+      "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Guardian",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 4,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Experimental Parkinson\u2019s therapy built with Alibaba AI model cleared for US clinical trials",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3379154/experimental-parkinsons-therapy-built-alibaba-ai-model-cleared-us-clinical-trials",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Agents take the wheel: Robinhood\u2019s AI retail trading leap draws contrast with China",
+            "url": "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Anthropic\u2019s AI agents lied and cheated more than company knew, independent evaluator says",
+            "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+            "outlets": [
+              "The Guardian"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Trump is caught between China and Congress on chip control bill",
+            "url": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479",
+            "outlets": [
+              "CBC News",
+              "NPR"
+            ]
+          },
+          {
+            "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+            "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+            "outlets": [
+              "The New York Times",
+              "The Verge"
+            ]
+          },
+          {
+            "title": "2027 to see key AI copyright battles in US courts over fair use",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379156/2027-see-key-ai-copyright-battles-us-courts-over-fair-use",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+            "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "How A.I. Is Reshaping the Corporate Org Chart",
+            "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "160 of 398 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 23",
+      "status": "Tanker hit in Hormuz; Iran vows revenge for US strike in Iraq; Trump says no immediate Iran action; Kuwait reports missile and drone attack.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Vow 'painful revenge' for US strike that killed three Iranians in Iraq.",
+          "leverage": "Iranian drones used in attacks on US forces.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "No immediate plan for new military action against Iran; reset ties with Israel.",
+          "leverage": "Economic sanctions blocking Iranian oil; strike in Iraq reported by Axios.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "wants": "Reset Israel-US ties; Iran high on agenda in Trump meeting.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "Respond to missile and drone attack; says it was targeted.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 23",
+      "status": "Russian strikes kill at least 12 before Christmas truce; Ukraine says new ballistic missile hit Russian target; Russia suspends Kerch bridge rail traffic.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Approve start of Arctic gas production once intended for export to China.",
+          "leverage": "Missile and drone strikes; Arctic gas production.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Extended ceasefire; prisoner returns; reject claim Ukraine does not want peace.",
+          "leverage": "New ballistic missile hit Russian target; strikes on Kerch bridge halting rail traffic.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 23",
+      "status": "Israeli strikes kill seven in Gaza; UN says Eisenkot government blocks aid; Hezbollah supporters block Beirut roads; Eisenkot meets Trump.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Disarm Hamas within 90 days; reset ties with Trump.",
+          "leverage": "Military strikes in Gaza; 90-day deadline.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans.",
+          "leverage": "Mass protests; supporters block dozens of roads in Beirut.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        },
+        {
+          "name": "Lebanese government",
+          "wants": "Pursue disarmament plans opposed by Hezbollah.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 7,
+      "articles": 11,
+      "impact": 2
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 4,
+      "articles": 6,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 3,
+      "articles": 3,
+      "impact": 1
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 4,
+      "articles": 8,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 8,
+        "question": "Will Brent oil close higher on Fri Dec 4 than its last close (91.80 on Nov 24)?",
+        "asked": "Nov 27",
+        "settles": "Fri Dec 4",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 96.89 on Dec 4, against 91.80 on Nov 24.",
+        "correct": null,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 5
+    },
+    "is_question_day": false
+  },
+  "concept_count": 34,
+  "built_line": "Built from 259 articles published Tue 7:00 a.m. to Wed 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (68,350 tokens) from those sources only; code rejects any number they don't contain."
+}
