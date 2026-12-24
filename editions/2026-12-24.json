@@ -2,11 +2,11 @@
   "date": "2026-12-24",
   "date_long": "Thursday, December 24, 2026",
   "number": 43,
-  "compiled": "7:00 a.m.",
+  "compiled": "11:24 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Wed 7:00 a.m. to Thu 7:00 a.m. ET",
+  "window": "Wed 11:24 a.m. to Thu 11:24 a.m. ET",
   "read_minutes": 4,
-  "words": 913,
+  "words": 879,
   "five": [
     {
       "title": "US and China agree to extend trade truce by six months",
@@ -60,7 +60,7 @@
         }
       ],
       "published": "Dec 23",
-      "score": 17.891,
+      "score": 17.525,
       "regions": [
         "us",
         "china"
@@ -78,7 +78,138 @@
       "where": "us",
       "skip": false,
       "label": "Tech",
-      "situation": "The Busan agreement keeps tariffs low and eases export restrictions including on rare earths, and now runs to July 2027. Washington weighs tighter chip curbs."
+      "situation": "US and China extended trade truce by six months, keeping tariffs low and easing export restrictions through July 2027; Trump is weighing tighter chip restrictions."
+    },
+    {
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "short": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+        },
+        {
+          "source": "CBC News",
+          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+          "text": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "27 dead, 20 hurt in bombing at a funeral in Pakistan",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "text": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district/articleshow/137008173.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 17.426,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Outlets report differing tolls, 19 to 27 dead, after a suspected suicide bombing at a funeral in northwest Pakistan; more than a dozen were wounded."
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019",
+      "short": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "text": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+          "text": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert \u200cfilming. Though limited in scope to the Netherlands, the\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 14.301,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "ai_tech"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech",
+      "situation": "A Dutch court ordered Meta to halt smart-glasses sales in the Netherlands over covert-filming privacy risks; Meta will appeal, calling the ruling an incorrect assessment."
     },
     {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
@@ -122,7 +253,7 @@
         }
       ],
       "published": "Dec 23",
-      "score": 12.991,
+      "score": 12.625,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -136,157 +267,55 @@
       "where": "russia_ukraine",
       "skip": false,
       "label": "Ukraine",
-      "situation": "SpaceX confirmed on Wednesday it slowed Ukraine's Starlink service in October, saying it suspected unauthorised drone use and citing \"extensive\" such activity."
+      "situation": "SpaceX acknowledged it imposed speed limits on Ukraine\u2019s Starlink in October, saying it suspected unauthorized military drone use; the company called the drone activity extensive."
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "short": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "title": "1.2M Fidelity customers\u2019 data exposed in the UK",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/fidelity-data-breach-cyberattack-1-2-million-customers-data-exposed-in-major-breach-are-us-customers-affected-and-how-can-they-check-their-accounts/articleshow/137017764.cms",
+      "summary": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the \u200cnational health tech agency Synapxe.\u2026",
+      "short": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
-        },
-        {
-          "source": "CBC News",
-          "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
-          "text": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
-        },
-        {
-          "source": "The New York Times",
-          "title": "Clint Eastwood\u2019s 51-Year Parking Spot Said Everything About a Hollywood Era",
-          "text": "He was an auteur with an accountant\u2019s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude."
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "cbc",
-        "nyt"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
-        },
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html"
-        }
-      ],
-      "published": "Dec 23",
-      "score": 12.411,
-      "regions": [
-        "eu"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe",
-      "situation": "Eastwood died Tuesday at 96; stars including Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes."
-    },
-    {
-      "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-      "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
-      "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
-      "short": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
-      "reports": [
-        {
-          "source": "CBC News",
-          "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-          "text": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status."
-        },
-        {
-          "source": "The Guardian",
-          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-          "text": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups"
-        }
-      ],
-      "outlets": [
-        "cbc",
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 11.249,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "us"
-      ],
-      "where": "us",
-      "skip": false,
-      "label": "US",
-      "situation": "The administration plans to deport about 4,400 Somali refugees lacking permanent resident status; a Boston judge paused it until January while weighing a legal challenge."
-    },
-    {
-      "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
-      "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
-      "summary": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026",
-      "short": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million)\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+          "source": "The Economic Times",
+          "title": "1.2M Fidelity customers\u2019 data exposed in the UK",
+          "text": ""
         },
         {
           "source": "South China Morning Post",
-          "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
-          "text": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026"
+          "title": "Suspected AI hack hits Singapore health group, 1.1m residents\u2019 data exposed",
+          "text": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the \u200cnational health tech agency Synapxe.\u2026"
         }
       ],
       "outlets": [
-        "bbc",
+        "et",
         "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/fidelity-data-breach-cyberattack-1-2-million-customers-data-exposed-in-major-breach-are-us-customers-affected-and-how-can-they-check-their-accounts/articleshow/137017764.cms"
         },
         {
           "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century"
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed"
         }
       ],
       "published": "Dec 24",
-      "score": 9.07,
+      "score": 11.798,
       "regions": [
-        "korea_taiwan",
-        "us"
+        "eu"
       ],
-      "topics": [],
+      "topics": [
+        "ai_tech"
+      ],
       "places": [],
       "in_title": [
-        "us",
-        "korea_taiwan"
+        "eu"
       ],
-      "where": "korea_taiwan",
+      "where": "eu",
       "skip": false,
-      "label": "Korea/Taiwan",
-      "situation": "South Korea's Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay ex-wife Roh So-young US$706 million, ending a nine-year legal battle."
+      "label": "Tech",
+      "situation": "Reports say 1.2 million Fidelity customers\u2019 data exposed in the UK, and a suspected AI hack hit Singapore\u2019s NHG Health, potentially exposing over 1 million residents."
     }
   ],
   "regions": [
@@ -294,15 +323,15 @@
       "key": "india",
       "label": "India",
       "story": {
-        "title": "Samsung weighs India manufacturing and exports",
-        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-sees-india-as-potential-export-base-amid-ftas/articleshow/136982856.cms",
-        "summary": "",
-        "short": "",
+        "title": "India cuts arbitration wait to one year",
+        "url": "https://economictimes.indiatimes.com/nri/invest/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-period-source-says/articleshow/137020588.cms",
+        "summary": "New Delhi: India on Thursday approved its new bilateral investment treaty (BIT) model, retaining the requirement for foreign investors to first pursue disputes in local courts but reducing the time limit before seeking international arbitration, a government source said.India is looking to attract more foreign\u2026",
+        "short": "New Delhi: India on Thursday approved its new bilateral investment treaty (BIT) model, retaining the requirement for foreign investors to first pursue disputes in local\u2026",
         "reports": [
           {
             "source": "The Economic Times",
-            "title": "Samsung weighs India manufacturing and exports",
-            "text": ""
+            "title": "India cuts arbitration wait to one year",
+            "text": "New Delhi: India on Thursday approved its new bilateral investment treaty (BIT) model, retaining the requirement for foreign investors to first pursue disputes in local courts but reducing the time limit before seeking international arbitration, a government source said.India is looking to attract more foreign\u2026"
           }
         ],
         "outlets": [
@@ -311,30 +340,107 @@
         "links": [
           {
             "name": "The Economic Times",
-            "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-sees-india-as-potential-export-base-amid-ftas/articleshow/136982856.cms"
+            "url": "https://economictimes.indiatimes.com/nri/invest/india-approves-new-investment-treaty-model-with-shorter-local-dispute-resolution-period-source-says/articleshow/137020588.cms"
           }
         ],
-        "published": "Dec 23",
-        "score": 6.502,
+        "published": "Dec 24",
+        "score": 8.426,
         "regions": [
-          "india",
-          "korea_taiwan"
+          "india"
         ],
         "topics": [
+          "geopolitics",
           "markets"
         ],
         "places": [],
         "in_title": [
-          "india",
-          "korea_taiwan",
-          "markets"
+          "india"
         ],
         "where": "india",
         "skip": false,
         "label": "India"
       },
-      "more": [],
-      "why": "Samsung weighing India manufacturing and exports bears on the company's supply chain and India's electronics production."
+      "more": [
+        {
+          "title": "India's economy resilient, inflation a concern: RBI",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India's economy resilient, inflation a concern: RBI",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms"
+            }
+          ],
+          "published": "Dec 24",
+          "score": 8.313,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
+        {
+          "title": "India's effective US tariff could fall to 11.5%: RBI",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-effective-us-tariff-could-fall-to-11-5-after-trade-deal-rbi-bulletin/articleshow/137018281.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India's effective US tariff could fall to 11.5%: RBI",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-effective-us-tariff-could-fall-to-11-5-after-trade-deal-rbi-bulletin/articleshow/137018281.cms"
+            }
+          ],
+          "published": "Dec 24",
+          "score": 8.298,
+          "regions": [
+            "india",
+            "us"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        }
+      ],
+      "why": "India shortens the wait before foreign investors can seek international arbitration, under a treaty model aimed at attracting foreign investment."
     },
     {
       "key": "ai_tech",
@@ -361,7 +467,7 @@
           }
         ],
         "published": "Dec 24",
-        "score": 8.334,
+        "score": 7.968,
         "regions": [
           "china"
         ],
@@ -400,7 +506,7 @@
             }
           ],
           "published": "Dec 24",
-          "score": 8.314,
+          "score": 7.948,
           "regions": [
             "china"
           ],
@@ -438,7 +544,7 @@
             }
           ],
           "published": "Dec 24",
-          "score": 8.083,
+          "score": 7.717,
           "regions": [
             "china",
             "us"
@@ -477,7 +583,7 @@
             }
           ],
           "published": "Dec 24",
-          "score": 7.999,
+          "score": 7.633,
           "regions": [
             "china"
           ],
@@ -494,7 +600,7 @@
           "label": "Tech"
         }
       ],
-      "why": "Super Micro probe into $2.5 billion of server and restricted chip sales to China pulls Nvidia deeper into export-control investigations."
+      "why": "Super Micro is a liability for Nvidia amid investigations into $2.5 billion in restricted server and chip sales to Chinese buyers."
     }
   ],
   "stories": [
@@ -550,7 +656,7 @@
         }
       ],
       "published": "Dec 23",
-      "score": 17.891,
+      "score": 17.525,
       "regions": [
         "us",
         "china"
@@ -568,6 +674,184 @@
       "where": "us",
       "skip": false,
       "label": "Tech"
+    },
+    {
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "summary": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "short": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "text": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+        },
+        {
+          "source": "CBC News",
+          "title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police",
+          "text": "A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan, along the border with Afghanistan, killed at least 19 people and wounded more than a dozen others on Thursday, police said."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "27 dead, 20 hurt in bombing at a funeral in Pakistan",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "text": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district/articleshow/137008173.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 17.426,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "summary": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019",
+      "short": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "text": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "text": "Campaigners hail legal victory after ruling finds the tech would prevent people from living \u2018without inhibition\u2019"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+          "text": "A Dutch court on Thursday ordered US tech giant Meta Platforms to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert \u200cfilming. Though limited in scope to the Netherlands, the\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 14.301,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "eu",
+        "ai_tech"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo",
+      "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "short": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+          "text": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+          "text": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 12.747,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
     },
     {
       "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
@@ -611,7 +895,7 @@
         }
       ],
       "published": "Dec 23",
-      "score": 12.991,
+      "score": 12.625,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -627,65 +911,62 @@
       "label": "Ukraine"
     },
     {
-      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks",
-      "short": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks",
+      "title": "1.2M Fidelity customers\u2019 data exposed in the UK",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/fidelity-data-breach-cyberattack-1-2-million-customers-data-exposed-in-major-breach-are-us-customers-affected-and-how-can-they-check-their-accounts/articleshow/137017764.cms",
+      "summary": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the \u200cnational health tech agency Synapxe.\u2026",
+      "short": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data\u2026",
       "reports": [
         {
-          "source": "BBC News",
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+          "source": "The Economic Times",
+          "title": "1.2M Fidelity customers\u2019 data exposed in the UK",
+          "text": ""
         },
         {
-          "source": "The Guardian",
-          "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-          "text": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks"
+          "source": "South China Morning Post",
+          "title": "Suspected AI hack hits Singapore health group, 1.1m residents\u2019 data exposed",
+          "text": "Singapore public healthcare group NHG Health \u2060was the \u2060target of a suspected \u2060cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the \u200cnational health tech agency Synapxe.\u2026"
         }
       ],
       "outlets": [
-        "bbc",
-        "guardian"
+        "et",
+        "scmp"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/fidelity-data-breach-cyberattack-1-2-million-customers-data-exposed-in-major-breach-are-us-customers-affected-and-how-can-they-check-their-accounts/articleshow/137017764.cms"
         },
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed"
         }
       ],
       "published": "Dec 24",
-      "score": 12.467,
+      "score": 11.798,
       "regions": [
         "eu"
       ],
       "topics": [
-        "geopolitics"
+        "ai_tech"
       ],
-      "places": [
-        "russia_ukraine"
-      ],
+      "places": [],
       "in_title": [
-        "geopolitics",
-        "russia_ukraine"
+        "eu"
       ],
-      "where": "russia_ukraine",
+      "where": "eu",
       "skip": false,
-      "label": "Ukraine"
+      "label": "Tech"
     },
     {
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "short": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "title": "The complicated politics of Clint Eastwood",
+      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o",
+      "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+      "short": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+          "title": "The complicated politics of Clint Eastwood",
+          "text": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
         },
         {
           "source": "CBC News",
@@ -706,7 +987,7 @@
       "links": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+          "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"
         },
         {
           "name": "CBC News",
@@ -718,7 +999,7 @@
         }
       ],
       "published": "Dec 23",
-      "score": 12.411,
+      "score": 11.545,
       "regions": [
         "eu"
       ],
@@ -728,6 +1009,100 @@
       "where": "eu",
       "skip": false,
       "label": "Europe"
+    },
+    {
+      "title": "Judge tosses legal challenge to Trump\u2019s planned Miami presidential library",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+      "summary": "Win for president as Trump appointee tells plaintiffs \u2018just because you dislike something doesn\u2019t mean you can sue\u2019",
+      "short": "Win for president as Trump appointee tells plaintiffs \u2018just because you dislike something doesn\u2019t mean you can sue\u2019",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Judge tosses legal challenge to Trump\u2019s planned Miami presidential library",
+          "text": "Win for president as Trump appointee tells plaintiffs \u2018just because you dislike something doesn\u2019t mean you can sue\u2019"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+          "text": "A federal judge in Florida said the plaintiffs lacked standing to block construction of a 47-story skyscraper in downtown Miami, saying their arguments were \u201cbased in speculation.\u201d"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 11.392,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+      "summary": "President hails legislation that aims to shore up federal safety net for farmers and low-income families",
+      "short": "President hails legislation that aims to shore up federal safety net for farmers and low-income families",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+          "text": "President hails legislation that aims to shore up federal safety net for farmers and low-income families"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Signs Sweeping Bill That Protects Farmers and Delays Food Aid Cuts",
+          "text": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 11.286,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
     },
     {
       "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
@@ -761,7 +1136,7 @@
         }
       ],
       "published": "Dec 24",
-      "score": 11.249,
+      "score": 10.883,
       "regions": [
         "us"
       ],
@@ -775,212 +1150,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
-      "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
-      "summary": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026",
-      "short": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million)\u2026",
-      "reports": [
-        {
-          "source": "BBC News",
-          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-          "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
-          "text": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026"
-        }
-      ],
-      "outlets": [
-        "bbc",
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 9.07,
-      "regions": [
-        "korea_taiwan",
-        "us"
-      ],
-      "topics": [],
-      "places": [],
-      "in_title": [
-        "us",
-        "korea_taiwan"
-      ],
-      "where": "korea_taiwan",
-      "skip": false,
-      "label": "Korea/Taiwan"
-    },
-    {
-      "title": "Is Israel bluffing over Gaza as it returns to a \u2018shadow war\u2019 with Iran?",
-      "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
-      "summary": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms package \u2013 could actually signal a tactical pivot to wind down two deeply unpopular wars, according to analysts. On the\u2026",
-      "short": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Is Israel bluffing over Gaza as it returns to a \u2018shadow war\u2019 with Iran?",
-          "text": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms package \u2013 could actually signal a tactical pivot to wind down two deeply unpopular wars, according to analysts. On the\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 8.916,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "India discusses mobility with Japan",
-      "url": "https://economictimes.indiatimes.com/nri/work/india-japan-discuss-new-way-to-certify-skilled-indian-workers-says-jaishankar-in-parliament/articleshow/137012109.cms",
-      "summary": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya Sabha on Thursday. The talks aim to address concerns about irregular migration and workers moving without the required credentials.The two\u2026",
-      "short": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya\u2026",
-      "reports": [
-        {
-          "source": "The Economic Times",
-          "title": "India discusses mobility with Japan",
-          "text": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya Sabha on Thursday. The talks aim to address concerns about irregular migration and workers moving without the required credentials.The two\u2026"
-        }
-      ],
-      "outlets": [
-        "et"
-      ],
-      "links": [
-        {
-          "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/nri/work/india-japan-discuss-new-way-to-certify-skilled-indian-workers-says-jaishankar-in-parliament/articleshow/137012109.cms"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 8.892,
-      "regions": [
-        "japan",
-        "india"
-      ],
-      "topics": [
-        "geopolitics",
-        "markets"
-      ],
-      "places": [],
-      "in_title": [
-        "japan",
-        "india"
-      ],
-      "where": "japan",
-      "skip": false,
-      "label": "Japan"
-    },
-    {
-      "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-      "summary": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents",
-      "short": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-          "text": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents"
-        }
-      ],
-      "outlets": [
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 8.826,
-      "regions": [
-        "eu"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "eu",
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "eu",
-      "skip": false,
-      "label": "Europe"
-    },
-    {
-      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-      "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
-      "summary": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with Christmas Eve. State news agency Xinhua released two posts on Thursday\u2026",
-      "short": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
-          "text": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with Christmas Eve. State news agency Xinhua released two posts on Thursday\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date"
-        }
-      ],
-      "published": "Dec 24",
-      "score": 8.499,
-      "regions": [
-        "china",
-        "korea_taiwan"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [],
-      "in_title": [
-        "china",
-        "korea_taiwan"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "China"
     }
   ],
   "markets": {
@@ -988,7 +1157,7 @@
       {
         "symbol": "IXIC",
         "name": "Nasdaq",
-        "label": "Nasdaq",
+        "label": "Nasdaq (Wed)",
         "change_pct": 1.14,
         "date": "2026-12-23",
         "date_text": "Wed Dec 23",
@@ -999,7 +1168,7 @@
       {
         "symbol": "SPX",
         "name": "S&P 500",
-        "label": "S&P 500",
+        "label": "S&P 500 (Wed)",
         "change_pct": 0.82,
         "date": "2026-12-23",
         "date_text": "Wed Dec 23",
@@ -1008,25 +1177,25 @@
         "source_id": "fred"
       },
       {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Thu)",
+        "change_pct": 0.7,
+        "date": "2026-12-24",
+        "date_text": "Thu Dec 24",
+        "close": 60615.39,
+        "close_text": "60,615.39",
+        "source_id": "fred"
+      },
+      {
         "symbol": "DJI",
         "name": "Dow",
-        "label": "Dow",
+        "label": "Dow (Wed)",
         "change_pct": 0.65,
         "date": "2026-12-23",
         "date_text": "Wed Dec 23",
         "close": 50106.46,
         "close_text": "50,106.46",
-        "source_id": "fred"
-      },
-      {
-        "symbol": "N225",
-        "name": "Nikkei",
-        "label": "Nikkei",
-        "change_pct": -1.34,
-        "date": "2026-12-23",
-        "date_text": "Wed Dec 23",
-        "close": 60196.63,
-        "close_text": "60,196.63",
         "source_id": "fred"
       }
     ],
@@ -1056,9 +1225,9 @@
         "date_text": "Dec 22"
       }
     ],
-    "headline": "Wednesday was mixed.",
-    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Wed Dec 23. Best: Nasdaq +1.14%. Worst: Nikkei \u22121.34%.",
-    "as_of": "2026-12-23"
+    "headline": "Wednesday was green. Thursday was green.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow on Wed Dec 23; Nikkei on Thu Dec 24. Best: Nasdaq +1.14%. Worst: Dow +0.65%.",
+    "as_of": "2026-12-24"
   },
   "trend": {
     "symbol": "SPX",
@@ -1171,7 +1340,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 23",
+      "as_of": "Dec 24",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1187,7 +1356,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 22",
+      "as_of": "Dec 23",
       "next": null,
       "source": {
         "name": "Bank of Canada",
@@ -1244,9 +1413,9 @@
     },
     {
       "id": "N225",
-      "short": "Nikkei \u22121.34%",
-      "sub": "Nikkei \u22121.34% \u00b7 Dec 23",
-      "text": "Nikkei: 60,196.63, \u22121.34% vs the previous reading (Wed Dec 23)"
+      "short": "Nikkei +0.70%",
+      "sub": "Nikkei +0.70% \u00b7 Dec 24",
+      "text": "Nikkei: 60,615.39, +0.70% vs the previous reading (Thu Dec 24)"
     },
     {
       "id": "BRENT",
@@ -1300,13 +1469,13 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 23); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 24); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
       "short": "BoC 2.75%",
       "sub": "BoC 2.75%",
-      "text": "Bank of Canada policy rate 2.75% (as of Dec 22); last move: hike 0.25 pt effective Dec 10"
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 23); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "ECB",
@@ -1372,7 +1541,7 @@
       {
         "key": "e1",
         "label": "US-China truce extended",
-        "detail": "Chip curbs considered",
+        "detail": "Tariff pause extended",
         "tone": "neutral",
         "title": "US and China agree to extend trade truce by six months",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
@@ -1385,58 +1554,60 @@
       },
       {
         "key": "e2",
-        "label": "Iran strike risk eases",
-        "detail": "No immediate US strikes",
+        "label": "Farm bill signed",
+        "detail": "SNAP cuts delayed",
         "tone": "progress",
-        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
         "outlets": [
-          "The Guardian"
+          "The Guardian",
+          "The New York Times"
         ]
       },
       {
         "key": "e3",
-        "label": "Somali deportation plan",
-        "detail": "Vetted refugees face removal",
-        "tone": "neutral",
-        "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
-        "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
+        "label": "Meta glasses sale banned",
+        "detail": "Dutch court ruling",
+        "tone": "risk",
+        "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
         "outlets": [
-          "CBC News",
-          "The Guardian"
+          "BBC News",
+          "The Guardian",
+          "South China Morning Post"
         ]
       }
     ],
     "channels": [
       {
-        "id": "tariff_policy",
-        "label": "Tariff policy",
+        "id": "trade-tariffs",
+        "label": "Trade tariffs",
         "fact": null,
         "sub": null
       },
       {
-        "id": "ai_chip_demand",
-        "label": "AI chip demand",
+        "id": "chip-restrictions",
+        "label": "Chip restrictions",
         "fact": "NVDA",
         "sub": "NVDA +4.36% \u00b7 Dec 23"
       },
       {
-        "id": "oil_prices",
-        "label": "Oil prices",
-        "fact": "BRENT",
-        "sub": "Brent $93.05 \u00b7 Dec 22"
-      },
-      {
-        "id": "fed_rate_path",
-        "label": "Fed rate path",
-        "fact": "FED",
-        "sub": "Fed 4.00\u20134.25%"
-      },
-      {
-        "id": "labor_supply",
-        "label": "Labor supply",
+        "id": "food-demand",
+        "label": "Food demand",
         "fact": null,
         "sub": null
+      },
+      {
+        "id": "farm-incomes",
+        "label": "Farm incomes",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "privacy-rules",
+        "label": "Privacy rules",
+        "fact": "META",
+        "sub": "META \u22120.25% \u00b7 Dec 23"
       }
     ],
     "destinations": [
@@ -1450,6 +1621,15 @@
         "effect": "good"
       },
       {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
         "id": "tech",
         "label": "Your tech stocks",
         "sub": "NVDA, GOOGL, META, AMZN, AMPX",
@@ -1459,154 +1639,134 @@
         "effect": "bad"
       },
       {
-        "id": "prices",
-        "label": "Gas and grocery prices",
-        "sub": "fuel and food costs",
-        "measure": "fuel and food prices",
-        "good": "down",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
-        "id": "loans",
-        "label": "Borrowing costs",
-        "sub": "mortgages, cards, auto loans",
-        "measure": "interest rates on loans",
-        "good": "down",
-        "direction": "down",
-        "effect": "good"
-      },
-      {
         "id": "jobs",
         "label": "Jobs and wages",
         "sub": "hiring and pay",
         "measure": "hiring and pay",
         "good": "up",
-        "direction": "unclear",
-        "effect": "mixed"
+        "direction": "up",
+        "effect": "good"
       }
     ],
     "paths": [
       {
         "event": "e1",
-        "channel": "tariff_policy",
+        "channel": "trade-tariffs",
         "lands": "goods",
         "weight": 2,
-        "why": "Extending the truce defers new US tariffs, easing cost pressure on imported electronics and other consumer goods.",
+        "why": "Extending the truce keeps existing tariffs from escalating, holding imported goods prices lower than a new trade war would.",
         "direction": "down",
         "effect": "good"
       },
       {
         "event": "e1",
-        "channel": "ai_chip_demand",
+        "channel": "chip-restrictions",
         "lands": "tech",
         "weight": 2,
-        "why": "Tighter US limits on chip exports could shrink Chinese demand for AI processors, weighing on Nvidia and related stocks.",
+        "why": "Tighter US chip export rules would cut Nvidia's China sales, weighing on the chip stocks in your portfolio.",
         "direction": "down",
         "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "oil_prices",
+        "channel": "food-demand",
         "lands": "prices",
-        "weight": 3,
-        "why": "Easing strike risk removes a geopolitical premium from crude, lowering gasoline and food transport costs.",
-        "direction": "down",
-        "effect": "good"
+        "weight": 2,
+        "why": "Delaying SNAP cuts keeps food-assistance demand in grocery stores, supporting food prices that would otherwise ease.",
+        "direction": "up",
+        "effect": "bad"
       },
       {
         "event": "e2",
-        "channel": "fed_rate_path",
-        "lands": "loans",
+        "channel": "farm-incomes",
+        "lands": "jobs",
         "weight": 1,
-        "why": "Cheaper crude reduces near-term inflation pressure, making further Fed hikes less likely and easing loan costs.",
-        "direction": "down",
+        "why": "Farm subsidies support growers' incomes, helping stabilize hiring in rural agriculture and food processing.",
+        "direction": "up",
         "effect": "good"
       },
       {
         "event": "e3",
-        "channel": "labor_supply",
-        "lands": "jobs",
-        "weight": 1,
-        "why": "Removing thousands of vetted workers shrinks labor supply; that may trim hiring while supporting wages for remaining staff.",
-        "direction": "unclear",
-        "effect": "mixed"
+        "channel": "privacy-rules",
+        "lands": "tech",
+        "weight": 2,
+        "why": "A Dutch sales ban raises regulatory risk for Meta's wearable devices, weighing on the company's tech stock.",
+        "direction": "down",
+        "effect": "bad"
       }
     ],
     "rows": [
-      "US-China truce extended \u2192 Tariff policy \u2192 Prices of imported goods (notable)",
-      "US-China truce extended \u2192 AI chip demand \u2192 Your tech stocks (notable)",
-      "Iran strike risk eases \u2192 Oil prices \u2192 Gas and grocery prices (major)",
-      "Iran strike risk eases \u2192 Fed rate path \u2192 Borrowing costs (minor)",
-      "Somali deportation plan \u2192 Labor supply \u2192 Jobs and wages (minor)"
+      "US-China truce extended \u2192 Trade tariffs \u2192 Prices of imported goods (notable)",
+      "US-China truce extended \u2192 Chip restrictions \u2192 Your tech stocks (notable)",
+      "Farm bill signed \u2192 Food demand \u2192 Gas and grocery prices (notable)",
+      "Farm bill signed \u2192 Farm incomes \u2192 Jobs and wages (minor)",
+      "Meta glasses sale banned \u2192 Privacy rules \u2192 Your tech stocks (notable)"
     ],
     "how": [
       {
         "event": "US-China truce extended",
         "tone": "neutral",
-        "channel": "Tariff policy",
+        "channel": "Trade tariffs",
         "lands": "Prices of imported goods",
-        "why": "Extending the truce defers new US tariffs, easing cost pressure on imported electronics and other consumer goods.",
+        "why": "Extending the truce keeps existing tariffs from escalating, holding imported goods prices lower than a new trade war would.",
         "direction": "down",
         "effect": "good"
       },
       {
         "event": "US-China truce extended",
         "tone": "neutral",
-        "channel": "AI chip demand",
+        "channel": "Chip restrictions",
         "lands": "Your tech stocks",
-        "why": "Tighter US limits on chip exports could shrink Chinese demand for AI processors, weighing on Nvidia and related stocks.",
+        "why": "Tighter US chip export rules would cut Nvidia's China sales, weighing on the chip stocks in your portfolio.",
         "direction": "down",
         "effect": "bad"
       },
       {
-        "event": "Iran strike risk eases",
+        "event": "Farm bill signed",
         "tone": "progress",
-        "channel": "Oil prices",
+        "channel": "Food demand",
         "lands": "Gas and grocery prices",
-        "why": "Easing strike risk removes a geopolitical premium from crude, lowering gasoline and food transport costs.",
-        "direction": "down",
-        "effect": "good"
+        "why": "Delaying SNAP cuts keeps food-assistance demand in grocery stores, supporting food prices that would otherwise ease.",
+        "direction": "up",
+        "effect": "bad"
       },
       {
-        "event": "Iran strike risk eases",
+        "event": "Farm bill signed",
         "tone": "progress",
-        "channel": "Fed rate path",
-        "lands": "Borrowing costs",
-        "why": "Cheaper crude reduces near-term inflation pressure, making further Fed hikes less likely and easing loan costs.",
-        "direction": "down",
+        "channel": "Farm incomes",
+        "lands": "Jobs and wages",
+        "why": "Farm subsidies support growers' incomes, helping stabilize hiring in rural agriculture and food processing.",
+        "direction": "up",
         "effect": "good"
       },
       {
-        "event": "Somali deportation plan",
-        "tone": "neutral",
-        "channel": "Labor supply",
-        "lands": "Jobs and wages",
-        "why": "Removing thousands of vetted workers shrinks labor supply; that may trim hiring while supporting wages for remaining staff.",
-        "direction": "unclear",
-        "effect": "mixed"
+        "event": "Meta glasses sale banned",
+        "tone": "risk",
+        "channel": "Privacy rules",
+        "lands": "Your tech stocks",
+        "why": "A Dutch sales ban raises regulatory risk for Meta's wearable devices, weighing on the company's tech stock.",
+        "direction": "down",
+        "effect": "bad"
       }
     ],
     "model": "deepseek-flash",
     "usage": {
-      "input_tokens": 3125,
-      "output_tokens": 7912
+      "input_tokens": 3079,
+      "output_tokens": 6052
     }
   },
   "flow_note": null,
   "disclosure": null,
   "notes": [
-    "189 articles from 7 outlets, published Wed 7:00 a.m. to Thu 7:00 a.m. ET.",
+    "230 articles from 7 outlets, published Wed 11:24 a.m. to Thu 11:24 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
-    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,125 tokens in, 7,912 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,079 tokens in, 6,052 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
-  "warnings": [
-    "Not written today: Who wants what (failed its checks: hormuz: source 22 is not one of this conflict's articles; hormuz: source 23 is not one of this conflict's articles)"
-  ],
+  "warnings": [],
   "mode": "daily",
   "sparks": {
     "panels": [
@@ -2350,7 +2510,7 @@
             "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
           }
         ],
-        "more": 1
+        "more": 0
       },
       {
         "ticker": "GOOGL",
@@ -2556,8 +2716,17 @@
           }
         ],
         "month": "+22.2%",
-        "stories": [],
-        "more": 0
+        "stories": [
+          {
+            "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          },
+          {
+            "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          }
+        ],
+        "more": 1
       },
       {
         "ticker": "AMZN",
@@ -2766,58 +2935,58 @@
     "note": null
   },
   "concept": {
-    "title": "Why a private platform is leverage",
+    "title": "Why a court can veto a product",
     "steps": [
       {
-        "label": "State relies on network",
-        "detail": "A military relies on a privately owned satellite network to operate drones."
+        "label": "Privacy concern arises",
+        "detail": "A product's features raise concerns about privacy for people around the wearer."
       },
       {
-        "label": "Owner sets limits",
-        "detail": "The owner restricts use after discovering unauthorized drone activity."
+        "label": "Court finds legal harm",
+        "detail": "A court rules that the feature intrudes on personal privacy, creating legal exposure for the seller."
       },
       {
-        "label": "Dependence is leverage",
-        "detail": "With no quick substitute, the owner's terms constrain what the user can do."
+        "label": "Sales are restricted",
+        "detail": "The ruling blocks sale of that version, forcing the company to redesign or withdraw it."
       },
       {
-        "label": "Users seek alternatives",
-        "detail": "Governments then fund alternatives to reduce that dependence."
+        "label": "Expected returns fall",
+        "detail": "Redesign costs, lost sales and legal risk lower the product's expected value to shareholders."
       }
     ],
-    "explain": "When a state depends on infrastructure owned by a company, the company decides how that infrastructure is used. That gives the owner leverage: its rules become a limit on state action. Because replacing a satellite network takes years and money, dependence persists. The lesson: control of a shared platform is power, and dependence invites both restrictions and efforts to build around them.",
-    "today": "SpaceX confirmed it throttled Ukrainian Starlink after discovering the service was being used to operate military drones.",
-    "remember": "Whoever controls the network sets the limits on its use.",
+    "explain": "A privacy law can work like a product veto. If a court says a feature violates personal privacy, the company may not sell that version as designed. It must spend to redesign, accept lower sales, or leave the market. Investors then reprice the product line. The same logic applies to any business whose features depend on collecting personal information.",
+    "today": "A Dutch court has banned sales of Meta's smart glasses over privacy, showing how a court ruling can act as a product veto and change expected returns.",
+    "remember": "A court ruling can turn a product feature into a liability, not just a cost.",
     "story": {
-      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
       "outlets": [
         "BBC News",
-        "The New York Times",
+        "The Guardian",
         "South China Morning Post"
       ]
     },
     "number": 35
   },
   "lead": {
-    "question": "Does the truce hold, or do chip curbs restart the fight?",
+    "question": "Does the truce hold while chip restrictions are considered?",
     "bull": {
-      "headline": "Truce holds, chips flow",
+      "headline": "Truce holds, chip pressure eases",
       "points": [
-        "If both sides keep talking, chip supply chains stay predictable for another six months.",
-        "If tighter chip rules are shelved, Nvidia and its customers avoid new compliance costs.",
-        "If the truce extends again, investors can price trade risk as a known, bounded issue."
+        "If the six-month extension holds, trade friction for technology firms may stay contained.",
+        "If Washington leaves chip rules unchanged, buyers and suppliers avoid another disruption.",
+        "If Beijing keeps its response limited, market risk around chip stocks may ease."
       ]
     },
     "bear": {
-      "headline": "Chip curbs restart the fight",
+      "headline": "Chip curbs return, sales weaken",
       "points": [
-        "If Washington tightens chip restrictions, the truce's calm ends and tech faces renewed policy risk.",
-        "If Beijing responds in kind, US chip and platform revenues could come under pressure.",
-        "If the truce is only a pause, firms keep hedging, delaying investment and hiring."
+        "If Trump imposes tighter chip restrictions, compliance costs and lost sales could hit chip firms.",
+        "If Beijing retaliates, cross-border customers and supply chains could face new disruption.",
+        "If the truce looks temporary, firms may delay orders and investment."
       ]
     },
-    "watch": "Watch whether Washington publishes new chip restrictions before the six-month truce expires.",
+    "watch": "Watch whether Washington actually proposes tighter chip restrictions before the truce expires, and whether Beijing responds with retaliation or keeps negotiating.",
     "story": {
       "title": "US and China agree to extend trade truce by six months",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
@@ -2837,13 +3006,6 @@
         "label": "Model releases",
         "items": [
           {
-            "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives",
-            "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-            "outlets": [
-              "The Guardian"
-            ]
-          },
-          {
             "title": "China\u2019s robotics sector hunts for high-quality data to fuel emerging industry\u2019s growth",
             "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
             "outlets": [
@@ -2851,8 +3013,15 @@
             ]
           },
           {
-            "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "title": "Popular to-do app Things now works with ChatGPT and Claude",
+            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          },
+          {
+            "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
             "outlets": [
               "The Verge"
             ]
@@ -2891,15 +3060,24 @@
         "label": "AI regulation",
         "items": [
           {
-            "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-            "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+            "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
             "outlets": [
+              "BBC News",
+              "The Guardian",
               "South China Morning Post"
             ]
           },
           {
-            "title": "Suspected AI hack hits Singapore health group, 1.1m residents\u2019 data exposed",
-            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+            "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
             "outlets": [
               "South China Morning Post"
             ]
@@ -2921,7 +3099,7 @@
       }
     ],
     "hiring": {
-      "text": "158 of 399 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "text": "158 of 400 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
       "dir": "up",
       "source": {
         "name": "HN Search API",
@@ -2935,81 +3113,81 @@
       "conflict": "Russia and Ukraine",
       "label": "Donbas",
       "moves": "gas and grain",
-      "fresh": false,
-      "updated_text": "Dec 23",
-      "status": "Russian strikes kill at least 12 before Christmas truce; Ukraine says new ballistic missile hit Russian target; Russia suspends Kerch bridge rail traffic.",
+      "fresh": true,
+      "updated_text": "Dec 24",
+      "status": "A 48-hour Christmas ceasefire holds with mutual violation claims, as Kyiv and European allies seek an extension and the Kremlin dismisses calls.",
       "market_impact": 2,
       "actors": [
         {
           "name": "Russia",
-          "wants": "Approve start of Arctic gas production once intended for export to China.",
+          "wants": "Reject extending 48-hour truce; approve Arctic gas production for China export.",
           "leverage": "Missile and drone strikes; Arctic gas production.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo"
             },
             {
               "name": "CBC News",
-              "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+              "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142"
             }
           ]
         },
         {
           "name": "Ukraine",
-          "wants": "Extended ceasefire; prisoner returns; reject claim Ukraine does not want peace.",
+          "wants": "Two-week truce extension; prisoner returns; reject claim Ukraine does not want peace.",
           "leverage": "New ballistic missile hit Russian target; strikes on Kerch bridge halting rail traffic.",
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
             },
             {
               "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+              "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo"
             },
             {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/christmas-truce-ukraine-russia-9.7474142"
             }
           ]
         }
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "key": "gaza",
       "conflict": "Israel and Gaza",
       "label": "Gaza",
       "moves": "regional risk",
-      "fresh": false,
-      "updated_text": "Dec 23",
-      "status": "Israeli strikes kill seven in Gaza; UN says Eisenkot government blocks aid; Hezbollah supporters block Beirut roads; Eisenkot meets Trump.",
-      "market_impact": 1,
+      "fresh": true,
+      "updated_text": "Dec 24",
+      "status": "UN says Israel still blocks Gaza aid as 12-day-old boy dies; Hezbollah supporters block Beirut roads; Eisenkot meets Trump.",
+      "market_impact": 2,
       "actors": [
         {
           "name": "Israel",
-          "wants": "Disarm Hamas within 90 days; reset ties with Trump.",
-          "leverage": "Military strikes in Gaza; 90-day deadline.",
+          "wants": "Disarm Hamas within 90 days; reset US ties; no immediate new Iran action.",
+          "leverage": "Military strikes; 90-day ultimatum; proposed US arms package.",
           "red_line": "Will not accept Hamas remaining armed after 90 days.",
           "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+            },
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
             },
             {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
             }
           ]
         },
@@ -3020,21 +3198,21 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
-            },
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
             }
           ]
         },
         {
           "name": "Hezbollah",
           "wants": "Oppose Lebanese disarmament plans.",
-          "leverage": "Mass protests; supporters block dozens of roads in Beirut.",
+          "leverage": "Mass protests; supporters block dozens of roads and Beirut airport access.",
           "red_line": "Not in recent coverage",
           "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+            },
             {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
@@ -3043,7 +3221,7 @@
         },
         {
           "name": "Lebanese government",
-          "wants": "Pursue disarmament plans opposed by Hezbollah.",
+          "wants": "Disarm Hezbollah without igniting internal conflict.",
           "leverage": "Not in recent coverage",
           "red_line": "Not in recent coverage",
           "links": [
@@ -3054,88 +3232,7 @@
           ]
         }
       ],
-      "updated": "2026-12-23"
-    },
-    {
-      "key": "hormuz",
-      "conflict": "Iran and the Gulf",
-      "label": "Strait of Hormuz",
-      "moves": "oil",
-      "fresh": false,
-      "updated_text": "Dec 23",
-      "status": "Tanker hit in Hormuz; Iran vows revenge for US strike in Iraq; Trump says no immediate Iran action; Kuwait reports missile and drone attack.",
-      "market_impact": 2,
-      "actors": [
-        {
-          "name": "Iran",
-          "wants": "Vow 'painful revenge' for US strike that killed three Iranians in Iraq.",
-          "leverage": "Iranian drones used in attacks on US forces.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "The New York Times",
-              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
-            }
-          ]
-        },
-        {
-          "name": "United States",
-          "wants": "No immediate plan for new military action against Iran; reset ties with Israel.",
-          "leverage": "Economic sanctions blocking Iranian oil; strike in Iraq reported by Axios.",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
-            },
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
-            }
-          ]
-        },
-        {
-          "name": "Israel",
-          "wants": "Reset Israel-US ties; Iran high on agenda in Trump meeting.",
-          "leverage": "Not in recent coverage",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
-            },
-            {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
-            }
-          ]
-        },
-        {
-          "name": "Kuwait",
-          "wants": "Respond to missile and drone attack; says it was targeted.",
-          "leverage": "Not in recent coverage",
-          "red_line": "Not in recent coverage",
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
-            }
-          ]
-        }
-      ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     }
   ],
   "hotspots": [
@@ -3147,9 +3244,9 @@
       "lon": 56.3,
       "moves": "oil",
       "side": null,
-      "outlets": 3,
-      "articles": 3,
-      "impact": 2
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
     },
     {
       "key": "red_sea",
@@ -3171,8 +3268,8 @@
       "lon": 37.8,
       "moves": "gas and grain",
       "side": null,
-      "outlets": 5,
-      "articles": 9,
+      "outlets": 6,
+      "articles": 12,
       "impact": 2
     },
     {
@@ -3207,9 +3304,9 @@
       "lon": 34.4,
       "moves": "regional risk",
       "side": "left",
-      "outlets": 4,
-      "articles": 4,
-      "impact": 1
+      "outlets": 3,
+      "articles": 3,
+      "impact": 2
     }
   ],
   "weekly": null,
@@ -3303,5 +3400,5 @@
     "is_question_day": false
   },
   "concept_count": 35,
-  "built_line": "Built from 227 articles published Wed 7:00 a.m. to Thu 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (49,399 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 268 articles published Wed 11:24 a.m. to Thu 11:24 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (39,382 tokens) from those sources only; code rejects any number they don't contain."
 }
