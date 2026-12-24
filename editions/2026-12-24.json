@@ -1,0 +1,3307 @@
+{
+  "date": "2026-12-24",
+  "date_long": "Thursday, December 24, 2026",
+  "number": 43,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Wed 7:00 a.m. to Thu 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 913,
+  "five": [
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "short": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US and China agree to extend trade truce by six months",
+          "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+        },
+        {
+          "source": "The Guardian",
+          "title": "US and China agree to extend trade truce for another six months",
+          "text": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027"
+        },
+        {
+          "source": "NPR",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "text": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
+        },
+        {
+          "source": "The New York Times",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "text": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 17.891,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "markets",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "china",
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech",
+      "situation": "The Busan agreement keeps tariffs low and eases export restrictions including on rare earths, and now runs to July 2027. Washington weighs tighter chip curbs."
+    },
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "short": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        },
+        {
+          "source": "The New York Times",
+          "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+          "text": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
+          "text": "Elon Musk\u2019s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine\u2019s use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. The company said it took action after learning that satellite connections supplied\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 12.991,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "SpaceX confirmed on Wednesday it slowed Ukraine's Starlink service in October, saying it suspected unauthorised drone use and citing \"extensive\" such activity."
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "short": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+        },
+        {
+          "source": "CBC News",
+          "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+          "text": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Clint Eastwood\u2019s 51-Year Parking Spot Said Everything About a Hollywood Era",
+          "text": "He was an auteur with an accountant\u2019s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 12.411,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "Eastwood died Tuesday at 96; stars including Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes."
+    },
+    {
+      "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+      "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
+      "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+      "short": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+          "text": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "text": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 11.249,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "The administration plans to deport about 4,400 Somali refugees lacking permanent resident status; a Boston judge paused it until January while weighing a legal challenge."
+    },
+    {
+      "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
+      "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
+      "summary": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026",
+      "short": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million)\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
+          "text": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 9.07,
+      "regions": [
+        "korea_taiwan",
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us",
+        "korea_taiwan"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Korea/Taiwan",
+      "situation": "South Korea's Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay ex-wife Roh So-young US$706 million, ending a nine-year legal battle."
+    }
+  ],
+  "regions": [
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "Samsung weighs India manufacturing and exports",
+        "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-sees-india-as-potential-export-base-amid-ftas/articleshow/136982856.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "Samsung weighs India manufacturing and exports",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-sees-india-as-potential-export-base-amid-ftas/articleshow/136982856.cms"
+          }
+        ],
+        "published": "Dec 23",
+        "score": 6.502,
+        "regions": [
+          "india",
+          "korea_taiwan"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "korea_taiwan",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": [],
+      "why": "Samsung weighing India manufacturing and exports bears on the company's supply chain and India's electronics production."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "How Nvidia\u2019s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
+        "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+        "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+        "short": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese\u2026",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "How Nvidia\u2019s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
+            "text": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+          }
+        ],
+        "published": "Dec 24",
+        "score": 8.334,
+        "regions": [
+          "china"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+          "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+          "short": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+          "reports": [
+            {
+              "source": "NPR",
+              "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+              "text": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike."
+            }
+          ],
+          "outlets": [
+            "npr"
+          ],
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns"
+            }
+          ],
+          "published": "Dec 24",
+          "score": 8.314,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+          "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+          "summary": "A Chinese audio platform has blocked Anthropic\u2019s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement\u2026",
+          "short": "A Chinese audio platform has blocked Anthropic\u2019s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+              "text": "A Chinese audio platform has blocked Anthropic\u2019s web crawlers after accusing the US artificial intelligence company of aggressively scraping its podcast content, adding to a growing backlash against the Claude developer over its policies on AI research and data use. WavPub said in a statement\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping"
+            }
+          ],
+          "published": "Dec 24",
+          "score": 8.083,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Pure EVs cross 50% milestone as battery tech drives electrification on China\u2019s roads",
+          "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+          "summary": "Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country\u2019s vast charging infrastructure network. The rising penetration of battery-powered vehicles, known as BEVs, reflects China\u2019s leading position in the race\u2026",
+          "short": "Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country\u2019s\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Pure EVs cross 50% milestone as battery tech drives electrification on China\u2019s roads",
+              "text": "Pure electric vehicle (EV) sales in China now account for more than half of total car deliveries, buoyed by mature battery technology and the country\u2019s vast charging infrastructure network. The rising penetration of battery-powered vehicles, known as BEVs, reflects China\u2019s leading position in the race\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads"
+            }
+          ],
+          "published": "Dec 24",
+          "score": 7.999,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "Super Micro probe into $2.5 billion of server and restricted chip sales to China pulls Nvidia deeper into export-control investigations."
+    }
+  ],
+  "stories": [
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "short": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "US and China agree to extend trade truce by six months",
+          "text": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+        },
+        {
+          "source": "The Guardian",
+          "title": "US and China agree to extend trade truce for another six months",
+          "text": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027"
+        },
+        {
+          "source": "NPR",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
+          "text": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles."
+        },
+        {
+          "source": "The New York Times",
+          "title": "U.S. and China Extend Trade Truce to July",
+          "text": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 17.891,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "markets",
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "china",
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "summary": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "short": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "text": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        },
+        {
+          "source": "The New York Times",
+          "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+          "text": "Elon Musk\u2019s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "SpaceX acknowledges slowing Starlink in Ukraine over unauthorised drone use",
+          "text": "Elon Musk\u2019s SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine\u2019s use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. The company said it took action after learning that satellite connections supplied\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 12.991,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks",
+      "short": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+          "text": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+          "text": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 12.467,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "short": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+        },
+        {
+          "source": "CBC News",
+          "title": "Clint Eastwood tributes: Hollywood stars celebrate icon's legacy",
+          "text": "Legendary American actor and director Clint Eastwood died Tuesday at the age of 96. Stars such as Arnold Schwarzenegger, Steven Spielberg, Hilary Swank and Morgan Freeman posted tributes to the Hollywood icon."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Clint Eastwood\u2019s 51-Year Parking Spot Said Everything About a Hollywood Era",
+          "text": "He was an auteur with an accountant\u2019s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-tributes-9.7473101"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html"
+        }
+      ],
+      "published": "Dec 23",
+      "score": 12.411,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+      "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
+      "summary": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+      "short": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+          "text": "The administration of U.S. President Donald Trump says it plans to deport about 4,400 Somali vetted refugees who do not yet have permanent resident status."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "text": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 11.249,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
+      "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century",
+      "summary": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026",
+      "short": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million)\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "text": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "SK chairman to pay ex-wife US$706 million in South Korea\u2019s \u2018divorce of the century\u2019",
+          "text": "South Korea\u2019s Supreme Court on Thursday ordered SK Group chairman Chey Tae-won to pay his ex-wife Roh So-young a record 944 billion won (US$706 million), ending what has been dubbed the \u201cdivorce settlement of the century\u201d. After nine years of legal battles, the Supreme Court\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/people/article/3379235/south-koreas-sk-chairman-pay-ex-wife-us706-million-divorce-century"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 9.07,
+      "regions": [
+        "korea_taiwan",
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "us",
+        "korea_taiwan"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Korea/Taiwan"
+    },
+    {
+      "title": "Is Israel bluffing over Gaza as it returns to a \u2018shadow war\u2019 with Iran?",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
+      "summary": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms package \u2013 could actually signal a tactical pivot to wind down two deeply unpopular wars, according to analysts. On the\u2026",
+      "short": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Is Israel bluffing over Gaza as it returns to a \u2018shadow war\u2019 with Iran?",
+          "text": "A flurry of hawkish moves by Israel and the United States \u2013 including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms package \u2013 could actually signal a tactical pivot to wind down two deeply unpopular wars, according to analysts. On the\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 8.916,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "India discusses mobility with Japan",
+      "url": "https://economictimes.indiatimes.com/nri/work/india-japan-discuss-new-way-to-certify-skilled-indian-workers-says-jaishankar-in-parliament/articleshow/137012109.cms",
+      "summary": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya Sabha on Thursday. The talks aim to address concerns about irregular migration and workers moving without the required credentials.The two\u2026",
+      "short": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "India discusses mobility with Japan",
+          "text": "India and Japan are discussing how to certify skilled Indian workers more efficiently for jobs in Japan, External Affairs Minister S Jaishankar told the Rajya Sabha on Thursday. The talks aim to address concerns about irregular migration and workers moving without the required credentials.The two\u2026"
+        }
+      ],
+      "outlets": [
+        "et"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/nri/work/india-japan-discuss-new-way-to-certify-skilled-indian-workers-says-jaishankar-in-parliament/articleshow/137012109.cms"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 8.892,
+      "regions": [
+        "japan",
+        "india"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "japan",
+        "india"
+      ],
+      "where": "japan",
+      "skip": false,
+      "label": "Japan"
+    },
+    {
+      "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+      "summary": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents",
+      "short": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+          "text": "Wallace says charge of \u2018assisting terrorism\u2019 is part of \u2018rather desperate\u2019 attempt to intimidate political opponents"
+        }
+      ],
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 8.826,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "eu",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
+      "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date",
+      "summary": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with Christmas Eve. State news agency Xinhua released two posts on Thursday\u2026",
+      "short": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
+          "text": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with Christmas Eve. State news agency Xinhua released two posts on Thursday\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date"
+        }
+      ],
+      "published": "Dec 24",
+      "score": 8.499,
+      "regions": [
+        "china",
+        "korea_taiwan"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "china",
+        "korea_taiwan"
+      ],
+      "where": "china",
+      "skip": false,
+      "label": "China"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq",
+        "change_pct": 1.14,
+        "date": "2026-12-23",
+        "date_text": "Wed Dec 23",
+        "close": 25028.96,
+        "close_text": "25,028.96",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500",
+        "change_pct": 0.82,
+        "date": "2026-12-23",
+        "date_text": "Wed Dec 23",
+        "close": 7378.44,
+        "close_text": "7,378.44",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow",
+        "change_pct": 0.65,
+        "date": "2026-12-23",
+        "date_text": "Wed Dec 23",
+        "close": 50106.46,
+        "close_text": "50,106.46",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei",
+        "change_pct": -1.34,
+        "date": "2026-12-23",
+        "date_text": "Wed Dec 23",
+        "close": 60196.63,
+        "close_text": "60,196.63",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,378.44",
+        "note": "5.6% below 52-week high",
+        "date_text": "Dec 23"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$93.05",
+        "note": "+1.1%",
+        "date_text": "Dec 22"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "note": "0.0% (weaker yen)",
+        "date_text": "Dec 18"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.02%",
+        "note": "0 bp",
+        "date_text": "Dec 22"
+      }
+    ],
+    "headline": "Wednesday was mixed.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Wed Dec 23. Best: Nasdaq +1.14%. Worst: Nikkei \u22121.34%.",
+    "as_of": "2026-12-23"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44
+      }
+    ],
+    "change_pct": 1.95,
+    "headline": "S&P 500 up 2.0% in a month",
+    "caption": "Daily closes, Nov 23 to Dec 23. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 23",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 22",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 23",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 23",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 29 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +1.14%",
+      "sub": "Nasdaq +1.14% \u00b7 Dec 23",
+      "text": "Nasdaq: 25,028.96, +1.14% vs the previous reading (Wed Dec 23)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +0.82%",
+      "sub": "S&P 500 +0.82% \u00b7 Dec 23",
+      "text": "S&P 500: 7,378.44, +0.82% vs the previous reading (Wed Dec 23)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +0.65%",
+      "sub": "Dow +0.65% \u00b7 Dec 23",
+      "text": "Dow: 50,106.46, +0.65% vs the previous reading (Wed Dec 23)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22121.34%",
+      "sub": "Nikkei \u22121.34% \u00b7 Dec 23",
+      "text": "Nikkei: 60,196.63, \u22121.34% vs the previous reading (Wed Dec 23)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $93.05",
+      "sub": "Brent $93.05 \u00b7 Dec 22",
+      "text": "Brent oil: $93.05, +1.1% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.67",
+      "sub": "Yen per $ 161.67 \u00b7 Dec 18",
+      "text": "Yen per dollar: 161.67, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.02%",
+      "sub": "10-yr yield 5.02% \u00b7 Dec 22",
+      "text": "10-yr Treasury: 5.02%, 0 bp vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.85%",
+      "sub": "2-yr yield 4.85% \u00b7 Dec 22",
+      "text": "2-yr Treasury: 4.85%, \u22121 bp vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.15%",
+      "sub": "30-yr mortgage 7.15% \u00b7 Dec 17",
+      "text": "30-yr US mortgage rate: 7.15%, \u22128 bp vs the previous reading (Thu Dec 17)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.88",
+      "sub": "Dollar index 125.88 \u00b7 Dec 18",
+      "text": "Broad US dollar index: 125.88, +0.1% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 18",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.2% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.31",
+      "sub": "Rupees per $ 92.31 \u00b7 Dec 18",
+      "text": "Rupees per US dollar: 92.31, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 23); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 22); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.75%",
+      "sub": "ECB 2.75%",
+      "text": "ECB (deposit rate) policy rate 2.75% (as of Dec 23); last move: hike 0.25 pt effective Dec 23"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +4.36%",
+      "sub": "NVDA +4.36% \u00b7 Dec 23",
+      "text": "Nvidia (NVDA) stock: $140.81, +4.36% on the day (Dec 23)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22120.17%",
+      "sub": "GOOGL \u22120.17% \u00b7 Dec 23",
+      "text": "Alphabet (GOOGL) stock: $289.42, \u22120.17% on the day (Dec 23)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22120.25%",
+      "sub": "META \u22120.25% \u00b7 Dec 23",
+      "text": "Meta (META) stock: $730.22, \u22120.25% on the day (Dec 23)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN +0.15%",
+      "sub": "AMZN +0.15% \u00b7 Dec 23",
+      "text": "Amazon (AMZN) stock: $273.24, +0.15% on the day (Dec 23)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22124.20%",
+      "sub": "AMPX \u22124.20% \u00b7 Dec 23",
+      "text": "Amprius (AMPX) stock: $7.99, \u22124.20% on the day (Dec 23)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 20 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      }
+    ],
+    "later": [
+      "Bank of Japan rate decision (Jan 22, 2027)",
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "US-China truce extended",
+        "detail": "Chip curbs considered",
+        "tone": "neutral",
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "outlets": [
+          "BBC News",
+          "The Guardian",
+          "NPR",
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Iran strike risk eases",
+        "detail": "No immediate US strikes",
+        "tone": "progress",
+        "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Somali deportation plan",
+        "detail": "Vetted refugees face removal",
+        "tone": "neutral",
+        "title": "'People are scared': Somali communities in U.S. condemn Trump's refugee deportation push",
+        "url": "https://www.cbc.ca/news/world/somali-communities-trump-refugee-deportation-push-9.7472184",
+        "outlets": [
+          "CBC News",
+          "The Guardian"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "tariff_policy",
+        "label": "Tariff policy",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ai_chip_demand",
+        "label": "AI chip demand",
+        "fact": "NVDA",
+        "sub": "NVDA +4.36% \u00b7 Dec 23"
+      },
+      {
+        "id": "oil_prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $93.05 \u00b7 Dec 22"
+      },
+      {
+        "id": "fed_rate_path",
+        "label": "Fed rate path",
+        "fact": "FED",
+        "sub": "Fed 4.00\u20134.25%"
+      },
+      {
+        "id": "labor_supply",
+        "label": "Labor supply",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "unclear",
+        "effect": "mixed"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "tariff_policy",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Extending the truce defers new US tariffs, easing cost pressure on imported electronics and other consumer goods.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "ai_chip_demand",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Tighter US limits on chip exports could shrink Chinese demand for AI processors, weighing on Nvidia and related stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 3,
+        "why": "Easing strike risk removes a geopolitical premium from crude, lowering gasoline and food transport costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e2",
+        "channel": "fed_rate_path",
+        "lands": "loans",
+        "weight": 1,
+        "why": "Cheaper crude reduces near-term inflation pressure, making further Fed hikes less likely and easing loan costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e3",
+        "channel": "labor_supply",
+        "lands": "jobs",
+        "weight": 1,
+        "why": "Removing thousands of vetted workers shrinks labor supply; that may trim hiring while supporting wages for remaining staff.",
+        "direction": "unclear",
+        "effect": "mixed"
+      }
+    ],
+    "rows": [
+      "US-China truce extended \u2192 Tariff policy \u2192 Prices of imported goods (notable)",
+      "US-China truce extended \u2192 AI chip demand \u2192 Your tech stocks (notable)",
+      "Iran strike risk eases \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Iran strike risk eases \u2192 Fed rate path \u2192 Borrowing costs (minor)",
+      "Somali deportation plan \u2192 Labor supply \u2192 Jobs and wages (minor)"
+    ],
+    "how": [
+      {
+        "event": "US-China truce extended",
+        "tone": "neutral",
+        "channel": "Tariff policy",
+        "lands": "Prices of imported goods",
+        "why": "Extending the truce defers new US tariffs, easing cost pressure on imported electronics and other consumer goods.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "US-China truce extended",
+        "tone": "neutral",
+        "channel": "AI chip demand",
+        "lands": "Your tech stocks",
+        "why": "Tighter US limits on chip exports could shrink Chinese demand for AI processors, weighing on Nvidia and related stocks.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "Iran strike risk eases",
+        "tone": "progress",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Easing strike risk removes a geopolitical premium from crude, lowering gasoline and food transport costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Iran strike risk eases",
+        "tone": "progress",
+        "channel": "Fed rate path",
+        "lands": "Borrowing costs",
+        "why": "Cheaper crude reduces near-term inflation pressure, making further Fed hikes less likely and easing loan costs.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "Somali deportation plan",
+        "tone": "neutral",
+        "channel": "Labor supply",
+        "lands": "Jobs and wages",
+        "why": "Removing thousands of vetted workers shrinks labor supply; that may trim hiring while supporting wages for remaining staff.",
+        "direction": "unclear",
+        "effect": "mixed"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 3125,
+      "output_tokens": 7912
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "189 articles from 7 outlets, published Wed 7:00 a.m. to Thu 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,125 tokens in, 7,912 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: US Bureau of Labor Statistics",
+  "warnings": [
+    "Not written today: Who wants what (failed its checks: hormuz: source 22 is not one of this conflict's articles; hormuz: source 23 is not one of this conflict's articles)"
+  ],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,378.44",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 23",
+        "since_text": "Nov 23",
+        "size": 1.9520061018326158,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7378.44
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "25,028.96",
+        "change": "+3.9%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 23",
+        "since_text": "Nov 23",
+        "size": 3.899614604832956,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          },
+          {
+            "date": "2026-12-23",
+            "close": 25028.96
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$93.05",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 2.0285087719298183,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          },
+          {
+            "date": "2026-12-16",
+            "close": 85.39
+          },
+          {
+            "date": "2026-12-17",
+            "close": 92.59
+          },
+          {
+            "date": "2026-12-18",
+            "close": 90.39
+          },
+          {
+            "date": "2026-12-21",
+            "close": 92.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 93.05
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "change": "+1.5%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 1.5068751177246043,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.02%",
+        "change": "+10 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 1.0,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.02
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Nasdaq, up 3.9%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-24",
+    "today": "2026-12-24",
+    "end": "2027-03-09",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-24",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-24",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-24",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ],
+          [
+            "2026-12-23",
+            2.75
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.85,
+      "label": "2-yr yield 4.85%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.85% on Dec 22) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$140.81",
+        "change": "+4.36%",
+        "dir": "up",
+        "date_text": "Dec 23",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 165.05
+          },
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          },
+          {
+            "date": "2026-12-23",
+            "close": 140.81
+          }
+        ],
+        "month": "\u221214.7%",
+        "stories": [
+          {
+            "title": "How Nvidia\u2019s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
+            "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+          },
+          {
+            "title": "How Nvidia\u2019s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
+            "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+          }
+        ],
+        "more": 1
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$289.42",
+        "change": "\u22120.17%",
+        "dir": "down",
+        "date_text": "Dec 23",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 282.1
+          },
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          },
+          {
+            "date": "2026-12-23",
+            "close": 289.42
+          }
+        ],
+        "month": "+2.6%",
+        "stories": [
+          {
+            "title": "Google\u2019s A.I. Agent Has Arrived. Try These 5 Tasks.",
+            "url": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$730.22",
+        "change": "\u22120.25%",
+        "dir": "down",
+        "date_text": "Dec 23",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 597.6
+          },
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          },
+          {
+            "date": "2026-12-23",
+            "close": 730.22
+          }
+        ],
+        "month": "+22.2%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$273.24",
+        "change": "+0.15%",
+        "dir": "up",
+        "date_text": "Dec 23",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 255.39
+          },
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          },
+          {
+            "date": "2026-12-23",
+            "close": 273.24
+          }
+        ],
+        "month": "+7.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$7.99",
+        "change": "\u22124.20%",
+        "dir": "down",
+        "date_text": "Dec 23",
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 6.15
+          },
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7.99
+          }
+        ],
+        "month": "+29.9%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why a private platform is leverage",
+    "steps": [
+      {
+        "label": "State relies on network",
+        "detail": "A military relies on a privately owned satellite network to operate drones."
+      },
+      {
+        "label": "Owner sets limits",
+        "detail": "The owner restricts use after discovering unauthorized drone activity."
+      },
+      {
+        "label": "Dependence is leverage",
+        "detail": "With no quick substitute, the owner's terms constrain what the user can do."
+      },
+      {
+        "label": "Users seek alternatives",
+        "detail": "Governments then fund alternatives to reduce that dependence."
+      }
+    ],
+    "explain": "When a state depends on infrastructure owned by a company, the company decides how that infrastructure is used. That gives the owner leverage: its rules become a limit on state action. Because replacing a satellite network takes years and money, dependence persists. The lesson: control of a shared platform is power, and dependence invites both restrictions and efforts to build around them.",
+    "today": "SpaceX confirmed it throttled Ukrainian Starlink after discovering the service was being used to operate military drones.",
+    "remember": "Whoever controls the network sets the limits on its use.",
+    "story": {
+      "title": "SpaceX Says It Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "outlets": [
+        "BBC News",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    },
+    "number": 35
+  },
+  "lead": {
+    "question": "Does the truce hold, or do chip curbs restart the fight?",
+    "bull": {
+      "headline": "Truce holds, chips flow",
+      "points": [
+        "If both sides keep talking, chip supply chains stay predictable for another six months.",
+        "If tighter chip rules are shelved, Nvidia and its customers avoid new compliance costs.",
+        "If the truce extends again, investors can price trade risk as a known, bounded issue."
+      ]
+    },
+    "bear": {
+      "headline": "Chip curbs restart the fight",
+      "points": [
+        "If Washington tightens chip restrictions, the truce's calm ends and tech faces renewed policy risk.",
+        "If Beijing responds in kind, US chip and platform revenues could come under pressure.",
+        "If the truce is only a pause, firms keep hedging, delaying investment and hiring."
+      ]
+    },
+    "watch": "Watch whether Washington publishes new chip restrictions before the six-month truce expires.",
+    "story": {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "outlets": [
+        "BBC News",
+        "The Guardian",
+        "NPR",
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 5,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "China\u2019s robotics sector hunts for high-quality data to fuel emerging industry\u2019s growth",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "US-China trade \u2018truce\u2019 extended amid chip law tension | First Thing",
+            "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "How Nvidia\u2019s Oldest Ally Became a Back Door for Chinese Chip Smuggling",
+            "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+            "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+            "outlets": [
+              "NPR"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Suspected AI hack hits Singapore health group, 1.1m residents\u2019 data exposed",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "In effort to woo \u2018super individuals\u2019, Shanghai offers token credits to solo AI founders",
+            "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "158 of 399 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": false,
+      "updated_text": "Dec 23",
+      "status": "Russian strikes kill at least 12 before Christmas truce; Ukraine says new ballistic missile hit Russian target; Russia suspends Kerch bridge rail traffic.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Approve start of Arctic gas production once intended for export to China.",
+          "leverage": "Missile and drone strikes; Arctic gas production.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Extended ceasefire; prisoner returns; reject claim Ukraine does not want peace.",
+          "leverage": "New ballistic missile hit Russian target; strikes on Kerch bridge halting rail traffic.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": false,
+      "updated_text": "Dec 23",
+      "status": "Israeli strikes kill seven in Gaza; UN says Eisenkot government blocks aid; Hezbollah supporters block Beirut roads; Eisenkot meets Trump.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Disarm Hamas within 90 days; reset ties with Trump.",
+          "leverage": "Military strikes in Gaza; 90-day deadline.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans.",
+          "leverage": "Mass protests; supporters block dozens of roads in Beirut.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        },
+        {
+          "name": "Lebanese government",
+          "wants": "Pursue disarmament plans opposed by Hezbollah.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": false,
+      "updated_text": "Dec 23",
+      "status": "Tanker hit in Hormuz; Iran vows revenge for US strike in Iraq; Trump says no immediate Iran action; Kuwait reports missile and drone attack.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Vow 'painful revenge' for US strike that killed three Iranians in Iraq.",
+          "leverage": "Iranian drones used in attacks on US forces.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "No immediate plan for new military action against Iran; reset ties with Israel.",
+          "leverage": "Economic sanctions blocking Iranian oil; strike in Iraq reported by Axios.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "wants": "Reset Israel-US ties; Iran high on agenda in Trump meeting.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+            }
+          ]
+        },
+        {
+          "name": "Kuwait",
+          "wants": "Respond to missile and drone attack; says it was targeted.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-23"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 3,
+      "articles": 3,
+      "impact": 2
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 5,
+      "articles": 9,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 4,
+      "articles": 4,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 90.39 on Dec 18, against 101.36 on Dec 8.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 6
+    },
+    "is_question_day": false
+  },
+  "concept_count": 35,
+  "built_line": "Built from 227 articles published Wed 7:00 a.m. to Thu 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (49,399 tokens) from those sources only; code rejects any number they don't contain."
+}
