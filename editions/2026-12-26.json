@@ -1,0 +1,3240 @@
+{
+  "date": "2026-12-26",
+  "date_long": "Saturday, December 26, 2026",
+  "number": 45,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Sat 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 909,
+  "five": [
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "short": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "text": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine"
+        },
+        {
+          "source": "NPR",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "text": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Ukraine\u2019s Kyiv \u2018under ballistic missile attack\u2019 after Christmas truce ends",
+          "text": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At least two explosions were heard on either side of midnight local time in the Ukrainian capital, according\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 16.959,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Russia struck Kyiv with missiles after the first of three holiday truces ended, killing one and injuring at least 12; two more truces were planned."
+    },
+    {
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "short": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        },
+        {
+          "source": "CBC News",
+          "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
+          "text": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "text": "Army says it killed more than 200 of jihadist group\u2019s fighters in clash in Lake Chad area"
+        },
+        {
+          "source": "NPR",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "text": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 11.46,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Chad\u2019s army said Boko Haram killed 56 soldiers and wounded 145 in the Lake Chad region; the army said more than 200 fighters were killed."
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+      "short": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Pakistan moves to shut Al Jazeera's Islamabad bureau",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
+          "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan."
+        }
+      ],
+      "outlets": [
+        "et",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-moves-to-shut-al-jazeeras-islamabad-bureau-after-dispute-over-militant-attack-coverage/articleshow/137051189.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 10.344,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "Pakistan shut Al Jazeera\u2019s Islamabad bureau, citing regulatory violations; the move followed government criticism of its coverage of a fatal attack on a mining project."
+    },
+    {
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "summary": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d",
+      "short": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "text": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "text": "Britain\u2019s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the \u201cwhite heat of technology\u201d should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 9.962,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech",
+      "situation": "In his Christmas address, King Charles warned about artificial intelligence, saying technology should never eclipse \u201cthat light of humanity within us.\u201d"
+    },
+    {
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+      "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement\u2026",
+      "short": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "text": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "text": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 9.452,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World",
+      "situation": "A stampede at a Christmas charity event in southern Nigeria killed at least 19 people and injured 12; police are investigating what set it off."
+    }
+  ],
+  "regions": [
+    {
+      "key": "india",
+      "label": "India",
+      "story": {
+        "title": "India's economic activity hits 13-mnth low in Nov",
+        "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "India's economic activity hits 13-mnth low in Nov",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms"
+          }
+        ],
+        "published": "Dec 26",
+        "score": 7.929,
+        "regions": [
+          "india"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "india",
+          "markets"
+        ],
+        "where": "india",
+        "skip": false,
+        "label": "India"
+      },
+      "more": [
+        {
+          "title": "Can India's next Budget stomach a bigger pay bill?",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-may-fall-to-4-in-fy28-but-pay-commission-poses-risk/articleshow/137052914.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "Can India's next Budget stomach a bigger pay bill?",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-may-fall-to-4-in-fy28-but-pay-commission-poses-risk/articleshow/137052914.cms"
+            }
+          ],
+          "published": "Dec 25",
+          "score": 7.819,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "markets"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        },
+        {
+          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+          "summary": "Sheikh Hasina, \u2060who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death.",
+          "short": "Sheikh Hasina, \u2060who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+              "text": "Sheikh Hasina, \u2060who led Bangladesh for two decades with an increasingly iron grip, survived military rule and many assassination attempts. She is now planning to embark on another risky gamble: returning from exile in India to a country that has sentenced her to death."
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
+            }
+          ],
+          "published": "Dec 25",
+          "score": 6.731,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "india"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "India"
+        }
+      ],
+      "why": "India\u2019s economic activity hit a 13-month low, a growth signal that could affect Indian stocks, the rupee and rate expectations."
+    }
+  ],
+  "stories": [
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "short": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "text": "One killed and at least 12 people reported injured after first of three holiday truces between Russia and Ukraine"
+        },
+        {
+          "source": "NPR",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "text": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "text": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Ukraine\u2019s Kyiv \u2018under ballistic missile attack\u2019 after Christmas truce ends",
+          "text": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At least two explosions were heard on either side of midnight local time in the Ukrainian capital, according\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 16.959,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension",
+      "short": "First of three truces over holiday period largely holds but Moscow rejects calls for extension",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "text": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+          "text": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "text": "First of three truces over holiday period largely holds but Moscow rejects calls for extension"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 13.798,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "summary": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "short": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+          "text": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile",
+          "text": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+          "text": "Finland\u2019s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a deliberate act against Finland. A Finnish fighter jet on Wednesday shot down\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 13.724,
+      "regions": [
+        "canada"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "short": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "text": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        },
+        {
+          "source": "CBC News",
+          "title": "Boko Haram killed 56 soldiers in Lake Chad region, army spokesperson says",
+          "text": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "text": "Army says it killed more than 200 of jihadist group\u2019s fighters in clash in Lake Chad area"
+        },
+        {
+          "source": "NPR",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "text": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 11.46,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+      "short": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Pakistan moves to shut Al Jazeera's Islamabad bureau",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
+          "text": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan."
+        }
+      ],
+      "outlets": [
+        "et",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-moves-to-shut-al-jazeeras-islamabad-bureau-after-dispute-over-militant-attack-coverage/articleshow/137051189.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 10.344,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "summary": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d",
+      "short": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "text": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "text": "Britain\u2019s King Charles used his annual Christmas message on Friday to deliver another warning about the rise of artificial intelligence, saying the \u201cwhite heat of technology\u201d should never be allowed to burn brighter than the light of humanity. Charles has also been prominent in British\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 9.962,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "summary": "Alliance\u2019s secretary general says it will \u2018continue to strengthen\u2019 security along eastern flank after incursion",
+      "short": "Alliance\u2019s secretary general says it will \u2018continue to strengthen\u2019 security along eastern flank after incursion",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "NATO member Finland shoots down Russian missile",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "text": "Alliance\u2019s secretary general says it will \u2018continue to strengthen\u2019 security along eastern flank after incursion"
+        }
+      ],
+      "outlets": [
+        "et",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/russian-cruise-missile-shot-down-over-nato-member-finland-alliance-warns-of-dangerous-escalation/articleshow/137048440.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 9.909,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+      "summary": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement\u2026",
+      "short": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity\u2026",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "text": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+          "text": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people were injured at the event organised by a senator at the City Boy Movement\u2026"
+        }
+      ],
+      "outlets": [
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+        }
+      ],
+      "published": "Dec 25",
+      "score": 9.452,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": null,
+      "skip": false,
+      "label": "World"
+    },
+    {
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "summary": "El Ni\u00f1o-related weather disasters have caused havoc in Latin America",
+      "short": "El Ni\u00f1o-related weather disasters have caused havoc in Latin America",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "text": "El Ni\u00f1o-related weather disasters have caused havoc in Latin America"
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+          "text": "At \u200cleast 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grappled with the El Nino weather phenomenon, Infrastructure Minister Roberto Luque said on Friday. The deaths occurred in the cantons of Esmeraldas and Atacames in \u2060the coastal\u2026"
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 9.121,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "summary": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
+      "short": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+          "text": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 8.334,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "markets",
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "markets"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Thu)",
+        "change_pct": 0.86,
+        "date": "2026-12-24",
+        "date_text": "Thu Dec 24",
+        "close": 50539.15,
+        "close_text": "50,539.15",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": 0.82,
+        "date": "2026-12-23",
+        "date_text": "Wed Dec 23",
+        "close": 7378.44,
+        "close_text": "7,378.44",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Thu)",
+        "change_pct": 0.63,
+        "date": "2026-12-24",
+        "date_text": "Thu Dec 24",
+        "close": 25187.15,
+        "close_text": "25,187.15",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Fri)",
+        "change_pct": -0.61,
+        "date": "2026-12-25",
+        "date_text": "Fri Dec 25",
+        "close": 60245.04,
+        "close_text": "60,245.04",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,378.44",
+        "note": "5.6% below 52-week high",
+        "date_text": "Dec 23"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$93.05",
+        "note": "+1.1%",
+        "date_text": "Dec 22"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "note": "0.0% (weaker yen)",
+        "date_text": "Dec 18"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.02%",
+        "note": "0 bp",
+        "date_text": "Dec 22"
+      }
+    ],
+    "headline": "Thursday was green. Friday was red.",
+    "caption": "Latest daily closes: S&P 500 on Wed Dec 23; Nasdaq and Dow on Thu Dec 24; Nikkei on Fri Dec 25. Best: Dow +0.86%. Worst: Nikkei \u22120.61%.",
+    "as_of": "2026-12-25"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44
+      }
+    ],
+    "change_pct": 1.95,
+    "headline": "S&P 500 up 2.0% in a month",
+    "caption": "Daily closes, Nov 23 to Dec 23. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 25",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 23",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 23",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 23",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 27 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq +0.63%",
+      "sub": "Nasdaq +0.63% \u00b7 Dec 24",
+      "text": "Nasdaq: 25,187.15, +0.63% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +0.82%",
+      "sub": "S&P 500 +0.82% \u00b7 Dec 23",
+      "text": "S&P 500: 7,378.44, +0.82% vs the previous reading (Wed Dec 23)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow +0.86%",
+      "sub": "Dow +0.86% \u00b7 Dec 24",
+      "text": "Dow: 50,539.15, +0.86% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22120.61%",
+      "sub": "Nikkei \u22120.61% \u00b7 Dec 25",
+      "text": "Nikkei: 60,245.04, \u22120.61% vs the previous reading (Fri Dec 25)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $93.05",
+      "sub": "Brent $93.05 \u00b7 Dec 22",
+      "text": "Brent oil: $93.05, +1.1% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.67",
+      "sub": "Yen per $ 161.67 \u00b7 Dec 18",
+      "text": "Yen per dollar: 161.67, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.02%",
+      "sub": "10-yr yield 5.02% \u00b7 Dec 22",
+      "text": "10-yr Treasury: 5.02%, 0 bp vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.85%",
+      "sub": "2-yr yield 4.85% \u00b7 Dec 22",
+      "text": "2-yr Treasury: 4.85%, \u22121 bp vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.21%",
+      "sub": "30-yr mortgage 7.21% \u00b7 Dec 24",
+      "text": "30-yr US mortgage rate: 7.21%, +6 bp vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.88",
+      "sub": "Dollar index 125.88 \u00b7 Dec 18",
+      "text": "Broad US dollar index: 125.88, +0.1% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.44",
+      "sub": "C$ per US$ 1.44 \u00b7 Dec 18",
+      "text": "Canadian dollars per US dollar: 1.44, \u22120.2% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.31",
+      "sub": "Rupees per $ 92.31 \u00b7 Dec 18",
+      "text": "Rupees per US dollar: 92.31, 0.0% vs the previous reading (Fri Dec 18)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 25); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 23); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.75%",
+      "sub": "ECB 2.75%",
+      "text": "ECB (deposit rate) policy rate 2.75% (as of Dec 23); last move: hike 0.25 pt effective Dec 23"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA 0.00%",
+      "sub": "NVDA 0.00% \u00b7 Dec 25",
+      "text": "Nvidia (NVDA) stock: $141.83, 0.00% on the day (Dec 25)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL 0.00%",
+      "sub": "GOOGL 0.00% \u00b7 Dec 25",
+      "text": "Alphabet (GOOGL) stock: $292.91, 0.00% on the day (Dec 25)"
+    },
+    {
+      "id": "META",
+      "short": "META 0.00%",
+      "sub": "META 0.00% \u00b7 Dec 25",
+      "text": "Meta (META) stock: $736.89, 0.00% on the day (Dec 25)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN 0.00%",
+      "sub": "AMZN 0.00% \u00b7 Dec 25",
+      "text": "Amazon (AMZN) stock: $274.21, 0.00% on the day (Dec 25)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX 0.00%",
+      "sub": "AMPX 0.00% \u00b7 Dec 25",
+      "text": "Amprius (AMPX) stock: $8.23, 0.00% on the day (Dec 25)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 18 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Jan 22, 2027",
+        "in": "in 27 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Jan 21\u201322. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Kyiv strikes resume",
+        "detail": "Truce ends",
+        "tone": "bad",
+        "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+        "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "outlets": [
+          "The Guardian",
+          "NPR",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "China births hit low",
+        "detail": "Record low birthrate",
+        "tone": "risk",
+        "title": "China hopes boosting childcare will address looming demographic crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+        "outlets": [
+          "The Guardian"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Gulf AI under threat",
+        "detail": "Drone, policy risks",
+        "tone": "risk",
+        "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+        "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+        "outlets": [
+          "The New York Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "oil_prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $93.05 \u00b7 Dec 22"
+      },
+      {
+        "id": "fed_rate_path",
+        "label": "Fed rate path",
+        "fact": "FED",
+        "sub": "Fed 4.00\u20134.25%"
+      },
+      {
+        "id": "china_consumer_demand",
+        "label": "China consumer demand",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "china_labor_supply",
+        "label": "China labor supply",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ai_spending",
+        "label": "AI spending",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "funds",
+        "label": "Your index funds",
+        "sub": "S&P 500, Nasdaq, retirement",
+        "measure": "the value of index funds",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 3,
+        "why": "Renewed missile strikes raise the risk of energy-supply disruption, lifting crude prices and fuel costs at the pump.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "fed_rate_path",
+        "lands": "loans",
+        "weight": 1,
+        "why": "Higher energy prices keep inflation risk alive, delaying rate cuts and keeping borrowing costs elevated for longer.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "china_consumer_demand",
+        "lands": "funds",
+        "weight": 2,
+        "why": "Falling births shrink China's long-term consumer market, weighing on global sales growth and the earnings inside index funds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "china_labor_supply",
+        "lands": "goods",
+        "weight": 1,
+        "why": "A shrinking workforce raises Chinese factory wages over time, pushing up the cost of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "ai_spending",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Drone attacks and tighter tech-access politics raise costs for Gulf data centres, slowing orders for AI chips.",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "rows": [
+      "Kyiv strikes resume \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Kyiv strikes resume \u2192 Fed rate path \u2192 Borrowing costs (minor)",
+      "China births hit low \u2192 China consumer demand \u2192 Your index funds (notable)",
+      "China births hit low \u2192 China labor supply \u2192 Prices of imported goods (minor)",
+      "Gulf AI under threat \u2192 AI spending \u2192 Your tech stocks (notable)"
+    ],
+    "how": [
+      {
+        "event": "Kyiv strikes resume",
+        "tone": "bad",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Renewed missile strikes raise the risk of energy-supply disruption, lifting crude prices and fuel costs at the pump.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Kyiv strikes resume",
+        "tone": "bad",
+        "channel": "Fed rate path",
+        "lands": "Borrowing costs",
+        "why": "Higher energy prices keep inflation risk alive, delaying rate cuts and keeping borrowing costs elevated for longer.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "China births hit low",
+        "tone": "risk",
+        "channel": "China consumer demand",
+        "lands": "Your index funds",
+        "why": "Falling births shrink China's long-term consumer market, weighing on global sales growth and the earnings inside index funds.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "China births hit low",
+        "tone": "risk",
+        "channel": "China labor supply",
+        "lands": "Prices of imported goods",
+        "why": "A shrinking workforce raises Chinese factory wages over time, pushing up the cost of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Gulf AI under threat",
+        "tone": "risk",
+        "channel": "AI spending",
+        "lands": "Your tech stocks",
+        "why": "Drone attacks and tighter tech-access politics raise costs for Gulf data centres, slowing orders for AI chips.",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 3176,
+      "output_tokens": 4354
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "143 articles from 7 outlets, published Fri 7:00 a.m. to Sat 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (3,176 tokens in, 4,354 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,378.44",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 23",
+        "since_text": "Nov 23",
+        "size": 1.9520061018326158,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7378.44
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "25,187.15",
+        "change": "+4.6%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 4.556289114454561,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 24089.56
+          },
+          {
+            "date": "2026-11-24",
+            "close": 23733.54
+          },
+          {
+            "date": "2026-11-25",
+            "close": 23585.8
+          },
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          },
+          {
+            "date": "2026-12-23",
+            "close": 25028.96
+          },
+          {
+            "date": "2026-12-24",
+            "close": 25187.15
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$93.05",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 2.0285087719298183,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          },
+          {
+            "date": "2026-12-16",
+            "close": 85.39
+          },
+          {
+            "date": "2026-12-17",
+            "close": 92.59
+          },
+          {
+            "date": "2026-12-18",
+            "close": 90.39
+          },
+          {
+            "date": "2026-12-21",
+            "close": 92.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 93.05
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.67",
+        "change": "+1.5%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 18",
+        "since_text": "Nov 17",
+        "size": 1.5068751177246043,
+        "points": [
+          {
+            "date": "2026-11-17",
+            "close": 159.27
+          },
+          {
+            "date": "2026-11-18",
+            "close": 159.25
+          },
+          {
+            "date": "2026-11-19",
+            "close": 159.76
+          },
+          {
+            "date": "2026-11-20",
+            "close": 158.76
+          },
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.02%",
+        "change": "+10 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 1.0,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.02
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Nasdaq, up 4.6%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-26",
+    "today": "2026-12-26",
+    "end": "2027-03-11",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-26",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-26",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-26",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ],
+          [
+            "2026-12-23",
+            2.75
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.85,
+      "label": "2-yr yield 4.85%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.85% on Dec 22) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$141.83",
+        "change": "0.00%",
+        "dir": "flat",
+        "date_text": "Dec 25",
+        "points": [
+          {
+            "date": "2026-11-24",
+            "close": 155.38
+          },
+          {
+            "date": "2026-11-25",
+            "close": 149.3
+          },
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          },
+          {
+            "date": "2026-12-23",
+            "close": 140.81
+          },
+          {
+            "date": "2026-12-24",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-25",
+            "close": 141.83
+          }
+        ],
+        "month": "\u22128.7%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$292.91",
+        "change": "0.00%",
+        "dir": "flat",
+        "date_text": "Dec 25",
+        "points": [
+          {
+            "date": "2026-11-24",
+            "close": 279.05
+          },
+          {
+            "date": "2026-11-25",
+            "close": 273.1
+          },
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          },
+          {
+            "date": "2026-12-23",
+            "close": 289.42
+          },
+          {
+            "date": "2026-12-24",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-25",
+            "close": 292.91
+          }
+        ],
+        "month": "+5.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$736.89",
+        "change": "0.00%",
+        "dir": "flat",
+        "date_text": "Dec 25",
+        "points": [
+          {
+            "date": "2026-11-24",
+            "close": 589.82
+          },
+          {
+            "date": "2026-11-25",
+            "close": 609.89
+          },
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          },
+          {
+            "date": "2026-12-23",
+            "close": 730.22
+          },
+          {
+            "date": "2026-12-24",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-25",
+            "close": 736.89
+          }
+        ],
+        "month": "+24.9%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$274.21",
+        "change": "0.00%",
+        "dir": "flat",
+        "date_text": "Dec 25",
+        "points": [
+          {
+            "date": "2026-11-24",
+            "close": 252.29
+          },
+          {
+            "date": "2026-11-25",
+            "close": 244.43
+          },
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          },
+          {
+            "date": "2026-12-23",
+            "close": 273.24
+          },
+          {
+            "date": "2026-12-24",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-25",
+            "close": 274.21
+          }
+        ],
+        "month": "+8.7%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.23",
+        "change": "0.00%",
+        "dir": "flat",
+        "date_text": "Dec 25",
+        "points": [
+          {
+            "date": "2026-11-24",
+            "close": 5.72
+          },
+          {
+            "date": "2026-11-25",
+            "close": 5.69
+          },
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7.99
+          },
+          {
+            "date": "2026-12-24",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-25",
+            "close": 8.23
+          }
+        ],
+        "month": "+43.9%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "What a short truce pause buys both sides",
+    "steps": [
+      {
+        "label": "Fighting freezes briefly",
+        "detail": "For a set period, strikes stop and both sides get a pause they can use."
+      },
+      {
+        "label": "Nothing enforces the terms",
+        "detail": "Without monitors or penalties, either side can break the pause and blame the other."
+      },
+      {
+        "label": "Waiting beats conceding",
+        "detail": "Because the pause is short and reversible, each side prefers to wait for better terms."
+      },
+      {
+        "label": "The pause becomes a deadline",
+        "detail": "When it lapses, fighting resumes and the next truce is harder to trust."
+      }
+    ],
+    "explain": "A ceasefire is a deal about time, not peace. If it is short, unmonitored and easy to exit, each side gains by using the pause to rest and resupply, then waiting for better terms. Nothing locks either side into concessions, so the pause expires and fighting resumes, and each broken truce makes the next one less credible.",
+    "today": "Russia struck Kyiv with missiles soon after a Christmas ceasefire ended, cutting water supply in large parts of the city.",
+    "remember": "A truce without monitors or penalties is a pause, not a settlement.",
+    "story": {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "outlets": [
+        "The Guardian",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    },
+    "number": 37
+  },
+  "lead": {
+    "question": "Does Gulf AI demand for U.S. tech survive security and politics?",
+    "bull": {
+      "headline": "Gulf demand keeps buying U.S. tech",
+      "points": [
+        "If Gulf states keep buying U.S. compute, AI hardware demand broadens beyond the largest cloud buyers.",
+        "If access terms stay predictable, Gulf projects can be financed, built and equipped on schedule.",
+        "If defending those sites is treated as a cost of doing business, the build-out keeps going."
+      ]
+    },
+    "bear": {
+      "headline": "Security costs and politics slow the build-out",
+      "points": [
+        "If access to U.S. tech tightens, Gulf buyers may pause orders or turn to other suppliers.",
+        "If drones force spending toward defending infrastructure, AI projects compete with security for the same budgets.",
+        "If U.S. politics makes access conditional, buyers face uncertainty that can delay construction decisions."
+      ]
+    },
+    "watch": "Watch whether Gulf buyers announce new U.S. tech agreements or shift spending toward defence and other suppliers.",
+    "story": {
+      "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "outlets": [
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 5,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Iranian Drones and U.S. Politics Test the Gulf\u2019s A.I. Ambitions",
+            "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+            "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "China warns of global economic chaos over US chip law",
+            "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+            "outlets": [
+              "BBC News"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "2026 was the year AI pace-quitting became a thing",
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+            "outlets": [
+              "TechCrunch"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "157 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 26",
+      "status": "Russia resumes strikes across Ukraine after Christmas ceasefire ends; Kyiv hit and water supply cut; both sides trade blame.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Reject extending the 48-hour truce; approve Arctic gas production for export to China.",
+          "leverage": "Missile and drone strikes; Arctic gas production.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Two-week truce extension; prisoner returns; reject claim Ukraine does not want peace.",
+          "leverage": "New ballistic missile hit Russian target; strikes on Kerch bridge halting rail traffic.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-26"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 26",
+      "status": "Eisenkot meets Trump; Netanyahu pushes to topple new government; Hezbollah supporters block Beirut roads; aid groups press Israel on Gaza imports.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Disarm Hamas within 90 days; reset US ties; no immediate new Iran action.",
+          "leverage": "Military strikes; 90-day ultimatum; proposed US arms package.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans.",
+          "leverage": "Mass protests; supporters block dozens of roads and Beirut airport access.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        },
+        {
+          "name": "Lebanese government",
+          "wants": "Disarm Hezbollah without igniting internal conflict.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-26"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 26",
+      "status": "Trump says no immediate plan for new Iran action; US blockade has cut most Iranian crude exports; oil price falls.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Vow revenge for US strike in Iraq; retaliate for Australia's classification of Revolutionary Guards.",
+          "leverage": "Iranian drones used in attacks on US forces; classifying Australian navy as terrorist organisation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "No immediate plan for new military action against Iran; reset ties with Israel.",
+          "leverage": "Economic sanctions blocking Iranian oil; strike in Iraq reported by Axios.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "wants": "Reset Israel-US ties; Iran high on agenda in Trump meeting.",
+          "leverage": "Hawkish moves, targeted killings and proposed US arms package.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+            }
+          ]
+        },
+        {
+          "name": "Gulf states",
+          "wants": "Protect emerging AI infrastructure as Iranian drones and US politics test Gulf ambitions.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-26"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 2,
+      "articles": 2,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 6,
+      "articles": 12,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 3,
+      "articles": 4,
+      "impact": 2
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 13,
+        "question": "Will the S&P 500 close higher on Fri Jan 1 than its last close (7,378.44 on Dec 23)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 14,
+        "question": "Will Brent oil close higher on Fri Jan 1 than its last close (93.05 on Dec 22)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 90.39 on Dec 18, against 101.36 on Dec 8.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 9,
+        "question": "Will the Nasdaq close higher on Fri Dec 11 than its last close (24,773.02 on Dec 3)?",
+        "asked": "Dec 4",
+        "settles": "Fri Dec 11",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 23,587.96 on Dec 11, against 24,773.02 on Dec 3.",
+        "correct": null,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 6
+    },
+    "is_question_day": false
+  },
+  "concept_count": 37,
+  "built_line": "Built from 161 articles published Fri 7:00 a.m. to Sat 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (54,967 tokens) from those sources only; code rejects any number they don't contain."
+}
