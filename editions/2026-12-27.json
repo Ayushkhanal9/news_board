@@ -2,11 +2,11 @@
   "date": "2026-12-27",
   "date_long": "Sunday, December 27, 2026",
   "number": 46,
-  "compiled": "7:00 a.m.",
+  "compiled": "11:03 a.m.",
   "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
-  "window": "Sat 7:00 a.m. to Sun 7:00 a.m. ET",
+  "window": "Sat 11:03 a.m. to Sun 11:03 a.m. ET",
   "read_minutes": 5,
-  "words": 1068,
+  "words": 1051,
   "five": [
     {
       "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
@@ -20,6 +20,11 @@
           "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
         },
         {
+          "source": "CBC News",
+          "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+          "text": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a\u2026"
+        },
+        {
           "source": "The Economic Times",
           "title": "Israel strikes Hezbollah military chief near Beirut",
           "text": ""
@@ -28,24 +33,22 @@
           "source": "The Guardian",
           "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
           "text": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel\u2019s new leadership"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-          "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah\u2019s chief of staff. The militant group did not immediately comment."
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
         "et",
-        "guardian",
-        "nyt",
-        "scmp"
+        "guardian"
       ],
       "links": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205"
         },
         {
           "name": "The Economic Times",
@@ -54,18 +57,10 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
         }
       ],
       "published": "Dec 27",
-      "score": 19.566,
+      "score": 16.767,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -82,57 +77,114 @@
       "label": "Middle East"
     },
     {
-      "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024",
-      "short": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024",
+      "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+      "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264",
+      "summary": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet.",
+      "short": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+        },
+        {
+          "source": "CBC News",
+          "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+          "text": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet."
         },
         {
           "source": "The Economic Times",
-          "title": "'Hasina to be arrested immediately if she returns'",
-          "text": ""
+          "title": "Tiakola tragedy: Stampede kills 21 in Cameroon",
+          "text": "At least 21 people were killed and 31 injured in a crush at a stadium in Cameroon's capital Yaounde late Saturday as fans queued for a concert by French-Congolese rapper Tiakola, a statement by the president's office said on Sunday.The statement said the toll was\u2026"
         },
         {
-          "source": "The Guardian",
-          "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
-          "text": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024"
+          "source": "South China Morning Post",
+          "title": "At least 21 killed in Cameroon crowd crush before French rapper\u2019s show",
+          "text": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon\u2019s capital where a French rapper was set to perform, the office of the country\u2019s prime minister said on Sunday. The 27-year-old artist Tiakola, who is on a\u2026"
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon/articleshow/137080708.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+        }
+      ],
+      "published": "Dec 27",
+      "score": 15.485,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Vodafone hit by cyberattack, limited data accessed",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/articleshow/137085562.cms",
+      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach",
+      "short": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Vodafone hit by cyberattack, limited data accessed",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Vodafone says \u2018limited information about some customers\u2019 accessed in cyber-attack",
+          "text": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach"
+        }
+      ],
+      "outlets": [
         "et",
         "guardian"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
-        },
-        {
           "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/ousted-pm-sheikh-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor/articleshow/137076968.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/articleshow/137085562.cms"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
         }
       ],
       "published": "Dec 27",
-      "score": 12.603,
-      "regions": [
-        "india"
+      "score": 10.453,
+      "regions": [],
+      "topics": [
+        "ai_tech"
       ],
-      "topics": [],
       "places": [],
-      "in_title": [],
-      "where": "india",
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
       "skip": false,
-      "label": "India"
+      "label": "Tech"
     },
     {
       "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
@@ -166,7 +218,7 @@
         }
       ],
       "published": "Dec 26",
-      "score": 10.367,
+      "score": 10.031,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -183,97 +235,55 @@
       "label": "Middle East"
     },
     {
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city",
-      "short": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city",
+      "title": "Bangladesh on alert ahead of Hasina's return",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "short": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "reports": [
+        {
+          "source": "BBC News",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Bangladesh on alert ahead of Hasina's return",
+          "text": ""
+        },
         {
           "source": "The Guardian",
-          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "text": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city"
-        },
-        {
-          "source": "South China Morning Post",
-          "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-          "text": "A \u2060Houthi drone strike killed seven civilians \u2060and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen\u2019s internationally recognised government said on social media. The strike came amid escalating fighting \u200cbetween\u2026"
+          "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
+          "text": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024"
         }
       ],
       "outlets": [
-        "guardian",
-        "scmp"
+        "bbc",
+        "et",
+        "guardian"
       ],
       "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms"
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
-        }
-      ],
-      "published": "Dec 26",
-      "score": 9.364,
-      "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "How Europe\u2019s 2027 elections could reshape its ties with Moscow and Beijing",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing",
-      "summary": "When leaders of the Group of 20 lined up for their group photos at the G20 summit in Miami, Chinese President Xi Jinping stood next to host US President Donald Trump. German Chancellor Friedrich Merz and Japanese Prime Minister Sanae Takaichi, leaders of two of\u2026",
-      "short": "When leaders of the Group of 20 lined up for their group photos at the G20 summit in Miami, Chinese President Xi Jinping stood next\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "How Europe\u2019s 2027 elections could reshape its ties with Moscow and Beijing",
-          "text": "When leaders of the Group of 20 lined up for their group photos at the G20 summit in Miami, Chinese President Xi Jinping stood next to host US President Donald Trump. German Chancellor Friedrich Merz and Japanese Prime Minister Sanae Takaichi, leaders of two of\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/opinion/world-opinion/article/3379126/how-europes-2027-elections-could-reshape-its-ties-moscow-and-beijing"
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
         }
       ],
       "published": "Dec 27",
-      "score": 8.707,
-      "regions": [
-        "china",
-        "us",
-        "eu",
-        "japan"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "russia_ukraine"
-      ],
-      "in_title": [
-        "eu",
-        "china",
-        "geopolitics",
-        "russia_ukraine"
-      ],
-      "where": "china",
+      "score": 9.38,
+      "regions": [],
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
       "skip": false,
-      "label": "China"
+      "label": "World"
     }
   ],
   "regions": [
@@ -302,7 +312,7 @@
           }
         ],
         "published": "Dec 27",
-        "score": 8.707,
+        "score": 8.371,
         "regions": [
           "us",
           "china",
@@ -346,7 +356,7 @@
             }
           ],
           "published": "Dec 27",
-          "score": 8.212,
+          "score": 7.875,
           "regions": [
             "us"
           ],
@@ -384,7 +394,7 @@
             }
           ],
           "published": "Dec 26",
-          "score": 7.659,
+          "score": 7.322,
           "regions": [
             "us"
           ],
@@ -422,7 +432,7 @@
             }
           ],
           "published": "Dec 26",
-          "score": 7.101,
+          "score": 6.764,
           "regions": [
             "us"
           ],
@@ -439,166 +449,7 @@
           "label": "US"
         }
       ],
-      "why": "Both chambers passed a bill barring connected vehicles and core components linked to China, Russia and Iran, reshaping auto supply chains."
-    },
-    {
-      "key": "ai_tech",
-      "label": "Tech & AI",
-      "story": {
-        "title": "Some Chinese developers adopt \u2018No Claude\u2019 licence to lock Anthropic out of AI models",
-        "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models",
-        "summary": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic\u2019s access to and use of their software, AI models and online content, amid a global backlash against the US company\u2019s decision to restrict AI research using Claude.\u2026",
-        "short": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic\u2019s access to and use of their software\u2026",
-        "reports": [
-          {
-            "source": "South China Morning Post",
-            "title": "Some Chinese developers adopt \u2018No Claude\u2019 licence to lock Anthropic out of AI models",
-            "text": "Some Chinese technology developers, including an artificial intelligence research team at Ant Group, have moved to restrict Anthropic\u2019s access to and use of their software, AI models and online content, amid a global backlash against the US company\u2019s decision to restrict AI research using Claude.\u2026"
-          }
-        ],
-        "outlets": [
-          "scmp"
-        ],
-        "links": [
-          {
-            "name": "South China Morning Post",
-            "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
-          }
-        ],
-        "published": "Dec 27",
-        "score": 8.248,
-        "regions": [
-          "china",
-          "us"
-        ],
-        "topics": [
-          "ai_tech"
-        ],
-        "places": [],
-        "in_title": [
-          "china",
-          "ai_tech"
-        ],
-        "where": "china",
-        "skip": false,
-        "label": "Tech"
-      },
-      "more": [
-        {
-          "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-          "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet\u2026",
-          "short": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-              "text": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
-            }
-          ],
-          "published": "Dec 27",
-          "score": 8.388,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "ai_tech"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379445/hong-kong-rolls-out-nearly-20-30-first-batch-ai-projects-boost-public-services",
-          "summary": "Hong Kong has rolled out nearly 20 of 30 planned artificial intelligence projects across 13 departments to enhance public services, spanning weather forecasts, environmental monitoring, handling complaints and real-time street flooding detection. The AI Efficacy Enhancement Team, established in October 2025, has also integrated AI\u2026",
-          "short": "Hong Kong has rolled out nearly 20 of 30 planned artificial intelligence projects across 13 departments to enhance public services, spanning weather forecasts, environmental monitoring\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Hong Kong rolls out nearly 20 of 30 first-batch AI projects to boost public services",
-              "text": "Hong Kong has rolled out nearly 20 of 30 planned artificial intelligence projects across 13 departments to enhance public services, spanning weather forecasts, environmental monitoring, handling complaints and real-time street flooding detection. The AI Efficacy Enhancement Team, established in October 2025, has also integrated AI\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/hong-kong/society/article/3379445/hong-kong-rolls-out-nearly-20-30-first-batch-ai-projects-boost-public-services"
-            }
-          ],
-          "published": "Dec 27",
-          "score": 8.187,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "china",
-            "ai_tech"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        },
-        {
-          "title": "Don\u2019t rely too much on AI, says entrepreneur who rebuilt late activist Webb\u2019s database",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379429/dont-rely-too-much-ai-says-entrepreneur-who-rebuilt-late-activist-webbs-database",
-          "summary": "A tech entrepreneur has rebuilt a free database created over nearly three decades by the late Hong Kong corporate governance activist David Webb, saying his biggest takeaway was that humans should not rely too much on artificial intelligence (AI) but on their own wisdom in\u2026",
-          "short": "A tech entrepreneur has rebuilt a free database created over nearly three decades by the late Hong Kong corporate governance activist David Webb, saying his\u2026",
-          "reports": [
-            {
-              "source": "South China Morning Post",
-              "title": "Don\u2019t rely too much on AI, says entrepreneur who rebuilt late activist Webb\u2019s database",
-              "text": "A tech entrepreneur has rebuilt a free database created over nearly three decades by the late Hong Kong corporate governance activist David Webb, saying his biggest takeaway was that humans should not rely too much on artificial intelligence (AI) but on their own wisdom in\u2026"
-            }
-          ],
-          "outlets": [
-            "scmp"
-          ],
-          "links": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/hong-kong/society/article/3379429/dont-rely-too-much-ai-says-entrepreneur-who-rebuilt-late-activist-webbs-database"
-            }
-          ],
-          "published": "Dec 27",
-          "score": 8.024,
-          "regions": [
-            "china"
-          ],
-          "topics": [
-            "ai_tech"
-          ],
-          "places": [],
-          "in_title": [
-            "ai_tech"
-          ],
-          "where": "china",
-          "skip": false,
-          "label": "Tech"
-        }
-      ],
-      "why": "Chinese developers including Ant Group's AI team are restricting Anthropic's access to their models, which could affect AI research access."
+      "why": "The bill would bar connected vehicles and core components linked to China, Russia and Iran, affecting auto supply chains and trade."
     }
   ],
   "stories": [
@@ -614,6 +465,11 @@
           "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
         },
         {
+          "source": "CBC News",
+          "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+          "text": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a\u2026"
+        },
+        {
           "source": "The Economic Times",
           "title": "Israel strikes Hezbollah military chief near Beirut",
           "text": ""
@@ -622,24 +478,22 @@
           "source": "The Guardian",
           "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
           "text": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel\u2019s new leadership"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-          "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah\u2019s chief of staff. The militant group did not immediately comment."
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
         "et",
-        "guardian",
-        "nyt",
-        "scmp"
+        "guardian"
       ],
       "links": [
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205"
         },
         {
           "name": "The Economic Times",
@@ -648,18 +502,10 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
         }
       ],
       "published": "Dec 27",
-      "score": 19.566,
+      "score": 16.767,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -676,57 +522,171 @@
       "label": "Middle East"
     },
     {
-      "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
-      "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
-      "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024",
-      "short": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024",
+      "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+      "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264",
+      "summary": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet.",
+      "short": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official\u2026",
       "reports": [
         {
           "source": "BBC News",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
+          "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "text": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say."
+        },
+        {
+          "source": "CBC News",
+          "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+          "text": "Several people were killed in a stampede in Cameroon's capital, Yaound\u00e9, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet."
         },
         {
           "source": "The Economic Times",
-          "title": "'Hasina to be arrested immediately if she returns'",
-          "text": ""
+          "title": "Tiakola tragedy: Stampede kills 21 in Cameroon",
+          "text": "At least 21 people were killed and 31 injured in a crush at a stadium in Cameroon's capital Yaounde late Saturday as fans queued for a concert by French-Congolese rapper Tiakola, a statement by the president's office said on Sunday.The statement said the toll was\u2026"
         },
         {
-          "source": "The Guardian",
-          "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
-          "text": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024"
+          "source": "South China Morning Post",
+          "title": "At least 21 killed in Cameroon crowd crush before French rapper\u2019s show",
+          "text": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon\u2019s capital where a French rapper was set to perform, the office of the country\u2019s prime minister said on Sunday. The 27-year-old artist Tiakola, who is on a\u2026"
         }
       ],
       "outlets": [
         "bbc",
+        "cbc",
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon/articleshow/137080708.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show"
+        }
+      ],
+      "published": "Dec 27",
+      "score": 15.485,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+      "summary": "The Israeli army said on Saturday it had killed Hezbollah\u2019s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties.",
+      "short": "The Israeli army said on Saturday it had killed Hezbollah\u2019s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources\u2026",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "text": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "text": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah\u2019s chief of staff. The militant group did not immediately comment."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+          "text": "The Israeli army said on Saturday it had killed Hezbollah\u2019s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person was killed in the strike, with the possibility of further casualties."
+        }
+      ],
+      "outlets": [
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+        }
+      ],
+      "published": "Dec 26",
+      "score": 13.908,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Vodafone hit by cyberattack, limited data accessed",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/articleshow/137085562.cms",
+      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach",
+      "short": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Vodafone hit by cyberattack, limited data accessed",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Vodafone says \u2018limited information about some customers\u2019 accessed in cyber-attack",
+          "text": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach"
+        }
+      ],
+      "outlets": [
         "et",
         "guardian"
       ],
       "links": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
-        },
-        {
           "name": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/ousted-pm-sheikh-hasina-to-be-arrested-immediately-if-she-returns-bangladesh-prosecutor/articleshow/137076968.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/uks-biggest-cellphone-company-vodafone-says-digital-business-hit-by-a-cyberattack/articleshow/137085562.cms"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
         }
       ],
       "published": "Dec 27",
-      "score": 12.603,
-      "regions": [
-        "india"
+      "score": 10.453,
+      "regions": [],
+      "topics": [
+        "ai_tech"
       ],
-      "topics": [],
       "places": [],
-      "in_title": [],
-      "where": "india",
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
       "skip": false,
-      "label": "India"
+      "label": "Tech"
     },
     {
       "title": "Beirut flights to resume after street protests stopped air travel",
@@ -760,7 +720,7 @@
         }
       ],
       "published": "Dec 27",
-      "score": 10.774,
+      "score": 10.437,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -807,7 +767,7 @@
         }
       ],
       "published": "Dec 26",
-      "score": 10.367,
+      "score": 10.031,
       "regions": [],
       "topics": [
         "geopolitics"
@@ -824,52 +784,55 @@
       "label": "Middle East"
     },
     {
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city",
-      "short": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city",
+      "title": "Bangladesh on alert ahead of Hasina's return",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "short": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
       "reports": [
         {
-          "source": "The Guardian",
-          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-          "text": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city"
+          "source": "BBC News",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "text": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return."
         },
         {
-          "source": "South China Morning Post",
-          "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-          "text": "A \u2060Houthi drone strike killed seven civilians \u2060and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen\u2019s internationally recognised government said on social media. The strike came amid escalating fighting \u200cbetween\u2026"
+          "source": "The Economic Times",
+          "title": "Bangladesh on alert ahead of Hasina's return",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "Bangladesh\u2019s ousted PM Sheikh Hasina faces \u2018immediate\u2019 arrest if she returns Monday, prosecutor warns",
+          "text": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024"
         }
       ],
       "outlets": [
-        "guardian",
-        "scmp"
+        "bbc",
+        "et",
+        "guardian"
       ],
       "links": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
         },
         {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/bangladesh-on-alert-ahead-of-hasinas-planned-return-from-india/articleshow/137084319.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
         }
       ],
-      "published": "Dec 26",
-      "score": 9.364,
+      "published": "Dec 27",
+      "score": 9.38,
       "regions": [],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [
-        "geopolitics",
-        "middle_east"
-      ],
-      "where": "middle_east",
+      "topics": [],
+      "places": [],
+      "in_title": [],
+      "where": null,
       "skip": false,
-      "label": "Middle East"
+      "label": "World"
     },
     {
       "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
@@ -903,7 +866,7 @@
         }
       ],
       "published": "Dec 27",
-      "score": 8.768,
+      "score": 8.432,
       "regions": [],
       "topics": [],
       "places": [
@@ -938,7 +901,7 @@
         }
       ],
       "published": "Dec 27",
-      "score": 8.707,
+      "score": 8.371,
       "regions": [
         "china",
         "us",
@@ -983,7 +946,7 @@
         }
       ],
       "published": "Dec 27",
-      "score": 8.707,
+      "score": 8.371,
       "regions": [
         "us",
         "china",
@@ -1003,81 +966,6 @@
       "where": "us",
       "skip": false,
       "label": "US"
-    },
-    {
-      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-      "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel\u2019s war on Iran",
-      "short": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel\u2019s war on Iran",
-      "reports": [
-        {
-          "source": "The Guardian",
-          "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-          "text": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel\u2019s war on Iran"
-        }
-      ],
-      "outlets": [
-        "guardian"
-      ],
-      "links": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
-        }
-      ],
-      "published": "Dec 27",
-      "score": 8.5,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "geopolitics"
-      ],
-      "places": [
-        "middle_east"
-      ],
-      "in_title": [],
-      "where": "middle_east",
-      "skip": false,
-      "label": "Middle East"
-    },
-    {
-      "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
-      "summary": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet\u2026",
-      "short": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of\u2026",
-      "reports": [
-        {
-          "source": "South China Morning Post",
-          "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses: report",
-          "text": "Hackers using artificial intelligence tools have targeted corporate payment systems that link businesses directly with Chinese banks, with at least one company losing millions of yuan, raising fresh security concerns over the connections between corporate software and banking systems, according to Chinese financial media outlet\u2026"
-        }
-      ],
-      "outlets": [
-        "scmp"
-      ],
-      "links": [
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
-        }
-      ],
-      "published": "Dec 27",
-      "score": 8.388,
-      "regions": [
-        "china"
-      ],
-      "topics": [
-        "ai_tech"
-      ],
-      "places": [],
-      "in_title": [
-        "china",
-        "ai_tech"
-      ],
-      "where": "china",
-      "skip": false,
-      "label": "Tech"
     }
   ],
   "markets": {
@@ -1268,7 +1156,7 @@
         "size": "0.25 pt"
       },
       "move_note": "\u2014",
-      "as_of": "Dec 26",
+      "as_of": "Dec 27",
       "next": null,
       "source": {
         "name": "FRED",
@@ -1397,7 +1285,7 @@
       "id": "FED",
       "short": "Fed 4.00\u20134.25%",
       "sub": "Fed 4.00\u20134.25%",
-      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 26); last move: hike 0.25 pt effective Dec 10"
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 27); last move: hike 0.25 pt effective Dec 10"
     },
     {
       "id": "BOC",
@@ -1481,16 +1369,14 @@
   "flow_note": "The big picture runs Monday to Saturday.",
   "disclosure": null,
   "notes": [
-    "155 articles from 7 outlets, published Sat 7:00 a.m. to Sun 7:00 a.m. ET.",
+    "179 articles from 7 outlets, published Sat 11:03 a.m. to Sun 11:03 a.m. ET.",
     "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
     "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
     "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
     "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
   ],
   "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
-  "warnings": [
-    "Not fetched: NVDA price, GOOGL price, META price, AMZN price, AMPX price"
-  ],
+  "warnings": [],
   "mode": "weekly",
   "sparks": {
     "panels": [
@@ -2664,7 +2550,7 @@
     "priced": 5,
     "note": null
   },
-  "regions_held": 4,
+  "regions_held": 5,
   "ai": {
     "buckets": [
       {
@@ -2693,19 +2579,6 @@
             ]
           }
         ]
-      },
-      {
-        "key": "regulation",
-        "label": "AI regulation",
-        "items": [
-          {
-            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-            "outlets": [
-              "TechCrunch"
-            ]
-          }
-        ]
       }
     ],
     "hiring": {
@@ -2725,7 +2598,7 @@
       "moves": "regional risk",
       "fresh": true,
       "updated_text": "Dec 27",
-      "status": "Israel kills Hezbollah chief of staff; Hezbollah sit-in blocks Beirut airport; protests against Eisenkot government turn violent.",
+      "status": "Israel kills Hezbollah chief of staff near Beirut; Hezbollah protest blocks Beirut and stalls 30 flights; pro-Netanyahu protests in Tel Aviv turn violent.",
       "market_impact": 2,
       "actors": [
         {
@@ -2735,16 +2608,16 @@
           "red_line": "Will not accept Hamas remaining armed after 90 days.",
           "links": [
             {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205"
+            },
+            {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
             }
           ]
         },
@@ -2761,10 +2634,6 @@
             {
               "name": "The Economic Times",
               "url": "https://economictimes.indiatimes.com/news/international/world-news/hezbollah-protest-blocks-beirut-airport-access-over-30-flights-cancelled/articleshow/137073729.cms"
-            },
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/israel-protests-thousands-take-to-streets-in-tel-aviv-against-government-pm-eisenkot-warns-of-dangerous-incitement/articleshow/137073632.cms"
             }
           ]
         },
@@ -2802,7 +2671,7 @@
       "moves": "shipping",
       "fresh": true,
       "updated_text": "Dec 27",
-      "status": "Houthi drone strikes kill seven at a school in Taiz and two in Riyadh; Houthis take Mount al-Arous; sides trade blame.",
+      "status": "Houthi missile debris kills two women in Riyadh; Houthi drone strike kills seven at Taiz school; Houthis take Mount al-Arous; sides trade blame.",
       "market_impact": 2,
       "actors": [
         {
@@ -2812,16 +2681,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+            },
+            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
             },
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-            },
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
             }
           ]
         },
@@ -2832,16 +2701,16 @@
           "red_line": "Not in recent coverage",
           "links": [
             {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+            },
+            {
               "name": "The New York Times",
               "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
             },
             {
               "name": "BBC News",
               "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
             }
           ]
         },
@@ -2856,12 +2725,12 @@
               "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o"
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
             }
           ]
         }
@@ -2875,7 +2744,7 @@
       "moves": "gas and grain",
       "fresh": true,
       "updated_text": "Dec 27",
-      "status": "Russia resumes missile strikes on Kyiv after Christmas truce ends; one killed, at least 12 injured, water cut; sides trade blame over truce.",
+      "status": "Russia resumes missile strikes on Kyiv after Christmas truce ends; one killed, at least 12 injured, water cut; sides trade blame.",
       "market_impact": 2,
       "actors": [
         {
@@ -2889,12 +2758,12 @@
               "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
             },
             {
-              "name": "BBC News",
-              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
             },
             {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
             }
           ]
         },
@@ -2913,8 +2782,8 @@
               "url": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971"
             },
             {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says"
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
             }
           ]
         },
@@ -2931,6 +2800,18 @@
             {
               "name": "The Guardian",
               "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            }
+          ]
+        },
+        {
+          "name": "UK government",
+          "wants": "Speed up handing frozen Russian sovereign assets to Kyiv.",
+          "leverage": "\u00a3223bn in frozen Russian sovereign funds.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
             }
           ]
         }
@@ -3008,88 +2889,88 @@
       "moves": "regional risk",
       "side": "left",
       "outlets": 7,
-      "articles": 16,
+      "articles": 18,
       "impact": 2
     }
   ],
   "weekly": {
     "week": [
       {
-        "headline": "US-China extend trade truce",
-        "line": "The two largest economies extended their truce by six months, keeping tariffs low and easing export restrictions, while Trump considers tighter chip restrictions that Beijing criticised.",
+        "headline": "US, China extend trade truce",
+        "line": "The two largest economies agreed to keep tariffs low and ease export restrictions for six months, to July 2027, as Trump weighs tighter chip rules.",
         "story": {
           "title": "US and China agree to extend trade truce by six months",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
         }
       },
       {
-        "headline": "Ukraine truce ends in strikes",
-        "line": "The first of three holiday truces largely held, then Russia struck Kyiv with missiles after it ended; Moscow rejected calls to extend it.",
+        "headline": "Russia strikes Kyiv after truce",
+        "line": "Russia struck Kyiv with missiles as a holiday truce ended, cutting water to large parts of the city; Moscow rejected an extension.",
         "story": {
           "title": "Russia hits Kyiv with missiles after Christmas truce ends",
           "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
         }
       },
       {
-        "headline": "No new Iran action",
-        "line": "Trump and Israel's new PM Eisenkot said no immediate plan for new military action on Iran while Trump warned Tehran would face consequences if it did not 'behave'.",
+        "headline": "No immediate Iran action plan",
+        "line": "After their first meeting, the US president and Israel\u2019s new prime minister said they had no immediate plan for new military action against Iran.",
         "story": {
           "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
           "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685"
         }
       },
       {
+        "headline": "Israel strike kills Hezbollah chief",
+        "line": "An Israeli air strike near Beirut killed Hezbollah\u2019s chief of staff, the most significant such attack since Gadi Eisenkot became prime minister.",
+        "story": {
+          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        }
+      },
+      {
         "headline": "Dutch court bans Meta glasses",
-        "line": "A Dutch court ordered Meta to halt smart-glasses sales in the Netherlands over covert-filming privacy risks; Meta said it would appeal.",
+        "line": "A Dutch court ordered Meta to immediately halt sales of its smart glasses in the Netherlands over privacy concerns; Meta said it would appeal.",
         "story": {
           "title": "Sale of Meta smart glasses banned in Netherlands",
           "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
         }
-      },
-      {
-        "headline": "Pakistan funeral blast kills mourners",
-        "line": "A suspected suicide bombing at a funeral in northwest Pakistan killed at least 19 people and wounded more than a dozen, with no immediate claim of responsibility.",
-        "story": {
-          "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
-          "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
-        }
       }
     ],
     "deep_dive": {
-      "title": "The US-China truce and the chip question",
+      "title": "Meta\u2019s smart glasses face a Dutch privacy ban",
       "paragraphs": [
-        "The US and China agreed to extend their trade truce by six months, keeping tariff rates low and easing export restrictions, including on rare earth elements used in electric vehicles, fighter jets and missiles. The Busan agreement will now expire in July 2027. Separately, President Trump is considering tighter US chip restrictions, a move Beijing has criticised.",
-        "A truce here means both sides hold tariff rates low and loosen export limits rather than adding new barriers. Rare earth elements matter because they are inputs for products from electric vehicles to fighter jets and missiles. The extension reduces near-term uncertainty for manufacturers and investors, while the chip review keeps a technology-specific dispute open.",
-        "Exporters and manufacturers in both economies are affected, especially producers tied to electric vehicles, defense equipment and rare earth supply chains. Chip companies and their customers also face uncertainty while the US weighs tighter restrictions. For investors, the truce lowers a source of near-term risk but does not remove the technology conflict.",
-        "Watch whether Trump proceeds with tighter chip restrictions and how Beijing responds. Also watch whether the truce is extended again before July 2027, and whether rare earth export rules stay relaxed. The chip issue is the clearest sign that the trade truce has not settled the wider technology competition."
+        "A Dutch court on Thursday ordered Meta Platforms to immediately halt sales of its smart glasses in the Netherlands. The ruling said the devices posed an unacceptable threat to privacy by enabling widespread covert filming. Meta said it would appeal, calling the decision based on an \u201cincorrect assessment\u201d of its products and privacy protections. Campaigners called the ruling a legal victory.",
+        "The court\u2019s concern is covert filming: smart glasses can record people without them knowing. The material says the ruling found the technology would prevent people from living \u201cwithout inhibition.\u201d The order applies only in the Netherlands, so its direct effect is limited to that market, though the reasoning is about how privacy law treats camera-equipped glasses.",
+        "Meta is the company directly affected, and the order stops sales in the Dutch market while the company disputes the finding. For people in the Netherlands, the court accepted the privacy concern about covert filming. Campaigners described the outcome as a legal victory, while Meta said the court made an incorrect assessment.",
+        "What to watch next is Meta\u2019s appeal, which the company said it would pursue. The order is limited to the Netherlands, so the direct sales effect is confined to one market. The appeal will test the court\u2019s view that covert filming through smart glasses is an unacceptable privacy threat."
       ],
-      "takeaway": "A trade truce can lower tariffs and ease exports while leaving the technology contest, especially chips, unresolved and capable of reopening the dispute.",
+      "takeaway": "A privacy ruling can halt sales in one market while the company disputes the finding and appeals.",
       "story": {
-        "title": "US and China agree to extend trade truce by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
         "links": [
           {
             "name": "BBC News",
-            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
-          },
-          {
-            "name": "NPR",
-            "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+            "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
           },
           {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears"
           }
         ]
       }
     },
     "long_read": {
-      "title": "The Myth of Chinese Tech Imperialism",
-      "url": "https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism",
+      "title": "Russia\u2019s Endless Conflict With the West",
+      "url": "https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west",
       "source": "Foreign Affairs",
-      "text": "Why a powerful China will likely share innovations.",
-      "published": "Dec 23",
-      "why": "Given the extended US-China truce and considered chip restrictions, this helps test claims about Chinese tech power and how innovation spreads."
+      "text": "Confrontation will outlast Putin and the war in Ukraine.",
+      "published": "Dec 24",
+      "why": "The holiday truce\u2019s end and reported Russian missile and drone incidents in Europe make this a timely frame for the longer confrontation."
     }
   },
   "week_concepts": [
@@ -3410,5 +3291,5 @@
     "is_question_day": false
   },
   "concept_count": 37,
-  "built_line": "Built from 168 articles published Sat 7:00 a.m. to Sun 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (31,564 tokens) from those sources only; code rejects any number they don't contain."
+  "built_line": "Built from 193 articles published Sat 11:03 a.m. to Sun 11:03 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (28,210 tokens) from those sources only; code rejects any number they don't contain."
 }
