@@ -1,0 +1,3646 @@
+{
+  "date": "2026-12-29",
+  "date_long": "Tuesday, December 29, 2026",
+  "number": 48,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Mon 7:00 a.m. to Tue 7:00 a.m. ET",
+  "read_minutes": 5,
+  "words": 1076,
+  "five": [
+    {
+      "title": "The U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
+      "summary": "Our reporter discusses why the attack happened and what could come next.",
+      "short": "Our reporter discusses why the attack happened and what could come next.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Why has the US launched an attack on Cuba?",
+          "text": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
+          "text": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint."
+        },
+        {
+          "source": "The Guardian",
+          "title": "First Thing: Cuba says \u2018nobody here surrenders\u2019 as Trump threatens further attacks",
+          "text": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for \u2018unintentional\u2019 missile incident"
+        },
+        {
+          "source": "The New York Times",
+          "title": "The U.S. Attack on Cuba",
+          "text": "Our reporter discusses why the attack happened and what could come next."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 19.484,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "The US struck Cuba; the White House faces demands for evidence, and the UN Security Council meets today as Trump threatens more attacks."
+    },
+    {
+      "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+      "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+      "short": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+          "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+        },
+        {
+          "source": "NPR",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Gaza war death toll hits 75,000, health ministry says",
+          "text": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza\u2019s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 13.579,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "Gaza's Health Ministry reports 75,000 deaths; Israeli operations continue under Prime Minister Gadi Eisenkot despite a fragile ceasefire, with Israel citing militant targets and violations."
+    },
+    {
+      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+      "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
+      "short": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+          "text": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
+        },
+        {
+          "source": "The Guardian",
+          "title": "A rare near-apology from Putin \u2013 but was Finland incursion really an accident?",
+          "text": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 10.904,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "President Putin admitted a Russian missile violated Finland's airspace last week and blamed a technical malfunction; the Guardian notes other possible explanations."
+    },
+    {
+      "title": "South Korea says expanded naval mission near Hormuz \u2018not back-door\u2019 troop push",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push",
+      "summary": "South Korea\u2019s parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of operations to waters south \u200cof Oman, closer to the Strait of Hormuz. Passed with 215 votes in favour, 14 against and five\u2026",
+      "short": "South Korea\u2019s parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of operations to\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "South Korea says expanded naval mission near Hormuz \u2018not back-door\u2019 troop push",
+          "text": "South Korea\u2019s parliament approved on Tuesday an extension of the deployment of its Cheonghae naval unit and a widening of its area of operations to waters south \u200cof Oman, closer to the Strait of Hormuz. Passed with 215 votes in favour, 14 against and five\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379656/south-korea-says-expanded-naval-mission-near-hormuz-not-back-door-troop-push"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 8.634,
+      "regions": [
+        "korea_taiwan",
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "korea_taiwan",
+        "middle_east"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Korea/Taiwan",
+      "situation": "South Korea's parliament approved extending the Cheonghae naval unit's deployment and widening its area to waters south of Oman, closer to the Strait of Hormuz."
+    },
+    {
+      "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
+      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+      "summary": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on Monday that drew global condemnation, US\u2026",
+      "short": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
+          "text": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on Monday that drew global condemnation, US\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 8.499,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "china",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Military analyst says China should strengthen defence supply chains and mobilise civilian industries for emergencies, after US strikes on a Cuban port drew condemnation."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "Inside Trump's scramble for Venezuela's oil riches",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
+        "summary": "",
+        "short": "",
+        "reports": [
+          {
+            "source": "The Economic Times",
+            "title": "Inside Trump's scramble for Venezuela's oil riches",
+            "text": ""
+          }
+        ],
+        "outlets": [
+          "et"
+        ],
+        "links": [
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms"
+          }
+        ],
+        "published": "Dec 29",
+        "score": 8.434,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "markets"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "markets"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "US"
+      },
+      "more": [
+        {
+          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback",
+          "short": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+              "text": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.417,
+          "regions": [
+            "us"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+          "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+          "short": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+          "reports": [
+            {
+              "source": "NPR",
+              "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+              "text": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship."
+            }
+          ],
+          "outlets": [
+            "npr"
+          ],
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.332,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "Did Cuba\u2019s drones really pose a direct threat to the US? Observers are not so sure",
+          "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
+          "summary": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba could pose a direct threat to the US homeland, with one of those shown in photographs released by Washington appearing to be a Chinese commercial drone available online as an\u2026",
+          "short": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba could pose a direct threat to the US homeland, with\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Did Cuba\u2019s drones really pose a direct threat to the US? Observers are not so sure",
+              "text": "Military analysts have questioned whether the drones the United States says it destroyed in Cuba could pose a direct threat to the US homeland, with one of those shown in photographs released by Washington appearing to be a Chinese commercial drone available online as an\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 7.937,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ],
+      "why": "The US push for Venezuela's oil could shift oil prices and energy shares within weeks."
+    },
+    {
+      "key": "eu",
+      "label": "Europe",
+      "story": {
+        "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+        "summary": "Michael Shanks says government is \u2018facing a line in the sand\u2019 as decision on Rosebank oilfield approaches",
+        "short": "Michael Shanks says government is \u2018facing a line in the sand\u2019 as decision on Rosebank oilfield approaches",
+        "reports": [
+          {
+            "source": "The Guardian",
+            "title": "UK must break reliance on fossil fuels, energy minister says ahead of Rosebank decision",
+            "text": "Michael Shanks says government is \u2018facing a line in the sand\u2019 as decision on Rosebank oilfield approaches"
+          }
+        ],
+        "outlets": [
+          "guardian"
+        ],
+        "links": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister"
+          }
+        ],
+        "published": "Dec 29",
+        "score": 8.395,
+        "regions": [
+          "eu"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [],
+        "in_title": [
+          "eu",
+          "geopolitics"
+        ],
+        "where": "eu",
+        "skip": false,
+        "label": "Europe"
+      },
+      "more": [
+        {
+          "title": "UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+          "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years",
+          "short": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed",
+              "text": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.346,
+          "regions": [
+            "eu"
+          ],
+          "topics": [
+            "markets",
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "ai_tech",
+            "markets"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "How did Germany end up importing more machinery from China than it exports?",
+          "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports",
+          "summary": "For years, China\u2019s manufacturing sector was known for its ability to produce vast amounts of cheap, low-end goods, while Germany\u2019s was synonymous with high-end engineering and precision manufacturing \u2013 with machinery exports serving as a pillar of its economy. But that dynamic appears to be\u2026",
+          "short": "For years, China\u2019s manufacturing sector was known for its ability to produce vast amounts of cheap, low-end goods, while Germany\u2019s was synonymous with high-end engineering\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "How did Germany end up importing more machinery from China than it exports?",
+              "text": "For years, China\u2019s manufacturing sector was known for its ability to produce vast amounts of cheap, low-end goods, while Germany\u2019s was synonymous with high-end engineering and precision manufacturing \u2013 with machinery exports serving as a pillar of its economy. But that dynamic appears to be\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/global-economy/article/3379563/how-did-germany-end-importing-more-machinery-china-it-exports"
+            }
+          ],
+          "published": "Dec 28",
+          "score": 7.333,
+          "regions": [
+            "eu",
+            "china"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "eu",
+            "china",
+            "markets"
+          ],
+          "where": "eu",
+          "skip": false,
+          "label": "Europe"
+        }
+      ],
+      "why": "The Rosebank decision could change UK oil investment and energy shares in the coming weeks."
+    },
+    {
+      "key": "china",
+      "label": "China",
+      "story": {
+        "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+        "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+        "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a \u201csupernode\u201d system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing\u2019s push to develop domestic alternatives to Nvidia hardware. Speaking at the company\u2019s annual\u2026",
+        "short": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a \u201csupernode\u201d system designed to train massive 10-trillion-parameter models\u2026",
+        "reports": [
+          {
+            "source": "South China Morning Post",
+            "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+            "text": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a \u201csupernode\u201d system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing\u2019s push to develop domestic alternatives to Nvidia hardware. Speaking at the company\u2019s annual\u2026"
+          }
+        ],
+        "outlets": [
+          "scmp"
+        ],
+        "links": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+          }
+        ],
+        "published": "Dec 29",
+        "score": 8.458,
+        "regions": [
+          "china",
+          "us"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "us",
+          "china",
+          "ai_tech"
+        ],
+        "where": "china",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
+          "summary": "When Chinese electric vehicle companies first began expanding into overseas markets, exporters struggled to find enough vessels to ship their cars. But today, those same vehicles are increasingly transported on Chinese-built ships operated by domestic companies.",
+          "short": "When Chinese electric vehicle companies first began expanding into overseas markets, exporters struggled to find enough vessels to ship their cars. But today, those same\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+              "text": "When Chinese electric vehicle companies first began expanding into overseas markets, exporters struggled to find enough vessels to ship their cars. But today, those same vehicles are increasingly transported on Chinese-built ships operated by domestic companies."
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.458,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "markets"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "China"
+        },
+        {
+          "title": "China\u2019s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
+          "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+          "summary": "One of China\u2019s brightest physicists, whose work and influence helped turn Wuhan\u2019s Optics Valley into a pillar of Beijing\u2019s push for chip self-reliance, is under investigation. Xu Hongxing, president of the Henan Academy of Sciences, is suspected of \u201cserious violations of discipline and law\u201d, authorities\u2026",
+          "short": "One of China\u2019s brightest physicists, whose work and influence helped turn Wuhan\u2019s Optics Valley into a pillar of Beijing\u2019s push for chip self-reliance, is under\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "China\u2019s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
+              "text": "One of China\u2019s brightest physicists, whose work and influence helped turn Wuhan\u2019s Optics Valley into a pillar of Beijing\u2019s push for chip self-reliance, is under investigation. Xu Hongxing, president of the Henan Academy of Sciences, is suspected of \u201cserious violations of discipline and law\u201d, authorities\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.416,
+          "regions": [
+            "china",
+            "us"
+          ],
+          "topics": [
+            "ai_tech",
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+          "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+          "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+          "short": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for\u2026",
+          "reports": [
+            {
+              "source": "The New York Times",
+              "title": "The Start of the Affair: Jensen Huang, Alice Huang and China\u2019s Chip Pipeline",
+              "text": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China."
+            }
+          ],
+          "outlets": [
+            "nyt"
+          ],
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+            }
+          ],
+          "published": "Dec 29",
+          "score": 8.334,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "A Chinese AI chip maker's new system could accelerate domestic alternatives to Nvidia and affect chip supply-chain expectations."
+    }
+  ],
+  "stories": [
+    {
+      "title": "The U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
+      "summary": "Our reporter discusses why the attack happened and what could come next.",
+      "short": "Our reporter discusses why the attack happened and what could come next.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Why has the US launched an attack on Cuba?",
+          "text": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
+        },
+        {
+          "source": "CBC News",
+          "title": "Trump faces pressure to provide evidence Cuba posed enough threat to justify strikes",
+          "text": "The White House faces renewed pressure to provide evidence that Cuba posed a threat to the United States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint."
+        },
+        {
+          "source": "The Guardian",
+          "title": "First Thing: Cuba says \u2018nobody here surrenders\u2019 as Trump threatens further attacks",
+          "text": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for \u2018unintentional\u2019 missile incident"
+        },
+        {
+          "source": "The New York Times",
+          "title": "The U.S. Attack on Cuba",
+          "text": "Our reporter discusses why the attack happened and what could come next."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "guardian",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/trumps-faces-mounting-questions-cuba-9.7476144"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 19.484,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Unclear What Comes Next for Cuba\u2019s Leaders",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+      "summary": "After Nicol\u00e1s Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba\u2019s Communist leaders would soon follow. They are hanging on.",
+      "short": "After Nicol\u00e1s Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba\u2019s Communist leaders would soon follow. They are hanging on.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "text": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+          "text": "In today\u2019s newsletter: After US air strikes on Cuba\u2019s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Unclear What Comes Next for Cuba\u2019s Leaders",
+          "text": "After Nicol\u00e1s Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba\u2019s Communist leaders would soon follow. They are hanging on."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "What happens to US diplomats in Havana after Cuba cut ties?",
+          "text": "Cuba\u2019s severance of diplomatic ties after overnight US air strikes has raised the prospect of an evacuation of the US embassy in Havana, potentially giving American staff a short window to close the mission and leave the island. With the US Federal Aviation Administration barring\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "guardian",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379632/what-happens-us-diplomats-havana-after-cuba-cut-ties"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 17.556,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "U.S. strike on Cuba draws global criticism",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+      "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "short": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "US strikes on Cuba draw global concern",
+          "text": ""
+        },
+        {
+          "source": "NPR",
+          "title": "U.S. strike on Cuba draws global criticism",
+          "text": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "et",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-strikes-cuba-canada-brazil-mexico-eu-and-african-union-urge-restraint/articleshow/137127356.cms"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 14.452,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "short": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any\u2026",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+          "text": "Hundreds gather in Sydney on Tuesday night chanting \u2018no war on Cuba\u2019, as Anthony Albanese criticises US action"
+        },
+        {
+          "source": "NPR",
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "text": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Cuba Military Strikes Divide 2028 Presidential Hopefuls",
+          "text": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided."
+        }
+      ],
+      "outlets": [
+        "guardian",
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 14.193,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+      "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+      "short": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+          "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire."
+        },
+        {
+          "source": "NPR",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Gaza war death toll hits 75,000, health ministry says",
+          "text": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza\u2019s health ministry said on Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire. Israel says that it is targeting\u2026"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 13.579,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+      "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785",
+      "summary": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
+      "short": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+          "text": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said."
+        },
+        {
+          "source": "The Guardian",
+          "title": "A rare near-apology from Putin \u2013 but was Finland incursion really an accident?",
+          "text": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 10.904,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "short": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "text": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Visual Analysis Undercuts Trump\u2019s Claim That Cuban Drones Were a Threat",
+          "text": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 10.734,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Ronaldo has a message for the world leaders",
+      "url": "https://economictimes.indiatimes.com/news/sports/football/cristiano-ronaldo-urges-world-leaders-to-stop-wars-the-world-needs-peace/articleshow/137126043.cms",
+      "summary": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+      "short": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Ronaldo has a message for the world leaders",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "Here\u2019s What World Leaders Are Saying About the U.S. Strike on Cuba",
+          "text": "Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law."
+        }
+      ],
+      "outlets": [
+        "et",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/sports/football/cristiano-ronaldo-urges-world-leaders-to-stop-wars-the-world-needs-peace/articleshow/137126043.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
+        }
+      ],
+      "published": "Dec 28",
+      "score": 10.728,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "short": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "text": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+        },
+        {
+          "source": "NPR",
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "text": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "npr"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 10.541,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "How did Chinese social media users respond to the US air strike on Cuba?",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba",
+      "summary": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the same time, some commenters have suggested that Beijing should go beyond diplomatic condemnation to support partner countries facing military pressure\u2026",
+      "short": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the\u2026",
+      "reports": [
+        {
+          "source": "South China Morning Post",
+          "title": "How did Chinese social media users respond to the US air strike on Cuba?",
+          "text": "Chinese social media has been flooded with condemnation of Washington and expressions of solidarity with Havana after the US military strikes on Cuba. At the same time, some commenters have suggested that Beijing should go beyond diplomatic condemnation to support partner countries facing military pressure\u2026"
+        }
+      ],
+      "outlets": [
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379657/how-did-chinese-social-media-users-respond-us-air-strike-cuba"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 8.657,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "china",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Thu)",
+        "change_pct": 0.71,
+        "date": "2026-12-24",
+        "date_text": "Thu Dec 24",
+        "close": 7430.93,
+        "close_text": "7,430.93",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Mon)",
+        "change_pct": -0.11,
+        "date": "2026-12-28",
+        "date_text": "Mon Dec 28",
+        "close": 50481.92,
+        "close_text": "50,481.92",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Mon)",
+        "change_pct": -0.38,
+        "date": "2026-12-28",
+        "date_text": "Mon Dec 28",
+        "close": 25090.63,
+        "close_text": "25,090.63",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Mon)",
+        "change_pct": -0.49,
+        "date": "2026-12-28",
+        "date_text": "Mon Dec 28",
+        "close": 59947.27,
+        "close_text": "59,947.27",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,430.93",
+        "note": "5.0% below 52-week high",
+        "date_text": "Dec 24"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$93.05",
+        "note": "+1.1%",
+        "date_text": "Dec 22"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "note": "0.0% (stronger yen)",
+        "date_text": "Dec 24"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.04%",
+        "note": "+1 bp",
+        "date_text": "Dec 24"
+      }
+    ],
+    "headline": "Thursday was green. Monday was red.",
+    "caption": "Latest daily closes: S&P 500 on Thu Dec 24; Nasdaq and Dow and Nikkei on Mon Dec 28. Best: S&P 500 +0.71%. Worst: Nikkei \u22120.49%.",
+    "as_of": "2026-12-28"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-23",
+        "close": 7237.17
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.09
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.78
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.49
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44
+      },
+      {
+        "date": "2026-12-24",
+        "close": 7430.93
+      }
+    ],
+    "change_pct": 2.68,
+    "headline": "S&P 500 up 2.7% in a month",
+    "caption": "Daily closes, Nov 23 to Dec 24. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 28",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 23",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 23",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 28",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 24 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22120.38%",
+      "sub": "Nasdaq \u22120.38% \u00b7 Dec 28",
+      "text": "Nasdaq: 25,090.63, \u22120.38% vs the previous reading (Mon Dec 28)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 +0.71%",
+      "sub": "S&P 500 +0.71% \u00b7 Dec 24",
+      "text": "S&P 500: 7,430.93, +0.71% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.11%",
+      "sub": "Dow \u22120.11% \u00b7 Dec 28",
+      "text": "Dow: 50,481.92, \u22120.11% vs the previous reading (Mon Dec 28)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei \u22120.49%",
+      "sub": "Nikkei \u22120.49% \u00b7 Dec 28",
+      "text": "Nikkei: 59,947.27, \u22120.49% vs the previous reading (Mon Dec 28)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $93.05",
+      "sub": "Brent $93.05 \u00b7 Dec 22",
+      "text": "Brent oil: $93.05, +1.1% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.83",
+      "sub": "Yen per $ 161.83 \u00b7 Dec 24",
+      "text": "Yen per dollar: 161.83, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.04%",
+      "sub": "10-yr yield 5.04% \u00b7 Dec 24",
+      "text": "10-yr Treasury: 5.04%, +1 bp vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.85%",
+      "sub": "2-yr yield 4.85% \u00b7 Dec 24",
+      "text": "2-yr Treasury: 4.85%, \u22121 bp vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.21%",
+      "sub": "30-yr mortgage 7.21% \u00b7 Dec 24",
+      "text": "30-yr US mortgage rate: 7.21%, +6 bp vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.37",
+      "sub": "Dollar index 125.37 \u00b7 Dec 24",
+      "text": "Broad US dollar index: 125.37, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Dec 24",
+      "text": "Canadian dollars per US dollar: 1.43, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.84",
+      "sub": "Rupees per $ 92.84 \u00b7 Dec 24",
+      "text": "Rupees per US dollar: 92.84, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 28); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 23); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.75%",
+      "sub": "ECB 2.75%",
+      "text": "ECB (deposit rate) policy rate 2.75% (as of Dec 28); last move: hike 0.25 pt effective Dec 23"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA +0.01%",
+      "sub": "NVDA +0.01% \u00b7 Dec 28",
+      "text": "Nvidia (NVDA) stock: $141.85, +0.01% on the day (Dec 28)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22120.94%",
+      "sub": "GOOGL \u22120.94% \u00b7 Dec 28",
+      "text": "Alphabet (GOOGL) stock: $290.16, \u22120.94% on the day (Dec 28)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22121.06%",
+      "sub": "META \u22121.06% \u00b7 Dec 28",
+      "text": "Meta (META) stock: $729.11, \u22121.06% on the day (Dec 28)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22120.06%",
+      "sub": "AMZN \u22120.06% \u00b7 Dec 28",
+      "text": "Amazon (AMZN) stock: $274.04, \u22120.06% on the day (Dec 28)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX +0.61%",
+      "sub": "AMPX +0.61% \u00b7 Dec 28",
+      "text": "Amprius (AMPX) stock: $8.28, +0.61% on the day (Dec 28)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 15 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Jan 22, 2027",
+        "in": "in 24 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Jan 21\u201322. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for January (Feb 11, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Venezuela oil push",
+        "detail": "Oil riches scramble",
+        "tone": "risk",
+        "title": "Inside Trump's scramble for Venezuela's oil riches",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
+        "outlets": [
+          "The Economic Times"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "China AI chip push",
+        "detail": "Moore Threads unveils system",
+        "tone": "risk",
+        "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+        "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "AI graduate job cuts",
+        "detail": "Recruiter sees fewer roles",
+        "tone": "bad",
+        "title": "UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "outlets": [
+          "The Guardian"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "oil_prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $93.05 \u00b7 Dec 22"
+      },
+      {
+        "id": "ai_chip_supply",
+        "label": "AI chip supply",
+        "fact": "NVDA",
+        "sub": "NVDA +0.01% \u00b7 Dec 28"
+      },
+      {
+        "id": "ai_automation",
+        "label": "AI automation",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "tech",
+        "label": "Your tech stocks",
+        "sub": "NVDA, GOOGL, META, AMZN, AMPX",
+        "measure": "the value of these stocks",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "down",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 3,
+        "why": "Political pressure on Venezuela's oil sector raises crude prices, which feed directly into gasoline at the pump.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "oil_prices",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Higher crude prices raise freight and shipping fuel costs, pushing up the prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "oil_prices",
+        "lands": "loans",
+        "weight": 2,
+        "why": "Higher crude prices keep inflation expectations elevated, delaying central-bank easing and holding mortgage and credit rates up.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ai_chip_supply",
+        "lands": "tech",
+        "weight": 2,
+        "why": "Chinese domestic GPUs and supernode systems challenge Nvidia's pricing power, weighing on future chip sales.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "ai_chip_supply",
+        "lands": "goods",
+        "weight": 1,
+        "why": "More Chinese AI chip capacity eases global accelerator scarcity, lowering hardware costs embedded in imported electronics.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e3",
+        "channel": "ai_automation",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "AI adoption is cutting entry-level vacancies at a major recruiter, signaling weaker hiring across similar markets.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "ai_automation",
+        "lands": "loans",
+        "weight": 1,
+        "why": "Weaker graduate hiring could cool wage growth and inflation, allowing central banks to reduce rates and lower borrowing costs.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "Venezuela oil push \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Venezuela oil push \u2192 Oil prices \u2192 Prices of imported goods (notable)",
+      "Venezuela oil push \u2192 Oil prices \u2192 Borrowing costs (notable)",
+      "China AI chip push \u2192 AI chip supply \u2192 Your tech stocks (notable)",
+      "China AI chip push \u2192 AI chip supply \u2192 Prices of imported goods (minor)",
+      "AI graduate job cuts \u2192 AI automation \u2192 Jobs and wages (notable)",
+      "AI graduate job cuts \u2192 AI automation \u2192 Borrowing costs (minor)"
+    ],
+    "how": [
+      {
+        "event": "Venezuela oil push",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Political pressure on Venezuela's oil sector raises crude prices, which feed directly into gasoline at the pump.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Venezuela oil push",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Prices of imported goods",
+        "why": "Higher crude prices raise freight and shipping fuel costs, pushing up the prices of imported goods.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Venezuela oil push",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Borrowing costs",
+        "why": "Higher crude prices keep inflation expectations elevated, delaying central-bank easing and holding mortgage and credit rates up.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "China AI chip push",
+        "tone": "risk",
+        "channel": "AI chip supply",
+        "lands": "Your tech stocks",
+        "why": "Chinese domestic GPUs and supernode systems challenge Nvidia's pricing power, weighing on future chip sales.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "China AI chip push",
+        "tone": "risk",
+        "channel": "AI chip supply",
+        "lands": "Prices of imported goods",
+        "why": "More Chinese AI chip capacity eases global accelerator scarcity, lowering hardware costs embedded in imported electronics.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "AI graduate job cuts",
+        "tone": "bad",
+        "channel": "AI automation",
+        "lands": "Jobs and wages",
+        "why": "AI adoption is cutting entry-level vacancies at a major recruiter, signaling weaker hiring across similar markets.",
+        "direction": "down",
+        "effect": "bad"
+      },
+      {
+        "event": "AI graduate job cuts",
+        "tone": "bad",
+        "channel": "AI automation",
+        "lands": "Borrowing costs",
+        "why": "Weaker graduate hiring could cool wage growth and inflation, allowing central banks to reduce rates and lower borrowing costs.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6292,
+      "output_tokens": 17694
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "198 articles from 7 outlets, published Mon 7:00 a.m. to Tue 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,292 tokens in, 17,694 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,430.93",
+        "change": "+2.7%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 2.6772896035328757,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 7237.17
+          },
+          {
+            "date": "2026-11-24",
+            "close": 7201.09
+          },
+          {
+            "date": "2026-11-25",
+            "close": 7182.78
+          },
+          {
+            "date": "2026-11-27",
+            "close": 7297.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7378.44
+          },
+          {
+            "date": "2026-12-24",
+            "close": 7430.93
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "25,090.63",
+        "change": "+4.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 28",
+        "since_text": "Nov 27",
+        "size": 3.983215566008417,
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 24129.5
+          },
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          },
+          {
+            "date": "2026-12-23",
+            "close": 25028.96
+          },
+          {
+            "date": "2026-12-24",
+            "close": 25187.15
+          },
+          {
+            "date": "2026-12-28",
+            "close": 25090.63
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$93.05",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 2.0285087719298183,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          },
+          {
+            "date": "2026-12-16",
+            "close": 85.39
+          },
+          {
+            "date": "2026-12-17",
+            "close": 92.59
+          },
+          {
+            "date": "2026-12-18",
+            "close": 90.39
+          },
+          {
+            "date": "2026-12-21",
+            "close": 92.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 93.05
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "change": "+1.6%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 1.6009542943244672,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          },
+          {
+            "date": "2026-12-21",
+            "close": 161.66
+          },
+          {
+            "date": "2026-12-22",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-23",
+            "close": 161.89
+          },
+          {
+            "date": "2026-12-24",
+            "close": 161.83
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.04%",
+        "change": "+12 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 1.2,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 4.92
+          },
+          {
+            "date": "2026-11-24",
+            "close": 4.91
+          },
+          {
+            "date": "2026-11-25",
+            "close": 4.85
+          },
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-23",
+            "close": 5.03
+          },
+          {
+            "date": "2026-12-24",
+            "close": 5.04
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Nasdaq, up 4.0%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-29",
+    "today": "2026-12-29",
+    "end": "2027-03-14",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-29",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-29",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-29",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ],
+          [
+            "2026-12-23",
+            2.75
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.85,
+      "label": "2-yr yield 4.85%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.85% on Dec 24) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$141.85",
+        "change": "+0.01%",
+        "dir": "up",
+        "date_text": "Dec 28",
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 150.49
+          },
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          },
+          {
+            "date": "2026-12-23",
+            "close": 140.81
+          },
+          {
+            "date": "2026-12-24",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-25",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-28",
+            "close": 141.85
+          }
+        ],
+        "month": "\u22125.7%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$290.16",
+        "change": "\u22120.94%",
+        "dir": "down",
+        "date_text": "Dec 28",
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 274.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          },
+          {
+            "date": "2026-12-23",
+            "close": 289.42
+          },
+          {
+            "date": "2026-12-24",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-25",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-28",
+            "close": 290.16
+          }
+        ],
+        "month": "+5.5%",
+        "stories": [
+          {
+            "title": "Google pranksters trick tourists into visiting \u2018puddle\u2019 in Manchester",
+            "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester"
+          }
+        ],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$729.11",
+        "change": "\u22121.06%",
+        "dir": "down",
+        "date_text": "Dec 28",
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 628.96
+          },
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          },
+          {
+            "date": "2026-12-23",
+            "close": 730.22
+          },
+          {
+            "date": "2026-12-24",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-25",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-28",
+            "close": 729.11
+          }
+        ],
+        "month": "+15.9%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$274.04",
+        "change": "\u22120.06%",
+        "dir": "down",
+        "date_text": "Dec 28",
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 254.12
+          },
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          },
+          {
+            "date": "2026-12-23",
+            "close": 273.24
+          },
+          {
+            "date": "2026-12-24",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-25",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-28",
+            "close": 274.04
+          }
+        ],
+        "month": "+7.8%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.28",
+        "change": "+0.61%",
+        "dir": "up",
+        "date_text": "Dec 28",
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 6.16
+          },
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7.99
+          },
+          {
+            "date": "2026-12-24",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-25",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-28",
+            "close": 8.28
+          }
+        ],
+        "month": "+34.4%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why exporters build their own ships",
+    "steps": [
+      {
+        "label": "Export boom",
+        "detail": "Chinese electric vehicle exporters expanded overseas faster than they could find vessels to ship cars."
+      },
+      {
+        "label": "Ship shortage",
+        "detail": "Scarce car carriers raise freight costs and give shipowners more power over exporters."
+      },
+      {
+        "label": "Domestic yards",
+        "detail": "Chinese shipyards then captured 94% of global car carrier orders as exports grew."
+      },
+      {
+        "label": "Control at home",
+        "detail": "Those vehicles increasingly travel on Chinese-built ships operated by domestic companies."
+      }
+    ],
+    "explain": "An export boom can stall when the ships needed to move goods are scarce. Whoever owns those ships can raise prices or refuse cargo. Exporters can reduce that leverage by supporting domestic shipyards and carriers. When both grow together, the exporting country gains more control over freight costs, delivery timing and access to foreign buyers.",
+    "today": "Chinese shipyards have captured 94% of global car carrier orders as electric vehicle exports fuel demand for Chinese-built, domestically operated vessels.",
+    "remember": "Whoever owns the scarce link in a supply chain sets the terms.",
+    "story": {
+      "title": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 39
+  },
+  "lead": {
+    "question": "Does the Cuba strike stay contained or escalate?",
+    "bull": {
+      "headline": "Strike stays contained, risk appetite holds",
+      "points": [
+        "If the strike remains a single episode and no retaliation follows, market risk appetite may recover.",
+        "If oil shipping stays undisturbed, energy costs may not add to inflation worries.",
+        "If doubts about the drone threat persist, the case for wider military action weakens."
+      ]
+    },
+    "bear": {
+      "headline": "Escalation turns into market shock",
+      "points": [
+        "If Cuba or its allies retaliate, investors may demand a risk premium and sell technology stocks.",
+        "If the conflict draws in larger powers, oil and shipping costs could rise.",
+        "If the campaign widens, sustained uncertainty may weigh on valuations and spending plans."
+      ]
+    },
+    "watch": "Watch whether the strike is followed by retaliation and whether oil or shipping markets show stress beyond the initial attack.",
+    "story": {
+      "title": "The U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Guardian",
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 3,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Anthropic removes Claude feature that silently scanned your devices",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "outlets": [
+              "The Verge"
+            ]
+          },
+          {
+            "title": "CUHK launches AI platform to boost gut health research and find better probiotics",
+            "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379685/cuhk-launches-ai-platform-boost-gut-health-research-and-find-better-probiotics",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Ant Group\u2019s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "Megaspeed charges spotlight Singapore\u2019s powers to police AI chip trade",
+            "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade",
+            "outlets": [
+              "The Guardian",
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "China\u2019s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
+            "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "jobs",
+        "label": "Jobs and hiring",
+        "items": [
+          {
+            "title": "UK jobs being \u2018devoured\u2019 by AI, says boss of recruitment firm Reed",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+            "outlets": [
+              "The Guardian"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "157 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 29",
+      "status": "Russia resumes strikes after Christmas truce; Putin blames missile incursion into Finland on malfunction; Ukraine hails homegrown missile strike.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Reject extending the Christmas truce; approve Arctic gas production for export to China.",
+          "leverage": "Missile strikes on Kyiv, Zaporizhzhia and Odesa; Arctic gas production.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Two-week truce extension; prisoner returns; reject claim Ukraine does not want peace.",
+          "leverage": "Strikes on Russian targets; homegrown ballistic and cruise missiles; special forces and drone teams abroad.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+            }
+          ]
+        },
+        {
+          "name": "Trump administration",
+          "wants": "Three holiday-season truces between Russia and Ukraine.",
+          "leverage": "Negotiated the Christmas truce that took effect.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            }
+          ]
+        },
+        {
+          "name": "UK government",
+          "wants": "Speed up handing frozen Russian sovereign assets to Kyiv.",
+          "leverage": "\u00a3223bn in frozen Russian sovereign funds.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Dec 29",
+      "status": "Gaza death toll reaches 75,000; Israel kills Hezbollah commander in Lebanon; Netanyahu-led protests test new government.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "Disarm Hamas within 90 days; strike Hezbollah leadership; reset US ties; no immediate new Iran action.",
+          "leverage": "Military strikes, including killing Hezbollah\u2019s top military commander near Beirut; 90-day ultimatum; proposed US arms package.",
+          "red_line": "Will not accept Hamas remaining armed after 90 days.",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans.",
+          "leverage": "Mass protests; longest sit-in yet outside Beirut airport; 30 flights stalled.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Turkey has placed its chief, Khalil al-Hayya, under protection.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+            }
+          ]
+        },
+        {
+          "name": "Pro-Netanyahu protesters",
+          "wants": "Keep protesting until new Israeli government falls.",
+          "leverage": "Mass street protests; highway blockades; clashes with police.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-29"
+    },
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Dec 29",
+      "status": "Iran dismisses US talks proposal; Trump says no immediate new Iran action; US blockade cuts crude exports; South Korea expands Hormuz mission.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Dismiss talks proposal; vow revenge for Iraq strike; retaliate for Australia\u2019s Revolutionary Guards classification.",
+          "leverage": "Iranian drones used in attacks on US forces; classifying Australian navy as terrorist organisation.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Seek direct talks with Iran; no immediate plan for new military action; reset ties with Israel.",
+          "leverage": "Economic blockade has stopped almost all Iranian crude sales; strike in Iraq reported by Axios.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "wants": "Reset Israel-US ties; Iran high on agenda in Trump meeting.",
+          "leverage": "Hawkish moves, targeted killings and proposed US arms package.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+            }
+          ]
+        },
+        {
+          "name": "Gulf states",
+          "wants": "Protect emerging AI infrastructure as Iranian drones and US politics test Gulf ambitions.",
+          "leverage": "Not in recent coverage",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-29"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 2,
+      "articles": 2,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 5,
+      "articles": 7,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 2,
+      "impact": 1
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 5,
+      "articles": 7,
+      "impact": 2
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 13,
+        "question": "Will the S&P 500 close higher on Fri Jan 1 than its last close (7,378.44 on Dec 23)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 14,
+        "question": "Will Brent oil close higher on Fri Jan 1 than its last close (93.05 on Dec 22)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 25,187.15 on Dec 24, against 24,420.18 on Dec 17.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 90.39 on Dec 18, against 101.36 on Dec 8.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 7
+    },
+    "is_question_day": false
+  },
+  "concept_count": 39,
+  "built_line": "Built from 229 articles published Mon 7:00 a.m. to Tue 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (59,328 tokens) from those sources only; code rejects any number they don't contain."
+}
