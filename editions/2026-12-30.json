@@ -1,0 +1,2975 @@
+{
+  "date": "2026-12-30",
+  "date_long": "Wednesday, December 30, 2026",
+  "number": 49,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Tue 7:00 a.m. to Wed 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 966,
+  "five": [
+    {
+      "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
+      "summary": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is due to take\u2026",
+      "short": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+          "text": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is due to take\u2026"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+          "text": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 14.956,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Hours before a U.S.-backed new year truce, Russian strikes killed at least one person and cut power across at least nine regions; Ukraine also struck."
+    },
+    {
+      "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+      "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr.",
+      "short": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
+          "text": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+          "text": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7476902"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 11.326,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Trump meets his Shield of the Americas coalition in Florida after U.S. strikes on Cuba divided regional leaders; the meeting is a loyalty test."
+    },
+    {
+      "title": "Meta AI chief Wang apologises over ableist slur",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms",
+      "summary": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published excerpts from a private meeting he attended last summer. \u201cWe\u2019re such retards.",
+      "short": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Meta AI chief Wang apologises over ableist slur",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Meta AI chief Wang apologises for language after \u2018humans are so stupid\u2019 leak",
+          "text": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published excerpts from a private meeting he attended last summer. \u201cWe\u2019re such retards."
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 10.238,
+      "regions": [],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "Tech",
+      "situation": "Meta AI head Alexandr Wang apologised Tuesday after the New York Times published excerpts from a private meeting where he used an ableist slur."
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "short": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "text": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Putin Apologized for Missile Over Finland. Here\u2019s What We Know.",
+          "text": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 9.585,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Finland\u2019s president Alexander Stubb told the BBC that Vladimir Putin apologised for a downed Russian missile; the rare apology has unsettled Finland amid European tension."
+    },
+    {
+      "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland\u2019s Forced Adoptions, Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html",
+      "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children.",
+      "short": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Adoption rights campaigner Philomena Lee dies",
+          "text": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland\u2019s Forced Adoptions, Dies at 93",
+          "text": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 9.491,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe",
+      "situation": "Philomena Lee, whose search for the son she was forced to give up inspired the film Philomena and real-world change, has died at 93."
+    }
+  ],
+  "regions": [],
+  "stories": [
+    {
+      "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
+      "summary": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is due to take\u2026",
+      "short": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "text": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+        },
+        {
+          "source": "CBC News",
+          "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+          "text": "Russian missile and drone \u200cattacks across Ukraine have killed at least one person and knocked out power in the capital and several other regions on Wednesday, while Ukraine launched its own deadly strikes, just hours before a U.S.-backed new year ceasefire is due to take\u2026"
+        },
+        {
+          "source": "The New York Times",
+          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+          "text": "At least nine regions of the country reported major power cuts as Russia tries to break the backs of cities by shutting off the heat and electricity."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 14.956,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+      "summary": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr.",
+      "short": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr.",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Trump meets Shield of the Americas leaders day after Cuba strikes | Hanomansing Live",
+          "text": "U.S. President Donald Trump is bringing together members of his Shield of the Americas coalition, a day after U.S. military strikes on the communist island exposed deep divisions across the Western Hemisphere."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+          "text": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr."
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/player/play/9.7476902"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 11.326,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+      "summary": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered Cuba little beyond words.",
+      "short": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack, but offered\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 10.895,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Meta AI chief Wang apologises over ableist slur",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms",
+      "summary": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published excerpts from a private meeting he attended last summer. \u201cWe\u2019re such retards.",
+      "short": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "Meta AI chief Wang apologises over ableist slur",
+          "text": ""
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Meta AI chief Wang apologises for language after \u2018humans are so stupid\u2019 leak",
+          "text": "Meta\u2019s chief of artificial intelligence Alexandr Wang apologised on Tuesday for using an ableist slur and other \u201cprovocative\u201d language after The New York Times published excerpts from a private meeting he attended last summer. \u201cWe\u2019re such retards."
+        }
+      ],
+      "outlets": [
+        "et",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 10.238,
+      "regions": [],
+      "topics": [
+        "ai_tech"
+      ],
+      "places": [],
+      "in_title": [
+        "ai_tech"
+      ],
+      "where": null,
+      "skip": false,
+      "label": "Tech"
+    },
+    {
+      "title": "Ripple Effects From the Cuba Strikes",
+      "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "summary": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+      "short": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "text": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Ripple Effects From the Cuba Strikes",
+          "text": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia."
+        }
+      ],
+      "outlets": [
+        "npr",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 10.225,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "short": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "text": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Putin Apologized for Missile Over Finland. Here\u2019s What We Know.",
+          "text": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+        }
+      ],
+      "published": "Dec 29",
+      "score": 9.585,
+      "regions": [],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland\u2019s Forced Adoptions, Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html",
+      "summary": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children.",
+      "short": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Adoption rights campaigner Philomena Lee dies",
+          "text": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland\u2019s Forced Adoptions, Dies at 93",
+          "text": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 9.491,
+      "regions": [
+        "eu"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "eu"
+      ],
+      "where": "eu",
+      "skip": false,
+      "label": "Europe"
+    },
+    {
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "short": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "text": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
+        },
+        {
+          "source": "CBC News",
+          "title": "South Korea set to end year without any foreign adoptions for 1st time in decades",
+          "text": "South Korea is set to end 2026 without sending a single child abroad for adoption, a first in seven decades, government officials said Tuesday, as it moves to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/south-korea-foreign-adoptions-drop-9.7476363"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 9.201,
+      "regions": [
+        "korea_taiwan"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "korea_taiwan"
+      ],
+      "where": "korea_taiwan",
+      "skip": false,
+      "label": "Korea/Taiwan"
+    },
+    {
+      "title": "India's 10 biggest news stories of 2026",
+      "url": "https://economictimes.indiatimes.com/news/india/indias-10-biggest-news-stories-of-2026-bjps-bengal-victory-neet-paper-leak-t20-world-cup-glory-7-other-major-events-in-space-technology-trade-more/articleshow/137161479.cms",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "short": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "text": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes."
+        },
+        {
+          "source": "The Economic Times",
+          "title": "India's 10 biggest news stories of 2026",
+          "text": ""
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "et"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/india/indias-10-biggest-news-stories-of-2026-bjps-bengal-victory-neet-paper-leak-t20-world-cup-glory-7-other-major-events-in-space-technology-trade-more/articleshow/137161479.cms"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 9.098,
+      "regions": [
+        "india"
+      ],
+      "topics": [],
+      "places": [],
+      "in_title": [
+        "india"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Trump claims Rubio held \u2018good talks\u2019 with Cuba as world warns against fresh strikes \u2013 live updates",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "summary": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba\u2019s weapons could have come from Iran",
+      "short": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba\u2019s weapons could have come from Iran",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Trump claims Rubio held \u2018good talks\u2019 with Cuba as world warns against fresh strikes \u2013 live updates",
+          "text": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba\u2019s weapons could have come from Iran"
+        }
+      ],
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+        }
+      ],
+      "published": "Dec 30",
+      "score": 8.984,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei",
+        "change_pct": 1.35,
+        "date": "2026-12-29",
+        "date_text": "Tue Dec 29",
+        "close": 60755.81,
+        "close_text": "60,755.81",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow",
+        "change_pct": -0.05,
+        "date": "2026-12-29",
+        "date_text": "Tue Dec 29",
+        "close": 50455.94,
+        "close_text": "50,455.94",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500",
+        "change_pct": -0.34,
+        "date": "2026-12-29",
+        "date_text": "Tue Dec 29",
+        "close": 7393.4,
+        "close_text": "7,393.40",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq",
+        "change_pct": -0.61,
+        "date": "2026-12-29",
+        "date_text": "Tue Dec 29",
+        "close": 24936.33,
+        "close_text": "24,936.33",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,393.40",
+        "note": "5.4% below 52-week high",
+        "date_text": "Dec 29"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$93.05",
+        "note": "+1.1%",
+        "date_text": "Dec 22"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "note": "0.0% (stronger yen)",
+        "date_text": "Dec 24"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.04%",
+        "note": "0 bp",
+        "date_text": "Dec 28"
+      }
+    ],
+    "headline": "Tuesday was mixed.",
+    "caption": "Latest daily closes: Nasdaq and S&P 500 and Dow and Nikkei on Tue Dec 29. Best: Nikkei +1.35%. Worst: Nasdaq \u22120.61%.",
+    "as_of": "2026-12-29"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44
+      },
+      {
+        "date": "2026-12-24",
+        "close": 7430.93
+      },
+      {
+        "date": "2026-12-28",
+        "close": 7418.97
+      },
+      {
+        "date": "2026-12-29",
+        "close": 7393.4
+      }
+    ],
+    "change_pct": 0.66,
+    "headline": "S&P 500 up 0.7% in a month",
+    "caption": "Daily closes, Nov 30 to Dec 29. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 29",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 28",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 23",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 29",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22, 2027",
+        "in": "in 23 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22120.61%",
+      "sub": "Nasdaq \u22120.61% \u00b7 Dec 29",
+      "text": "Nasdaq: 24,936.33, \u22120.61% vs the previous reading (Tue Dec 29)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.34%",
+      "sub": "S&P 500 \u22120.34% \u00b7 Dec 29",
+      "text": "S&P 500: 7,393.40, \u22120.34% vs the previous reading (Tue Dec 29)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.05%",
+      "sub": "Dow \u22120.05% \u00b7 Dec 29",
+      "text": "Dow: 50,455.94, \u22120.05% vs the previous reading (Tue Dec 29)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +1.35%",
+      "sub": "Nikkei +1.35% \u00b7 Dec 29",
+      "text": "Nikkei: 60,755.81, +1.35% vs the previous reading (Tue Dec 29)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $93.05",
+      "sub": "Brent $93.05 \u00b7 Dec 22",
+      "text": "Brent oil: $93.05, +1.1% vs the previous reading (Tue Dec 22)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.83",
+      "sub": "Yen per $ 161.83 \u00b7 Dec 24",
+      "text": "Yen per dollar: 161.83, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.04%",
+      "sub": "10-yr yield 5.04% \u00b7 Dec 28",
+      "text": "10-yr Treasury: 5.04%, 0 bp vs the previous reading (Mon Dec 28)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.85%",
+      "sub": "2-yr yield 4.85% \u00b7 Dec 28",
+      "text": "2-yr Treasury: 4.85%, 0 bp vs the previous reading (Mon Dec 28)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.21%",
+      "sub": "30-yr mortgage 7.21% \u00b7 Dec 24",
+      "text": "30-yr US mortgage rate: 7.21%, +6 bp vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.37",
+      "sub": "Dollar index 125.37 \u00b7 Dec 24",
+      "text": "Broad US dollar index: 125.37, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Dec 24",
+      "text": "Canadian dollars per US dollar: 1.43, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.84",
+      "sub": "Rupees per $ 92.84 \u00b7 Dec 24",
+      "text": "Rupees per US dollar: 92.84, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Dec 29); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 28); last move: hike 0.25 pt effective Dec 10"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.75%",
+      "sub": "ECB 2.75%",
+      "text": "ECB (deposit rate) policy rate 2.75% (as of Dec 29); last move: hike 0.25 pt effective Dec 23"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22121.23%",
+      "sub": "NVDA \u22121.23% \u00b7 Dec 29",
+      "text": "Nvidia (NVDA) stock: $140.11, \u22121.23% on the day (Dec 29)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22121.59%",
+      "sub": "GOOGL \u22121.59% \u00b7 Dec 29",
+      "text": "Alphabet (GOOGL) stock: $285.55, \u22121.59% on the day (Dec 29)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22120.97%",
+      "sub": "META \u22120.97% \u00b7 Dec 29",
+      "text": "Meta (META) stock: $722.07, \u22120.97% on the day (Dec 29)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22120.02%",
+      "sub": "AMZN \u22120.02% \u00b7 Dec 29",
+      "text": "Amazon (AMZN) stock: $273.99, \u22120.02% on the day (Dec 29)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22120.24%",
+      "sub": "AMPX \u22120.24% \u00b7 Dec 29",
+      "text": "Amprius (AMPX) stock: $8.26, \u22120.24% on the day (Dec 29)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13, 2027",
+        "in": "in 14 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Jan 22, 2027",
+        "in": "in 23 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Jan 21\u201322. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for January (Feb 11, 2027)",
+      "US inflation for February (Mar 10, 2027)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "US offshoring review",
+        "detail": "India hubs at risk",
+        "tone": "risk",
+        "title": "Will Trump\u2019s offshoring review stall India\u2019s US$100 billion hub boom?",
+        "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "India phone-case tariff",
+        "detail": "Anti-dumping duty on cases",
+        "tone": "bad",
+        "title": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
+        "url": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "Ukraine truce strikes",
+        "detail": "Strikes before ceasefire",
+        "tone": "risk",
+        "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+        "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The New York Times"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "us-hiring",
+        "label": "US white-collar hiring",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "india-services",
+        "label": "India services exports",
+        "fact": "USDINR",
+        "sub": "Rupees per $ 92.84 \u00b7 Dec 24"
+      },
+      {
+        "id": "import-tariffs",
+        "label": "Import tariffs",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "oil-prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $93.05 \u00b7 Dec 22"
+      }
+    ],
+    "destinations": [
+      {
+        "id": "jobs",
+        "label": "Jobs and wages",
+        "sub": "hiring and pay",
+        "measure": "hiring and pay",
+        "good": "up",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "unclear",
+        "effect": "mixed"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "us-hiring",
+        "lands": "jobs",
+        "weight": 2,
+        "why": "A review of overseas job moves may keep more white-collar roles in the United States, supporting hiring and pay.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "e1",
+        "channel": "india-services",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "Slower hiring at India's outsourcing hubs could soften services exports and weigh on the rupee, lifting the dollar.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "e2",
+        "channel": "import-tariffs",
+        "lands": "goods",
+        "weight": 1,
+        "why": "India's anti-dumping duty on Chinese phone cases raises import costs for those goods, edging up prices for buyers.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "oil-prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "Deadly strikes before a ceasefire raise the risk of supply disruption, adding to crude costs that feed pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e3",
+        "channel": "oil-prices",
+        "lands": "currencies",
+        "weight": 1,
+        "why": "Higher crude prices tend to support Canada's oil-linked currency, nudging the US dollar lower against the loonie.",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "rows": [
+      "US offshoring review \u2192 US white-collar hiring \u2192 Jobs and wages (notable)",
+      "US offshoring review \u2192 India services exports \u2192 Currencies and travel (minor)",
+      "India phone-case tariff \u2192 Import tariffs \u2192 Prices of imported goods (minor)",
+      "Ukraine truce strikes \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "Ukraine truce strikes \u2192 Oil prices \u2192 Currencies and travel (minor)"
+    ],
+    "how": [
+      {
+        "event": "US offshoring review",
+        "tone": "risk",
+        "channel": "US white-collar hiring",
+        "lands": "Jobs and wages",
+        "why": "A review of overseas job moves may keep more white-collar roles in the United States, supporting hiring and pay.",
+        "direction": "up",
+        "effect": "good"
+      },
+      {
+        "event": "US offshoring review",
+        "tone": "risk",
+        "channel": "India services exports",
+        "lands": "Currencies and travel",
+        "why": "Slower hiring at India's outsourcing hubs could soften services exports and weigh on the rupee, lifting the dollar.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "India phone-case tariff",
+        "tone": "bad",
+        "channel": "Import tariffs",
+        "lands": "Prices of imported goods",
+        "why": "India's anti-dumping duty on Chinese phone cases raises import costs for those goods, edging up prices for buyers.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Ukraine truce strikes",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Deadly strikes before a ceasefire raise the risk of supply disruption, adding to crude costs that feed pump prices.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Ukraine truce strikes",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Currencies and travel",
+        "why": "Higher crude prices tend to support Canada's oil-linked currency, nudging the US dollar lower against the loonie.",
+        "direction": "down",
+        "effect": "neutral"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6602,
+      "output_tokens": 10082
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "202 articles from 7 outlets, published Tue 7:00 a.m. to Wed 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,602 tokens in, 10,082 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,393.40",
+        "change": "+0.7%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 29",
+        "since_text": "Nov 30",
+        "size": 0.6626519967377981,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7378.44
+          },
+          {
+            "date": "2026-12-24",
+            "close": 7430.93
+          },
+          {
+            "date": "2026-12-28",
+            "close": 7418.97
+          },
+          {
+            "date": "2026-12-29",
+            "close": 7393.4
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,936.33",
+        "change": "+1.9%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 29",
+        "since_text": "Nov 30",
+        "size": 1.867380524126402,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          },
+          {
+            "date": "2026-12-23",
+            "close": 25028.96
+          },
+          {
+            "date": "2026-12-24",
+            "close": 25187.15
+          },
+          {
+            "date": "2026-12-28",
+            "close": 25090.63
+          },
+          {
+            "date": "2026-12-29",
+            "close": 24936.33
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$93.05",
+        "change": "+2.0%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 22",
+        "since_text": "Nov 23",
+        "size": 2.0285087719298183,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 91.2
+          },
+          {
+            "date": "2026-11-24",
+            "close": 91.8
+          },
+          {
+            "date": "2026-11-25",
+            "close": 96.11
+          },
+          {
+            "date": "2026-11-26",
+            "close": 98.14
+          },
+          {
+            "date": "2026-11-27",
+            "close": 99.91
+          },
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          },
+          {
+            "date": "2026-12-16",
+            "close": 85.39
+          },
+          {
+            "date": "2026-12-17",
+            "close": 92.59
+          },
+          {
+            "date": "2026-12-18",
+            "close": 90.39
+          },
+          {
+            "date": "2026-12-21",
+            "close": 92.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 93.05
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "change": "+1.6%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 1.6009542943244672,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          },
+          {
+            "date": "2026-12-21",
+            "close": 161.66
+          },
+          {
+            "date": "2026-12-22",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-23",
+            "close": 161.89
+          },
+          {
+            "date": "2026-12-24",
+            "close": 161.83
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.04%",
+        "change": "+10 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 28",
+        "since_text": "Nov 27",
+        "size": 1.0,
+        "points": [
+          {
+            "date": "2026-11-27",
+            "close": 4.94
+          },
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-23",
+            "close": 5.03
+          },
+          {
+            "date": "2026-12-24",
+            "close": 5.04
+          },
+          {
+            "date": "2026-12-28",
+            "close": 5.04
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, up 2.0%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2024-12-30",
+    "today": "2026-12-30",
+    "end": "2027-03-15",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2024-12-30",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-30",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2024-12-30",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ],
+          [
+            "2026-12-23",
+            2.75
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.85,
+      "label": "2-yr yield 4.85%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Dec 2024 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10. The 2-year Treasury yield (4.85% on Dec 28) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22, 2027."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$140.11",
+        "change": "\u22121.23%",
+        "dir": "down",
+        "date_text": "Dec 29",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          },
+          {
+            "date": "2026-12-23",
+            "close": 140.81
+          },
+          {
+            "date": "2026-12-24",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-25",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-28",
+            "close": 141.85
+          },
+          {
+            "date": "2026-12-29",
+            "close": 140.11
+          }
+        ],
+        "month": "\u22128.2%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$285.55",
+        "change": "\u22121.59%",
+        "dir": "down",
+        "date_text": "Dec 29",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          },
+          {
+            "date": "2026-12-23",
+            "close": 289.42
+          },
+          {
+            "date": "2026-12-24",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-25",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-28",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-29",
+            "close": 285.55
+          }
+        ],
+        "month": "\u22123.3%",
+        "stories": [
+          {
+            "title": "Google says cutting-edge AI code stolen in Christmas hack",
+            "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+          },
+          {
+            "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+          }
+        ],
+        "more": 2
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$722.07",
+        "change": "\u22120.97%",
+        "dir": "down",
+        "date_text": "Dec 29",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          },
+          {
+            "date": "2026-12-23",
+            "close": 730.22
+          },
+          {
+            "date": "2026-12-24",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-25",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-28",
+            "close": 729.11
+          },
+          {
+            "date": "2026-12-29",
+            "close": 722.07
+          }
+        ],
+        "month": "+14.0%",
+        "stories": [
+          {
+            "title": "Meta AI chief Wang apologises over ableist slur",
+            "url": "https://economictimes.indiatimes.com/news/international/world-news/humans-are-so-stupid-meta-ai-chief-alexandr-wang-apologises-over-ableist-slur-provocative-remarks-about-ai-replacing-people/articleshow/137164379.cms"
+          },
+          {
+            "title": "Meta AI chief Wang apologises for language after \u2018humans are so stupid\u2019 leak",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
+          }
+        ],
+        "more": 4
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$273.99",
+        "change": "\u22120.02%",
+        "dir": "down",
+        "date_text": "Dec 29",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          },
+          {
+            "date": "2026-12-23",
+            "close": 273.24
+          },
+          {
+            "date": "2026-12-24",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-25",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-28",
+            "close": 274.04
+          },
+          {
+            "date": "2026-12-29",
+            "close": 273.99
+          }
+        ],
+        "month": "+5.9%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$8.26",
+        "change": "\u22120.24%",
+        "dir": "down",
+        "date_text": "Dec 29",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7.99
+          },
+          {
+            "date": "2026-12-24",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-25",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-28",
+            "close": 8.28
+          },
+          {
+            "date": "2026-12-29",
+            "close": 8.26
+          }
+        ],
+        "month": "+17.7%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why a policy review slows hiring",
+    "steps": [
+      {
+        "label": "Review creates ambiguity",
+        "detail": "The US orders a review of companies moving white-collar jobs overseas."
+      },
+      {
+        "label": "Firms wait for clarity",
+        "detail": "Managers delay hiring and expansion until they know which moves survive."
+      },
+      {
+        "label": "Hubs feel the freeze",
+        "detail": "India's corporate service hubs see slower hiring before any rule changes."
+      }
+    ],
+    "explain": "A review does not change the rules; it changes the odds. Companies making costly, hard-to-reverse decisions \u2014 new hires, new offices \u2014 wait for clarity. So hiring can slow before any policy is announced, simply because uncertainty raises the cost of being wrong.",
+    "today": "The US review of offshoring white-collar jobs creates uncertainty that may slow hiring at India's corporate service hubs.",
+    "remember": "Uncertainty freezes irreversible spending before any rule is written.",
+    "story": {
+      "title": "Will Trump\u2019s offshoring review stall India\u2019s US$100 billion hub boom?",
+      "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 40
+  },
+  "lead": {
+    "question": "Does the 48-hour truce hold and ease oil risk?",
+    "bull": {
+      "headline": "Truce holds, oil risk fades",
+      "points": [
+        "If the 48-hour ceasefire holds, oil may give back gains tied to conflict risk.",
+        "If the expected prisoner swap proceeds, de-escalation could support risk assets.",
+        "If deadly strikes stop, markets may shift attention back to Fed policy."
+      ]
+    },
+    "bear": {
+      "headline": "Truce collapses, oil risk returns",
+      "points": [
+        "If deadly strikes persist, the 48-hour truce could collapse.",
+        "If the truce fails, oil may price in more conflict risk.",
+        "If oil climbs, tech stocks may face pressure."
+      ]
+    },
+    "watch": "Watch whether the 48-hour truce holds and the expected prisoner swap proceeds without new deadly strikes.",
+    "story": {
+      "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The New York Times"
+      ]
+    }
+  },
+  "regions_held": 7,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+            "outlets": [
+              "The Guardian",
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+            "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+            "outlets": [
+              "The Verge"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "China eyes AI breakthrough in chip design, but US models remain crucial to progress",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "Mainland Chinese chip firms CVA, XTX surge over 100% on debut as Hong Kong closes IPO year",
+            "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+            "outlets": [
+              "The Guardian",
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "\u2018AI vs AI\u2019: Hong Kong plans cyber defence trials as financial security threats grow",
+            "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "China races to contain widening AI cyberattacks as businesses struggle to keep pace",
+            "url": "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "157 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Dec 30",
+      "status": "Russia and Ukraine exchange deadly strikes hours before a 48-hour New Year truce; Putin blames technical fault for missile entering Finland.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Reject extending Christmas truce; approve Arctic gas production for export to China.",
+          "leverage": "Missile and drone strikes knocking out power in Ukrainian cities; Arctic gas production.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "48-hour New Year truce; prisoner exchange; homegrown ballistic missiles operational.",
+          "leverage": "Strikes on Russian transport links to Crimea; homegrown ballistic and cruise missiles.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+            }
+          ]
+        },
+        {
+          "name": "Trump administration",
+          "wants": "Three holiday-season truces between Russia and Ukraine.",
+          "leverage": "Negotiated the Christmas truce that took effect.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            }
+          ]
+        },
+        {
+          "name": "UK government",
+          "wants": "Speed up handing frozen Russian sovereign assets to Kyiv.",
+          "leverage": "\u00a3223bn in frozen Russian sovereign funds.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-30"
+    },
+    {
+      "key": "taiwan",
+      "conflict": "Taiwan Strait",
+      "label": "Taiwan Strait",
+      "moves": "chips",
+      "fresh": true,
+      "updated_text": "Dec 30",
+      "status": "Beijing launches second maritime law enforcement operation east of Taiwan; Taipei expands less-lethal coastguard weapons and rejects Trump's claim Taiwan is part of China.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "China",
+          "wants": "Reunification; ban pro-independence parties after reunification; assert jurisdiction around Taiwan.",
+          "leverage": "Maritime law enforcement east of Taiwan; maritime militia; chip poaching and smuggling.",
+          "red_line": "Japan's Taiwan economic pact, which Beijing says crosses the line.",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks"
+            }
+          ]
+        },
+        {
+          "name": "Taiwan",
+          "wants": "Reject Trump's claim Taiwan is part of China; counter coercive threats; secure US arms sales.",
+          "leverage": "Coastal defence overhaul; 52 high-speed patrol boats; less-lethal coastguard weapons; reservist expansion.",
+          "red_line": "Rejects Trump's claim that Taiwan is part of China.",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3379378/call-duty-cost-living-taiwans-reservist-overhaul-hits-nerve"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Onshore chipmaking; fast-track Taiwan arms sales; Trump says Taiwan is part of China.",
+          "leverage": "TSMC additional US$100 billion investment and Arizona factory; US arms-sale bills; stalled arms package.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2026-12-30"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 3,
+      "articles": 5,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 1,
+      "articles": 2,
+      "impact": 2
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 1,
+      "articles": 1,
+      "impact": null
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 13,
+        "question": "Will the S&P 500 close higher on Fri Jan 1 than its last close (7,378.44 on Dec 23)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      },
+      {
+        "id": 14,
+        "question": "Will Brent oil close higher on Fri Jan 1 than its last close (93.05 on Dec 22)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 25,187.15 on Dec 24, against 24,420.18 on Dec 17.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 90.39 on Dec 18, against 101.36 on Dec 8.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 7
+    },
+    "is_question_day": false
+  },
+  "concept_count": 40,
+  "built_line": "Built from 247 articles published Tue 7:00 a.m. to Wed 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (58,340 tokens) from those sources only; code rejects any number they don't contain."
+}
