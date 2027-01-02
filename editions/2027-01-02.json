@@ -1,0 +1,3522 @@
+{
+  "date": "2027-01-02",
+  "date_long": "Saturday, January 2, 2027",
+  "number": 52,
+  "compiled": "7:00 a.m.",
+  "kicker": "Daily brief \u00b7 US \u00b7 Canada \u00b7 EU \u00b7 Asia",
+  "window": "Fri 7:00 a.m. to Sat 7:00 a.m. ET",
+  "read_minutes": 4,
+  "words": 908,
+  "five": [
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "short": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "text": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+        },
+        {
+          "source": "CBC News",
+          "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
+          "text": ""
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Israel &amp; Iran close airspace after US-Israeli strikes",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "text": "US president announces \u2018missile, aerial, and drone attack\u2019, with Iran responding. by targeting Israel and America\u2019s gulf allies"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 28.969,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East",
+      "situation": "The US and Israel struck Iran with missiles and drones on Friday night; Iran fired back at Israel and Gulf allies, and both sides closed their airspace."
+    },
+    {
+      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+      "summary": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings\u2026",
+      "short": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+          "text": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.826,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US",
+      "situation": "Cuba's military says the drones developed at the US-bombed Havana shipyard were purely defensive, after journalists toured the destroyed facility."
+    },
+    {
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "short": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+          "text": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.648,
+      "regions": [
+        "canada",
+        "us"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "canada"
+      ],
+      "where": "canada",
+      "skip": false,
+      "label": "Canada",
+      "situation": "Canada is weighing pushback as the White House raised tariffs on Canadian autos; many Canadians say they would rather stand firm than give in."
+    },
+    {
+      "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+      "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its\u2026",
+      "short": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10\u2026",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "text": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+          "text": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its\u2026"
+        }
+      ],
+      "outlets": [
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.64,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "india",
+        "geopolitics"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India",
+      "situation": "Avalanches have buried Kashmiri mountain villages, killing 72 with at least 10 missing, as rescuers battle extreme weather to reach survivors."
+    },
+    {
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+      "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
+      "short": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "text": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "text": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite \u2018betrayal\u2019 by \u2018some people\u2019"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.313,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "markets",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine",
+      "situation": "Ukraine says Russian attacks killed six people and wounded 15 after a US-brokered New Year ceasefire began; both sides accuse each other of violations."
+    }
+  ],
+  "regions": [
+    {
+      "key": "us",
+      "label": "United States",
+      "story": {
+        "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+        "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+        "summary": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+        "short": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+            "text": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html"
+          }
+        ],
+        "published": "Jan 2",
+        "score": 9.413,
+        "regions": [
+          "us"
+        ],
+        "topics": [
+          "geopolitics"
+        ],
+        "places": [
+          "middle_east"
+        ],
+        "in_title": [
+          "us"
+        ],
+        "where": "us",
+        "skip": false,
+        "label": "US"
+      },
+      "more": [
+        {
+          "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+          "summary": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says",
+          "short": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says",
+          "reports": [
+            {
+              "source": "The Guardian",
+              "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+              "text": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says"
+            }
+          ],
+          "outlets": [
+            "guardian"
+          ],
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+            }
+          ],
+          "published": "Jan 2",
+          "score": 8.828,
+          "regions": [
+            "us",
+            "eu"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "us",
+            "middle_east"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "FIIs pump Rs 6,469 crore into Indian equities: Will US-Iran tensions reverse the buying trend?",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pump-rs-6469-crore-into-indian-equities-will-us-iran-tensions-reverse-the-buying-trend/articleshow/137243872.cms",
+          "summary": "Foreign institutional investors (FIIs) made a brief return to Indian equities last week, pumping a net Rs 6,469 crore into domestic stocks after a prolonged spell of selling. However, with escalating tensions between the US and Iran adding to global uncertainty, questions remain over whether\u2026",
+          "short": "Foreign institutional investors (FIIs) made a brief return to Indian equities last week, pumping a net Rs 6,469 crore into domestic stocks after a prolonged\u2026",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "FIIs pump Rs 6,469 crore into Indian equities: Will US-Iran tensions reverse the buying trend?",
+              "text": "Foreign institutional investors (FIIs) made a brief return to Indian equities last week, pumping a net Rs 6,469 crore into domestic stocks after a prolonged spell of selling. However, with escalating tensions between the US and Iran adding to global uncertainty, questions remain over whether\u2026"
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pump-rs-6469-crore-into-indian-equities-will-us-iran-tensions-reverse-the-buying-trend/articleshow/137243872.cms"
+            }
+          ],
+          "published": "Jan 2",
+          "score": 8.752,
+          "regions": [
+            "us",
+            "india"
+          ],
+          "topics": [
+            "markets"
+          ],
+          "places": [
+            "middle_east"
+          ],
+          "in_title": [
+            "us",
+            "india",
+            "middle_east"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        },
+        {
+          "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
+          "url": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps",
+          "summary": "The US is increasingly turning to Asia-Pacific allies and partners to plug gaps in its weapons and munitions production and build a regional industrial network that could help it better sustain military operations near China. While US troop rotations, missile deployments and expanded base access\u2026",
+          "short": "The US is increasingly turning to Asia-Pacific allies and partners to plug gaps in its weapons and munitions production and build a regional industrial network\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
+              "text": "The US is increasingly turning to Asia-Pacific allies and partners to plug gaps in its weapons and munitions production and build a regional industrial network that could help it better sustain military operations near China. While US troop rotations, missile deployments and expanded base access\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps"
+            }
+          ],
+          "published": "Jan 2",
+          "score": 8.34,
+          "regions": [
+            "us",
+            "china"
+          ],
+          "topics": [
+            "geopolitics"
+          ],
+          "places": [],
+          "in_title": [
+            "us",
+            "china"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "US"
+        }
+      ],
+      "why": "Iranian strikes on Gulf states hosting US bases raise the risk of a wider war and disruption to oil exports."
+    },
+    {
+      "key": "ai_tech",
+      "label": "Tech & AI",
+      "story": {
+        "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+        "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+        "summary": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+        "short": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+        "reports": [
+          {
+            "source": "The New York Times",
+            "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+            "text": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada."
+          }
+        ],
+        "outlets": [
+          "nyt"
+        ],
+        "links": [
+          {
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html"
+          }
+        ],
+        "published": "Jan 2",
+        "score": 8.416,
+        "regions": [
+          "canada"
+        ],
+        "topics": [
+          "ai_tech"
+        ],
+        "places": [],
+        "in_title": [
+          "ai_tech"
+        ],
+        "where": "canada",
+        "skip": false,
+        "label": "Tech"
+      },
+      "more": [
+        {
+          "title": "China\u2019s robotics industry eyes its \u2018ChatGPT moment\u2019 in 2027 as AI breakthroughs accelerate",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+          "summary": "For years, China\u2019s robotics industry has wondered when its \u201cChatGPT moment\u201d would arrive \u2013 the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI\u2019s flagship AI chatbot did in late\u2026",
+          "short": "For years, China\u2019s robotics industry has wondered when its \u201cChatGPT moment\u201d would arrive \u2013 the point when the underlying technology reaches a level of maturity\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "China\u2019s robotics industry eyes its \u2018ChatGPT moment\u2019 in 2027 as AI breakthroughs accelerate",
+              "text": "For years, China\u2019s robotics industry has wondered when its \u201cChatGPT moment\u201d would arrive \u2013 the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI\u2019s flagship AI chatbot did in late\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate"
+            }
+          ],
+          "published": "Jan 2",
+          "score": 8.0,
+          "regions": [
+            "china"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "china",
+            "ai_tech"
+          ],
+          "where": "china",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "South Korea\u2019s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+          "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+          "summary": "South Korea\u2019s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other\u2026",
+          "short": "South Korea\u2019s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it\u2026",
+          "reports": [
+            {
+              "source": "South China Morning Post",
+              "title": "South Korea\u2019s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+              "text": "South Korea\u2019s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other\u2026"
+            }
+          ],
+          "outlets": [
+            "scmp"
+          ],
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears"
+            }
+          ],
+          "published": "Jan 1",
+          "score": 7.666,
+          "regions": [
+            "us",
+            "korea_taiwan"
+          ],
+          "topics": [
+            "ai_tech",
+            "markets"
+          ],
+          "places": [],
+          "in_title": [
+            "korea_taiwan",
+            "ai_tech",
+            "markets"
+          ],
+          "where": "us",
+          "skip": false,
+          "label": "Tech"
+        },
+        {
+          "title": "India's tech ambitions get a 2027 double boost",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms",
+          "summary": "",
+          "short": "",
+          "reports": [
+            {
+              "source": "The Economic Times",
+              "title": "India's tech ambitions get a 2027 double boost",
+              "text": ""
+            }
+          ],
+          "outlets": [
+            "et"
+          ],
+          "links": [
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms"
+            }
+          ],
+          "published": "Jan 1",
+          "score": 6.64,
+          "regions": [
+            "india"
+          ],
+          "topics": [
+            "ai_tech"
+          ],
+          "places": [],
+          "in_title": [
+            "india",
+            "ai_tech"
+          ],
+          "where": "india",
+          "skip": false,
+          "label": "Tech"
+        }
+      ],
+      "why": "AI-assisted hacking that left some Canadian teller machines and branches short of cash raises operational risk for banks."
+    }
+  ],
+  "stories": [
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "short": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "text": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+        },
+        {
+          "source": "CBC News",
+          "title": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
+          "text": ""
+        },
+        {
+          "source": "The Economic Times",
+          "title": "Israel &amp; Iran close airspace after US-Israeli strikes",
+          "text": ""
+        },
+        {
+          "source": "The Guardian",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "text": "US president announces \u2018missile, aerial, and drone attack\u2019, with Iran responding. by targeting Israel and America\u2019s gulf allies"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "cbc",
+        "et",
+        "guardian",
+        "npr",
+        "nyt",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 28.969,
+      "regions": [
+        "us",
+        "china"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "geopolitics",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+      "summary": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings\u2026",
+      "short": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "text": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+          "text": "Cuba\u2019s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings\u2026"
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.826,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "short": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+          "text": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
+        },
+        {
+          "source": "The New York Times",
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "text": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion."
+        }
+      ],
+      "outlets": [
+        "bbc",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.648,
+      "regions": [
+        "canada",
+        "us"
+      ],
+      "topics": [
+        "markets"
+      ],
+      "places": [],
+      "in_title": [
+        "us",
+        "canada"
+      ],
+      "where": "canada",
+      "skip": false,
+      "label": "Canada"
+    },
+    {
+      "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+      "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its\u2026",
+      "short": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10\u2026",
+      "reports": [
+        {
+          "source": "NPR",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "text": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week."
+        },
+        {
+          "source": "South China Morning Post",
+          "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+          "text": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its\u2026"
+        }
+      ],
+      "outlets": [
+        "npr",
+        "scmp"
+      ],
+      "links": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.64,
+      "regions": [
+        "india"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [],
+      "in_title": [
+        "india",
+        "geopolitics"
+      ],
+      "where": "india",
+      "skip": false,
+      "label": "India"
+    },
+    {
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+      "summary": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
+      "short": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General\u2026",
+      "reports": [
+        {
+          "source": "CBC News",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "text": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday."
+        },
+        {
+          "source": "The Guardian",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "text": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite \u2018betrayal\u2019 by \u2018some people\u2019"
+        }
+      ],
+      "outlets": [
+        "cbc",
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.313,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics",
+        "markets"
+      ],
+      "places": [
+        "russia_ukraine"
+      ],
+      "in_title": [
+        "markets",
+        "geopolitics",
+        "russia_ukraine"
+      ],
+      "where": "russia_ukraine",
+      "skip": false,
+      "label": "Ukraine"
+    },
+    {
+      "title": "America drops 'Mother of all bombs' on Iran",
+      "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+      "summary": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal.",
+      "short": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in\u2026",
+      "reports": [
+        {
+          "source": "The Economic Times",
+          "title": "America drops 'Mother of all bombs' on Iran",
+          "text": ""
+        },
+        {
+          "source": "The New York Times",
+          "title": "What to Know About the \u2018Mother of All Bombs\u2019",
+          "text": "The nearly 22,000-pound weapon, which President Trump said was dropped on an Iranian island in the latest attacks, is the most powerful nonnuclear weapon in the American arsenal."
+        }
+      ],
+      "outlets": [
+        "et",
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html"
+        }
+      ],
+      "published": "Jan 1",
+      "score": 10.119,
+      "regions": [
+        "us"
+      ],
+      "topics": [],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+      "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+      "summary": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+      "short": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+          "text": "America\u2019s Arab allies spent months urging President Trump not to attack Iran again, only to find themselves bearing the brunt of Iranian retaliatory strikes."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html"
+        }
+      ],
+      "published": "Jan 2",
+      "score": 9.413,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    },
+    {
+      "title": "Return to War",
+      "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+      "summary": "The U.S. and Israel launched a new round of strikes on Iran. Here\u2019s what to know.",
+      "short": "The U.S. and Israel launched a new round of strikes on Iran. Here\u2019s what to know.",
+      "reports": [
+        {
+          "source": "The New York Times",
+          "title": "Return to War",
+          "text": "The U.S. and Israel launched a new round of strikes on Iran. Here\u2019s what to know."
+        }
+      ],
+      "outlets": [
+        "nyt"
+      ],
+      "links": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html"
+        }
+      ],
+      "published": "Jan 2",
+      "score": 8.969,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "short": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan\u2026",
+      "reports": [
+        {
+          "source": "BBC News",
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "text": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats."
+        }
+      ],
+      "outlets": [
+        "bbc"
+      ],
+      "links": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o"
+        }
+      ],
+      "published": "Jan 2",
+      "score": 8.937,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "middle_east",
+      "skip": false,
+      "label": "Middle East"
+    },
+    {
+      "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "summary": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says",
+      "short": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says",
+      "reports": [
+        {
+          "source": "The Guardian",
+          "title": "Burnham urged Trump to consider \u2018alternatives\u2019 to Iran attacks in call",
+          "text": "British leader reiterated need for \u2018meaningful diplomacy\u2019 in call with US president, Downing Street spokesperson says"
+        }
+      ],
+      "outlets": [
+        "guardian"
+      ],
+      "links": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call"
+        }
+      ],
+      "published": "Jan 2",
+      "score": 8.828,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "geopolitics"
+      ],
+      "places": [
+        "middle_east"
+      ],
+      "in_title": [
+        "us",
+        "middle_east"
+      ],
+      "where": "us",
+      "skip": false,
+      "label": "US"
+    }
+  ],
+  "markets": {
+    "bars": [
+      {
+        "symbol": "N225",
+        "name": "Nikkei",
+        "label": "Nikkei (Wed)",
+        "change_pct": 0.5,
+        "date": "2026-12-30",
+        "date_text": "Wed Dec 30",
+        "close": 61060.46,
+        "close_text": "61,060.46",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "SPX",
+        "name": "S&P 500",
+        "label": "S&P 500 (Wed)",
+        "change_pct": -0.84,
+        "date": "2026-12-30",
+        "date_text": "Wed Dec 30",
+        "close": 7331.44,
+        "close_text": "7,331.44",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "DJI",
+        "name": "Dow",
+        "label": "Dow (Thu)",
+        "change_pct": -0.88,
+        "date": "2026-12-31",
+        "date_text": "Thu Dec 31",
+        "close": 49520.78,
+        "close_text": "49,520.78",
+        "source_id": "fred"
+      },
+      {
+        "symbol": "IXIC",
+        "name": "Nasdaq",
+        "label": "Nasdaq (Thu)",
+        "change_pct": -0.96,
+        "date": "2026-12-31",
+        "date_text": "Thu Dec 31",
+        "close": 24493.17,
+        "close_text": "24,493.17",
+        "source_id": "fred"
+      }
+    ],
+    "tiles": [
+      {
+        "label": "S&P 500",
+        "value": "7,331.44",
+        "note": "6.2% below 52-week high",
+        "date_text": "Dec 30"
+      },
+      {
+        "label": "Brent oil",
+        "value": "$88.09",
+        "note": "\u22122.2%",
+        "date_text": "Dec 29"
+      },
+      {
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "note": "0.0% (stronger yen)",
+        "date_text": "Dec 24"
+      },
+      {
+        "label": "10-yr Treasury",
+        "value": "5.06%",
+        "note": "\u22121 bp",
+        "date_text": "Dec 30"
+      }
+    ],
+    "headline": "Wednesday was mixed. Thursday was red.",
+    "caption": "Latest daily closes: S&P 500 and Nikkei on Wed Dec 30; Nasdaq and Dow on Thu Dec 31. Best: Nikkei +0.50%. Worst: Nasdaq \u22120.96%.",
+    "as_of": "2026-12-31"
+  },
+  "trend": {
+    "symbol": "SPX",
+    "name": "S&P 500",
+    "points": [
+      {
+        "date": "2026-11-30",
+        "close": 7344.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7404.2
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7401.26
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7405.98
+      },
+      {
+        "date": "2026-12-04",
+        "close": 7297.07
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7222.54
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7257.08
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7258.07
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7046.57
+      },
+      {
+        "date": "2026-12-11",
+        "close": 7066.17
+      },
+      {
+        "date": "2026-12-14",
+        "close": 6984.58
+      },
+      {
+        "date": "2026-12-15",
+        "close": 6893.46
+      },
+      {
+        "date": "2026-12-16",
+        "close": 6974.08
+      },
+      {
+        "date": "2026-12-17",
+        "close": 7196.6
+      },
+      {
+        "date": "2026-12-18",
+        "close": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 7349.16
+      },
+      {
+        "date": "2026-12-22",
+        "close": 7318.07
+      },
+      {
+        "date": "2026-12-23",
+        "close": 7378.44
+      },
+      {
+        "date": "2026-12-24",
+        "close": 7430.93
+      },
+      {
+        "date": "2026-12-28",
+        "close": 7418.97
+      },
+      {
+        "date": "2026-12-29",
+        "close": 7393.4
+      },
+      {
+        "date": "2026-12-30",
+        "close": 7331.44
+      }
+    ],
+    "change_pct": -0.18,
+    "headline": "S&P 500 down 0.2% in a month",
+    "caption": "Daily closes, Nov 30 to Dec 30. Gaps between dates are weekends and holidays, when there is no close. 52-week high: 7,818.93 on Oct 6, 2026.",
+    "source": {
+      "name": "FRED",
+      "url": "https://fred.stlouisfed.org/series/SP500"
+    }
+  },
+  "rates": [
+    {
+      "name": "US Fed",
+      "rate": "4.00\u20134.25%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10, 2026",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Jan 1",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/DFEDTARU"
+      }
+    },
+    {
+      "name": "Bank of Canada",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 10, 2026",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 30, 2026",
+      "next": null,
+      "source": {
+        "name": "Bank of Canada",
+        "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+      }
+    },
+    {
+      "name": "ECB (deposit rate)",
+      "rate": "2.75%",
+      "move": {
+        "dir": "hike",
+        "date": "Dec 23, 2026",
+        "size": "0.25 pt"
+      },
+      "move_note": "\u2014",
+      "as_of": "Dec 30, 2026",
+      "next": null,
+      "source": {
+        "name": "FRED",
+        "url": "https://fred.stlouisfed.org/series/ECBDFR"
+      }
+    },
+    {
+      "name": "Bank of Japan",
+      "rate": "\u2014",
+      "move": null,
+      "move_note": "\u2014",
+      "as_of": null,
+      "next": {
+        "date": "Jan 22",
+        "in": "in 20 days"
+      },
+      "source": null
+    }
+  ],
+  "facts": [
+    {
+      "id": "IXIC",
+      "short": "Nasdaq \u22120.96%",
+      "sub": "Nasdaq \u22120.96% \u00b7 Dec 31",
+      "text": "Nasdaq: 24,493.17, \u22120.96% vs the previous reading (Thu Dec 31)"
+    },
+    {
+      "id": "SPX",
+      "short": "S&P 500 \u22120.84%",
+      "sub": "S&P 500 \u22120.84% \u00b7 Dec 30",
+      "text": "S&P 500: 7,331.44, \u22120.84% vs the previous reading (Wed Dec 30)"
+    },
+    {
+      "id": "DJI",
+      "short": "Dow \u22120.88%",
+      "sub": "Dow \u22120.88% \u00b7 Dec 31",
+      "text": "Dow: 49,520.78, \u22120.88% vs the previous reading (Thu Dec 31)"
+    },
+    {
+      "id": "N225",
+      "short": "Nikkei +0.50%",
+      "sub": "Nikkei +0.50% \u00b7 Dec 30",
+      "text": "Nikkei: 61,060.46, +0.50% vs the previous reading (Wed Dec 30)"
+    },
+    {
+      "id": "BRENT",
+      "short": "Brent $88.09",
+      "sub": "Brent $88.09 \u00b7 Dec 29",
+      "text": "Brent oil: $88.09, \u22122.2% vs the previous reading (Tue Dec 29)"
+    },
+    {
+      "id": "USDJPY",
+      "short": "Yen per $ 161.83",
+      "sub": "Yen per $ 161.83 \u00b7 Dec 24",
+      "text": "Yen per dollar: 161.83, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "UST10Y",
+      "short": "10-yr yield 5.06%",
+      "sub": "10-yr yield 5.06% \u00b7 Dec 30",
+      "text": "10-yr Treasury: 5.06%, \u22121 bp vs the previous reading (Wed Dec 30)"
+    },
+    {
+      "id": "UST2Y",
+      "short": "2-yr yield 4.83%",
+      "sub": "2-yr yield 4.83% \u00b7 Dec 30",
+      "text": "2-yr Treasury: 4.83%, \u22122 bp vs the previous reading (Wed Dec 30)"
+    },
+    {
+      "id": "MORT30",
+      "short": "30-yr mortgage 7.25%",
+      "sub": "30-yr mortgage 7.25% \u00b7 Dec 31",
+      "text": "30-yr US mortgage rate: 7.25%, +4 bp vs the previous reading (Thu Dec 31)"
+    },
+    {
+      "id": "USD_BROAD",
+      "short": "Dollar index 125.37",
+      "sub": "Dollar index 125.37 \u00b7 Dec 24",
+      "text": "Broad US dollar index: 125.37, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDCAD",
+      "short": "C$ per US$ 1.43",
+      "sub": "C$ per US$ 1.43 \u00b7 Dec 24",
+      "text": "Canadian dollars per US dollar: 1.43, \u22120.3% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "USDINR",
+      "short": "Rupees per $ 92.84",
+      "sub": "Rupees per $ 92.84 \u00b7 Dec 24",
+      "text": "Rupees per US dollar: 92.84, 0.0% vs the previous reading (Thu Dec 24)"
+    },
+    {
+      "id": "FED",
+      "short": "Fed 4.00\u20134.25%",
+      "sub": "Fed 4.00\u20134.25%",
+      "text": "US Fed policy rate 4.00\u20134.25% (as of Jan 1); last move: hike 0.25 pt effective Dec 10, 2026"
+    },
+    {
+      "id": "BOC",
+      "short": "BoC 2.75%",
+      "sub": "BoC 2.75%",
+      "text": "Bank of Canada policy rate 2.75% (as of Dec 30, 2026); last move: hike 0.25 pt effective Dec 10, 2026"
+    },
+    {
+      "id": "ECB",
+      "short": "ECB 2.75%",
+      "sub": "ECB 2.75%",
+      "text": "ECB (deposit rate) policy rate 2.75% (as of Dec 30, 2026); last move: hike 0.25 pt effective Dec 23, 2026"
+    },
+    {
+      "id": "NVDA",
+      "short": "NVDA \u22121.33%",
+      "sub": "NVDA \u22121.33% \u00b7 Dec 31",
+      "text": "Nvidia (NVDA) stock: $134.85, \u22121.33% on the day (Dec 31)"
+    },
+    {
+      "id": "GOOGL",
+      "short": "GOOGL \u22120.28%",
+      "sub": "GOOGL \u22120.28% \u00b7 Dec 31",
+      "text": "Alphabet (GOOGL) stock: $281.25, \u22120.28% on the day (Dec 31)"
+    },
+    {
+      "id": "META",
+      "short": "META \u22120.29%",
+      "sub": "META \u22120.29% \u00b7 Dec 31",
+      "text": "Meta (META) stock: $703.13, \u22120.29% on the day (Dec 31)"
+    },
+    {
+      "id": "AMZN",
+      "short": "AMZN \u22120.67%",
+      "sub": "AMZN \u22120.67% \u00b7 Dec 31",
+      "text": "Amazon (AMZN) stock: $270.02, \u22120.67% on the day (Dec 31)"
+    },
+    {
+      "id": "AMPX",
+      "short": "AMPX \u22120.25%",
+      "sub": "AMPX \u22120.25% \u00b7 Dec 31",
+      "text": "Amprius (AMPX) stock: $7.87, \u22120.25% on the day (Dec 31)"
+    }
+  ],
+  "agenda": {
+    "rows": [
+      {
+        "dow": "Wed",
+        "day": "Jan 13",
+        "in": "in 11 days",
+        "tag": "Data",
+        "title": "US inflation for December",
+        "why": "CPI release, 8:30 a.m. ET. Shows whether US price rises are cooling, and feeds straight into Fed expectations.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "US Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      },
+      {
+        "dow": "Fri",
+        "day": "Jan 22",
+        "in": "in 20 days",
+        "tag": "Rates",
+        "title": "Bank of Japan rate decision",
+        "why": "Two-day meeting, Jan 21\u201322. Its rate path is the main driver of the yen.",
+        "good": null,
+        "bad": null,
+        "source": {
+          "name": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+        }
+      }
+    ],
+    "later": [
+      "US inflation for January (Feb 11)",
+      "US inflation for February (Mar 10)"
+    ]
+  },
+  "flow": {
+    "events": [
+      {
+        "key": "e1",
+        "label": "Strikes on Iran",
+        "detail": "Iran retaliates",
+        "tone": "risk",
+        "title": "The U.S. and Israel have launched new strikes against Iran",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+        "outlets": [
+          "BBC News",
+          "CBC News",
+          "The Economic Times",
+          "The Guardian",
+          "NPR",
+          "The New York Times",
+          "South China Morning Post"
+        ]
+      },
+      {
+        "key": "e2",
+        "label": "Canada trade pushback",
+        "detail": "Carney resists pressure",
+        "tone": "risk",
+        "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+        "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+        "outlets": [
+          "BBC News",
+          "The New York Times"
+        ]
+      },
+      {
+        "key": "e3",
+        "label": "China car downturn",
+        "detail": "Weak demand persists",
+        "tone": "risk",
+        "title": "China\u2019s car industry braces for perilous 2027 with no demand spark in sight",
+        "url": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+        "outlets": [
+          "South China Morning Post"
+        ]
+      }
+    ],
+    "channels": [
+      {
+        "id": "policy_rate_path",
+        "label": "Policy rate path",
+        "fact": "FED",
+        "sub": "Fed 4.00\u20134.25%"
+      },
+      {
+        "id": "dollar_demand",
+        "label": "Dollar demand",
+        "fact": "USD_BROAD",
+        "sub": "Dollar index 125.37 \u00b7 Dec 24"
+      },
+      {
+        "id": "oil_prices",
+        "label": "Oil prices",
+        "fact": "BRENT",
+        "sub": "Brent $88.09 \u00b7 Dec 29"
+      },
+      {
+        "id": "tariff_pressure",
+        "label": "Tariff pressure",
+        "fact": null,
+        "sub": null
+      },
+      {
+        "id": "ev_price_competition",
+        "label": "EV price competition",
+        "fact": null,
+        "sub": null
+      }
+    ],
+    "destinations": [
+      {
+        "id": "loans",
+        "label": "Borrowing costs",
+        "sub": "mortgages, cards, auto loans",
+        "measure": "interest rates on loans",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "currencies",
+        "label": "Currencies and travel",
+        "sub": "CAD, INR, JPY vs USD",
+        "measure": "the US dollar against those currencies",
+        "good": "none",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "id": "prices",
+        "label": "Gas and grocery prices",
+        "sub": "fuel and food costs",
+        "measure": "fuel and food prices",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "id": "goods",
+        "label": "Prices of imported goods",
+        "sub": "tariffs, supply chains",
+        "measure": "prices of imported goods",
+        "good": "down",
+        "direction": "up",
+        "effect": "bad"
+      }
+    ],
+    "paths": [
+      {
+        "event": "e1",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 3,
+        "why": "Strikes near Gulf oil routes raise crude prices, feeding directly into fuel costs.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "policy_rate_path",
+        "lands": "loans",
+        "weight": 2,
+        "why": "Higher energy costs revive inflation concerns, keeping central-bank policy tight and borrowing costs elevated.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e1",
+        "channel": "dollar_demand",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "Conflict drives investors into the dollar, lifting it against the loonie, rupee and yen.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "e2",
+        "channel": "tariff_pressure",
+        "lands": "goods",
+        "weight": 2,
+        "why": "Escalating tariff pressure raises duties on cross-border goods, pushing imported prices higher for consumers.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "e2",
+        "channel": "dollar_demand",
+        "lands": "currencies",
+        "weight": 2,
+        "why": "Trade conflict weakens the loonie because Canada depends heavily on US demand, lifting the dollar against it.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "e3",
+        "channel": "oil_prices",
+        "lands": "prices",
+        "weight": 2,
+        "why": "A drawn-out Chinese auto downturn cuts fuel consumption, easing crude demand and pump prices.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "e3",
+        "channel": "ev_price_competition",
+        "lands": "goods",
+        "weight": 1,
+        "why": "Overcapacity and weak sales intensify EV price competition, lowering prices of imported electric vehicles.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "rows": [
+      "Strikes on Iran \u2192 Policy rate path \u2192 Borrowing costs (notable)",
+      "Strikes on Iran \u2192 Dollar demand \u2192 Currencies and travel (notable)",
+      "Strikes on Iran \u2192 Oil prices \u2192 Gas and grocery prices (major)",
+      "Canada trade pushback \u2192 Dollar demand \u2192 Currencies and travel (notable)",
+      "Canada trade pushback \u2192 Tariff pressure \u2192 Prices of imported goods (notable)",
+      "China car downturn \u2192 Oil prices \u2192 Gas and grocery prices (notable)",
+      "China car downturn \u2192 EV price competition \u2192 Prices of imported goods (minor)"
+    ],
+    "how": [
+      {
+        "event": "Strikes on Iran",
+        "tone": "risk",
+        "channel": "Policy rate path",
+        "lands": "Borrowing costs",
+        "why": "Higher energy costs revive inflation concerns, keeping central-bank policy tight and borrowing costs elevated.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Strikes on Iran",
+        "tone": "risk",
+        "channel": "Dollar demand",
+        "lands": "Currencies and travel",
+        "why": "Conflict drives investors into the dollar, lifting it against the loonie, rupee and yen.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "Strikes on Iran",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "Strikes near Gulf oil routes raise crude prices, feeding directly into fuel costs.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "Canada trade pushback",
+        "tone": "risk",
+        "channel": "Dollar demand",
+        "lands": "Currencies and travel",
+        "why": "Trade conflict weakens the loonie because Canada depends heavily on US demand, lifting the dollar against it.",
+        "direction": "up",
+        "effect": "neutral"
+      },
+      {
+        "event": "Canada trade pushback",
+        "tone": "risk",
+        "channel": "Tariff pressure",
+        "lands": "Prices of imported goods",
+        "why": "Escalating tariff pressure raises duties on cross-border goods, pushing imported prices higher for consumers.",
+        "direction": "up",
+        "effect": "bad"
+      },
+      {
+        "event": "China car downturn",
+        "tone": "risk",
+        "channel": "Oil prices",
+        "lands": "Gas and grocery prices",
+        "why": "A drawn-out Chinese auto downturn cuts fuel consumption, easing crude demand and pump prices.",
+        "direction": "down",
+        "effect": "good"
+      },
+      {
+        "event": "China car downturn",
+        "tone": "risk",
+        "channel": "EV price competition",
+        "lands": "Prices of imported goods",
+        "why": "Overcapacity and weak sales intensify EV price competition, lowering prices of imported electric vehicles.",
+        "direction": "down",
+        "effect": "good"
+      }
+    ],
+    "model": "deepseek-flash",
+    "usage": {
+      "input_tokens": 6512,
+      "output_tokens": 14921
+    }
+  },
+  "flow_note": null,
+  "disclosure": null,
+  "notes": [
+    "178 articles from 7 outlets, published Fri 7:00 a.m. to Sat 7:00 a.m. ET.",
+    "Stories are grouped by headline similarity, so one event worded differently by two outlets can appear twice. Labels count the outlets that carried a story; they are not checked facts.",
+    "Market figures are daily closes from FRED (St. Louis Fed), each shown with its date. FRED posts some series a day or more late.",
+    "Policy rates come from FRED and the Bank of Canada; a move's date is when the new rate took effect. Meeting and release dates come from each bank's and the BLS's official calendars.",
+    "The big picture: deepseek-flash chose the stories, channels, destinations and weights (6,512 tokens in, 14,921 out). Every figure in it comes from the dated data on this page; code rejects any number that isn't there.",
+    "Not in this edition yet: story of the day, peace-talk tracker, confidence labels and \"why it matters\" lines. They arrive with the Claude writing and fact-checking steps."
+  ],
+  "sources_line": "BBC News, CBC News, The Economic Times, The Guardian, NPR, The New York Times, South China Morning Post. Markets and rates: FRED (St. Louis Fed), Bank of Canada. Calendars: Bank of Japan, US Bureau of Labor Statistics",
+  "warnings": [],
+  "mode": "daily",
+  "sparks": {
+    "panels": [
+      {
+        "symbol": "SPX",
+        "label": "S&P 500",
+        "value": "7,331.44",
+        "change": "\u22120.2%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 30",
+        "since_text": "Nov 30",
+        "size": 0.18094606609092456,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 7344.73
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7404.2
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7401.26
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7405.98
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7297.07
+          },
+          {
+            "date": "2026-12-07",
+            "close": 7222.54
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7257.08
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7258.07
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7046.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7066.17
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6984.58
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6893.46
+          },
+          {
+            "date": "2026-12-16",
+            "close": 6974.08
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7196.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 7301.33
+          },
+          {
+            "date": "2026-12-21",
+            "close": 7349.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7318.07
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7378.44
+          },
+          {
+            "date": "2026-12-24",
+            "close": 7430.93
+          },
+          {
+            "date": "2026-12-28",
+            "close": 7418.97
+          },
+          {
+            "date": "2026-12-29",
+            "close": 7393.4
+          },
+          {
+            "date": "2026-12-30",
+            "close": 7331.44
+          }
+        ]
+      },
+      {
+        "symbol": "IXIC",
+        "label": "Nasdaq",
+        "value": "24,493.17",
+        "change": "+0.1%",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 31",
+        "since_text": "Nov 30",
+        "size": 0.05702798415471384,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 24479.21
+          },
+          {
+            "date": "2026-12-01",
+            "close": 24800.05
+          },
+          {
+            "date": "2026-12-02",
+            "close": 24689.01
+          },
+          {
+            "date": "2026-12-03",
+            "close": 24773.02
+          },
+          {
+            "date": "2026-12-04",
+            "close": 24186.78
+          },
+          {
+            "date": "2026-12-07",
+            "close": 23826.04
+          },
+          {
+            "date": "2026-12-08",
+            "close": 24026.1
+          },
+          {
+            "date": "2026-12-09",
+            "close": 24063.38
+          },
+          {
+            "date": "2026-12-10",
+            "close": 23334.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 23587.96
+          },
+          {
+            "date": "2026-12-14",
+            "close": 23308.75
+          },
+          {
+            "date": "2026-12-15",
+            "close": 23106.43
+          },
+          {
+            "date": "2026-12-16",
+            "close": 23448.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 24420.18
+          },
+          {
+            "date": "2026-12-18",
+            "close": 24888.18
+          },
+          {
+            "date": "2026-12-21",
+            "close": 25017.28
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24745.98
+          },
+          {
+            "date": "2026-12-23",
+            "close": 25028.96
+          },
+          {
+            "date": "2026-12-24",
+            "close": 25187.15
+          },
+          {
+            "date": "2026-12-28",
+            "close": 25090.63
+          },
+          {
+            "date": "2026-12-29",
+            "close": 24936.33
+          },
+          {
+            "date": "2026-12-30",
+            "close": 24729.82
+          },
+          {
+            "date": "2026-12-31",
+            "close": 24493.17
+          }
+        ]
+      },
+      {
+        "symbol": "BRENT",
+        "label": "Brent oil",
+        "value": "$88.09",
+        "change": "\u221211.1%",
+        "dir": "down",
+        "note": null,
+        "date_text": "Dec 29",
+        "since_text": "Nov 30",
+        "size": 11.136890951276095,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 99.13
+          },
+          {
+            "date": "2026-12-01",
+            "close": 98.28
+          },
+          {
+            "date": "2026-12-02",
+            "close": 101.81
+          },
+          {
+            "date": "2026-12-03",
+            "close": 99.52
+          },
+          {
+            "date": "2026-12-04",
+            "close": 96.89
+          },
+          {
+            "date": "2026-12-07",
+            "close": 95.19
+          },
+          {
+            "date": "2026-12-08",
+            "close": 101.36
+          },
+          {
+            "date": "2026-12-09",
+            "close": 95.7
+          },
+          {
+            "date": "2026-12-10",
+            "close": 90.83
+          },
+          {
+            "date": "2026-12-11",
+            "close": 84.37
+          },
+          {
+            "date": "2026-12-14",
+            "close": 84.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 83.33
+          },
+          {
+            "date": "2026-12-16",
+            "close": 85.39
+          },
+          {
+            "date": "2026-12-17",
+            "close": 92.59
+          },
+          {
+            "date": "2026-12-18",
+            "close": 90.39
+          },
+          {
+            "date": "2026-12-21",
+            "close": 92.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 93.05
+          },
+          {
+            "date": "2026-12-23",
+            "close": 90.23
+          },
+          {
+            "date": "2026-12-24",
+            "close": 90.11
+          },
+          {
+            "date": "2026-12-29",
+            "close": 88.09
+          }
+        ]
+      },
+      {
+        "symbol": "USDJPY",
+        "label": "Yen per dollar",
+        "value": "161.83",
+        "change": "+1.6%",
+        "dir": "up",
+        "note": "weaker yen",
+        "date_text": "Dec 24",
+        "since_text": "Nov 23",
+        "size": 1.6009542943244672,
+        "points": [
+          {
+            "date": "2026-11-23",
+            "close": 159.28
+          },
+          {
+            "date": "2026-11-24",
+            "close": 159.15
+          },
+          {
+            "date": "2026-11-25",
+            "close": 158.71
+          },
+          {
+            "date": "2026-11-27",
+            "close": 159.52
+          },
+          {
+            "date": "2026-11-30",
+            "close": 159.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 160.46
+          },
+          {
+            "date": "2026-12-02",
+            "close": 160.95
+          },
+          {
+            "date": "2026-12-03",
+            "close": 160.87
+          },
+          {
+            "date": "2026-12-04",
+            "close": 160.55
+          },
+          {
+            "date": "2026-12-07",
+            "close": 160.36
+          },
+          {
+            "date": "2026-12-08",
+            "close": 160.67
+          },
+          {
+            "date": "2026-12-09",
+            "close": 161.12
+          },
+          {
+            "date": "2026-12-10",
+            "close": 161.46
+          },
+          {
+            "date": "2026-12-11",
+            "close": 161.33
+          },
+          {
+            "date": "2026-12-14",
+            "close": 161.79
+          },
+          {
+            "date": "2026-12-15",
+            "close": 161.93
+          },
+          {
+            "date": "2026-12-16",
+            "close": 162.17
+          },
+          {
+            "date": "2026-12-17",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-18",
+            "close": 161.67
+          },
+          {
+            "date": "2026-12-21",
+            "close": 161.66
+          },
+          {
+            "date": "2026-12-22",
+            "close": 161.64
+          },
+          {
+            "date": "2026-12-23",
+            "close": 161.89
+          },
+          {
+            "date": "2026-12-24",
+            "close": 161.83
+          }
+        ]
+      },
+      {
+        "symbol": "UST10Y",
+        "label": "10-yr Treasury yield",
+        "value": "5.06%",
+        "change": "+13 bp",
+        "dir": "up",
+        "note": null,
+        "date_text": "Dec 30",
+        "since_text": "Nov 30",
+        "size": 1.3,
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-01",
+            "close": 5.06
+          },
+          {
+            "date": "2026-12-02",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-03",
+            "close": 5.08
+          },
+          {
+            "date": "2026-12-04",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-07",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-08",
+            "close": 5.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 4.92
+          },
+          {
+            "date": "2026-12-10",
+            "close": 4.93
+          },
+          {
+            "date": "2026-12-11",
+            "close": 4.88
+          },
+          {
+            "date": "2026-12-14",
+            "close": 4.86
+          },
+          {
+            "date": "2026-12-15",
+            "close": 4.84
+          },
+          {
+            "date": "2026-12-16",
+            "close": 4.9
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4.99
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4.98
+          },
+          {
+            "date": "2026-12-21",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.02
+          },
+          {
+            "date": "2026-12-23",
+            "close": 5.03
+          },
+          {
+            "date": "2026-12-24",
+            "close": 5.04
+          },
+          {
+            "date": "2026-12-28",
+            "close": 5.04
+          },
+          {
+            "date": "2026-12-29",
+            "close": 5.07
+          },
+          {
+            "date": "2026-12-30",
+            "close": 5.06
+          }
+        ]
+      }
+    ],
+    "headline": "The month's biggest move: Brent oil, down 11.1%",
+    "caption": "One month of daily closes in each chart. The dashed line marks where the month began, so a line above it is up on the month. One day's move matters less than the slope."
+  },
+  "ratepath": {
+    "start": "2025-01-02",
+    "today": "2027-01-02",
+    "end": "2027-03-18",
+    "series": [
+      {
+        "name": "US Fed",
+        "label": "Fed 4.00\u20134.25%",
+        "main": true,
+        "steps": [
+          [
+            "2025-01-02",
+            4.5
+          ],
+          [
+            "2025-09-18",
+            4.25
+          ],
+          [
+            "2025-10-30",
+            4.0
+          ],
+          [
+            "2025-12-11",
+            3.75
+          ],
+          [
+            "2026-09-17",
+            4.0
+          ],
+          [
+            "2026-12-10",
+            4.25
+          ]
+        ]
+      },
+      {
+        "name": "Bank of Canada",
+        "label": "BoC 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2025-01-02",
+            3.25
+          ],
+          [
+            "2025-01-30",
+            3.0
+          ],
+          [
+            "2025-03-13",
+            2.75
+          ],
+          [
+            "2025-09-18",
+            2.5
+          ],
+          [
+            "2025-10-30",
+            2.25
+          ],
+          [
+            "2026-10-29",
+            2.5
+          ],
+          [
+            "2026-12-10",
+            2.75
+          ]
+        ]
+      },
+      {
+        "name": "ECB (deposit rate)",
+        "label": "ECB 2.75%",
+        "main": false,
+        "steps": [
+          [
+            "2025-01-02",
+            3.0
+          ],
+          [
+            "2025-02-05",
+            2.75
+          ],
+          [
+            "2025-03-12",
+            2.5
+          ],
+          [
+            "2025-04-23",
+            2.25
+          ],
+          [
+            "2025-06-11",
+            2.0
+          ],
+          [
+            "2026-06-17",
+            2.25
+          ],
+          [
+            "2026-09-16",
+            2.5
+          ],
+          [
+            "2026-12-23",
+            2.75
+          ]
+        ]
+      }
+    ],
+    "next": null,
+    "two_year": {
+      "value": 4.83,
+      "label": "2-yr yield 4.83%"
+    },
+    "headline": "The Fed is raising rates, and markets expect more",
+    "caption": "Two years of policy rates. Since Jan 2025 the Fed has cut 3 times and raised 2 times; its last move was a hike on Dec 10, 2026. The 2-year Treasury yield (4.83% on Dec 30) is roughly where traders think the Fed's rate will average over two years. It sits above the Fed's range, so bond traders are pricing higher rates ahead.",
+    "tip": "The 2-year yield stands in for futures pricing, which has no free official feed. The shaded band is the future; the dashed line is the next Fed decision.",
+    "decisions": "Next decisions: Bank of Japan Jan 22."
+  },
+  "watchlist": {
+    "rows": [
+      {
+        "ticker": "NVDA",
+        "name": "Nvidia",
+        "price": "$134.85",
+        "change": "\u22121.33%",
+        "dir": "down",
+        "date_text": "Dec 31",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 152.55
+          },
+          {
+            "date": "2026-12-01",
+            "close": 156.67
+          },
+          {
+            "date": "2026-12-02",
+            "close": 151.72
+          },
+          {
+            "date": "2026-12-03",
+            "close": 150.57
+          },
+          {
+            "date": "2026-12-04",
+            "close": 138.81
+          },
+          {
+            "date": "2026-12-07",
+            "close": 130.87
+          },
+          {
+            "date": "2026-12-08",
+            "close": 129.86
+          },
+          {
+            "date": "2026-12-09",
+            "close": 132.82
+          },
+          {
+            "date": "2026-12-10",
+            "close": 125.57
+          },
+          {
+            "date": "2026-12-11",
+            "close": 127.53
+          },
+          {
+            "date": "2026-12-14",
+            "close": 123.62
+          },
+          {
+            "date": "2026-12-15",
+            "close": 119.22
+          },
+          {
+            "date": "2026-12-16",
+            "close": 123.28
+          },
+          {
+            "date": "2026-12-17",
+            "close": 137.77
+          },
+          {
+            "date": "2026-12-18",
+            "close": 141.22
+          },
+          {
+            "date": "2026-12-21",
+            "close": 141.44
+          },
+          {
+            "date": "2026-12-22",
+            "close": 134.93
+          },
+          {
+            "date": "2026-12-23",
+            "close": 140.81
+          },
+          {
+            "date": "2026-12-24",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-25",
+            "close": 141.83
+          },
+          {
+            "date": "2026-12-28",
+            "close": 141.85
+          },
+          {
+            "date": "2026-12-29",
+            "close": 140.11
+          },
+          {
+            "date": "2026-12-30",
+            "close": 136.67
+          },
+          {
+            "date": "2026-12-31",
+            "close": 134.85
+          }
+        ],
+        "month": "\u221211.6%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "price": "$281.25",
+        "change": "\u22120.28%",
+        "dir": "down",
+        "date_text": "Dec 31",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 295.16
+          },
+          {
+            "date": "2026-12-01",
+            "close": 299.975
+          },
+          {
+            "date": "2026-12-02",
+            "close": 291.63
+          },
+          {
+            "date": "2026-12-03",
+            "close": 291.71
+          },
+          {
+            "date": "2026-12-04",
+            "close": 285.39
+          },
+          {
+            "date": "2026-12-07",
+            "close": 287.75
+          },
+          {
+            "date": "2026-12-08",
+            "close": 284.55
+          },
+          {
+            "date": "2026-12-09",
+            "close": 282.54
+          },
+          {
+            "date": "2026-12-10",
+            "close": 271.98
+          },
+          {
+            "date": "2026-12-11",
+            "close": 268.85
+          },
+          {
+            "date": "2026-12-14",
+            "close": 266.59
+          },
+          {
+            "date": "2026-12-15",
+            "close": 262.57
+          },
+          {
+            "date": "2026-12-16",
+            "close": 266.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 279.92
+          },
+          {
+            "date": "2026-12-18",
+            "close": 282.49
+          },
+          {
+            "date": "2026-12-21",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-22",
+            "close": 289.92
+          },
+          {
+            "date": "2026-12-23",
+            "close": 289.42
+          },
+          {
+            "date": "2026-12-24",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-25",
+            "close": 292.91
+          },
+          {
+            "date": "2026-12-28",
+            "close": 290.16
+          },
+          {
+            "date": "2026-12-29",
+            "close": 285.55
+          },
+          {
+            "date": "2026-12-30",
+            "close": 282.05
+          },
+          {
+            "date": "2026-12-31",
+            "close": 281.25
+          }
+        ],
+        "month": "\u22124.7%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "META",
+        "name": "Meta",
+        "price": "$703.13",
+        "change": "\u22120.29%",
+        "dir": "down",
+        "date_text": "Dec 31",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 633.47
+          },
+          {
+            "date": "2026-12-01",
+            "close": 647.97
+          },
+          {
+            "date": "2026-12-02",
+            "close": 646.3
+          },
+          {
+            "date": "2026-12-03",
+            "close": 627.51
+          },
+          {
+            "date": "2026-12-04",
+            "close": 625.7
+          },
+          {
+            "date": "2026-12-07",
+            "close": 650.6
+          },
+          {
+            "date": "2026-12-08",
+            "close": 660.62
+          },
+          {
+            "date": "2026-12-09",
+            "close": 651.17
+          },
+          {
+            "date": "2026-12-10",
+            "close": 649.34
+          },
+          {
+            "date": "2026-12-11",
+            "close": 687.34
+          },
+          {
+            "date": "2026-12-14",
+            "close": 659.14
+          },
+          {
+            "date": "2026-12-15",
+            "close": 657.72
+          },
+          {
+            "date": "2026-12-16",
+            "close": 677.91
+          },
+          {
+            "date": "2026-12-17",
+            "close": 703.8
+          },
+          {
+            "date": "2026-12-18",
+            "close": 712.46
+          },
+          {
+            "date": "2026-12-21",
+            "close": 722.49
+          },
+          {
+            "date": "2026-12-22",
+            "close": 732.04
+          },
+          {
+            "date": "2026-12-23",
+            "close": 730.22
+          },
+          {
+            "date": "2026-12-24",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-25",
+            "close": 736.89
+          },
+          {
+            "date": "2026-12-28",
+            "close": 729.11
+          },
+          {
+            "date": "2026-12-29",
+            "close": 722.07
+          },
+          {
+            "date": "2026-12-30",
+            "close": 705.19
+          },
+          {
+            "date": "2026-12-31",
+            "close": 703.13
+          }
+        ],
+        "month": "+11.0%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "price": "$270.02",
+        "change": "\u22120.67%",
+        "dir": "down",
+        "date_text": "Dec 31",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 258.74
+          },
+          {
+            "date": "2026-12-01",
+            "close": 262.48
+          },
+          {
+            "date": "2026-12-02",
+            "close": 262.47
+          },
+          {
+            "date": "2026-12-03",
+            "close": 258.78
+          },
+          {
+            "date": "2026-12-04",
+            "close": 254.52
+          },
+          {
+            "date": "2026-12-07",
+            "close": 255.26
+          },
+          {
+            "date": "2026-12-08",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-09",
+            "close": 257.55
+          },
+          {
+            "date": "2026-12-10",
+            "close": 249.89
+          },
+          {
+            "date": "2026-12-11",
+            "close": 252.39
+          },
+          {
+            "date": "2026-12-14",
+            "close": 253.28
+          },
+          {
+            "date": "2026-12-15",
+            "close": 250.87
+          },
+          {
+            "date": "2026-12-16",
+            "close": 250.29
+          },
+          {
+            "date": "2026-12-17",
+            "close": 259.43
+          },
+          {
+            "date": "2026-12-18",
+            "close": 264.38
+          },
+          {
+            "date": "2026-12-21",
+            "close": 269.62
+          },
+          {
+            "date": "2026-12-22",
+            "close": 272.83
+          },
+          {
+            "date": "2026-12-23",
+            "close": 273.24
+          },
+          {
+            "date": "2026-12-24",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-25",
+            "close": 274.21
+          },
+          {
+            "date": "2026-12-28",
+            "close": 274.04
+          },
+          {
+            "date": "2026-12-29",
+            "close": 273.99
+          },
+          {
+            "date": "2026-12-30",
+            "close": 271.84
+          },
+          {
+            "date": "2026-12-31",
+            "close": 270.02
+          }
+        ],
+        "month": "+4.4%",
+        "stories": [],
+        "more": 0
+      },
+      {
+        "ticker": "AMPX",
+        "name": "Amprius",
+        "price": "$7.87",
+        "change": "\u22120.25%",
+        "dir": "down",
+        "date_text": "Dec 31",
+        "points": [
+          {
+            "date": "2026-11-30",
+            "close": 7.02
+          },
+          {
+            "date": "2026-12-01",
+            "close": 7.81
+          },
+          {
+            "date": "2026-12-02",
+            "close": 7.5
+          },
+          {
+            "date": "2026-12-03",
+            "close": 7.68
+          },
+          {
+            "date": "2026-12-04",
+            "close": 7.33
+          },
+          {
+            "date": "2026-12-07",
+            "close": 6.64
+          },
+          {
+            "date": "2026-12-08",
+            "close": 7.01
+          },
+          {
+            "date": "2026-12-09",
+            "close": 7.49
+          },
+          {
+            "date": "2026-12-10",
+            "close": 7.48
+          },
+          {
+            "date": "2026-12-11",
+            "close": 7.27
+          },
+          {
+            "date": "2026-12-14",
+            "close": 6.94
+          },
+          {
+            "date": "2026-12-15",
+            "close": 6.92
+          },
+          {
+            "date": "2026-12-16",
+            "close": 7.3
+          },
+          {
+            "date": "2026-12-17",
+            "close": 7.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8.71
+          },
+          {
+            "date": "2026-12-21",
+            "close": 8.75
+          },
+          {
+            "date": "2026-12-22",
+            "close": 8.34
+          },
+          {
+            "date": "2026-12-23",
+            "close": 7.99
+          },
+          {
+            "date": "2026-12-24",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-25",
+            "close": 8.23
+          },
+          {
+            "date": "2026-12-28",
+            "close": 8.28
+          },
+          {
+            "date": "2026-12-29",
+            "close": 8.26
+          },
+          {
+            "date": "2026-12-30",
+            "close": 7.89
+          },
+          {
+            "date": "2026-12-31",
+            "close": 7.87
+          }
+        ],
+        "month": "+12.1%",
+        "stories": [],
+        "more": 0
+      }
+    ],
+    "priced": 5,
+    "note": null
+  },
+  "concept": {
+    "title": "Why weak demand sets off price wars",
+    "steps": [
+      {
+        "label": "Support narrows, demand stalls",
+        "detail": "Government support narrows and weak consumer interest leaves demand short of factory output."
+      },
+      {
+        "label": "Unsold cars pile up",
+        "detail": "Unsold vehicles build up even as sellers still need to move stock."
+      },
+      {
+        "label": "One seller cuts prices",
+        "detail": "A seller cuts prices to keep volume, and rivals match the cut to defend share."
+      },
+      {
+        "label": "Margins fall, cycle feeds",
+        "detail": "Repeated discounts shrink margins, yet sellers keep cutting because each fears losing sales to rivals."
+      }
+    ],
+    "explain": "When demand stalls but factories keep producing, unsold inventory builds. One seller cuts prices to keep volume moving; rivals must match or lose customers, so discounts spread across the market. Every seller earns less, yet none can stop producing without losing scale. The price war lasts until weaker players exit or demand recovers.",
+    "today": "China's car industry is bracing for 2027 with government support narrowing and weak consumer interest, and analysts expect price competition to be inevitable.",
+    "remember": "When demand stalls but factories keep running, price wars follow.",
+    "story": {
+      "title": "China\u2019s car industry braces for perilous 2027 with no demand spark in sight",
+      "url": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+      "outlets": [
+        "South China Morning Post"
+      ]
+    },
+    "number": 43
+  },
+  "lead": {
+    "question": "Can Gulf allies and oil markets absorb a wider US-Iran conflict?",
+    "bull": {
+      "headline": "Strikes stay contained, diplomacy returns",
+      "points": [
+        "If Iranian retaliation stays limited, the conflict may remain contained and regional risk could ease.",
+        "If diplomatic calls from allies gain traction, Gulf states may avoid further strikes and markets may steady.",
+        "If foreign investors see the conflict as contained, last week's purchases of Indian equities could continue."
+      ]
+    },
+    "bear": {
+      "headline": "Retaliation spreads and investors retreat",
+      "points": [
+        "If Iranian retaliation keeps landing on Gulf allies, those states may face pressure to respond and widen the conflict.",
+        "If the conflict widens, foreign investors could reverse last week's net purchases of Indian equities.",
+        "If strikes continue despite diplomacy calls, global uncertainty could rise and weigh on markets."
+      ]
+    },
+    "watch": "Watch whether Iranian retaliatory strikes continue to land on Gulf states or whether diplomacy calls gain traction.",
+    "story": {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "outlets": [
+        "BBC News",
+        "CBC News",
+        "The Economic Times",
+        "The Guardian",
+        "NPR",
+        "The New York Times",
+        "South China Morning Post"
+      ]
+    }
+  },
+  "regions_held": 3,
+  "ai": {
+    "buckets": [
+      {
+        "key": "models",
+        "label": "Model releases",
+        "items": [
+          {
+            "title": "China\u2019s robotics industry eyes its \u2018ChatGPT moment\u2019 in 2027 as AI breakthroughs accelerate",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "US AI models are pulling ahead, but Beijing still has an edge",
+            "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "chips",
+        "label": "Chips and export controls",
+        "items": [
+          {
+            "title": "South Korea\u2019s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+            "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+            "outlets": [
+              "South China Morning Post"
+            ]
+          },
+          {
+            "title": "India's tech ambitions get a 2027 double boost",
+            "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-tech-ambitions-get-a-2027-boost-homegrown-phone-brand-tatas-mega-chip-plant-on-the-horizon/articleshow/137226107.cms",
+            "outlets": [
+              "The Economic Times"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "regulation",
+        "label": "AI regulation",
+        "items": [
+          {
+            "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+            "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+            "outlets": [
+              "The New York Times"
+            ]
+          },
+          {
+            "title": "Inside the lobbying war over the US AI laws",
+            "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+            "outlets": [
+              "The Guardian"
+            ]
+          },
+          {
+            "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+            "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+            "outlets": [
+              "The Guardian"
+            ]
+          }
+        ]
+      }
+    ],
+    "hiring": {
+      "text": "157 of 397 posts in Hacker News's December \"Who is hiring?\" thread mention AI (40%), up from 38% in November.",
+      "dir": "up",
+      "source": {
+        "name": "HN Search API",
+        "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+      }
+    }
+  },
+  "conflicts": [
+    {
+      "key": "hormuz",
+      "conflict": "Iran and the Gulf",
+      "label": "Strait of Hormuz",
+      "moves": "oil",
+      "fresh": true,
+      "updated_text": "Jan 2",
+      "status": "US and Israel strike Iran; Tehran retaliates on US targets; Hormuz transit support suspended; Gulf states report explosions.",
+      "market_impact": 3,
+      "actors": [
+        {
+          "name": "Iran",
+          "wants": "Launch retaliatory strikes on American military targets; vow 'crushing' response to US.",
+          "leverage": "Retaliatory strikes on American military targets in region; closes airspace.",
+          "red_line": "Will not accept new aggression; says 'do not threaten us'.",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-irans-president-pezeshkian-vows-crushing-response-to-aggressors/articleshow/137241328.cms"
+            }
+          ]
+        },
+        {
+          "name": "United States",
+          "wants": "Launch missile and drone strikes on Iran; suspend Hormuz transit support.",
+          "leverage": "Missile and drone strikes; dropped 'Mother of All Bombs'.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/articleshow/137243054.cms"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+            }
+          ]
+        },
+        {
+          "name": "Israel",
+          "wants": "Join US strikes on Iran.",
+          "leverage": "Joint missile and drone strikes; closes airspace.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+            }
+          ]
+        }
+      ],
+      "updated": "2027-01-02"
+    },
+    {
+      "key": "gaza",
+      "conflict": "Israel and Gaza",
+      "label": "Gaza",
+      "moves": "regional risk",
+      "fresh": true,
+      "updated_text": "Jan 2",
+      "status": "Israeli strikes kill at least 18 across Gaza; deaths under new government pass 100; Hezbollah protests in Lebanon injure 24 security officers.",
+      "market_impact": 1,
+      "actors": [
+        {
+          "name": "Israel",
+          "wants": "End Hamas rule; continue military operations in Gaza.",
+          "leverage": "Military strikes across Gaza; detentions without trial in West Bank.",
+          "red_line": "Will not accept Hamas continuing to rule Gaza.",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes"
+            }
+          ]
+        },
+        {
+          "name": "Hamas",
+          "wants": "Remain the most powerful Palestinian group in Gaza.",
+          "leverage": "Turkey has placed its chief, Khalil al-Hayya, under protection.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+            }
+          ]
+        },
+        {
+          "name": "Hezbollah",
+          "wants": "Oppose Lebanese disarmament plans.",
+          "leverage": "Arms smuggling and recruitment after Assad's fall.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+            }
+          ]
+        },
+        {
+          "name": "Pro-Netanyahu protesters",
+          "wants": "Keep protesting until new Israeli government falls.",
+          "leverage": "Mass street protests; riots; attacks on Arab citizens; clashes with police.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
+            }
+          ]
+        }
+      ],
+      "updated": "2027-01-02"
+    },
+    {
+      "key": "donbas",
+      "conflict": "Russia and Ukraine",
+      "label": "Donbas",
+      "moves": "gas and grain",
+      "fresh": true,
+      "updated_text": "Jan 2",
+      "status": "Russia and Ukraine trade accusations after New Year truce ends; Kyiv says Russian strikes killed 16, including a child.",
+      "market_impact": 2,
+      "actors": [
+        {
+          "name": "Russia",
+          "wants": "Continue war; agree to short New Year ceasefires and prisoner exchanges.",
+          "leverage": "Missile and drone strikes; Kyiv says strikes killed 16 after truce.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            }
+          ]
+        },
+        {
+          "name": "Ukraine",
+          "wants": "Continue offensive operations; receive Swedish Gripen jets; swap prisoners.",
+          "leverage": "Operation Whale offensive; expanded drone production; prisoner exchange.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html"
+            },
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906"
+            }
+          ]
+        },
+        {
+          "name": "Trump administration",
+          "wants": "Holiday-season truces between Russia and Ukraine; end war.",
+          "leverage": "Brokered short ceasefires; Trump call with Putin.",
+          "red_line": "Not in recent coverage",
+          "links": [
+            {
+              "name": "CBC News",
+              "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            }
+          ]
+        }
+      ],
+      "updated": "2027-01-02"
+    }
+  ],
+  "hotspots": [
+    {
+      "key": "hormuz",
+      "label": "Strait of Hormuz",
+      "conflict": "Iran and the Gulf",
+      "lat": 26.5,
+      "lon": 56.3,
+      "moves": "oil",
+      "side": null,
+      "outlets": 7,
+      "articles": 38,
+      "impact": 3
+    },
+    {
+      "key": "red_sea",
+      "label": "Red Sea",
+      "conflict": "Red Sea shipping",
+      "lat": 14.0,
+      "lon": 42.5,
+      "moves": "shipping",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "donbas",
+      "label": "Donbas",
+      "conflict": "Russia and Ukraine",
+      "lat": 48.2,
+      "lon": 37.8,
+      "moves": "gas and grain",
+      "side": null,
+      "outlets": 3,
+      "articles": 4,
+      "impact": 2
+    },
+    {
+      "key": "taiwan",
+      "label": "Taiwan Strait",
+      "conflict": "Taiwan Strait",
+      "lat": 24.3,
+      "lon": 119.6,
+      "moves": "chips",
+      "side": null,
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "korea",
+      "label": "Korean Peninsula",
+      "conflict": "Korean Peninsula",
+      "lat": 38.3,
+      "lon": 127.2,
+      "moves": "chips and won",
+      "side": "left",
+      "outlets": 0,
+      "articles": 0,
+      "impact": null
+    },
+    {
+      "key": "gaza",
+      "label": "Gaza",
+      "conflict": "Israel and Gaza",
+      "lat": 31.4,
+      "lon": 34.4,
+      "moves": "regional risk",
+      "side": "left",
+      "outlets": 7,
+      "articles": 15,
+      "impact": 1
+    }
+  ],
+  "weekly": null,
+  "calls": {
+    "open": [
+      {
+        "id": 13,
+        "question": "Will the S&P 500 close higher on Fri Jan 1 than its last close (7,378.44 on Dec 23)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 14,
+        "question": "Will Brent oil close higher on Fri Jan 1 than its last close (93.05 on Dec 22)?",
+        "asked": "Dec 25",
+        "settles": "Fri Jan 1",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 15,
+        "question": "Will the Nasdaq close higher on Fri Jan 8 than its last close (24,493.17 on Dec 31)?",
+        "asked": "Jan 1",
+        "settles": "Fri Jan 8",
+        "call": null,
+        "outcome": null,
+        "detail": null,
+        "correct": null,
+        "locked": false
+      }
+    ],
+    "resolved": [
+      {
+        "id": 12,
+        "question": "Will the Nasdaq close higher on Fri Dec 25 than its last close (24,420.18 on Dec 17)?",
+        "asked": "Dec 18",
+        "settles": "Fri Dec 25",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 25,187.15 on Dec 24, against 24,420.18 on Dec 17.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 11,
+        "question": "Will Brent oil close higher on Fri Dec 18 than its last close (101.36 on Dec 8)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "no",
+        "detail": "Closed at 90.39 on Dec 18, against 101.36 on Dec 8.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 10,
+        "question": "Will the S&P 500 close higher on Fri Dec 18 than its last close (7,258.07 on Dec 9)?",
+        "asked": "Dec 11",
+        "settles": "Fri Dec 18",
+        "call": null,
+        "outcome": "yes",
+        "detail": "Closed at 7,301.33 on Dec 18, against 7,258.07 on Dec 9.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 6,
+        "question": "Will the ECB raise its policy rate at the Dec 17 decision?",
+        "asked": "Nov 27",
+        "settles": "Thu Dec 17",
+        "call": null,
+        "outcome": "no",
+        "detail": "Rate was 2.50% before the decision and 2.50% on Dec 18.",
+        "correct": null,
+        "locked": true
+      },
+      {
+        "id": 1,
+        "question": "Will the Fed raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 13",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 4.00% before the decision and 4.25% on Dec 10.",
+        "correct": true,
+        "locked": true
+      },
+      {
+        "id": 4,
+        "question": "Will the Bank of Canada raise its policy rate at the Dec 9 decision?",
+        "asked": "Nov 20",
+        "settles": "Wed Dec 9",
+        "call": "yes",
+        "outcome": "yes",
+        "detail": "Rate was 2.50% before the decision and 2.75% on Dec 10.",
+        "correct": true,
+        "locked": true
+      }
+    ],
+    "score": {
+      "correct": 3,
+      "answered": 5,
+      "missed": 7
+    },
+    "is_question_day": false
+  },
+  "concept_count": 43,
+  "built_line": "Built from 196 articles published Fri 7:00 a.m. to Sat 7:00 a.m. ET. Figures are dated readings from FRED, the Bank of Canada and official calendars. Analysis written by deepseek-flash (51,289 tokens) from those sources only; code rejects any number they don't contain."
+}
